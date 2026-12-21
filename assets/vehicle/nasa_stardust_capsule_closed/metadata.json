@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_stardust_capsule_closed",
+  "name": "NASA Stardust capsule closed",
+  "name_ko": "NASA Stardust capsule closed 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Stardust/Stardust capsule closed.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Stardust/Stardust capsule closed.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust%20capsule%20closed.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Stardust/Stardust%20capsule%20closed.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Stardust capsule closed' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust%20capsule%20closed.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Stardust capsule closed' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust%20capsule%20closed.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15130,
+    "triangles": 12061,
+    "materials": 11,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.4698,
+        0,
+        -2.5039
+      ],
+      "max": [
+        1.4698,
+        1.1701,
+        2.5039
+      ],
+      "size": [
+        2.9397,
+        1.1701,
+        5.0079
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,779,840 B (12,061 tris) -> WEB 525,864 B (12,059 tris, meshopt) / VR 470,412 B (12,059 tris, 6 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3257f65800e15d02da5c0cf16ec3b9d7517f0135248d2655dc08542e0a2353e8",
+  "downloaded_at": "2026-12-21T16:26:54Z",
+  "verified_at": "2026-12-21T16:26:54Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "stardust_capsule_closed"
+  ],
+  "preview_image": "assets/vehicle/nasa_stardust_capsule_closed/preview.png",
+  "turntable_image": "assets/vehicle/nasa_stardust_capsule_closed/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20932,
+      "vertices": 8566,
+      "triangles": 5499,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e2e9d20669823d97c6df46f432b1f58b2931863f41d8845695dc4787f9462ebf",
+      "repo_file": "assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 341916,
+      "vertices": 14774,
+      "triangles": 12059,
+      "draw_calls": 13,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "99f99ba915096d0c36a33b90875d16954cabf495ea1f76d768e92e9309d67dd3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 301344,
+      "vertices": 14774,
+      "triangles": 12059,
+      "draw_calls": 13,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d9a50ba358c7fe553ab6cd3c5e8e601022bea69dba8c29401703f734f4dacc01"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3779840,
+      "vertices": 15130,
+      "triangles": 12061,
+      "draw_calls": 13,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "3257f65800e15d02da5c0cf16ec3b9d7517f0135248d2655dc08542e0a2353e8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 470412,
+      "vertices": 14774,
+      "triangles": 12059,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c0e756d6ca48e3c907c435733132139b160d0259d9f77d26ca99935b6dd648db",
+      "repo_file": "assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 525864,
+      "vertices": 14774,
+      "triangles": 12059,
+      "draw_calls": 13,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4ed7f0726a0d7364da20e38e3be73e2ff03acf49574b61a4536902a8e937e423",
+      "repo_file": "assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_web.glb"
+    }
+  }
+}

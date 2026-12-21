@@ -1,0 +1,149 @@
+{
+  "asset_id": "nasa_cassiopeia_a_supernova_c_2025",
+  "name": "NASA Cassiopeia A Supernova (C) (2025)",
+  "name_ko": "NASA Cassiopeia A Supernova (C) (2025) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Cassiopeia A Supernova (C) (2025)/Cassiopeia A Supernova (C) (2025).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Cassiopeia A Supernova (C) (2025)/Cassiopeia A Supernova (C) (2025).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Cassiopeia A Supernova (C) (2025)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Cassiopeia A Supernova (C) (2025)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1589104,
+    "triangles": 529724,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -8.0543,
+        0,
+        -6.397
+      ],
+      "max": [
+        8.0543,
+        10.6368,
+        6.397
+      ],
+      "size": [
+        16.1085,
+        10.6368,
+        12.794
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,502,472 B (529,724 tris) -> WEB 15,166,576 B (527,618 tris, meshopt) / VR 15,166,440 B (527,618 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a3a4230c1adbdbb68d051b42bf0027a0688c022a6492c35a64c86f11028e827c",
+  "downloaded_at": "2026-12-21T16:24:53Z",
+  "verified_at": "2026-12-21T16:24:53Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cassiopeia_a_supernova_c_2025"
+  ],
+  "preview_image": "assets/vehicle/nasa_cassiopeia_a_supernova_c_2025/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cassiopeia_a_supernova_c_2025/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2239060,
+      "vertices": 1567169,
+      "triangles": 527618,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ba52bf38201c1945b08da10eab58c86abcd06fd4d32e7e059d3907e21bd34da0",
+      "repo_file": "assets/vehicle/nasa_cassiopeia_a_supernova_c_2025/nasa_cassiopeia_a_supernova_c_2025_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassiopeia_a_supernova_c_2025/nasa_cassiopeia_a_supernova_c_2025_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2239188,
+      "vertices": 1567169,
+      "triangles": 527618,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "81032f9ebd6deb996adcafb260c7f476a895dd226e76e9d7c180ebaac068fb27"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2240080,
+      "vertices": 1567918,
+      "triangles": 527888,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0d82516114acbc64e47f1acf33c8640eae6a3c709f5190db03813cf2e07ba57b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8502472,
+      "vertices": 1589104,
+      "triangles": 529724,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a3a4230c1adbdbb68d051b42bf0027a0688c022a6492c35a64c86f11028e827c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 15166440,
+      "vertices": 1567169,
+      "triangles": 527618,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6f5d996d0f9060f03eb7e49e62879b50120a1799a576e85066d81cdc6a2d30a4",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_cassiopeia_a_supernova_c_2025_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 15166576,
+      "vertices": 1567169,
+      "triangles": 527618,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "79eac2b245f2448229dabd4c1006a4ec58ee886c2e5e53448f1c72d4e73041f6",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_cassiopeia_a_supernova_c_2025_web.glb"
+    }
+  }
+}

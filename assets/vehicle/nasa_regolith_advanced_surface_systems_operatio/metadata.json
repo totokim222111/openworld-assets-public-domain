@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_regolith_advanced_surface_systems_operatio",
+  "name": "NASA Regolith Advanced Surface Systems Operations Robot (RASSOR)",
+  "name_ko": "NASA Regolith Advanced Surface Systems Operations Robot (RASSOR) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Regolith Advanced Surface Systems Operations Robot (RASSOR)/Regolith Advanced Surface Systems Operations Robot (RASSOR).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Regolith Advanced Surface Systems Operations Robot (RASSOR)/Regolith Advanced Surface Systems Operations Robot (RASSOR).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Regolith Advanced Surface Systems Operations Robot (RASSOR)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Regolith Advanced Surface Systems Operations Robot (RASSOR)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 2085277,
+    "triangles": 2029759,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4241,
+        0,
+        -0.8285
+      ],
+      "max": [
+        0.4241,
+        0.9382,
+        0.8285
+      ],
+      "size": [
+        0.8482,
+        0.9382,
+        1.6571
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,283,464 B (2,029,759 tris) -> WEB 1,802,740 B (130,919 tris, meshopt) / VR 1,801,104 B (130,843 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "87792d6778a755031e82a6db7af71613fc9e2442ddd042cc5fdaddca15efa385",
+  "downloaded_at": "2026-12-21T16:25:47Z",
+  "verified_at": "2026-12-21T16:25:47Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "regolith_advanced_surface_systems_operatio"
+  ],
+  "preview_image": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/preview.png",
+  "turntable_image": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 485804,
+      "vertices": 141028,
+      "triangles": 129469,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "01b156832209df53f5cdabd7dd0dff9f144a2653a6f68002071846072fd1ee4f",
+      "repo_file": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 488432,
+      "vertices": 142333,
+      "triangles": 130831,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9658093efc6d7796063622cc466f9f2e210e0fb8f6657ccb405cb551113ec226"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4291640,
+      "vertices": 1579417,
+      "triangles": 1994682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "27127c34e109cb48c5d1ae9b4fdca4010544d8345c07d9d0cfd4597dd5112953"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6283464,
+      "vertices": 2085277,
+      "triangles": 2029759,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "87792d6778a755031e82a6db7af71613fc9e2442ddd042cc5fdaddca15efa385"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1801104,
+      "vertices": 142388,
+      "triangles": 130843,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9ec30f788292715bef646a7951d62b457be38e7ed10977c878f08936b467d4e9",
+      "repo_file": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1802740,
+      "vertices": 142472,
+      "triangles": 130919,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8aa503c089adf623903dd63803b4426a79a5af3a049754b72f438363e91615af",
+      "repo_file": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_web.glb"
+    }
+  }
+}

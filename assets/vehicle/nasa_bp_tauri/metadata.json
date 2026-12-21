@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_bp_tauri",
+  "name": "NASA BP Tauri",
+  "name_ko": "NASA BP Tauri 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/BP Tauri/BP Tauri.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/BP Tauri/BP Tauri.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/BP%20Tauri/BP%20Tauri.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/BP%20Tauri/BP%20Tauri.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA BP Tauri' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/BP%20Tauri/BP%20Tauri.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA BP Tauri' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/BP%20Tauri/BP%20Tauri.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 975052,
+    "triangles": 329278,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.7299,
+        0,
+        -4.9483
+      ],
+      "max": [
+        4.7299,
+        7.7358,
+        4.9483
+      ],
+      "size": [
+        9.4599,
+        7.7358,
+        9.8966
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,620,884 B (329,278 tris) -> WEB 7,686,400 B (324,695 tris, meshopt) / VR 7,686,248 B (324,695 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "368ec13556fad8f13584724bb4345b73b04fff7349aa597aaeca1b05e51902df",
+  "downloaded_at": "2026-12-21T16:26:08Z",
+  "verified_at": "2026-12-21T16:26:08Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "bp_tauri"
+  ],
+  "preview_image": "assets/vehicle/nasa_bp_tauri/preview.png",
+  "turntable_image": "assets/vehicle/nasa_bp_tauri/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1124012,
+      "vertices": 850637,
+      "triangles": 324695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bdf013847130ee0821ab10aeb13ff9898720923c7cc02af8dbab0daae694aff0",
+      "repo_file": "assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1124136,
+      "vertices": 850637,
+      "triangles": 324695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a658800cfe37c481a4ecc23f5b9e71ea5db7315108a0fb6fabc399d38972d883"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1126048,
+      "vertices": 860424,
+      "triangles": 326075,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8944382dd72a7ba5d3af37b47b5fda31a4455551e213e4dc4f5f3eb407b86385"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4620884,
+      "vertices": 975052,
+      "triangles": 329278,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "368ec13556fad8f13584724bb4345b73b04fff7349aa597aaeca1b05e51902df"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7686248,
+      "vertices": 850637,
+      "triangles": 324695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "abd5f657962b5ba22b03009af36ebc11fa33cfb339bc302aa677fdbe2d58a706",
+      "repo_file": "assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7686400,
+      "vertices": 850637,
+      "triangles": 324695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bb04cc45403569650c32fc2d46278ede05346a9a3c0ee8e860afa0eda11bbf48",
+      "repo_file": "assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_web.glb"
+    }
+  }
+}

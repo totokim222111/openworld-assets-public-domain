@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_stardust",
+  "name": "NASA Stardust",
+  "name_ko": "NASA Stardust 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Stardust/Stardust.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Stardust/Stardust.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Stardust/Stardust.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Stardust' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Stardust' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 19567,
+    "triangles": 14456,
+    "materials": 7,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.4698,
+        0,
+        -2.5039
+      ],
+      "max": [
+        1.4698,
+        1.4458,
+        2.5039
+      ],
+      "size": [
+        2.9397,
+        1.4458,
+        5.0079
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,800,544 B (14,456 tris) -> WEB 585,604 B (14,445 tris, meshopt) / VR 517,392 B (14,445 tris, 5 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1293ce064d66ae0ae288a4278ec2801b22a1a8e4858fe881382c6b1451ab9741",
+  "downloaded_at": "2026-12-21T16:26:47Z",
+  "verified_at": "2026-12-21T16:26:47Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "stardust"
+  ],
+  "preview_image": "assets/vehicle/nasa_stardust/preview.png",
+  "turntable_image": "assets/vehicle/nasa_stardust/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27228,
+      "vertices": 12421,
+      "triangles": 7815,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ae195bb9818cae04dd89fac42e5fe475276d49aa68221cd17f5ab9219bfdd35",
+      "repo_file": "assets/vehicle/nasa_stardust/nasa_stardust_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust/nasa_stardust_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 357104,
+      "vertices": 18813,
+      "triangles": 14445,
+      "draw_calls": 14,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c0e380ef16a14809040273e2e01a4144022360a2eadefa9ccacfb2c43df69ad7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 316532,
+      "vertices": 18813,
+      "triangles": 14445,
+      "draw_calls": 14,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6ba4fa0f23660870401837c4553a9f4c52be464fc4a1e050f75f660aaf5615b5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3800544,
+      "vertices": 19567,
+      "triangles": 14456,
+      "draw_calls": 14,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "1293ce064d66ae0ae288a4278ec2801b22a1a8e4858fe881382c6b1451ab9741"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 517392,
+      "vertices": 18813,
+      "triangles": 14445,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "631e1adcb01090619278659ee99f652d1e8bd5826339de2cf012e459f152f747",
+      "repo_file": "assets/vehicle/nasa_stardust/nasa_stardust_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust/nasa_stardust_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 585604,
+      "vertices": 18813,
+      "triangles": 14445,
+      "draw_calls": 14,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9200b59615db9fa96f5c6a50159f37d095b9c845b5b390af800eb4db23513cd1",
+      "repo_file": "assets/vehicle/nasa_stardust/nasa_stardust_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust/nasa_stardust_web.glb"
+    }
+  }
+}

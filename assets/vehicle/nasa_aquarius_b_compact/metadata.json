@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_aquarius_b_compact",
+  "name": "NASA Aquarius (B) (compact)",
+  "name_ko": "NASA Aquarius (B) (compact) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Aquarius (B)/Aquarius (B) (compact).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Aquarius (B)/Aquarius (B) (compact).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28compact%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28compact%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Aquarius (B) (compact)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28compact%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Aquarius (B) (compact)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28compact%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 9934,
+    "triangles": 10362,
+    "materials": 9,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2642,
+        0,
+        -1.2642
+      ],
+      "max": [
+        1.2642,
+        4.296,
+        1.2642
+      ],
+      "size": [
+        2.5284,
+        4.296,
+        2.5284
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,797,408 B (10,362 tris) -> WEB 458,656 B (10,362 tris, meshopt) / VR 428,376 B (10,362 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b1b58b5ed30437d283966b0eb302b799b1ce3fdec5bd2f3d49046e0a793b9c53",
+  "downloaded_at": "2026-12-21T16:26:50Z",
+  "verified_at": "2026-12-21T16:26:50Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "aquarius_b_compact"
+  ],
+  "preview_image": "assets/vehicle/nasa_aquarius_b_compact/preview.png",
+  "turntable_image": "assets/vehicle/nasa_aquarius_b_compact/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9104,
+      "vertices": 1858,
+      "triangles": 1376,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "125c1b3ac9ae01c236aea6ff023bac974bd9f8cc263f88bf36b6b431866a0ea8",
+      "repo_file": "assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 291192,
+      "vertices": 9364,
+      "triangles": 10362,
+      "draw_calls": 10,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0e414ce8179ec8c5e33e554ab6b6ff6e92b3eab35aa5016abd9acf8bd29d8466"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 259796,
+      "vertices": 9364,
+      "triangles": 10362,
+      "draw_calls": 10,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e11b7435cf2be6596db1f3af295b257cbe62b4a8f44e13cde800e8965e31cd95"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3797408,
+      "vertices": 9934,
+      "triangles": 10362,
+      "draw_calls": 10,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b1b58b5ed30437d283966b0eb302b799b1ce3fdec5bd2f3d49046e0a793b9c53"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 428376,
+      "vertices": 9364,
+      "triangles": 10362,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "352c22808a521de9546a702bc67498f708120b5f4e623b05f9fed0768a1b8fbb",
+      "repo_file": "assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 458656,
+      "vertices": 9364,
+      "triangles": 10362,
+      "draw_calls": 10,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bda3b14e6091f66fd6f2c3cb268644b313e1e03655e349dcc38a3cec0eefd519",
+      "repo_file": "assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_web.glb"
+    }
+  }
+}

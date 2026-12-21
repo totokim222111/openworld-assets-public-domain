@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_z2_spacesuit",
+  "name": "NASA Z2 Spacesuit",
+  "name_ko": "NASA Z2 Spacesuit 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Z2 Spacesuit/Z2 Spacesuit.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Z2 Spacesuit/Z2 Spacesuit.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Z2%20Spacesuit/Z2%20Spacesuit.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Z2%20Spacesuit/Z2%20Spacesuit.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Z2 Spacesuit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Z2%20Spacesuit/Z2%20Spacesuit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Z2 Spacesuit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Z2%20Spacesuit/Z2%20Spacesuit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 50864,
+    "triangles": 30904,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3972,
+        0,
+        -0.5205
+      ],
+      "max": [
+        0.3972,
+        1.9355,
+        0.5205
+      ],
+      "size": [
+        0.7944,
+        1.9355,
+        1.0411
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,933,148 B (30,904 tris) -> WEB 1,219,212 B (30,844 tris, meshopt) / VR 503,312 B (17,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4199762c27f8e730030a7bf9f1a453c203457e84c33b36247c0237a74f9a0c2a",
+  "downloaded_at": "2026-12-21T16:20:45Z",
+  "verified_at": "2026-12-21T16:20:45Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "z2_spacesuit"
+  ],
+  "preview_image": "assets/vehicle/nasa_z2_spacesuit/preview.png",
+  "turntable_image": "assets/vehicle/nasa_z2_spacesuit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19644,
+      "vertices": 6994,
+      "triangles": 4667,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9f5a97f373278032d3471179993458a78e6cfc496b6f43dbb5f00221069f4782",
+      "repo_file": "assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2131420,
+      "vertices": 22957,
+      "triangles": 30844,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "4fa36f5f673e59865b80eb818e586e136394a2abf4062c2e30de01a1c63aba9f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1827768,
+      "vertices": 22957,
+      "triangles": 30844,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "1cefe4adf2b0daf1f52131393b3d09128d285c0ff20dbfa468e7876d5d4b74d5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 16933148,
+      "vertices": 50864,
+      "triangles": 30904,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "4199762c27f8e730030a7bf9f1a453c203457e84c33b36247c0237a74f9a0c2a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 503312,
+      "vertices": 15624,
+      "triangles": 17999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b3ba141e7311404447f9279715762a656957e3ae71b14e6474297992b6482adb",
+      "repo_file": "assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1219212,
+      "vertices": 22957,
+      "triangles": 30844,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "68f8bcea95fb51c7a80127eba62bacf41e0c2e092ed77b7332c8c179cbc54d3f",
+      "repo_file": "assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_web.glb"
+    }
+  }
+}

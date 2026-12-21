@@ -3,9 +3,158 @@
   "license_bucket": "public_domain",
   "license_summary": "Public Domain / PDM 1.0 / US Federal Public Domain (NASA Media Guidelines). Credit original institution and do not imply institutional endorsement.",
   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "generated_at": "2026-12-21T15:18:59Z",
-  "total_assets": 55,
+  "generated_at": "2026-12-21T16:37:50Z",
+  "total_assets": 79,
   "assets": [
+    {
+      "asset_id": "nasa_cassiopeia_a_supernova",
+      "name": "NASA Cassiopeia A Supernova",
+      "name_ko": "NASA Cassiopeia A Supernova 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Cassiopeia A Supernova/Cassiopeia A Supernova.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Cassiopeia A Supernova/Cassiopeia A Supernova.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova/Cassiopeia%20A%20Supernova.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Cassiopeia%20A%20Supernova/Cassiopeia%20A%20Supernova.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Cassiopeia A Supernova' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova/Cassiopeia%20A%20Supernova.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Cassiopeia A Supernova' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova/Cassiopeia%20A%20Supernova.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 1677130,
+        "triangles": 574678,
+        "materials": 1,
+        "texture_resolution": 2048,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -9.4533,
+            0,
+            -5.6859
+          ],
+          "max": [
+            9.4533,
+            11.3949,
+            5.6859
+          ],
+          "size": [
+            18.9065,
+            11.3949,
+            11.3719
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 100.0,
+        "game_ready_score": 70.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,475,620 B (574,678 tris) -> WEB 20,053,324 B (573,556 tris, meshopt) / VR 19,899,824 B (573,556 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "37895a531ee0feaf346f7e4de69dae04757a80c0456dd6c0af214e4c108cc227",
+      "downloaded_at": "2026-12-21T16:24:19Z",
+      "verified_at": "2026-12-21T16:24:19Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "cassiopeia_a_supernova"
+      ],
+      "preview_image": "assets/vehicle/nasa_cassiopeia_a_supernova/preview.png",
+      "turntable_image": "assets/vehicle/nasa_cassiopeia_a_supernova/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 3563096,
+          "vertices": 878867,
+          "triangles": 573666,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "e454d5b15d8969937c13a571fc0f14a8d4fc1d4ec326444ce62b42354a8a3913",
+          "repo_file": "assets/vehicle/nasa_cassiopeia_a_supernova/nasa_cassiopeia_a_supernova_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassiopeia_a_supernova/nasa_cassiopeia_a_supernova_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 4226620,
+          "vertices": 939685,
+          "triangles": 573556,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "none",
+          "checksum": "871851c18bf00a0e292ad2419fb21005305d0c611d2d7c0c8305923278d3de5b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 4178048,
+          "vertices": 1581520,
+          "triangles": 574004,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "none",
+          "checksum": "f68a96c39cd286379428143c4b5a80a2c6d1a6c2a116fc58df4c4110d04c64fc"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 10475620,
+          "vertices": 1677130,
+          "triangles": 574678,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "original",
+          "checksum": "37895a531ee0feaf346f7e4de69dae04757a80c0456dd6c0af214e4c108cc227"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 19899824,
+          "vertices": 939685,
+          "triangles": 573556,
+          "draw_calls": 1,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "b84cb62abf87447141d86e00de95be01f44ce6750a83f06e9f14d1e192fcec67",
+          "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_cassiopeia_a_supernova_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 20053324,
+          "vertices": 939685,
+          "triangles": 573556,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "meshopt",
+          "checksum": "0052184fe457b85e7282837b518f5a744c1b9ae2da21072d92f3a1f3b99aeffc",
+          "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_cassiopeia_a_supernova_web.glb"
+        }
+      }
+    },
     {
       "asset_id": "nasa_juno_a",
       "name": "NASA Juno (A)",
@@ -154,6 +303,761 @@
           "checksum": "58be8ca9a8ba559e84d6f9c7789fcec776d6e2789d3bad3275496f7b2fcc278b",
           "repo_file": "assets/vehicle/nasa_juno_a/nasa_juno_a_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_juno_a/nasa_juno_a_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_landsat_1_2_and_3",
+      "name": "NASA Landsat 1, 2, and 3",
+      "name_ko": "NASA Landsat 1, 2, and 3 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Landsat 1, 2, and 3/Landsat 1, 2, and 3.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Landsat 1, 2, and 3/Landsat 1, 2, and 3.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Landsat%201%2C%202%2C%20and%203/Landsat%201%2C%202%2C%20and%203.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Landsat%201%2C%202%2C%20and%203/Landsat%201%2C%202%2C%20and%203.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Landsat 1, 2, and 3' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Landsat%201%2C%202%2C%20and%203/Landsat%201%2C%202%2C%20and%203.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Landsat 1, 2, and 3' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Landsat%201%2C%202%2C%20and%203/Landsat%201%2C%202%2C%20and%203.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 32223,
+        "triangles": 26738,
+        "materials": 1,
+        "texture_resolution": 2048,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -1.01,
+            0,
+            -1.903
+          ],
+          "max": [
+            1.01,
+            4.5803,
+            1.903
+          ],
+          "size": [
+            2.02,
+            4.5803,
+            3.806
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 100.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,351,272 B (26,738 tris) -> WEB 1,373,492 B (26,738 tris, meshopt) / VR 516,968 B (17,999 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "5f4dc16afe9cfabe09dd8d622b1f4f90aee915794b345523a8c1688c59726626",
+      "downloaded_at": "2026-12-21T16:20:53Z",
+      "verified_at": "2026-12-21T16:20:53Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "landsat_1_2_and_3"
+      ],
+      "preview_image": "assets/vehicle/nasa_landsat_1_2_and_3/preview.png",
+      "turntable_image": "assets/vehicle/nasa_landsat_1_2_and_3/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 392636,
+          "vertices": 14511,
+          "triangles": 7192,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "652e8a41c2429304f7ff95ad845206791b52cbf39ee5b2bab57e9349f0cd30af",
+          "repo_file": "assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 2175988,
+          "vertices": 32223,
+          "triangles": 26738,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "none",
+          "checksum": "f12badad5227dad66e1e8c2a33125291604efbbe08c7a136e889673520b3984e"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 16351372,
+          "vertices": 32223,
+          "triangles": 26738,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "none",
+          "checksum": "037eb9f1980bb99fbf8b1c8e7a55590fe65fce105744fe1585253bef0d1f97bb"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 16351272,
+          "vertices": 32223,
+          "triangles": 26738,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "original",
+          "checksum": "5f4dc16afe9cfabe09dd8d622b1f4f90aee915794b345523a8c1688c59726626"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 516968,
+          "vertices": 25643,
+          "triangles": 17999,
+          "draw_calls": 1,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "1fc1a58f748fb43dcb110cbca8ff20e17f56c1c8164d152fbecc3e651492b76b",
+          "repo_file": "assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 1373492,
+          "vertices": 32223,
+          "triangles": 26738,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "meshopt",
+          "checksum": "86cfdff41532b9bfc7283ac956b7db9af131c69fa37181cdc5d1ddf29a82ed52",
+          "repo_file": "assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_quick_scatterometer_quikscat",
+      "name": "NASA Quick Scatterometer (QuikSCAT)",
+      "name_ko": "NASA Quick Scatterometer (QuikSCAT) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Quick Scatterometer (QuikSCAT)/Quick Scatterometer (QuikSCAT).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Quick Scatterometer (QuikSCAT)/Quick Scatterometer (QuikSCAT).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Quick%20Scatterometer%20%28QuikSCAT%29/Quick%20Scatterometer%20%28QuikSCAT%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Quick%20Scatterometer%20%28QuikSCAT%29/Quick%20Scatterometer%20%28QuikSCAT%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Quick Scatterometer (QuikSCAT)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Quick%20Scatterometer%20%28QuikSCAT%29/Quick%20Scatterometer%20%28QuikSCAT%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Quick Scatterometer (QuikSCAT)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Quick%20Scatterometer%20%28QuikSCAT%29/Quick%20Scatterometer%20%28QuikSCAT%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 35887,
+        "triangles": 67793,
+        "materials": 15,
+        "texture_resolution": 4000,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -3.753,
+            0,
+            -1.4458
+          ],
+          "max": [
+            3.753,
+            5.072,
+            1.4458
+          ],
+          "size": [
+            7.5059,
+            5.072,
+            2.8915
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 100.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,461,708 B (67,793 tris) -> WEB 700,296 B (45,012 tris, meshopt) / VR 297,224 B (18,249 tris, 8 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "329e0214c4330cfc8366fc1c84cd1f2b3d8321a0a3c0ff90534e2845c1eaf554",
+      "downloaded_at": "2026-12-21T16:26:16Z",
+      "verified_at": "2026-12-21T16:26:16Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "quick_scatterometer_quikscat"
+      ],
+      "preview_image": "assets/vehicle/nasa_quick_scatterometer_quikscat/preview.png",
+      "turntable_image": "assets/vehicle/nasa_quick_scatterometer_quikscat/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 10756,
+          "vertices": 1353,
+          "triangles": 1467,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "af9bd023acafb8e9fa19421137e9e20348d45fbe71b04c7de59b6da6db5193c6",
+          "repo_file": "assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 675472,
+          "vertices": 35873,
+          "triangles": 67785,
+          "draw_calls": 15,
+          "texture_max_res": 4000,
+          "compression": "none",
+          "checksum": "7696ea31084de01b1a1f2be24b4199c965d952f36c840e7d8d6bddf4a01ccdbd"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 582620,
+          "vertices": 35873,
+          "triangles": 67785,
+          "draw_calls": 15,
+          "texture_max_res": 4000,
+          "compression": "none",
+          "checksum": "22bde864ff19bbd221b5f667e024e945f1222a0ab48783f0cfa8bf10684e136a"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 4461708,
+          "vertices": 35887,
+          "triangles": 67793,
+          "draw_calls": 15,
+          "texture_max_res": 4000,
+          "compression": "original",
+          "checksum": "329e0214c4330cfc8366fc1c84cd1f2b3d8321a0a3c0ff90534e2845c1eaf554"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 297224,
+          "vertices": 10625,
+          "triangles": 18249,
+          "draw_calls": 8,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "41e85df854aab50320b1ddb069f1eadb99a60311032f5165e5c76ba559167acd",
+          "repo_file": "assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 700296,
+          "vertices": 24236,
+          "triangles": 45012,
+          "draw_calls": 15,
+          "texture_max_res": 2048,
+          "compression": "meshopt",
+          "checksum": "bb08af636f872765167da80f8d30d66a6871c17af033b948d6d24e590658646b",
+          "repo_file": "assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_z2_spacesuit",
+      "name": "NASA Z2 Spacesuit",
+      "name_ko": "NASA Z2 Spacesuit 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Z2 Spacesuit/Z2 Spacesuit.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Z2 Spacesuit/Z2 Spacesuit.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Z2%20Spacesuit/Z2%20Spacesuit.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Z2%20Spacesuit/Z2%20Spacesuit.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Z2 Spacesuit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Z2%20Spacesuit/Z2%20Spacesuit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Z2 Spacesuit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Z2%20Spacesuit/Z2%20Spacesuit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 50864,
+        "triangles": 30904,
+        "materials": 1,
+        "texture_resolution": 4096,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.3972,
+            0,
+            -0.5205
+          ],
+          "max": [
+            0.3972,
+            1.9355,
+            0.5205
+          ],
+          "size": [
+            0.7944,
+            1.9355,
+            1.0411
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 100.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,933,148 B (30,904 tris) -> WEB 1,219,212 B (30,844 tris, meshopt) / VR 503,312 B (17,999 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "4199762c27f8e730030a7bf9f1a453c203457e84c33b36247c0237a74f9a0c2a",
+      "downloaded_at": "2026-12-21T16:20:45Z",
+      "verified_at": "2026-12-21T16:20:45Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "z2_spacesuit"
+      ],
+      "preview_image": "assets/vehicle/nasa_z2_spacesuit/preview.png",
+      "turntable_image": "assets/vehicle/nasa_z2_spacesuit/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 19644,
+          "vertices": 6994,
+          "triangles": 4667,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "9f5a97f373278032d3471179993458a78e6cfc496b6f43dbb5f00221069f4782",
+          "repo_file": "assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 2131420,
+          "vertices": 22957,
+          "triangles": 30844,
+          "draw_calls": 1,
+          "texture_max_res": 4096,
+          "compression": "none",
+          "checksum": "4fa36f5f673e59865b80eb818e586e136394a2abf4062c2e30de01a1c63aba9f"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 1827768,
+          "vertices": 22957,
+          "triangles": 30844,
+          "draw_calls": 1,
+          "texture_max_res": 4096,
+          "compression": "none",
+          "checksum": "1cefe4adf2b0daf1f52131393b3d09128d285c0ff20dbfa468e7876d5d4b74d5"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 16933148,
+          "vertices": 50864,
+          "triangles": 30904,
+          "draw_calls": 1,
+          "texture_max_res": 4096,
+          "compression": "original",
+          "checksum": "4199762c27f8e730030a7bf9f1a453c203457e84c33b36247c0237a74f9a0c2a"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 503312,
+          "vertices": 15624,
+          "triangles": 17999,
+          "draw_calls": 1,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "b3ba141e7311404447f9279715762a656957e3ae71b14e6474297992b6482adb",
+          "repo_file": "assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 1219212,
+          "vertices": 22957,
+          "triangles": 30844,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "meshopt",
+          "checksum": "68f8bcea95fb51c7a80127eba62bacf41e0c2e092ed77b7332c8c179cbc54d3f",
+          "repo_file": "assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_aquarius_b_compact",
+      "name": "NASA Aquarius (B) (compact)",
+      "name_ko": "NASA Aquarius (B) (compact) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Aquarius (B)/Aquarius (B) (compact).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Aquarius (B)/Aquarius (B) (compact).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28compact%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28compact%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Aquarius (B) (compact)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28compact%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Aquarius (B) (compact)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28compact%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 9934,
+        "triangles": 10362,
+        "materials": 9,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -1.2642,
+            0,
+            -1.2642
+          ],
+          "max": [
+            1.2642,
+            4.296,
+            1.2642
+          ],
+          "size": [
+            2.5284,
+            4.296,
+            2.5284
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,797,408 B (10,362 tris) -> WEB 458,656 B (10,362 tris, meshopt) / VR 428,376 B (10,362 tris, 8 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "b1b58b5ed30437d283966b0eb302b799b1ce3fdec5bd2f3d49046e0a793b9c53",
+      "downloaded_at": "2026-12-21T16:26:50Z",
+      "verified_at": "2026-12-21T16:26:50Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "aquarius_b_compact"
+      ],
+      "preview_image": "assets/vehicle/nasa_aquarius_b_compact/preview.png",
+      "turntable_image": "assets/vehicle/nasa_aquarius_b_compact/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 9104,
+          "vertices": 1858,
+          "triangles": 1376,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "125c1b3ac9ae01c236aea6ff023bac974bd9f8cc263f88bf36b6b431866a0ea8",
+          "repo_file": "assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 291192,
+          "vertices": 9364,
+          "triangles": 10362,
+          "draw_calls": 10,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "0e414ce8179ec8c5e33e554ab6b6ff6e92b3eab35aa5016abd9acf8bd29d8466"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 259796,
+          "vertices": 9364,
+          "triangles": 10362,
+          "draw_calls": 10,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "e11b7435cf2be6596db1f3af295b257cbe62b4a8f44e13cde800e8965e31cd95"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 3797408,
+          "vertices": 9934,
+          "triangles": 10362,
+          "draw_calls": 10,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "b1b58b5ed30437d283966b0eb302b799b1ce3fdec5bd2f3d49046e0a793b9c53"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 428376,
+          "vertices": 9364,
+          "triangles": 10362,
+          "draw_calls": 8,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "352c22808a521de9546a702bc67498f708120b5f4e623b05f9fed0768a1b8fbb",
+          "repo_file": "assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 458656,
+          "vertices": 9364,
+          "triangles": 10362,
+          "draw_calls": 10,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "bda3b14e6091f66fd6f2c3cb268644b313e1e03655e349dcc38a3cec0eefd519",
+          "repo_file": "assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_aquarius_b_unfurled",
+      "name": "NASA Aquarius (B) (unfurled)",
+      "name_ko": "NASA Aquarius (B) (unfurled) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Aquarius (B)/Aquarius (B) (unfurled).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Aquarius (B)/Aquarius (B) (unfurled).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28unfurled%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28unfurled%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Aquarius (B) (unfurled)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28unfurled%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Aquarius (B) (unfurled)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28B%29/Aquarius%20%28B%29%20%28unfurled%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 9707,
+        "triangles": 10362,
+        "materials": 9,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -1.7449,
+            0,
+            -2.4866
+          ],
+          "max": [
+            1.7449,
+            5.3844,
+            2.4866
+          ],
+          "size": [
+            3.4898,
+            5.3844,
+            4.9731
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,720,696 B (10,362 tris) -> WEB 450,144 B (10,362 tris, meshopt) / VR 422,392 B (10,362 tris, 8 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "8d07c591f113628839204e56798b6bec613af638d977b697b5fd436157a7cd1e",
+      "downloaded_at": "2026-12-21T16:27:09Z",
+      "verified_at": "2026-12-21T16:27:09Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "aquarius_b_unfurled"
+      ],
+      "preview_image": "assets/vehicle/nasa_aquarius_b_unfurled/preview.png",
+      "turntable_image": "assets/vehicle/nasa_aquarius_b_unfurled/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 8536,
+          "vertices": 1796,
+          "triangles": 1337,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "4edf3cd52f29ab5fc08eb77cf63a96aea2a1b0a5e0fe447c6f433f1a70a0635b",
+          "repo_file": "assets/vehicle/nasa_aquarius_b_unfurled/nasa_aquarius_b_unfurled_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_unfurled/nasa_aquarius_b_unfurled_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 285180,
+          "vertices": 9360,
+          "triangles": 10362,
+          "draw_calls": 10,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "edb34cb8b94796b07c1ab133b5442e252d2e4b4215b8c8aac5676d33a097c52f"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 254888,
+          "vertices": 9360,
+          "triangles": 10362,
+          "draw_calls": 10,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "cd03bac03616e9f3ee8cded58159b002fe2876e021c9c7aa861ed92c5eed1a0b"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 3720696,
+          "vertices": 9707,
+          "triangles": 10362,
+          "draw_calls": 10,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "8d07c591f113628839204e56798b6bec613af638d977b697b5fd436157a7cd1e"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 422392,
+          "vertices": 9360,
+          "triangles": 10362,
+          "draw_calls": 8,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "cce158b55a83268aae9354c9765c373832e79180c117740b7460adee38b52cdd",
+          "repo_file": "assets/vehicle/nasa_aquarius_b_unfurled/nasa_aquarius_b_unfurled_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_unfurled/nasa_aquarius_b_unfurled_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 450144,
+          "vertices": 9360,
+          "triangles": 10362,
+          "draw_calls": 10,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "2574ec873a9b2f16af2044715fc1710bcebe63dd2597aa0cd6663ef651d0b22a",
+          "repo_file": "assets/vehicle/nasa_aquarius_b_unfurled/nasa_aquarius_b_unfurled_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_unfurled/nasa_aquarius_b_unfurled_web.glb"
         }
       }
     },
@@ -611,6 +1515,157 @@
       }
     },
     {
+      "asset_id": "nasa_extravehicular_mobility_unit",
+      "name": "NASA Extravehicular Mobility Unit",
+      "name_ko": "NASA Extravehicular Mobility Unit 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Extravehicular Mobility Unit/Extravehicular Mobility Unit.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Extravehicular Mobility Unit/Extravehicular Mobility Unit.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Extravehicular%20Mobility%20Unit/Extravehicular%20Mobility%20Unit.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Extravehicular%20Mobility%20Unit/Extravehicular%20Mobility%20Unit.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Extravehicular Mobility Unit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Extravehicular%20Mobility%20Unit/Extravehicular%20Mobility%20Unit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Extravehicular Mobility Unit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Extravehicular%20Mobility%20Unit/Extravehicular%20Mobility%20Unit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 442172,
+        "triangles": 343455,
+        "materials": 25,
+        "texture_resolution": 1032,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.5674,
+            0,
+            -0.7067
+          ],
+          "max": [
+            0.5674,
+            2.0028,
+            0.7067
+          ],
+          "size": [
+            1.1349,
+            2.0028,
+            1.4134
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,448,904 B (343,455 tris) -> WEB 656,976 B (45,848 tris, meshopt) / VR 403,720 B (22,511 tris, 19 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "4dd79f1f8e02ab39bc15d87a7bbeda1f437e1103ab7661f7797340e0c114f372",
+      "downloaded_at": "2026-12-21T16:27:16Z",
+      "verified_at": "2026-12-21T16:27:16Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "extravehicular_mobility_unit"
+      ],
+      "preview_image": "assets/vehicle/nasa_extravehicular_mobility_unit/preview.png",
+      "turntable_image": "assets/vehicle/nasa_extravehicular_mobility_unit/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 73248,
+          "vertices": 14720,
+          "triangles": 16656,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "1d29abb981b8dec4d383d836a64f6eab03e756f91addf1f818e213e1bf960ba3",
+          "repo_file": "assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 412740,
+          "vertices": 70950,
+          "triangles": 120232,
+          "draw_calls": 25,
+          "texture_max_res": 1032,
+          "compression": "none",
+          "checksum": "7d2408be477c387220efc04c9827cd6dd926e61767acfe84a6650019d6e53f4b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 812396,
+          "vertices": 196530,
+          "triangles": 340657,
+          "draw_calls": 25,
+          "texture_max_res": 1032,
+          "compression": "none",
+          "checksum": "b9c9e0784b5864f601fffa59e0aff6a0cf81dd243e9389d3c551ecdf3e1dcb70"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 3448904,
+          "vertices": 442172,
+          "triangles": 343455,
+          "draw_calls": 25,
+          "texture_max_res": 1032,
+          "compression": "original",
+          "checksum": "4dd79f1f8e02ab39bc15d87a7bbeda1f437e1103ab7661f7797340e0c114f372"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 403720,
+          "vertices": 18430,
+          "triangles": 22511,
+          "draw_calls": 19,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "8dca9303d4cf7ade7add06c1205da13c0f20cf177980ce70eb5b785daee4f49e",
+          "repo_file": "assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 656976,
+          "vertices": 31429,
+          "triangles": 45848,
+          "draw_calls": 25,
+          "texture_max_res": 1032,
+          "compression": "meshopt",
+          "checksum": "d1ec35716b766118024824e47e4d0944ac315072f9e335543c9cb1ba4dc11970",
+          "repo_file": "assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "nasa_hubble_space_telescope_a",
       "name": "NASA Hubble Space Telescope (A)",
       "name_ko": "NASA Hubble Space Telescope (A) 우주선/탐사선",
@@ -909,6 +1964,761 @@
           "checksum": "a00220c20a52d6cd58e72961e82ba5eaa73f19eeaac24f6a4b5c18a56214c4e8",
           "repo_file": "assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_insight_cruise_lander_arm_deployed",
+      "name": "NASA InSight Cruise Lander (arm deployed)",
+      "name_ko": "NASA InSight Cruise Lander (arm deployed) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/InSight Cruise Lander/InSight Cruise Lander (arm deployed).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/InSight Cruise Lander/InSight Cruise Lander (arm deployed).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28arm%20deployed%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28arm%20deployed%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA InSight Cruise Lander (arm deployed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28arm%20deployed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA InSight Cruise Lander (arm deployed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28arm%20deployed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 174239,
+        "triangles": 146890,
+        "materials": 11,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -3.0709,
+            0,
+            -1.7505
+          ],
+          "max": [
+            3.0709,
+            2.1879,
+            1.7505
+          ],
+          "size": [
+            6.1418,
+            2.1879,
+            3.5011
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,949,036 B (146,890 tris) -> WEB 3,185,648 B (64,617 tris, meshopt) / VR 2,686,476 B (62,277 tris, 16 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "298434c885069f49b9e4f1d178e019c7ec2771fe1a9ce21278c70521eb9caac5",
+      "downloaded_at": "2026-12-21T16:26:34Z",
+      "verified_at": "2026-12-21T16:26:34Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "insight_cruise_lander_arm_deployed"
+      ],
+      "preview_image": "assets/vehicle/nasa_insight_cruise_lander_arm_deployed/preview.png",
+      "turntable_image": "assets/vehicle/nasa_insight_cruise_lander_arm_deployed/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 124908,
+          "vertices": 44300,
+          "triangles": 30527,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "728494734ef8bebc14b0a8fa3e65287f8b09ff2e63edd56a18a0fa19267112f3",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 1845612,
+          "vertices": 151549,
+          "triangles": 121540,
+          "draw_calls": 141,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "59dd9d409c69cfab8a322b070e4c82336f0fab63832cfea96ab4b81449db0c55"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 1772480,
+          "vertices": 173497,
+          "triangles": 146817,
+          "draw_calls": 141,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "0029a9996d056d653b4d320a26dfc742c58e0222daf23da38266471ff0f7150a"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 3949036,
+          "vertices": 174239,
+          "triangles": 146890,
+          "draw_calls": 143,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "298434c885069f49b9e4f1d178e019c7ec2771fe1a9ce21278c70521eb9caac5"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2686476,
+          "vertices": 97940,
+          "triangles": 62277,
+          "draw_calls": 16,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "27393a05b8016f7061a69c5fb6c2149ff955f29c52945f1caec5a74f9e856801",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 3185648,
+          "vertices": 99774,
+          "triangles": 64617,
+          "draw_calls": 141,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "34cc43e3758adcee99ef85767544b410213fa6d991fe1ff4fe79bed742707273",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_insight_cruise_lander_panels_deployed",
+      "name": "NASA InSight Cruise Lander (panels deployed)",
+      "name_ko": "NASA InSight Cruise Lander (panels deployed) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/InSight Cruise Lander/InSight Cruise Lander (panels deployed).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/InSight Cruise Lander/InSight Cruise Lander (panels deployed).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28panels%20deployed%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28panels%20deployed%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA InSight Cruise Lander (panels deployed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28panels%20deployed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA InSight Cruise Lander (panels deployed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28panels%20deployed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 174239,
+        "triangles": 146890,
+        "materials": 11,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -3.0709,
+            0,
+            -1.4295
+          ],
+          "max": [
+            3.0709,
+            1.6913,
+            1.4295
+          ],
+          "size": [
+            6.1418,
+            1.6913,
+            2.8589
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,948,936 B (146,890 tris) -> WEB 3,192,752 B (64,617 tris, meshopt) / VR 2,693,296 B (62,386 tris, 16 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "4e4c0c8b034de9f265d2e0b52bd7547254b5547eb09edc97e694b3d990849fb8",
+      "downloaded_at": "2026-12-21T16:26:43Z",
+      "verified_at": "2026-12-21T16:26:43Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "insight_cruise_lander_panels_deployed"
+      ],
+      "preview_image": "assets/vehicle/nasa_insight_cruise_lander_panels_deployed/preview.png",
+      "turntable_image": "assets/vehicle/nasa_insight_cruise_lander_panels_deployed/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 124828,
+          "vertices": 44300,
+          "triangles": 30527,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "668439a27b075374baf3d0bac05f32bb6831e65afcbc76144c023bc088f763d3",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 1848432,
+          "vertices": 151732,
+          "triangles": 121540,
+          "draw_calls": 141,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "161fccab4e6b9081d439bb425b3718ebb59e4d9f191f020a7d6c82011b5b6b7b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 1775652,
+          "vertices": 173497,
+          "triangles": 146817,
+          "draw_calls": 141,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "0ed299a2722779ae1013a81402a3778118cc1572e10afb0bfc0eaf0a867026a7"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 3948936,
+          "vertices": 174239,
+          "triangles": 146890,
+          "draw_calls": 143,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "4e4c0c8b034de9f265d2e0b52bd7547254b5547eb09edc97e694b3d990849fb8"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2693296,
+          "vertices": 98088,
+          "triangles": 62386,
+          "draw_calls": 16,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "800d37713ef697f8d59b6cf162700c24b28b18f7cda9e78f6d653c669544a8f4",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 3192752,
+          "vertices": 99876,
+          "triangles": 64617,
+          "draw_calls": 141,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "79f8b8bfaf0abdf3bc00ee8d1b53c895512d4dbfc390316d488d3e525e5c9b50",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_insight_cruise_lander_panels_stowed",
+      "name": "NASA InSight Cruise Lander (panels stowed)",
+      "name_ko": "NASA InSight Cruise Lander (panels stowed) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/InSight Cruise Lander/InSight Cruise Lander (panels stowed).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/InSight Cruise Lander/InSight Cruise Lander (panels stowed).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28panels%20stowed%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28panels%20stowed%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA InSight Cruise Lander (panels stowed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28panels%20stowed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA InSight Cruise Lander (panels stowed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28panels%20stowed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 174239,
+        "triangles": 146890,
+        "materials": 11,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -1.4469,
+            0,
+            -1.2796
+          ],
+          "max": [
+            1.4469,
+            1.6913,
+            1.2796
+          ],
+          "size": [
+            2.8938,
+            1.6913,
+            2.5591
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,727,616 B (146,890 tris) -> WEB 3,076,012 B (64,620 tris, meshopt) / VR 2,623,316 B (61,498 tris, 16 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "61088f6cbc3cf53e9c2342ef1a9e5ebe93646fd217c111bddbdc9515697c3162",
+      "downloaded_at": "2026-12-21T16:27:06Z",
+      "verified_at": "2026-12-21T16:27:06Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "insight_cruise_lander_panels_stowed"
+      ],
+      "preview_image": "assets/vehicle/nasa_insight_cruise_lander_panels_stowed/preview.png",
+      "turntable_image": "assets/vehicle/nasa_insight_cruise_lander_panels_stowed/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 133312,
+          "vertices": 44300,
+          "triangles": 30527,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "0fb96516ba7a746962e86f8ed85d38abdfbf4cb197ff28870cfcdb99b9536a41",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_panels_stowed/nasa_insight_cruise_lander_panels_stowed_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_panels_stowed/nasa_insight_cruise_lander_panels_stowed_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 1754460,
+          "vertices": 150786,
+          "triangles": 121540,
+          "draw_calls": 141,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "98e7321d9e9c7b83ed4aa04428bdb84271873888079abcdeb895a0b341675673"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 1691464,
+          "vertices": 173497,
+          "triangles": 146817,
+          "draw_calls": 141,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "eb126b7bf56da5fda4b979906b08be988f21b0e2d8d374cdfff5118edf82fc51"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 3727616,
+          "vertices": 174239,
+          "triangles": 146890,
+          "draw_calls": 143,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "61088f6cbc3cf53e9c2342ef1a9e5ebe93646fd217c111bddbdc9515697c3162"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2623316,
+          "vertices": 96207,
+          "triangles": 61498,
+          "draw_calls": 16,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "2cfab3c0d5bb2650cafa030d2351773ef38bc96617dd9e6d369e643895858e24",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_panels_stowed/nasa_insight_cruise_lander_panels_stowed_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_panels_stowed/nasa_insight_cruise_lander_panels_stowed_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 3076012,
+          "vertices": 98918,
+          "triangles": 64620,
+          "draw_calls": 141,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "b9f9de13852c23394e705a19d3327f434cc646f8f735cb34988af2f6b5ef96a5",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_panels_stowed/nasa_insight_cruise_lander_panels_stowed_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_panels_stowed/nasa_insight_cruise_lander_panels_stowed_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_insight_cruise_lander_stowed",
+      "name": "NASA InSight Cruise Lander (stowed)",
+      "name_ko": "NASA InSight Cruise Lander (stowed) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/InSight Cruise Lander/InSight Cruise Lander (stowed).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/InSight Cruise Lander/InSight Cruise Lander (stowed).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28stowed%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28stowed%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA InSight Cruise Lander (stowed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28stowed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA InSight Cruise Lander (stowed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28stowed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 174809,
+        "triangles": 146884,
+        "materials": 11,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -1.4469,
+            0,
+            -1.1544
+          ],
+          "max": [
+            1.4469,
+            1.1444,
+            1.1544
+          ],
+          "size": [
+            2.8938,
+            1.1444,
+            2.3089
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,990,572 B (146,884 tris) -> WEB 3,102,308 B (62,066 tris, meshopt) / VR 2,781,932 B (64,513 tris, 16 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "36cd16a712f2d26f2b4812d9c2bcd872bf65482a48b8733d275ac58d2289446f",
+      "downloaded_at": "2026-12-21T16:26:25Z",
+      "verified_at": "2026-12-21T16:26:25Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "insight_cruise_lander_stowed"
+      ],
+      "preview_image": "assets/vehicle/nasa_insight_cruise_lander_stowed/preview.png",
+      "turntable_image": "assets/vehicle/nasa_insight_cruise_lander_stowed/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 132556,
+          "vertices": 46073,
+          "triangles": 31050,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b84b3d361b3f8a7ef4b96780b01535edd863cbd277384fe241f4dfe0d54624b8",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 1830708,
+          "vertices": 148847,
+          "triangles": 120901,
+          "draw_calls": 146,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "7a48a1116d74e8fb206f3774c3e3323f9246e92751cd7b2774c51009716e3771"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 1722356,
+          "vertices": 161047,
+          "triangles": 135091,
+          "draw_calls": 146,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "33e3079f3f53bc482825691f029b86510b8a91440b33437a5e92e7743e4e9019"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 3990572,
+          "vertices": 174809,
+          "triangles": 146884,
+          "draw_calls": 170,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "36cd16a712f2d26f2b4812d9c2bcd872bf65482a48b8733d275ac58d2289446f"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2781932,
+          "vertices": 100470,
+          "triangles": 64513,
+          "draw_calls": 16,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "ef5cb933c275a405c3297cc21738a74bf2d67f645b8492ee213ab6f081173739",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 3102308,
+          "vertices": 95451,
+          "triangles": 62066,
+          "draw_calls": 146,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "224dbdb3b504d9f7277d3736cbc8209497b7f8f85207a3ce691019136aa619b6",
+          "repo_file": "assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_landsat_4_and_5",
+      "name": "NASA Landsat 4 and 5",
+      "name_ko": "NASA Landsat 4 and 5 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Landsat 4 and 5/Landsat 4 and 5.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Landsat 4 and 5/Landsat 4 and 5.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Landsat%204%20and%205/Landsat%204%20and%205.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Landsat%204%20and%205/Landsat%204%20and%205.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Landsat 4 and 5' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Landsat%204%20and%205/Landsat%204%20and%205.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Landsat 4 and 5' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Landsat%204%20and%205/Landsat%204%20and%205.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 54246,
+        "triangles": 34169,
+        "materials": 27,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.7951,
+            0,
+            -1.5872
+          ],
+          "max": [
+            0.7951,
+            1.8106,
+            1.5872
+          ],
+          "size": [
+            1.5901,
+            1.8106,
+            3.1744
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,069,784 B (34,169 tris) -> WEB 865,344 B (30,561 tris, meshopt) / VR 551,572 B (23,052 tris, 23 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "f3724faa1a110f6d18a1fa1914a96e92b9e67ba84201a9cf2315b24f1b531474",
+      "downloaded_at": "2026-12-21T16:23:42Z",
+      "verified_at": "2026-12-21T16:23:42Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "landsat_4_and_5"
+      ],
+      "preview_image": "assets/vehicle/nasa_landsat_4_and_5/preview.png",
+      "turntable_image": "assets/vehicle/nasa_landsat_4_and_5/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 419876,
+          "vertices": 15111,
+          "triangles": 9298,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b77334e19a9b84f2606f44f3972725b6eb016d697441fc36d3270276827b3100",
+          "repo_file": "assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 1713920,
+          "vertices": 48556,
+          "triangles": 30561,
+          "draw_calls": 69,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "a10ac177261acbbcef25dcac7bf847725fa59b268879c810544af26b81eedf20"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 1660524,
+          "vertices": 48556,
+          "triangles": 30561,
+          "draw_calls": 69,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "3af345805fa3496eb0bf68e3fd439f6b97c89e9cfa6dbb4415502f9ed6279a57"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 11069784,
+          "vertices": 54246,
+          "triangles": 34169,
+          "draw_calls": 84,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "f3724faa1a110f6d18a1fa1914a96e92b9e67ba84201a9cf2315b24f1b531474"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 551572,
+          "vertices": 24624,
+          "triangles": 23052,
+          "draw_calls": 23,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "77052be36f4600976b7083b4c9a4a96d2ef84ed5114f5f75931aa57004742008",
+          "repo_file": "assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 865344,
+          "vertices": 48556,
+          "triangles": 30561,
+          "draw_calls": 69,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "3b57df7232287dbee755bc14f72d71269d1e5b9f56258d8db0be8f133ffe8482",
+          "repo_file": "assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_web.glb"
         }
       }
     },
@@ -1970,6 +3780,610 @@
       }
     },
     {
+      "asset_id": "nasa_stardust",
+      "name": "NASA Stardust",
+      "name_ko": "NASA Stardust 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Stardust/Stardust.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Stardust/Stardust.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Stardust/Stardust.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Stardust' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Stardust' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 19567,
+        "triangles": 14456,
+        "materials": 7,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -1.4698,
+            0,
+            -2.5039
+          ],
+          "max": [
+            1.4698,
+            1.4458,
+            2.5039
+          ],
+          "size": [
+            2.9397,
+            1.4458,
+            5.0079
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,800,544 B (14,456 tris) -> WEB 585,604 B (14,445 tris, meshopt) / VR 517,392 B (14,445 tris, 5 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "1293ce064d66ae0ae288a4278ec2801b22a1a8e4858fe881382c6b1451ab9741",
+      "downloaded_at": "2026-12-21T16:26:47Z",
+      "verified_at": "2026-12-21T16:26:47Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "stardust"
+      ],
+      "preview_image": "assets/vehicle/nasa_stardust/preview.png",
+      "turntable_image": "assets/vehicle/nasa_stardust/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 27228,
+          "vertices": 12421,
+          "triangles": 7815,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "3ae195bb9818cae04dd89fac42e5fe475276d49aa68221cd17f5ab9219bfdd35",
+          "repo_file": "assets/vehicle/nasa_stardust/nasa_stardust_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust/nasa_stardust_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 357104,
+          "vertices": 18813,
+          "triangles": 14445,
+          "draw_calls": 14,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "c0e380ef16a14809040273e2e01a4144022360a2eadefa9ccacfb2c43df69ad7"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 316532,
+          "vertices": 18813,
+          "triangles": 14445,
+          "draw_calls": 14,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "6ba4fa0f23660870401837c4553a9f4c52be464fc4a1e050f75f660aaf5615b5"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 3800544,
+          "vertices": 19567,
+          "triangles": 14456,
+          "draw_calls": 14,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "1293ce064d66ae0ae288a4278ec2801b22a1a8e4858fe881382c6b1451ab9741"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 517392,
+          "vertices": 18813,
+          "triangles": 14445,
+          "draw_calls": 5,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "631e1adcb01090619278659ee99f652d1e8bd5826339de2cf012e459f152f747",
+          "repo_file": "assets/vehicle/nasa_stardust/nasa_stardust_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust/nasa_stardust_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 585604,
+          "vertices": 18813,
+          "triangles": 14445,
+          "draw_calls": 14,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "9200b59615db9fa96f5c6a50159f37d095b9c845b5b390af800eb4db23513cd1",
+          "repo_file": "assets/vehicle/nasa_stardust/nasa_stardust_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust/nasa_stardust_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_stardust_capsule_closed",
+      "name": "NASA Stardust capsule closed",
+      "name_ko": "NASA Stardust capsule closed 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Stardust/Stardust capsule closed.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Stardust/Stardust capsule closed.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust%20capsule%20closed.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Stardust/Stardust%20capsule%20closed.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Stardust capsule closed' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust%20capsule%20closed.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Stardust capsule closed' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust%20capsule%20closed.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 15130,
+        "triangles": 12061,
+        "materials": 11,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -1.4698,
+            0,
+            -2.5039
+          ],
+          "max": [
+            1.4698,
+            1.1701,
+            2.5039
+          ],
+          "size": [
+            2.9397,
+            1.1701,
+            5.0079
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,779,840 B (12,061 tris) -> WEB 525,864 B (12,059 tris, meshopt) / VR 470,412 B (12,059 tris, 6 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "3257f65800e15d02da5c0cf16ec3b9d7517f0135248d2655dc08542e0a2353e8",
+      "downloaded_at": "2026-12-21T16:26:54Z",
+      "verified_at": "2026-12-21T16:26:54Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "stardust_capsule_closed"
+      ],
+      "preview_image": "assets/vehicle/nasa_stardust_capsule_closed/preview.png",
+      "turntable_image": "assets/vehicle/nasa_stardust_capsule_closed/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 20932,
+          "vertices": 8566,
+          "triangles": 5499,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "e2e9d20669823d97c6df46f432b1f58b2931863f41d8845695dc4787f9462ebf",
+          "repo_file": "assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 341916,
+          "vertices": 14774,
+          "triangles": 12059,
+          "draw_calls": 13,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "99f99ba915096d0c36a33b90875d16954cabf495ea1f76d768e92e9309d67dd3"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 301344,
+          "vertices": 14774,
+          "triangles": 12059,
+          "draw_calls": 13,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "d9a50ba358c7fe553ab6cd3c5e8e601022bea69dba8c29401703f734f4dacc01"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 3779840,
+          "vertices": 15130,
+          "triangles": 12061,
+          "draw_calls": 13,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "3257f65800e15d02da5c0cf16ec3b9d7517f0135248d2655dc08542e0a2353e8"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 470412,
+          "vertices": 14774,
+          "triangles": 12059,
+          "draw_calls": 6,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "c0e756d6ca48e3c907c435733132139b160d0259d9f77d26ca99935b6dd648db",
+          "repo_file": "assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 525864,
+          "vertices": 14774,
+          "triangles": 12059,
+          "draw_calls": 13,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "4ed7f0726a0d7364da20e38e3be73e2ff03acf49574b61a4536902a8e937e423",
+          "repo_file": "assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_capsule_closed/nasa_stardust_capsule_closed_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_stardust_without_capsule",
+      "name": "NASA Stardust without capsule",
+      "name_ko": "NASA Stardust without capsule 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Stardust/Stardust without capsule.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Stardust/Stardust without capsule.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust%20without%20capsule.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Stardust/Stardust%20without%20capsule.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Stardust without capsule' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust%20without%20capsule.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Stardust without capsule' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Stardust/Stardust%20without%20capsule.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 12522,
+        "triangles": 9847,
+        "materials": 8,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -1.4698,
+            0,
+            -2.5039
+          ],
+          "max": [
+            1.4698,
+            1.1701,
+            2.5039
+          ],
+          "size": [
+            2.9397,
+            1.1701,
+            5.0079
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,757,216 B (9,847 tris) -> WEB 475,648 B (9,847 tris, meshopt) / VR 437,392 B (9,847 tris, 6 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "28d5eccccaef24815bf703fa4e89c0ebea77823d08afe9beea3f9f9eb9f8ac2c",
+      "downloaded_at": "2026-12-21T16:26:57Z",
+      "verified_at": "2026-12-21T16:26:57Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "stardust_without_capsule"
+      ],
+      "preview_image": "assets/vehicle/nasa_stardust_without_capsule/preview.png",
+      "turntable_image": "assets/vehicle/nasa_stardust_without_capsule/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 17916,
+          "vertices": 7171,
+          "triangles": 4614,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "0086ebc86c1cb73189141343749a4462ea32c7f0599ff44ee0b192c2ec9a677f",
+          "repo_file": "assets/vehicle/nasa_stardust_without_capsule/nasa_stardust_without_capsule_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_without_capsule/nasa_stardust_without_capsule_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 326616,
+          "vertices": 12334,
+          "triangles": 9847,
+          "draw_calls": 8,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "ffbf30e6fe90557a8d592fa4c41e03f95dfecae6473cc4df5ce45c321b763bef"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 286044,
+          "vertices": 12334,
+          "triangles": 9847,
+          "draw_calls": 8,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "851b1ff7139ef90d9a79e0eea331fb3bb5e95062ba2153ef8ca0cdfe9d773b40"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 3757216,
+          "vertices": 12522,
+          "triangles": 9847,
+          "draw_calls": 8,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "28d5eccccaef24815bf703fa4e89c0ebea77823d08afe9beea3f9f9eb9f8ac2c"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 437392,
+          "vertices": 12334,
+          "triangles": 9847,
+          "draw_calls": 6,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "60f497917002843fce6b32122f2b3ec89e5a51ced8c509e40afea90a2c28ebb7",
+          "repo_file": "assets/vehicle/nasa_stardust_without_capsule/nasa_stardust_without_capsule_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_without_capsule/nasa_stardust_without_capsule_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 475648,
+          "vertices": 12334,
+          "triangles": 9847,
+          "draw_calls": 8,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "fbbdb67476e8bedf9bd82f7149a04ac89d2232dd1ba9eedb97f449d8b68f02e8",
+          "repo_file": "assets/vehicle/nasa_stardust_without_capsule/nasa_stardust_without_capsule_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_without_capsule/nasa_stardust_without_capsule_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_vehicle_assembly_building_vab",
+      "name": "NASA Vehicle Assembly Building (VAB)",
+      "name_ko": "NASA Vehicle Assembly Building (VAB) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Vehicle Assembly Building (VAB)/Vehicle Assembly Building (VAB).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Vehicle Assembly Building (VAB)/Vehicle Assembly Building (VAB).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Vehicle%20Assembly%20Building%20%28VAB%29/Vehicle%20Assembly%20Building%20%28VAB%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Vehicle%20Assembly%20Building%20%28VAB%29/Vehicle%20Assembly%20Building%20%28VAB%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Vehicle Assembly Building (VAB)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Vehicle%20Assembly%20Building%20%28VAB%29/Vehicle%20Assembly%20Building%20%28VAB%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Vehicle Assembly Building (VAB)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Vehicle%20Assembly%20Building%20%28VAB%29/Vehicle%20Assembly%20Building%20%28VAB%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 5263,
+        "triangles": 6458,
+        "materials": 9,
+        "texture_resolution": 1768,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -7.5064,
+            0,
+            -10.6704
+          ],
+          "max": [
+            7.5064,
+            13.6989,
+            10.6704
+          ],
+          "size": [
+            15.0127,
+            13.6989,
+            21.3409
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,505,624 B (6,458 tris) -> WEB 134,936 B (6,458 tris, meshopt) / VR 104,272 B (6,458 tris, 8 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "3d027f588d3b9752efc69189cc48a6fda62aa6504fa42976fcd0b3a1f039c6f4",
+      "downloaded_at": "2026-12-21T16:24:58Z",
+      "verified_at": "2026-12-21T16:24:58Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "vehicle_assembly_building_vab"
+      ],
+      "preview_image": "assets/vehicle/nasa_vehicle_assembly_building_vab/preview.png",
+      "turntable_image": "assets/vehicle/nasa_vehicle_assembly_building_vab/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 7720,
+          "vertices": 2206,
+          "triangles": 1528,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "db081b37518757a58644fa445355b2bbd692d936c566a37e5877a6f60316c20b",
+          "repo_file": "assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 71292,
+          "vertices": 5257,
+          "triangles": 6458,
+          "draw_calls": 9,
+          "texture_max_res": 1768,
+          "compression": "none",
+          "checksum": "dae94f4258137d4dabbfc7cb8127a2c3e82f7ac17a8292ce9985c83344e399b6"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 67424,
+          "vertices": 5257,
+          "triangles": 6458,
+          "draw_calls": 9,
+          "texture_max_res": 1768,
+          "compression": "none",
+          "checksum": "b97e47a42b7ef0444abef46bcc9c6335f3c3775a770899ba7f43018e933ec438"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 6505624,
+          "vertices": 5263,
+          "triangles": 6458,
+          "draw_calls": 9,
+          "texture_max_res": 1768,
+          "compression": "original",
+          "checksum": "3d027f588d3b9752efc69189cc48a6fda62aa6504fa42976fcd0b3a1f039c6f4"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 104272,
+          "vertices": 5257,
+          "triangles": 6458,
+          "draw_calls": 8,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "32107e4d6133a3736c878542f81bc0a876faf002c53b26664a3a5e79f65ac190",
+          "repo_file": "assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 134936,
+          "vertices": 5257,
+          "triangles": 6458,
+          "draw_calls": 9,
+          "texture_max_res": 1768,
+          "compression": "meshopt",
+          "checksum": "d65ae8bdb523007a1d979f39b20b19a74e0446813a3da39a0369bfdcda5bb024",
+          "repo_file": "assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "nasa_voyager_probe_b",
       "name": "NASA Voyager Probe (B)",
       "name_ko": "NASA Voyager Probe (B) 우주선/탐사선",
@@ -2876,6 +5290,155 @@
       }
     },
     {
+      "asset_id": "nasa_cassiopeia_a_supernova_c_2025",
+      "name": "NASA Cassiopeia A Supernova (C) (2025)",
+      "name_ko": "NASA Cassiopeia A Supernova (C) (2025) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Cassiopeia A Supernova (C) (2025)/Cassiopeia A Supernova (C) (2025).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Cassiopeia A Supernova (C) (2025)/Cassiopeia A Supernova (C) (2025).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Cassiopeia A Supernova (C) (2025)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Cassiopeia A Supernova (C) (2025)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29/Cassiopeia%20A%20Supernova%20%28C%29%20%282025%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 1589104,
+        "triangles": 529724,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -8.0543,
+            0,
+            -6.397
+          ],
+          "max": [
+            8.0543,
+            10.6368,
+            6.397
+          ],
+          "size": [
+            16.1085,
+            10.6368,
+            12.794
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 75.0,
+        "game_ready_score": 60.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,502,472 B (529,724 tris) -> WEB 15,166,576 B (527,618 tris, meshopt) / VR 15,166,440 B (527,618 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "a3a4230c1adbdbb68d051b42bf0027a0688c022a6492c35a64c86f11028e827c",
+      "downloaded_at": "2026-12-21T16:24:53Z",
+      "verified_at": "2026-12-21T16:24:53Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "cassiopeia_a_supernova_c_2025"
+      ],
+      "preview_image": "assets/vehicle/nasa_cassiopeia_a_supernova_c_2025/preview.png",
+      "turntable_image": "assets/vehicle/nasa_cassiopeia_a_supernova_c_2025/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 2239060,
+          "vertices": 1567169,
+          "triangles": 527618,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "ba52bf38201c1945b08da10eab58c86abcd06fd4d32e7e059d3907e21bd34da0",
+          "repo_file": "assets/vehicle/nasa_cassiopeia_a_supernova_c_2025/nasa_cassiopeia_a_supernova_c_2025_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassiopeia_a_supernova_c_2025/nasa_cassiopeia_a_supernova_c_2025_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 2239188,
+          "vertices": 1567169,
+          "triangles": 527618,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "81032f9ebd6deb996adcafb260c7f476a895dd226e76e9d7c180ebaac068fb27"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 2240080,
+          "vertices": 1567918,
+          "triangles": 527888,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "0d82516114acbc64e47f1acf33c8640eae6a3c709f5190db03813cf2e07ba57b"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 8502472,
+          "vertices": 1589104,
+          "triangles": 529724,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "a3a4230c1adbdbb68d051b42bf0027a0688c022a6492c35a64c86f11028e827c"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 15166440,
+          "vertices": 1567169,
+          "triangles": 527618,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6f5d996d0f9060f03eb7e49e62879b50120a1799a576e85066d81cdc6a2d30a4",
+          "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_cassiopeia_a_supernova_c_2025_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 15166576,
+          "vertices": 1567169,
+          "triangles": 527618,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "79eac2b245f2448229dabd4c1006a4ec58ee886c2e5e53448f1c72d4e73041f6",
+          "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_cassiopeia_a_supernova_c_2025_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "nasa_international_space_station_iss_b",
       "name": "NASA International Space Station (ISS) (B)",
       "name_ko": "NASA International Space Station (ISS) (B) 우주선/탐사선",
@@ -3631,6 +6194,459 @@
       }
     },
     {
+      "asset_id": "nasa_voyager_probe_b_antenna",
+      "name": "NASA Voyager Probe (B) (antenna)",
+      "name_ko": "NASA Voyager Probe (B) (antenna) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Voyager Probe (B)/Voyager Probe (B) (antenna).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Voyager Probe (B)/Voyager Probe (B) (antenna).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29%20%28antenna%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29%20%28antenna%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Voyager Probe (B) (antenna)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29%20%28antenna%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Voyager Probe (B) (antenna)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29%20%28antenna%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 13262,
+        "triangles": 14886,
+        "materials": 2,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -7.999,
+            0,
+            -15.1763
+          ],
+          "max": [
+            7.999,
+            22.4094,
+            15.1763
+          ],
+          "size": [
+            15.998,
+            22.4094,
+            30.3526
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 75.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 166,352 B (14,886 tris) -> WEB 302,160 B (11,610 tris, meshopt) / VR 226,376 B (14,886 tris, 2 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "1f60e46b9ece764f0884ec0231f9b2611245339bf2080bbef5cdb6ae17b9c478",
+      "downloaded_at": "2026-12-21T16:20:32Z",
+      "verified_at": "2026-12-21T16:20:32Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "voyager_probe_b_antenna"
+      ],
+      "preview_image": "assets/vehicle/nasa_voyager_probe_b_antenna/preview.png",
+      "turntable_image": "assets/vehicle/nasa_voyager_probe_b_antenna/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 23364,
+          "vertices": 5546,
+          "triangles": 4402,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "141dd3b423c379b2a43db505eff2d98f866c0e9c478428fc8ea65dac9d68e0cc",
+          "repo_file": "assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 100240,
+          "vertices": 10800,
+          "triangles": 11610,
+          "draw_calls": 60,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "5cf7e2db2239c3352e0c812930f2c12526a4569fb9b33099bc14d8669d16733b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 100240,
+          "vertices": 10800,
+          "triangles": 11610,
+          "draw_calls": 60,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "5cf7e2db2239c3352e0c812930f2c12526a4569fb9b33099bc14d8669d16733b"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 166352,
+          "vertices": 13262,
+          "triangles": 14886,
+          "draw_calls": 73,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "1f60e46b9ece764f0884ec0231f9b2611245339bf2080bbef5cdb6ae17b9c478"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 226376,
+          "vertices": 13101,
+          "triangles": 14886,
+          "draw_calls": 2,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "b4bc7cbd74bb6326264037e9b1c0d31df4ea1826ff2c603feefa67b389a1a3a2",
+          "repo_file": "assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 302160,
+          "vertices": 10800,
+          "triangles": 11610,
+          "draw_calls": 60,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "d6b4294a69b1f0022d58b1abc1e992264cc2d0290eaf947b2339d8676815454a",
+          "repo_file": "assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_ben_franklin",
+      "name": "NASA Ben Franklin",
+      "name_ko": "NASA Ben Franklin 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Ben Franklin/Ben Franklin.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Ben Franklin/Ben Franklin.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ben%20Franklin/Ben%20Franklin.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Ben%20Franklin/Ben%20Franklin.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Ben Franklin' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ben%20Franklin/Ben%20Franklin.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Ben Franklin' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ben%20Franklin/Ben%20Franklin.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 509784,
+        "triangles": 169928,
+        "materials": 23,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -8.9226,
+            0,
+            -3.4101
+          ],
+          "max": [
+            8.9226,
+            9.25,
+            3.4101
+          ],
+          "size": [
+            17.8452,
+            9.25,
+            6.8203
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 69.0,
+        "game_ready_score": 65.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,892,144 B (169,928 tris) -> WEB 2,068,996 B (145,886 tris, meshopt) / VR 2,084,664 B (145,885 tris, 17 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "3dd1a9686d66a80c4027901fe2ac0fa08acb2b11793f2192ee37a12a3f709f66",
+      "downloaded_at": "2026-12-21T16:22:39Z",
+      "verified_at": "2026-12-21T16:22:39Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "ben_franklin"
+      ],
+      "preview_image": "assets/vehicle/nasa_ben_franklin/preview.png",
+      "turntable_image": "assets/vehicle/nasa_ben_franklin/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 9796132,
+          "vertices": 335220,
+          "triangles": 145820,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "2db9198b6f04011847d545bd2793c1971255f75e15ad261dc7422296a2aa41aa",
+          "repo_file": "assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 9253268,
+          "vertices": 338931,
+          "triangles": 149267,
+          "draw_calls": 23,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "5ef940260ba9f26b2d0e188ecb93be6865ddb590add86e1c665f1316ccab271b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 13889828,
+          "vertices": 509784,
+          "triangles": 169928,
+          "draw_calls": 23,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "141e8328ac2ffe85427dacca89df4f8d2d0e7aa89c34f1921a1b139a499145e0"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 13892144,
+          "vertices": 509784,
+          "triangles": 169928,
+          "draw_calls": 23,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "3dd1a9686d66a80c4027901fe2ac0fa08acb2b11793f2192ee37a12a3f709f66"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2084664,
+          "vertices": 335329,
+          "triangles": 145885,
+          "draw_calls": 17,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "c4f9f038ad289e9b1f0a57d034419dd157e324991387ed777c1b910d64d232ef",
+          "repo_file": "assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2068996,
+          "vertices": 335330,
+          "triangles": 145886,
+          "draw_calls": 23,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "88259561f0585234838cd15c58a977c8276e922f68ff331eb1240e2bb320f7fb",
+          "repo_file": "assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_bp_tauri",
+      "name": "NASA BP Tauri",
+      "name_ko": "NASA BP Tauri 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/BP Tauri/BP Tauri.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/BP Tauri/BP Tauri.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/BP%20Tauri/BP%20Tauri.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/BP%20Tauri/BP%20Tauri.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA BP Tauri' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/BP%20Tauri/BP%20Tauri.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA BP Tauri' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/BP%20Tauri/BP%20Tauri.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 975052,
+        "triangles": 329278,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -4.7299,
+            0,
+            -4.9483
+          ],
+          "max": [
+            4.7299,
+            7.7358,
+            4.9483
+          ],
+          "size": [
+            9.4599,
+            7.7358,
+            9.8966
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 69.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,620,884 B (329,278 tris) -> WEB 7,686,400 B (324,695 tris, meshopt) / VR 7,686,248 B (324,695 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "368ec13556fad8f13584724bb4345b73b04fff7349aa597aaeca1b05e51902df",
+      "downloaded_at": "2026-12-21T16:26:08Z",
+      "verified_at": "2026-12-21T16:26:08Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "bp_tauri"
+      ],
+      "preview_image": "assets/vehicle/nasa_bp_tauri/preview.png",
+      "turntable_image": "assets/vehicle/nasa_bp_tauri/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 1124012,
+          "vertices": 850637,
+          "triangles": 324695,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "bdf013847130ee0821ab10aeb13ff9898720923c7cc02af8dbab0daae694aff0",
+          "repo_file": "assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 1124136,
+          "vertices": 850637,
+          "triangles": 324695,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "a658800cfe37c481a4ecc23f5b9e71ea5db7315108a0fb6fabc399d38972d883"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 1126048,
+          "vertices": 860424,
+          "triangles": 326075,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "8944382dd72a7ba5d3af37b47b5fda31a4455551e213e4dc4f5f3eb407b86385"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 4620884,
+          "vertices": 975052,
+          "triangles": 329278,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "368ec13556fad8f13584724bb4345b73b04fff7349aa597aaeca1b05e51902df"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 7686248,
+          "vertices": 850637,
+          "triangles": 324695,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "abd5f657962b5ba22b03009af36ebc11fa33cfb339bc302aa677fdbe2d58a706",
+          "repo_file": "assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 7686400,
+          "vertices": 850637,
+          "triangles": 324695,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "bb04cc45403569650c32fc2d46278ede05346a9a3c0ee8e860afa0eda11bbf48",
+          "repo_file": "assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "nasa_cassini_assembly",
       "name": "NASA Cassini Assembly",
       "name_ko": "NASA Cassini Assembly 우주선/탐사선",
@@ -3929,6 +6945,157 @@
           "checksum": "59b1b4a3ea79c4bd4406c66cfe33f4703aa464ede025ae05d87a9079e5ddae09",
           "repo_file": "assets/vehicle/nasa_cassini_huygens_b/nasa_cassini_huygens_b_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassini_huygens_b/nasa_cassini_huygens_b_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_jsc_mission_control_room",
+      "name": "NASA JSC Mission Control Room",
+      "name_ko": "NASA JSC Mission Control Room 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/JSC Mission Control Room/JSC Mission Control Room.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/JSC Mission Control Room/JSC Mission Control Room.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/JSC%20Mission%20Control%20Room/JSC%20Mission%20Control%20Room.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/JSC%20Mission%20Control%20Room/JSC%20Mission%20Control%20Room.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA JSC Mission Control Room' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/JSC%20Mission%20Control%20Room/JSC%20Mission%20Control%20Room.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA JSC Mission Control Room' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/JSC%20Mission%20Control%20Room/JSC%20Mission%20Control%20Room.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 33390,
+        "triangles": 11130,
+        "materials": 45,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -7.2547,
+            0,
+            -12.2778
+          ],
+          "max": [
+            7.2547,
+            5.8873,
+            12.2778
+          ],
+          "size": [
+            14.5094,
+            5.8873,
+            24.5556
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 69.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 185,220 B (11,130 tris) -> WEB 205,880 B (11,126 tris, meshopt) / VR 147,896 B (11,126 tris, 2 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "296d6d12bef495bc1679c55a289e989847661f294f0cbb70354794063f84eaaa",
+      "downloaded_at": "2026-12-21T16:20:30Z",
+      "verified_at": "2026-12-21T16:20:30Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "jsc_mission_control_room"
+      ],
+      "preview_image": "assets/vehicle/nasa_jsc_mission_control_room/preview.png",
+      "turntable_image": "assets/vehicle/nasa_jsc_mission_control_room/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 14952,
+          "vertices": 1688,
+          "triangles": 1824,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "31ad50bfde6fd4c065a4c5eff1e30c40567f4d76eed684f202c48e8aee730b9f",
+          "repo_file": "assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 67028,
+          "vertices": 7911,
+          "triangles": 11126,
+          "draw_calls": 45,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "cbb12d0d01a323f5838b004607c03ba93aad883292c2ddaff327dbf1ca68e5e6"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 67028,
+          "vertices": 7911,
+          "triangles": 11126,
+          "draw_calls": 45,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "cbb12d0d01a323f5838b004607c03ba93aad883292c2ddaff327dbf1ca68e5e6"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 185220,
+          "vertices": 33390,
+          "triangles": 11130,
+          "draw_calls": 45,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "296d6d12bef495bc1679c55a289e989847661f294f0cbb70354794063f84eaaa"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 147896,
+          "vertices": 7911,
+          "triangles": 11126,
+          "draw_calls": 2,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6c3e1d16691dc09156738210a12d65dc2830f0165aa5de7056837233a5f914ce",
+          "repo_file": "assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 205880,
+          "vertices": 7911,
+          "triangles": 11126,
+          "draw_calls": 45,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "2980c9a4e4a44cd2c788a7a4f2d63bba7584f05b3f2ec1672c8b78278722bca3",
+          "repo_file": "assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_web.glb"
         }
       }
     },
@@ -4382,6 +7549,157 @@
           "checksum": "6fef26c8807dadef40c4d2a774bac47c4bea54db82080e08539f7467e64a9458",
           "repo_file": "assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_regolith_advanced_surface_systems_operatio",
+      "name": "NASA Regolith Advanced Surface Systems Operations Robot (RASSOR)",
+      "name_ko": "NASA Regolith Advanced Surface Systems Operations Robot (RASSOR) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Regolith Advanced Surface Systems Operations Robot (RASSOR)/Regolith Advanced Surface Systems Operations Robot (RASSOR).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Regolith Advanced Surface Systems Operations Robot (RASSOR)/Regolith Advanced Surface Systems Operations Robot (RASSOR).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Regolith Advanced Surface Systems Operations Robot (RASSOR)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Regolith Advanced Surface Systems Operations Robot (RASSOR)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 2085277,
+        "triangles": 2029759,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.4241,
+            0,
+            -0.8285
+          ],
+          "max": [
+            0.4241,
+            0.9382,
+            0.8285
+          ],
+          "size": [
+            0.8482,
+            0.9382,
+            1.6571
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 69.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,283,464 B (2,029,759 tris) -> WEB 1,802,740 B (130,919 tris, meshopt) / VR 1,801,104 B (130,843 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "87792d6778a755031e82a6db7af71613fc9e2442ddd042cc5fdaddca15efa385",
+      "downloaded_at": "2026-12-21T16:25:47Z",
+      "verified_at": "2026-12-21T16:25:47Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "regolith_advanced_surface_systems_operatio"
+      ],
+      "preview_image": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/preview.png",
+      "turntable_image": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 485804,
+          "vertices": 141028,
+          "triangles": 129469,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "01b156832209df53f5cdabd7dd0dff9f144a2653a6f68002071846072fd1ee4f",
+          "repo_file": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 488432,
+          "vertices": 142333,
+          "triangles": 130831,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "9658093efc6d7796063622cc466f9f2e210e0fb8f6657ccb405cb551113ec226"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 4291640,
+          "vertices": 1579417,
+          "triangles": 1994682,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "27127c34e109cb48c5d1ae9b4fdca4010544d8345c07d9d0cfd4597dd5112953"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 6283464,
+          "vertices": 2085277,
+          "triangles": 2029759,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "87792d6778a755031e82a6db7af71613fc9e2442ddd042cc5fdaddca15efa385"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 1801104,
+          "vertices": 142388,
+          "triangles": 130843,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "9ec30f788292715bef646a7951d62b457be38e7ed10977c878f08936b467d4e9",
+          "repo_file": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 1802740,
+          "vertices": 142472,
+          "triangles": 130919,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "8aa503c089adf623903dd63803b4426a79a5af3a049754b72f438363e91615af",
+          "repo_file": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_web.glb"
         }
       }
     },
@@ -7850,6 +11168,155 @@
       }
     },
     {
+      "asset_id": "nasa_cassiopeia_a_supernova_b_2023",
+      "name": "NASA Cassiopeia A Supernova (B) (2023)",
+      "name_ko": "NASA Cassiopeia A Supernova (B) (2023) 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/Cassiopeia A Supernova (B) (2023)/Cassiopeia A Supernova (B) (2023).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Cassiopeia A Supernova (B) (2023)/Cassiopeia A Supernova (B) (2023).glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28B%29%20%282023%29/Cassiopeia%20A%20Supernova%20%28B%29%20%282023%29.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28B%29%20%282023%29/Cassiopeia%20A%20Supernova%20%28B%29%20%282023%29.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA Cassiopeia A Supernova (B) (2023)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28B%29%20%282023%29/Cassiopeia%20A%20Supernova%20%28B%29%20%282023%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA Cassiopeia A Supernova (B) (2023)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassiopeia%20A%20Supernova%20%28B%29%20%282023%29/Cassiopeia%20A%20Supernova%20%28B%29%20%282023%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 3871014,
+        "triangles": 1355230,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": false,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -7.9818,
+            0,
+            -5.6184
+          ],
+          "max": [
+            7.9818,
+            11.7815,
+            5.6184
+          ],
+          "size": [
+            15.9636,
+            11.7815,
+            11.2368
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 55.0,
+        "game_ready_score": 60.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 15,932,656 B (1,355,230 tris) -> WEB 38,236,604 B (1,349,390 tris, meshopt) / VR 38,236,468 B (1,349,390 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "edfd543ff94b36980fee59477eb9cb012a31213f140171e0d4292036d2fcf4c3",
+      "downloaded_at": "2026-12-21T16:22:31Z",
+      "verified_at": "2026-12-21T16:22:31Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "cassiopeia_a_supernova_b_2023"
+      ],
+      "preview_image": "assets/vehicle/nasa_cassiopeia_a_supernova_b_2023/preview.png",
+      "turntable_image": "assets/vehicle/nasa_cassiopeia_a_supernova_b_2023/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 5850284,
+          "vertices": 3856278,
+          "triangles": 1349390,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c9c15e9a79f00102897fad44dbded64219c91be5fe14657244f7b230bec77973",
+          "repo_file": "assets/vehicle/nasa_cassiopeia_a_supernova_b_2023/nasa_cassiopeia_a_supernova_b_2023_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassiopeia_a_supernova_b_2023/nasa_cassiopeia_a_supernova_b_2023_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 5850372,
+          "vertices": 3856278,
+          "triangles": 1349390,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "93c2c46adefd24f745526689e93506a25d5b8de79dfae6d758dc4533f773cb7d"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 5862628,
+          "vertices": 3862258,
+          "triangles": 1355226,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d2822813f4d5b6b7ef7987cd5620439e586025dc28cd02994e354490e7df4c6d"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 15932656,
+          "vertices": 3871014,
+          "triangles": 1355230,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "edfd543ff94b36980fee59477eb9cb012a31213f140171e0d4292036d2fcf4c3"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 38236468,
+          "vertices": 3856278,
+          "triangles": 1349390,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "dc7edae9210ef59e5a3a4e9f6b80ca3181168d660e4618cf02e6802479ada436",
+          "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_cassiopeia_a_supernova_b_2023_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 38236604,
+          "vertices": 3856278,
+          "triangles": 1349390,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "42eec2410cb12b006b0efbf7411b57cb57c922eb7a46a63c9467aee8f6c4daf2",
+          "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_cassiopeia_a_supernova_b_2023_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "nasa_hubble_space_telescope_b",
       "name": "NASA Hubble Space Telescope (B)",
       "name_ko": "NASA Hubble Space Telescope (B) 우주선/탐사선",
@@ -8299,6 +11766,155 @@
           "checksum": "f955660ac7409c0330ed640460d722cb578e1d10eb51ee2ee34c369acfbfd9f9",
           "repo_file": "assets/vehicle/nasa_osiris_rex/nasa_osiris_rex_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_osiris_rex/nasa_osiris_rex_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nasa_x_57",
+      "name": "NASA X 57",
+      "name_ko": "NASA X 57 우주선/탐사선",
+      "description": "Official NASA 3D Resource (3D Models/X-57/X-57.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+      "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/X-57/X-57.glb).",
+      "category": "vehicle",
+      "subcategory": "spacecraft",
+      "asset_tier": "A",
+      "country": "US",
+      "region": "North America",
+      "location": "NASA / United States",
+      "provider": "NASA 3D Resources",
+      "author": "NASA / JPL / Goddard Space Flight Center",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/X-57/X-57.glb",
+      "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/X-57/X-57.glb",
+      "license": "NASA Public Domain (Media Usage Guidelines)",
+      "license_bucket": "public_domain",
+      "license_grade": "GREEN",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "copyright_notice": "'NASA X 57' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/X-57/X-57.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "attribution": "'NASA X 57' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/X-57/X-57.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 3624342,
+        "triangles": 1369522,
+        "materials": 0,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": false,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -1.7523,
+            0,
+            -2.1676
+          ],
+          "max": [
+            1.7523,
+            1.2669,
+            2.1676
+          ],
+          "size": [
+            3.5047,
+            1.2669,
+            4.3351
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 55.0,
+        "game_ready_score": 60.0
+      },
+      "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 13,302,236 B (1,369,522 tris) -> WEB 16,422,784 B (896,751 tris, meshopt) / VR 16,422,640 B (896,751 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "f7e36ef23425ab2aae808a2f19883b8d52a5c8b46fb7d92deb3449431f04333a",
+      "downloaded_at": "2026-12-21T16:23:36Z",
+      "verified_at": "2026-12-21T16:23:36Z",
+      "tags": [
+        "nasa",
+        "spacecraft",
+        "spaceship",
+        "aerospace",
+        "public-domain",
+        "우주선",
+        "기계장치",
+        "x_57"
+      ],
+      "preview_image": "assets/vehicle/nasa_x_57/preview.png",
+      "turntable_image": "assets/vehicle/nasa_x_57/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 2280276,
+          "vertices": 2199653,
+          "triangles": 896751,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "a1b85bd41cace0dde0e7c99ed4ca59fc3e5f51ca15b10e474b0abbb08aa4c588",
+          "repo_file": "assets/vehicle/nasa_x_57/nasa_x_57_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_x_57/nasa_x_57_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 2280140,
+          "vertices": 2199653,
+          "triangles": 896751,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "22184d4f2e8d0dae000470de6a50772a515af39032d6c8b185076922b3b64314"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 2538876,
+          "vertices": 2515183,
+          "triangles": 1214096,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "ab02377689b357427e55090ff6c464978058b9abff488d7215df809e62bfe5d6"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 13302236,
+          "vertices": 3624342,
+          "triangles": 1369522,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "f7e36ef23425ab2aae808a2f19883b8d52a5c8b46fb7d92deb3449431f04333a"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 16422640,
+          "vertices": 2199653,
+          "triangles": 896751,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "3845ccd78be60dc0923a99bdebbe62eec4121fc726c78f7d229104e89e02a17b",
+          "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_x_57_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 16422784,
+          "vertices": 2199653,
+          "triangles": 896751,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "5e8849302485d6c366f8d9ca5b36f672901afc80b00eaa20e5ad7408a1ee2e98",
+          "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_x_57_web.glb"
         }
       }
     }

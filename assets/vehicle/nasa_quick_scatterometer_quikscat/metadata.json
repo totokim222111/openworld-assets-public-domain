@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_quick_scatterometer_quikscat",
+  "name": "NASA Quick Scatterometer (QuikSCAT)",
+  "name_ko": "NASA Quick Scatterometer (QuikSCAT) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Quick Scatterometer (QuikSCAT)/Quick Scatterometer (QuikSCAT).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Quick Scatterometer (QuikSCAT)/Quick Scatterometer (QuikSCAT).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Quick%20Scatterometer%20%28QuikSCAT%29/Quick%20Scatterometer%20%28QuikSCAT%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Quick%20Scatterometer%20%28QuikSCAT%29/Quick%20Scatterometer%20%28QuikSCAT%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Quick Scatterometer (QuikSCAT)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Quick%20Scatterometer%20%28QuikSCAT%29/Quick%20Scatterometer%20%28QuikSCAT%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Quick Scatterometer (QuikSCAT)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Quick%20Scatterometer%20%28QuikSCAT%29/Quick%20Scatterometer%20%28QuikSCAT%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 35887,
+    "triangles": 67793,
+    "materials": 15,
+    "texture_resolution": 4000,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.753,
+        0,
+        -1.4458
+      ],
+      "max": [
+        3.753,
+        5.072,
+        1.4458
+      ],
+      "size": [
+        7.5059,
+        5.072,
+        2.8915
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,461,708 B (67,793 tris) -> WEB 700,296 B (45,012 tris, meshopt) / VR 297,224 B (18,249 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "329e0214c4330cfc8366fc1c84cd1f2b3d8321a0a3c0ff90534e2845c1eaf554",
+  "downloaded_at": "2026-12-21T16:26:16Z",
+  "verified_at": "2026-12-21T16:26:16Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "quick_scatterometer_quikscat"
+  ],
+  "preview_image": "assets/vehicle/nasa_quick_scatterometer_quikscat/preview.png",
+  "turntable_image": "assets/vehicle/nasa_quick_scatterometer_quikscat/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10756,
+      "vertices": 1353,
+      "triangles": 1467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af9bd023acafb8e9fa19421137e9e20348d45fbe71b04c7de59b6da6db5193c6",
+      "repo_file": "assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 675472,
+      "vertices": 35873,
+      "triangles": 67785,
+      "draw_calls": 15,
+      "texture_max_res": 4000,
+      "compression": "none",
+      "checksum": "7696ea31084de01b1a1f2be24b4199c965d952f36c840e7d8d6bddf4a01ccdbd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 582620,
+      "vertices": 35873,
+      "triangles": 67785,
+      "draw_calls": 15,
+      "texture_max_res": 4000,
+      "compression": "none",
+      "checksum": "22bde864ff19bbd221b5f667e024e945f1222a0ab48783f0cfa8bf10684e136a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4461708,
+      "vertices": 35887,
+      "triangles": 67793,
+      "draw_calls": 15,
+      "texture_max_res": 4000,
+      "compression": "original",
+      "checksum": "329e0214c4330cfc8366fc1c84cd1f2b3d8321a0a3c0ff90534e2845c1eaf554"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 297224,
+      "vertices": 10625,
+      "triangles": 18249,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "41e85df854aab50320b1ddb069f1eadb99a60311032f5165e5c76ba559167acd",
+      "repo_file": "assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 700296,
+      "vertices": 24236,
+      "triangles": 45012,
+      "draw_calls": 15,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "bb08af636f872765167da80f8d30d66a6871c17af033b948d6d24e590658646b",
+      "repo_file": "assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_web.glb"
+    }
+  }
+}

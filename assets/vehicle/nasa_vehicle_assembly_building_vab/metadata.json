@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_vehicle_assembly_building_vab",
+  "name": "NASA Vehicle Assembly Building (VAB)",
+  "name_ko": "NASA Vehicle Assembly Building (VAB) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Vehicle Assembly Building (VAB)/Vehicle Assembly Building (VAB).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Vehicle Assembly Building (VAB)/Vehicle Assembly Building (VAB).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Vehicle%20Assembly%20Building%20%28VAB%29/Vehicle%20Assembly%20Building%20%28VAB%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Vehicle%20Assembly%20Building%20%28VAB%29/Vehicle%20Assembly%20Building%20%28VAB%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Vehicle Assembly Building (VAB)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Vehicle%20Assembly%20Building%20%28VAB%29/Vehicle%20Assembly%20Building%20%28VAB%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Vehicle Assembly Building (VAB)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Vehicle%20Assembly%20Building%20%28VAB%29/Vehicle%20Assembly%20Building%20%28VAB%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 5263,
+    "triangles": 6458,
+    "materials": 9,
+    "texture_resolution": 1768,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.5064,
+        0,
+        -10.6704
+      ],
+      "max": [
+        7.5064,
+        13.6989,
+        10.6704
+      ],
+      "size": [
+        15.0127,
+        13.6989,
+        21.3409
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,505,624 B (6,458 tris) -> WEB 134,936 B (6,458 tris, meshopt) / VR 104,272 B (6,458 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3d027f588d3b9752efc69189cc48a6fda62aa6504fa42976fcd0b3a1f039c6f4",
+  "downloaded_at": "2026-12-21T16:24:58Z",
+  "verified_at": "2026-12-21T16:24:58Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "vehicle_assembly_building_vab"
+  ],
+  "preview_image": "assets/vehicle/nasa_vehicle_assembly_building_vab/preview.png",
+  "turntable_image": "assets/vehicle/nasa_vehicle_assembly_building_vab/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7720,
+      "vertices": 2206,
+      "triangles": 1528,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "db081b37518757a58644fa445355b2bbd692d936c566a37e5877a6f60316c20b",
+      "repo_file": "assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 71292,
+      "vertices": 5257,
+      "triangles": 6458,
+      "draw_calls": 9,
+      "texture_max_res": 1768,
+      "compression": "none",
+      "checksum": "dae94f4258137d4dabbfc7cb8127a2c3e82f7ac17a8292ce9985c83344e399b6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 67424,
+      "vertices": 5257,
+      "triangles": 6458,
+      "draw_calls": 9,
+      "texture_max_res": 1768,
+      "compression": "none",
+      "checksum": "b97e47a42b7ef0444abef46bcc9c6335f3c3775a770899ba7f43018e933ec438"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6505624,
+      "vertices": 5263,
+      "triangles": 6458,
+      "draw_calls": 9,
+      "texture_max_res": 1768,
+      "compression": "original",
+      "checksum": "3d027f588d3b9752efc69189cc48a6fda62aa6504fa42976fcd0b3a1f039c6f4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 104272,
+      "vertices": 5257,
+      "triangles": 6458,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "32107e4d6133a3736c878542f81bc0a876faf002c53b26664a3a5e79f65ac190",
+      "repo_file": "assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 134936,
+      "vertices": 5257,
+      "triangles": 6458,
+      "draw_calls": 9,
+      "texture_max_res": 1768,
+      "compression": "meshopt",
+      "checksum": "d65ae8bdb523007a1d979f39b20b19a74e0446813a3da39a0369bfdcda5bb024",
+      "repo_file": "assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_web.glb"
+    }
+  }
+}

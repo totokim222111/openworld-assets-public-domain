@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_landsat_4_and_5",
+  "name": "NASA Landsat 4 and 5",
+  "name_ko": "NASA Landsat 4 and 5 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Landsat 4 and 5/Landsat 4 and 5.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Landsat 4 and 5/Landsat 4 and 5.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Landsat%204%20and%205/Landsat%204%20and%205.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Landsat%204%20and%205/Landsat%204%20and%205.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Landsat 4 and 5' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Landsat%204%20and%205/Landsat%204%20and%205.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Landsat 4 and 5' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Landsat%204%20and%205/Landsat%204%20and%205.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 54246,
+    "triangles": 34169,
+    "materials": 27,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7951,
+        0,
+        -1.5872
+      ],
+      "max": [
+        0.7951,
+        1.8106,
+        1.5872
+      ],
+      "size": [
+        1.5901,
+        1.8106,
+        3.1744
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,069,784 B (34,169 tris) -> WEB 865,344 B (30,561 tris, meshopt) / VR 551,572 B (23,052 tris, 23 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f3724faa1a110f6d18a1fa1914a96e92b9e67ba84201a9cf2315b24f1b531474",
+  "downloaded_at": "2026-12-21T16:23:42Z",
+  "verified_at": "2026-12-21T16:23:42Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "landsat_4_and_5"
+  ],
+  "preview_image": "assets/vehicle/nasa_landsat_4_and_5/preview.png",
+  "turntable_image": "assets/vehicle/nasa_landsat_4_and_5/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 419876,
+      "vertices": 15111,
+      "triangles": 9298,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b77334e19a9b84f2606f44f3972725b6eb016d697441fc36d3270276827b3100",
+      "repo_file": "assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1713920,
+      "vertices": 48556,
+      "triangles": 30561,
+      "draw_calls": 69,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a10ac177261acbbcef25dcac7bf847725fa59b268879c810544af26b81eedf20"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1660524,
+      "vertices": 48556,
+      "triangles": 30561,
+      "draw_calls": 69,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3af345805fa3496eb0bf68e3fd439f6b97c89e9cfa6dbb4415502f9ed6279a57"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 11069784,
+      "vertices": 54246,
+      "triangles": 34169,
+      "draw_calls": 84,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "f3724faa1a110f6d18a1fa1914a96e92b9e67ba84201a9cf2315b24f1b531474"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 551572,
+      "vertices": 24624,
+      "triangles": 23052,
+      "draw_calls": 23,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "77052be36f4600976b7083b4c9a4a96d2ef84ed5114f5f75931aa57004742008",
+      "repo_file": "assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 865344,
+      "vertices": 48556,
+      "triangles": 30561,
+      "draw_calls": 69,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3b57df7232287dbee755bc14f72d71269d1e5b9f56258d8db0be8f133ffe8482",
+      "repo_file": "assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_4_and_5/nasa_landsat_4_and_5_web.glb"
+    }
+  }
+}

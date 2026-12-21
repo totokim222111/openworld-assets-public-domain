@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_extravehicular_mobility_unit",
+  "name": "NASA Extravehicular Mobility Unit",
+  "name_ko": "NASA Extravehicular Mobility Unit 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Extravehicular Mobility Unit/Extravehicular Mobility Unit.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Extravehicular Mobility Unit/Extravehicular Mobility Unit.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Extravehicular%20Mobility%20Unit/Extravehicular%20Mobility%20Unit.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Extravehicular%20Mobility%20Unit/Extravehicular%20Mobility%20Unit.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Extravehicular Mobility Unit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Extravehicular%20Mobility%20Unit/Extravehicular%20Mobility%20Unit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Extravehicular Mobility Unit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Extravehicular%20Mobility%20Unit/Extravehicular%20Mobility%20Unit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 442172,
+    "triangles": 343455,
+    "materials": 25,
+    "texture_resolution": 1032,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5674,
+        0,
+        -0.7067
+      ],
+      "max": [
+        0.5674,
+        2.0028,
+        0.7067
+      ],
+      "size": [
+        1.1349,
+        2.0028,
+        1.4134
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,448,904 B (343,455 tris) -> WEB 656,976 B (45,848 tris, meshopt) / VR 403,720 B (22,511 tris, 19 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4dd79f1f8e02ab39bc15d87a7bbeda1f437e1103ab7661f7797340e0c114f372",
+  "downloaded_at": "2026-12-21T16:27:16Z",
+  "verified_at": "2026-12-21T16:27:16Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "extravehicular_mobility_unit"
+  ],
+  "preview_image": "assets/vehicle/nasa_extravehicular_mobility_unit/preview.png",
+  "turntable_image": "assets/vehicle/nasa_extravehicular_mobility_unit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 73248,
+      "vertices": 14720,
+      "triangles": 16656,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1d29abb981b8dec4d383d836a64f6eab03e756f91addf1f818e213e1bf960ba3",
+      "repo_file": "assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 412740,
+      "vertices": 70950,
+      "triangles": 120232,
+      "draw_calls": 25,
+      "texture_max_res": 1032,
+      "compression": "none",
+      "checksum": "7d2408be477c387220efc04c9827cd6dd926e61767acfe84a6650019d6e53f4b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 812396,
+      "vertices": 196530,
+      "triangles": 340657,
+      "draw_calls": 25,
+      "texture_max_res": 1032,
+      "compression": "none",
+      "checksum": "b9c9e0784b5864f601fffa59e0aff6a0cf81dd243e9389d3c551ecdf3e1dcb70"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3448904,
+      "vertices": 442172,
+      "triangles": 343455,
+      "draw_calls": 25,
+      "texture_max_res": 1032,
+      "compression": "original",
+      "checksum": "4dd79f1f8e02ab39bc15d87a7bbeda1f437e1103ab7661f7797340e0c114f372"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 403720,
+      "vertices": 18430,
+      "triangles": 22511,
+      "draw_calls": 19,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8dca9303d4cf7ade7add06c1205da13c0f20cf177980ce70eb5b785daee4f49e",
+      "repo_file": "assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 656976,
+      "vertices": 31429,
+      "triangles": 45848,
+      "draw_calls": 25,
+      "texture_max_res": 1032,
+      "compression": "meshopt",
+      "checksum": "d1ec35716b766118024824e47e4d0944ac315072f9e335543c9cb1ba4dc11970",
+      "repo_file": "assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_extravehicular_mobility_unit/nasa_extravehicular_mobility_unit_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_voyager_probe_b_antenna",
+  "name": "NASA Voyager Probe (B) (antenna)",
+  "name_ko": "NASA Voyager Probe (B) (antenna) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Voyager Probe (B)/Voyager Probe (B) (antenna).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Voyager Probe (B)/Voyager Probe (B) (antenna).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29%20%28antenna%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29%20%28antenna%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Voyager Probe (B) (antenna)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29%20%28antenna%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Voyager Probe (B) (antenna)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29%20%28antenna%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13262,
+    "triangles": 14886,
+    "materials": 2,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.999,
+        0,
+        -15.1763
+      ],
+      "max": [
+        7.999,
+        22.4094,
+        15.1763
+      ],
+      "size": [
+        15.998,
+        22.4094,
+        30.3526
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 166,352 B (14,886 tris) -> WEB 302,160 B (11,610 tris, meshopt) / VR 226,376 B (14,886 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1f60e46b9ece764f0884ec0231f9b2611245339bf2080bbef5cdb6ae17b9c478",
+  "downloaded_at": "2026-12-21T16:20:32Z",
+  "verified_at": "2026-12-21T16:20:32Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "voyager_probe_b_antenna"
+  ],
+  "preview_image": "assets/vehicle/nasa_voyager_probe_b_antenna/preview.png",
+  "turntable_image": "assets/vehicle/nasa_voyager_probe_b_antenna/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23364,
+      "vertices": 5546,
+      "triangles": 4402,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "141dd3b423c379b2a43db505eff2d98f866c0e9c478428fc8ea65dac9d68e0cc",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 100240,
+      "vertices": 10800,
+      "triangles": 11610,
+      "draw_calls": 60,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5cf7e2db2239c3352e0c812930f2c12526a4569fb9b33099bc14d8669d16733b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 100240,
+      "vertices": 10800,
+      "triangles": 11610,
+      "draw_calls": 60,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5cf7e2db2239c3352e0c812930f2c12526a4569fb9b33099bc14d8669d16733b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 166352,
+      "vertices": 13262,
+      "triangles": 14886,
+      "draw_calls": 73,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1f60e46b9ece764f0884ec0231f9b2611245339bf2080bbef5cdb6ae17b9c478"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 226376,
+      "vertices": 13101,
+      "triangles": 14886,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b4bc7cbd74bb6326264037e9b1c0d31df4ea1826ff2c603feefa67b389a1a3a2",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 302160,
+      "vertices": 10800,
+      "triangles": 11610,
+      "draw_calls": 60,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d6b4294a69b1f0022d58b1abc1e992264cc2d0290eaf947b2339d8676815454a",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_web.glb"
+    }
+  }
+}

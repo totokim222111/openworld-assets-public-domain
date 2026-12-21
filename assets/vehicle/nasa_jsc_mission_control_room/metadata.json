@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_jsc_mission_control_room",
+  "name": "NASA JSC Mission Control Room",
+  "name_ko": "NASA JSC Mission Control Room 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/JSC Mission Control Room/JSC Mission Control Room.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/JSC Mission Control Room/JSC Mission Control Room.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/JSC%20Mission%20Control%20Room/JSC%20Mission%20Control%20Room.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/JSC%20Mission%20Control%20Room/JSC%20Mission%20Control%20Room.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA JSC Mission Control Room' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/JSC%20Mission%20Control%20Room/JSC%20Mission%20Control%20Room.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA JSC Mission Control Room' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/JSC%20Mission%20Control%20Room/JSC%20Mission%20Control%20Room.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 33390,
+    "triangles": 11130,
+    "materials": 45,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.2547,
+        0,
+        -12.2778
+      ],
+      "max": [
+        7.2547,
+        5.8873,
+        12.2778
+      ],
+      "size": [
+        14.5094,
+        5.8873,
+        24.5556
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 185,220 B (11,130 tris) -> WEB 205,880 B (11,126 tris, meshopt) / VR 147,896 B (11,126 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "296d6d12bef495bc1679c55a289e989847661f294f0cbb70354794063f84eaaa",
+  "downloaded_at": "2026-12-21T16:20:30Z",
+  "verified_at": "2026-12-21T16:20:30Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "jsc_mission_control_room"
+  ],
+  "preview_image": "assets/vehicle/nasa_jsc_mission_control_room/preview.png",
+  "turntable_image": "assets/vehicle/nasa_jsc_mission_control_room/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14952,
+      "vertices": 1688,
+      "triangles": 1824,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "31ad50bfde6fd4c065a4c5eff1e30c40567f4d76eed684f202c48e8aee730b9f",
+      "repo_file": "assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 67028,
+      "vertices": 7911,
+      "triangles": 11126,
+      "draw_calls": 45,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cbb12d0d01a323f5838b004607c03ba93aad883292c2ddaff327dbf1ca68e5e6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 67028,
+      "vertices": 7911,
+      "triangles": 11126,
+      "draw_calls": 45,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cbb12d0d01a323f5838b004607c03ba93aad883292c2ddaff327dbf1ca68e5e6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 185220,
+      "vertices": 33390,
+      "triangles": 11130,
+      "draw_calls": 45,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "296d6d12bef495bc1679c55a289e989847661f294f0cbb70354794063f84eaaa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 147896,
+      "vertices": 7911,
+      "triangles": 11126,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6c3e1d16691dc09156738210a12d65dc2830f0165aa5de7056837233a5f914ce",
+      "repo_file": "assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 205880,
+      "vertices": 7911,
+      "triangles": 11126,
+      "draw_calls": 45,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2980c9a4e4a44cd2c788a7a4f2d63bba7584f05b3f2ec1672c8b78278722bca3",
+      "repo_file": "assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_web.glb"
+    }
+  }
+}

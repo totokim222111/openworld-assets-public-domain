@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_insight_cruise_lander_arm_deployed",
+  "name": "NASA InSight Cruise Lander (arm deployed)",
+  "name_ko": "NASA InSight Cruise Lander (arm deployed) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/InSight Cruise Lander/InSight Cruise Lander (arm deployed).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/InSight Cruise Lander/InSight Cruise Lander (arm deployed).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28arm%20deployed%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28arm%20deployed%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA InSight Cruise Lander (arm deployed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28arm%20deployed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA InSight Cruise Lander (arm deployed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28arm%20deployed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 174239,
+    "triangles": 146890,
+    "materials": 11,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.0709,
+        0,
+        -1.7505
+      ],
+      "max": [
+        3.0709,
+        2.1879,
+        1.7505
+      ],
+      "size": [
+        6.1418,
+        2.1879,
+        3.5011
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,949,036 B (146,890 tris) -> WEB 3,185,648 B (64,617 tris, meshopt) / VR 2,686,476 B (62,277 tris, 16 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "298434c885069f49b9e4f1d178e019c7ec2771fe1a9ce21278c70521eb9caac5",
+  "downloaded_at": "2026-12-21T16:26:34Z",
+  "verified_at": "2026-12-21T16:26:34Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "insight_cruise_lander_arm_deployed"
+  ],
+  "preview_image": "assets/vehicle/nasa_insight_cruise_lander_arm_deployed/preview.png",
+  "turntable_image": "assets/vehicle/nasa_insight_cruise_lander_arm_deployed/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 124908,
+      "vertices": 44300,
+      "triangles": 30527,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "728494734ef8bebc14b0a8fa3e65287f8b09ff2e63edd56a18a0fa19267112f3",
+      "repo_file": "assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1845612,
+      "vertices": 151549,
+      "triangles": 121540,
+      "draw_calls": 141,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "59dd9d409c69cfab8a322b070e4c82336f0fab63832cfea96ab4b81449db0c55"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1772480,
+      "vertices": 173497,
+      "triangles": 146817,
+      "draw_calls": 141,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0029a9996d056d653b4d320a26dfc742c58e0222daf23da38266471ff0f7150a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3949036,
+      "vertices": 174239,
+      "triangles": 146890,
+      "draw_calls": 143,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "298434c885069f49b9e4f1d178e019c7ec2771fe1a9ce21278c70521eb9caac5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2686476,
+      "vertices": 97940,
+      "triangles": 62277,
+      "draw_calls": 16,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "27393a05b8016f7061a69c5fb6c2149ff955f29c52945f1caec5a74f9e856801",
+      "repo_file": "assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3185648,
+      "vertices": 99774,
+      "triangles": 64617,
+      "draw_calls": 141,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "34cc43e3758adcee99ef85767544b410213fa6d991fe1ff4fe79bed742707273",
+      "repo_file": "assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_arm_deployed/nasa_insight_cruise_lander_arm_deployed_web.glb"
+    }
+  }
+}

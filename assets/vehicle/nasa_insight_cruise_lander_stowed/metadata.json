@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_insight_cruise_lander_stowed",
+  "name": "NASA InSight Cruise Lander (stowed)",
+  "name_ko": "NASA InSight Cruise Lander (stowed) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/InSight Cruise Lander/InSight Cruise Lander (stowed).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/InSight Cruise Lander/InSight Cruise Lander (stowed).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28stowed%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28stowed%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA InSight Cruise Lander (stowed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28stowed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA InSight Cruise Lander (stowed)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28stowed%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 174809,
+    "triangles": 146884,
+    "materials": 11,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.4469,
+        0,
+        -1.1544
+      ],
+      "max": [
+        1.4469,
+        1.1444,
+        1.1544
+      ],
+      "size": [
+        2.8938,
+        1.1444,
+        2.3089
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,990,572 B (146,884 tris) -> WEB 3,102,308 B (62,066 tris, meshopt) / VR 2,781,932 B (64,513 tris, 16 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "36cd16a712f2d26f2b4812d9c2bcd872bf65482a48b8733d275ac58d2289446f",
+  "downloaded_at": "2026-12-21T16:26:25Z",
+  "verified_at": "2026-12-21T16:26:25Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "insight_cruise_lander_stowed"
+  ],
+  "preview_image": "assets/vehicle/nasa_insight_cruise_lander_stowed/preview.png",
+  "turntable_image": "assets/vehicle/nasa_insight_cruise_lander_stowed/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 132556,
+      "vertices": 46073,
+      "triangles": 31050,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b84b3d361b3f8a7ef4b96780b01535edd863cbd277384fe241f4dfe0d54624b8",
+      "repo_file": "assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1830708,
+      "vertices": 148847,
+      "triangles": 120901,
+      "draw_calls": 146,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7a48a1116d74e8fb206f3774c3e3323f9246e92751cd7b2774c51009716e3771"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1722356,
+      "vertices": 161047,
+      "triangles": 135091,
+      "draw_calls": 146,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "33e3079f3f53bc482825691f029b86510b8a91440b33437a5e92e7743e4e9019"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3990572,
+      "vertices": 174809,
+      "triangles": 146884,
+      "draw_calls": 170,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "36cd16a712f2d26f2b4812d9c2bcd872bf65482a48b8733d275ac58d2289446f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2781932,
+      "vertices": 100470,
+      "triangles": 64513,
+      "draw_calls": 16,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ef5cb933c275a405c3297cc21738a74bf2d67f645b8492ee213ab6f081173739",
+      "repo_file": "assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3102308,
+      "vertices": 95451,
+      "triangles": 62066,
+      "draw_calls": 146,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "224dbdb3b504d9f7277d3736cbc8209497b7f8f85207a3ce691019136aa619b6",
+      "repo_file": "assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_stowed/nasa_insight_cruise_lander_stowed_web.glb"
+    }
+  }
+}
