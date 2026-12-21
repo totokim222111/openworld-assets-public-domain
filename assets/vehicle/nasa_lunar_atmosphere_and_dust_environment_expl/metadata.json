@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_lunar_atmosphere_and_dust_environment_expl",
+  "name": "NASA Lunar Atmosphere and Dust Environment Explorer (LADEE)",
+  "name_ko": "NASA Lunar Atmosphere and Dust Environment Explorer (LADEE) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Lunar Atmosphere and Dust Environment Explorer (LADEE)/Lunar Atmosphere and Dust Environment Explorer (LADEE).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Lunar Atmosphere and Dust Environment Explorer (LADEE)/Lunar Atmosphere and Dust Environment Explorer (LADEE).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20%28LADEE%29/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20%28LADEE%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20%28LADEE%29/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20%28LADEE%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Lunar Atmosphere and Dust Environment Explorer (LADEE)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20%28LADEE%29/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20%28LADEE%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Lunar Atmosphere and Dust Environment Explorer (LADEE)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20%28LADEE%29/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20%28LADEE%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 73219,
+    "triangles": 49544,
+    "materials": 23,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -18.5885,
+        0,
+        -18.1127
+      ],
+      "max": [
+        18.5885,
+        63.8996,
+        18.1127
+      ],
+      "size": [
+        37.177,
+        63.8996,
+        36.2255
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 235,468 B (49,544 tris) -> WEB 703,712 B (44,977 tris, meshopt) / VR 351,408 B (18,162 tris, 21 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "92d5c7b782ab620ea0f7eb8e26d1905de43daeffdf6bcae8eaac878f123c59a0",
+  "downloaded_at": "2026-12-21T14:12:15Z",
+  "verified_at": "2026-12-21T14:12:15Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "lunar_atmosphere_and_dust_environment_expl"
+  ],
+  "preview_image": "assets/vehicle/nasa_lunar_atmosphere_and_dust_environment_expl/preview.png",
+  "turntable_image": "assets/vehicle/nasa_lunar_atmosphere_and_dust_environment_expl/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13500,
+      "vertices": 2110,
+      "triangles": 1276,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ded2923bfd35f16c27a6befdd4f34659250fd0fee0b5abf8550cf026c9dd29d0",
+      "repo_file": "assets/vehicle/nasa_lunar_atmosphere_and_dust_environment_expl/nasa_lunar_atmosphere_and_dust_environment_expl_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_atmosphere_and_dust_environment_expl/nasa_lunar_atmosphere_and_dust_environment_expl_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 234360,
+      "vertices": 73216,
+      "triangles": 49544,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "58184e1b1ea958a561107cee3b95b6e3cfe2cd04e9a6473bb7ce156982e5c053"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 234360,
+      "vertices": 73216,
+      "triangles": 49544,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "58184e1b1ea958a561107cee3b95b6e3cfe2cd04e9a6473bb7ce156982e5c053"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 235468,
+      "vertices": 73219,
+      "triangles": 49544,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "92d5c7b782ab620ea0f7eb8e26d1905de43daeffdf6bcae8eaac878f123c59a0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 351408,
+      "vertices": 27918,
+      "triangles": 18162,
+      "draw_calls": 21,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "479747e6039fed83217094b553c1fbccca8c2b477400b3320cc3e4167af64d5f",
+      "repo_file": "assets/vehicle/nasa_lunar_atmosphere_and_dust_environment_expl/nasa_lunar_atmosphere_and_dust_environment_expl_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_atmosphere_and_dust_environment_expl/nasa_lunar_atmosphere_and_dust_environment_expl_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 703712,
+      "vertices": 66342,
+      "triangles": 44977,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "71017bbdaa18367abb94df37a5e6ccfc7beedc89a91b67d7d914de1bc81c1d8a",
+      "repo_file": "assets/vehicle/nasa_lunar_atmosphere_and_dust_environment_expl/nasa_lunar_atmosphere_and_dust_environment_expl_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_atmosphere_and_dust_environment_expl/nasa_lunar_atmosphere_and_dust_environment_expl_web.glb"
+    }
+  }
+}

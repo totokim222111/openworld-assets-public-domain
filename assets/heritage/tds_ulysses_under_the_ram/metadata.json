@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_ulysses_under_the_ram",
+  "name": "Ulysses Under The Ram",
+  "name_ko": "Ulysses Under The Ram (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Fondazione Torlonia via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Fondazione Torlonia).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Fondazione Torlonia",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Fondazione Torlonia",
+  "source_url": "https://threedscans.com/fondazione-torlonia/ulysses-under-the-ram/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2022/01/Ram.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Ulysses Under The Ram' courtesy of Fondazione Torlonia / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/fondazione-torlonia/ulysses-under-the-ram/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Ulysses Under The Ram' courtesy of Fondazione Torlonia / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/fondazione-torlonia/ulysses-under-the-ram/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 103069,
+    "triangles": 206166,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.3507
+      ],
+      "max": [
+        0.825,
+        1.5243,
+        0.3507
+      ],
+      "size": [
+        1.65,
+        1.5243,
+        0.7013
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 45,701,193 B (206,166 tris) -> WEB 5,492,064 B (206,166 tris, meshopt) / VR 5,491,884 B (206,166 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e7a1a34c1d40ba99886f0b4be11c1b7996ad9af3659a7ef116ceb977047d3235",
+  "downloaded_at": "2026-12-21T14:37:31Z",
+  "verified_at": "2026-12-21T14:37:31Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_ulysses_under_the_ram/preview.png",
+  "turntable_image": "assets/heritage/tds_ulysses_under_the_ram/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 50292,
+      "vertices": 2047,
+      "triangles": 4122,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a52bbb0b2fef69d3b03eb8b2d44e2bf8da8f9c8f8509723edadb1edb49298365",
+      "repo_file": "assets/heritage/tds_ulysses_under_the_ram/tds_ulysses_under_the_ram_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_ulysses_under_the_ram/tds_ulysses_under_the_ram_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 14844992,
+      "vertices": 618498,
+      "triangles": 206166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f40782baab62e0403959f5e9f2514392390df4b3be56a10221acd8a83d9f988a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14844992,
+      "vertices": 618498,
+      "triangles": 206166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f40782baab62e0403959f5e9f2514392390df4b3be56a10221acd8a83d9f988a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 45701193,
+      "vertices": 103069,
+      "triangles": 206166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e7a1a34c1d40ba99886f0b4be11c1b7996ad9af3659a7ef116ceb977047d3235"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5491884,
+      "vertices": 618498,
+      "triangles": 206166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "117ce5781b659367c030d7b4621aade182149874069ad597de0f96bf61f1deea",
+      "repo_file": "assets/heritage/tds_ulysses_under_the_ram/tds_ulysses_under_the_ram_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_ulysses_under_the_ram/tds_ulysses_under_the_ram_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5492064,
+      "vertices": 618498,
+      "triangles": 206166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dadb690d2a692d874ffc3fdad59b0f28b44c4c7ddff5d4441b45200b2a326d7c",
+      "repo_file": "assets/heritage/tds_ulysses_under_the_ram/tds_ulysses_under_the_ram_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_ulysses_under_the_ram/tds_ulysses_under_the_ram_web.glb"
+    }
+  }
+}

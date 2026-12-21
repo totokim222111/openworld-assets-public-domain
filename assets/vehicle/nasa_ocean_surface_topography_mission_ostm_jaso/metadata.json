@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_ocean_surface_topography_mission_ostm_jaso",
+  "name": "NASA Ocean Surface Topography Mission (OSTM Jason 2)",
+  "name_ko": "NASA Ocean Surface Topography Mission (OSTM Jason 2) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Ocean Surface Topography Mission (OSTM Jason-2)/Ocean Surface Topography Mission (OSTM Jason-2).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Ocean Surface Topography Mission (OSTM Jason-2)/Ocean Surface Topography Mission (OSTM Jason-2).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ocean%20Surface%20Topography%20Mission%20%28OSTM%20Jason-2%29/Ocean%20Surface%20Topography%20Mission%20%28OSTM%20Jason-2%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Ocean%20Surface%20Topography%20Mission%20%28OSTM%20Jason-2%29/Ocean%20Surface%20Topography%20Mission%20%28OSTM%20Jason-2%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Ocean Surface Topography Mission (OSTM Jason 2)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ocean%20Surface%20Topography%20Mission%20%28OSTM%20Jason-2%29/Ocean%20Surface%20Topography%20Mission%20%28OSTM%20Jason-2%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Ocean Surface Topography Mission (OSTM Jason 2)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ocean%20Surface%20Topography%20Mission%20%28OSTM%20Jason-2%29/Ocean%20Surface%20Topography%20Mission%20%28OSTM%20Jason-2%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 36244,
+    "triangles": 65314,
+    "materials": 36,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4934,
+        0,
+        -1.1243
+      ],
+      "max": [
+        0.4934,
+        0.5367,
+        1.1243
+      ],
+      "size": [
+        0.9868,
+        0.5367,
+        2.2487
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 91.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 924,688 B (65,314 tris) -> WEB 718,420 B (45,152 tris, meshopt) / VR 406,180 B (19,453 tris, 20 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "61c58c2b1c9afce77186a781f699aad5b026573b2cb52e4476d7afd57eae2d04",
+  "downloaded_at": "2026-12-21T14:11:44Z",
+  "verified_at": "2026-12-21T14:11:44Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "ocean_surface_topography_mission_ostm_jaso"
+  ],
+  "preview_image": "assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/preview.png",
+  "turntable_image": "assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16568,
+      "vertices": 2384,
+      "triangles": 2931,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "73011bda8643e45f3b55cbde8fec261d3791a6473c536d1372e53e1ab2926895",
+      "repo_file": "assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 370228,
+      "vertices": 36298,
+      "triangles": 65307,
+      "draw_calls": 37,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "80a2e021ece858ab498c2a3e8a6ff4abc61f65732b604de401db69c91c2d56e3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 350908,
+      "vertices": 36298,
+      "triangles": 65307,
+      "draw_calls": 37,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5d4a49792520f776866d1a181dd0a3ff7d9e2bbe6a3ef60e265e8f0a33d4eae0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 924688,
+      "vertices": 36244,
+      "triangles": 65314,
+      "draw_calls": 37,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "61c58c2b1c9afce77186a781f699aad5b026573b2cb52e4476d7afd57eae2d04"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 406180,
+      "vertices": 11206,
+      "triangles": 19453,
+      "draw_calls": 20,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4af865432ef58566731c2b502eb112379d17f915fa8440a0e0ae5a878123cd7f",
+      "repo_file": "assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 718420,
+      "vertices": 24787,
+      "triangles": 45152,
+      "draw_calls": 37,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "37f517f9774ccf88157ccd442a51aced10f892aa2db1b4b4d9bc3a738a728523",
+      "repo_file": "assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_web.glb"
+    }
+  }
+}

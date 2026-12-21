@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_lunar_laser_communications_demonstration_l",
+  "name": "NASA Lunar Laser Communications Demonstration (LLCD)",
+  "name_ko": "NASA Lunar Laser Communications Demonstration (LLCD) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Lunar Laser Communications Demonstration (LLCD)/Lunar Laser Communications Demonstration (LLCD).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Lunar Laser Communications Demonstration (LLCD)/Lunar Laser Communications Demonstration (LLCD).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Laser%20Communications%20Demonstration%20%28LLCD%29/Lunar%20Laser%20Communications%20Demonstration%20%28LLCD%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Lunar%20Laser%20Communications%20Demonstration%20%28LLCD%29/Lunar%20Laser%20Communications%20Demonstration%20%28LLCD%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Lunar Laser Communications Demonstration (LLCD)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Laser%20Communications%20Demonstration%20%28LLCD%29/Lunar%20Laser%20Communications%20Demonstration%20%28LLCD%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Lunar Laser Communications Demonstration (LLCD)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Laser%20Communications%20Demonstration%20%28LLCD%29/Lunar%20Laser%20Communications%20Demonstration%20%28LLCD%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 548454,
+    "triangles": 182818,
+    "materials": 32,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.3417,
+        0,
+        -0.4019
+      ],
+      "max": [
+        1.3417,
+        0.6127,
+        0.4019
+      ],
+      "size": [
+        2.6833,
+        0.6127,
+        0.8037
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,048,648 B (182,818 tris) -> WEB 1,325,632 B (102,215 tris, meshopt) / VR 1,193,068 B (87,715 tris, 28 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "22631256b05e0804392225a38f6e5e2932b3edf590c5bb46d184b63e3f294f84",
+  "downloaded_at": "2026-12-21T14:11:32Z",
+  "verified_at": "2026-12-21T14:11:32Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "lunar_laser_communications_demonstration_l"
+  ],
+  "preview_image": "assets/vehicle/nasa_lunar_laser_communications_demonstration_l/preview.png",
+  "turntable_image": "assets/vehicle/nasa_lunar_laser_communications_demonstration_l/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 217380,
+      "vertices": 141109,
+      "triangles": 79917,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e9430891b599d6e6e1cec1242bd52cf301989f0bb205f683cef3ddf81c21ecc",
+      "repo_file": "assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 408708,
+      "vertices": 267697,
+      "triangles": 143096,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df5f32ccf18674bbe02b6948f1de32e21ec3387f1ee4ab5870f77a6babb3218f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 498228,
+      "vertices": 337497,
+      "triangles": 182028,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "35404fb1a5f4bc0ff400b14e103697ed941ad259c8e9ac098c6888eac184b2be"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1048648,
+      "vertices": 548454,
+      "triangles": 182818,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "22631256b05e0804392225a38f6e5e2932b3edf590c5bb46d184b63e3f294f84"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1193068,
+      "vertices": 158531,
+      "triangles": 87715,
+      "draw_calls": 28,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "32a380b3543175232da864bfe6538fda82d68ee5ae4f9f5303dba2b622a561e7",
+      "repo_file": "assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1325632,
+      "vertices": 187457,
+      "triangles": 102215,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "85e07aa987288c07cc0713187a8246ad3455e41bc231b2d22bc942e9c79473bc",
+      "repo_file": "assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_web.glb"
+    }
+  }
+}

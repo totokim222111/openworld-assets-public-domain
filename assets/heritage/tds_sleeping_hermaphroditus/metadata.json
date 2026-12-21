@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_sleeping_hermaphroditus",
+  "name": "Sleeping Hermaphroditus",
+  "name_ko": "Sleeping Hermaphroditus (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/sleeping-hermaphroditus/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2022/06/Sleeping-Hermaphroditus.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Sleeping Hermaphroditus' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/sleeping-hermaphroditus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Sleeping Hermaphroditus' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/sleeping-hermaphroditus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 86035,
+    "triangles": 172178,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.3388
+      ],
+      "max": [
+        0.825,
+        0.779,
+        0.3388
+      ],
+      "size": [
+        1.65,
+        0.779,
+        0.6776
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 38,013,912 B (172,178 tris) -> WEB 4,545,908 B (172,178 tris, meshopt) / VR 4,545,732 B (172,178 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ad98b40aa43c61613987c5bb2360902b667f7d8cc7925f52df70f9a14bf86b45",
+  "downloaded_at": "2026-12-21T14:34:34Z",
+  "verified_at": "2026-12-21T14:34:34Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_sleeping_hermaphroditus/preview.png",
+  "turntable_image": "assets/heritage/tds_sleeping_hermaphroditus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 41784,
+      "vertices": 1681,
+      "triangles": 3436,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6d545d478eb2e128c0a9c2ab48765b37951b59ef8aed2978a523c814a18376f8",
+      "repo_file": "assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12397856,
+      "vertices": 516534,
+      "triangles": 172178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b5907e101061cdf612beaf455d6f1e6f9c302fd8d1b25e5062b24ab876cce0f3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12397856,
+      "vertices": 516534,
+      "triangles": 172178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b5907e101061cdf612beaf455d6f1e6f9c302fd8d1b25e5062b24ab876cce0f3"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 38013912,
+      "vertices": 86035,
+      "triangles": 172178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ad98b40aa43c61613987c5bb2360902b667f7d8cc7925f52df70f9a14bf86b45"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4545732,
+      "vertices": 516497,
+      "triangles": 172178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fe7b9d8f0d61880b83e7a9d2347967e05fd5f04b1372580c4fa27f6e09b694d8",
+      "repo_file": "assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4545908,
+      "vertices": 516497,
+      "triangles": 172178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c283d58db10b48dbf1cee2959b89885a1e931504767720914a1fbd0ab9400a2f",
+      "repo_file": "assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_space_shuttle_remote_manipulator_system_ca",
+  "name": "NASA Space Shuttle Remote Manipulator System (Canadarm)",
+  "name_ko": "NASA Space Shuttle Remote Manipulator System (Canadarm) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Space Shuttle Remote Manipulator System (Canadarm)/Space Shuttle Remote Manipulator System (Canadarm).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Space Shuttle Remote Manipulator System (Canadarm)/Space Shuttle Remote Manipulator System (Canadarm).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20Remote%20Manipulator%20System%20%28Canadarm%29/Space%20Shuttle%20Remote%20Manipulator%20System%20%28Canadarm%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Space%20Shuttle%20Remote%20Manipulator%20System%20%28Canadarm%29/Space%20Shuttle%20Remote%20Manipulator%20System%20%28Canadarm%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Space Shuttle Remote Manipulator System (Canadarm)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20Remote%20Manipulator%20System%20%28Canadarm%29/Space%20Shuttle%20Remote%20Manipulator%20System%20%28Canadarm%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Space Shuttle Remote Manipulator System (Canadarm)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20Remote%20Manipulator%20System%20%28Canadarm%29/Space%20Shuttle%20Remote%20Manipulator%20System%20%28Canadarm%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 3240,
+    "triangles": 1080,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0078,
+        0,
+        -0.2982
+      ],
+      "max": [
+        0.0078,
+        0.0302,
+        0.2982
+      ],
+      "size": [
+        0.0155,
+        0.0302,
+        0.5964
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 83.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 271,276 B (1,080 tris) -> WEB 35,956 B (1,080 tris, meshopt) / VR 34,684 B (1,080 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f6e0dbcdd3b857315887ca9c4f124679ff5af0f6507666897d4fc31c92113243",
+  "downloaded_at": "2026-12-21T14:12:09Z",
+  "verified_at": "2026-12-21T14:12:09Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "space_shuttle_remote_manipulator_system_ca"
+  ],
+  "preview_image": "assets/vehicle/nasa_space_shuttle_remote_manipulator_system_ca/preview.png",
+  "turntable_image": "assets/vehicle/nasa_space_shuttle_remote_manipulator_system_ca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4652,
+      "vertices": 682,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1cbb32cb3f516b5049a251cae8d707654c6541a16111b7799e9ae436d94f821",
+      "repo_file": "assets/vehicle/nasa_space_shuttle_remote_manipulator_system_ca/nasa_space_shuttle_remote_manipulator_system_ca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_shuttle_remote_manipulator_system_ca/nasa_space_shuttle_remote_manipulator_system_ca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 15728,
+      "vertices": 1022,
+      "triangles": 1080,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "dc3f205e99bccc66cb58f4491263c2f70000481a9cb25be828c729fa32e26ed3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14700,
+      "vertices": 1022,
+      "triangles": 1080,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3929eae5a7f9aab907c735c673cf340b2f2a75b6612dce55daddb434c1a18b23"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 271276,
+      "vertices": 3240,
+      "triangles": 1080,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "f6e0dbcdd3b857315887ca9c4f124679ff5af0f6507666897d4fc31c92113243"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34684,
+      "vertices": 1022,
+      "triangles": 1080,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "23227d9ef20de26cf1c995a175ef0f04bd021bb3b94f7480c4f51efda590d375",
+      "repo_file": "assets/vehicle/nasa_space_shuttle_remote_manipulator_system_ca/nasa_space_shuttle_remote_manipulator_system_ca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_shuttle_remote_manipulator_system_ca/nasa_space_shuttle_remote_manipulator_system_ca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 35956,
+      "vertices": 1022,
+      "triangles": 1080,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "83a2d2109eed8d34530d673ba7e152d5616aaa10915424a083d2a4ed1b7b9679",
+      "repo_file": "assets/vehicle/nasa_space_shuttle_remote_manipulator_system_ca/nasa_space_shuttle_remote_manipulator_system_ca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_shuttle_remote_manipulator_system_ca/nasa_space_shuttle_remote_manipulator_system_ca_web.glb"
+    }
+  }
+}

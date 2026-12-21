@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_juno_b",
+  "name": "NASA Juno (B)",
+  "name_ko": "NASA Juno (B) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Juno (B)/Juno (B).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Juno (B)/Juno (B).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Juno%20%28B%29/Juno%20%28B%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Juno%20%28B%29/Juno%20%28B%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Juno (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Juno%20%28B%29/Juno%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Juno (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Juno%20%28B%29/Juno%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89568,
+    "triangles": 29856,
+    "materials": 24,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -11.6299,
+        0,
+        -11.4614
+      ],
+      "max": [
+        11.6299,
+        8.7299,
+        11.4614
+      ],
+      "size": [
+        23.2598,
+        8.7299,
+        22.9228
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 262,360 B (29,856 tris) -> WEB 511,864 B (29,831 tris, meshopt) / VR 415,956 B (24,982 tris, 23 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8a410b5eaf99660a339cf86398d61534a89bc84a2c43e3c103ad22fb31d7ef93",
+  "downloaded_at": "2026-12-21T14:12:13Z",
+  "verified_at": "2026-12-21T14:12:13Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "juno_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_juno_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_juno_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 56636,
+      "vertices": 30678,
+      "triangles": 19018,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eac434f1e4dd205bd7da921646d3140efdff8c5d67fb11c170d1a5f23a84fe63",
+      "repo_file": "assets/vehicle/nasa_juno_b/nasa_juno_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_juno_b/nasa_juno_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 133392,
+      "vertices": 57009,
+      "triangles": 29831,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e46d8dba94d767de4b4d0b9ce2bc55ee36ac30ea18f93955243befeef96c2e0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 133392,
+      "vertices": 57009,
+      "triangles": 29831,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e46d8dba94d767de4b4d0b9ce2bc55ee36ac30ea18f93955243befeef96c2e0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 262360,
+      "vertices": 89568,
+      "triangles": 29856,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8a410b5eaf99660a339cf86398d61534a89bc84a2c43e3c103ad22fb31d7ef93"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 415956,
+      "vertices": 42695,
+      "triangles": 24982,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "be40218d7c3c5423e945258fce7e53563f2230c0d05015e017cc74777a178d98",
+      "repo_file": "assets/vehicle/nasa_juno_b/nasa_juno_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_juno_b/nasa_juno_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 511864,
+      "vertices": 57009,
+      "triangles": 29831,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0ad1e7d30b9ac186b8e006725199580f220d00f3198321dea3553032ccfe93ce",
+      "repo_file": "assets/vehicle/nasa_juno_b/nasa_juno_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_juno_b/nasa_juno_b_web.glb"
+    }
+  }
+}

@@ -9,8 +9,8 @@
 - **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
 - **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
 - **Copyright Notice**: 'NASA Mars Global Surveyor' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Global%20Surveyor/Mars%20Global%20Surveyor.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
-- **Verified Date**: 2026-12-21T13:11:44Z
-- **Downloaded Date**: 2026-12-21T13:11:44Z
+- **Verified Date**: 2026-12-21T14:10:56Z
+- **Downloaded Date**: 2026-12-21T14:10:56Z
 - **Original SHA-256 Checksum**: `8812c97f2c147e409e883d5196377d596df84de87c08c1453e9e3cfaf082052f`
 
 ## Usage Rights Matrix

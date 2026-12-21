@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_glycon",
+  "name": "Glycon",
+  "name_ko": "Glycon (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/glycon/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2023/02/Glykon.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Glycon' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/glycon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Glycon' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/glycon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 102466,
+    "triangles": 205000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6724,
+        0,
+        -0.6699
+      ],
+      "max": [
+        0.6724,
+        1.65,
+        0.6699
+      ],
+      "size": [
+        1.3448,
+        1.65,
+        1.3397
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 45,876,976 B (205,000 tris) -> WEB 5,519,704 B (205,000 tris, meshopt) / VR 5,519,528 B (205,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "80a6e725f9bfe8358513bace01738694973bd0d64655bdafb81d92261ba8a07c",
+  "downloaded_at": "2026-12-21T14:24:03Z",
+  "verified_at": "2026-12-21T14:24:03Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_glycon/preview.png",
+  "turntable_image": "assets/heritage/tds_glycon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 49836,
+      "vertices": 2022,
+      "triangles": 4100,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "191462b5b679248fc9b652649254387dfdd05db159ce94111c97188031ca1040",
+      "repo_file": "assets/heritage/tds_glycon/tds_glycon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_glycon/tds_glycon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 14761036,
+      "vertices": 615000,
+      "triangles": 205000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "57018d9f87c59e60bc557c63c686befec36cd1807443987932097e704808d1d8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14761036,
+      "vertices": 615000,
+      "triangles": 205000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "57018d9f87c59e60bc557c63c686befec36cd1807443987932097e704808d1d8"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 45876976,
+      "vertices": 102466,
+      "triangles": 205000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "80a6e725f9bfe8358513bace01738694973bd0d64655bdafb81d92261ba8a07c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5519528,
+      "vertices": 615000,
+      "triangles": 205000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5925a0edc050cab0585546df629bdf19d8ee9b5dd8f6cb20021ad0b780eab67e",
+      "repo_file": "assets/heritage/tds_glycon/tds_glycon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_glycon/tds_glycon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5519704,
+      "vertices": 615000,
+      "triangles": 205000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9b65e12f0fc06ec3ce65090c05b5039cc1bec6cc3633d29ba024e15f7ac91d65",
+      "repo_file": "assets/heritage/tds_glycon/tds_glycon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_glycon/tds_glycon_web.glb"
+    }
+  }
+}

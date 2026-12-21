@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_relief_with_bulls_legs",
+  "name": "Relief With Bulls Legs",
+  "name_ko": "Relief With Bulls Legs (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/relief-with-bulls-legs/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2023/03/relief_au_taureau_lower_Rez.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Relief With Bulls Legs' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/relief-with-bulls-legs/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Relief With Bulls Legs' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/relief-with-bulls-legs/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 102120,
+    "triangles": 204232,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.2649
+      ],
+      "max": [
+        0.825,
+        1.447,
+        0.2649
+      ],
+      "size": [
+        1.65,
+        1.447,
+        0.5299
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 43,892,710 B (204,232 tris) -> WEB 5,454,496 B (204,206 tris, meshopt) / VR 5,454,320 B (204,206 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "923adfd9e7cfdf060315d801e5f15c624e87ceb37fabc2a2275968dbc9080692",
+  "downloaded_at": "2026-12-21T14:21:28Z",
+  "verified_at": "2026-12-21T14:21:28Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_relief_with_bulls_legs/preview.png",
+  "turntable_image": "assets/heritage/tds_relief_with_bulls_legs/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 50048,
+      "vertices": 2046,
+      "triangles": 4084,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "234c9a067337ede30ea6d5fea88cd1ee521d9d52b5a1280cdcf0350d6c0771e7",
+      "repo_file": "assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 14705740,
+      "vertices": 612696,
+      "triangles": 204232,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "566db3d21a65b080bbb2ee0da2dec1742b3d05e3b26280aacb5e486acd571828"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14705740,
+      "vertices": 612696,
+      "triangles": 204232,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "566db3d21a65b080bbb2ee0da2dec1742b3d05e3b26280aacb5e486acd571828"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 43892710,
+      "vertices": 102120,
+      "triangles": 204232,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "923adfd9e7cfdf060315d801e5f15c624e87ceb37fabc2a2275968dbc9080692"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5454320,
+      "vertices": 612618,
+      "triangles": 204206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5d665806edef95230dba7b96cbadde414cc4a86bfca7d0b6414dd17627c67624",
+      "repo_file": "assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5454496,
+      "vertices": 612618,
+      "triangles": 204206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b685243781f4e8b9a87cb81ab31fcfd858e8d0f0ada10147452ea8daaeacf2e8",
+      "repo_file": "assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_web.glb"
+    }
+  }
+}

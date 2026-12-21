@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_enfant_au_chien_restored",
+  "name": "Enfant Au Chien Restored",
+  "name_ko": "Enfant Au Chien Restored (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/enfant-au-chien-restored/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2022/11/enfant_au_chien_threedscans.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Enfant Au Chien Restored' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/enfant-au-chien-restored/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Enfant Au Chien Restored' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/enfant-au-chien-restored/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 86136,
+    "triangles": 172284,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4273,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.4273,
+        0.8573,
+        0.825
+      ],
+      "size": [
+        0.8545,
+        0.8573,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 36,149,111 B (172,284 tris) -> WEB 4,578,640 B (172,282 tris, meshopt) / VR 4,578,464 B (172,282 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8d1274ec24d005571a5f0604818368c7e9bb6553a8f07244cdb4ffe1211a74b9",
+  "downloaded_at": "2026-12-21T14:31:26Z",
+  "verified_at": "2026-12-21T14:31:26Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_enfant_au_chien_restored/preview.png",
+  "turntable_image": "assets/heritage/tds_enfant_au_chien_restored/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 42228,
+      "vertices": 1716,
+      "triangles": 3444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c62b11ce4cc8a272284c573819de94414f12086d9758bc46598c9789f5c16b2",
+      "repo_file": "assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12405484,
+      "vertices": 516852,
+      "triangles": 172284,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a4c38fafda7d94c7a661d119c28d14156a6c3dc6b9ba9d77f9754ddd5b209f6e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12405484,
+      "vertices": 516852,
+      "triangles": 172284,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a4c38fafda7d94c7a661d119c28d14156a6c3dc6b9ba9d77f9754ddd5b209f6e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 36149111,
+      "vertices": 86136,
+      "triangles": 172284,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8d1274ec24d005571a5f0604818368c7e9bb6553a8f07244cdb4ffe1211a74b9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4578464,
+      "vertices": 516846,
+      "triangles": 172282,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "450ad6b6442f32f6ffd8309fce341b68dbfe2fd7a7d9fdade28672ca1d7ef106",
+      "repo_file": "assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4578640,
+      "vertices": 516846,
+      "triangles": 172282,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d5f5c67dde2bb0a40b51445061c6413b04aad7ad6f572b2aa7fef582b2c29b6e",
+      "repo_file": "assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_web.glb"
+    }
+  }
+}

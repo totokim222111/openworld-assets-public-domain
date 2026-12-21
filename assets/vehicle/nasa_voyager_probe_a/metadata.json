@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_voyager_probe_a",
+  "name": "NASA Voyager Probe (A)",
+  "name_ko": "NASA Voyager Probe (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Voyager Probe (A)/Voyager Probe (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Voyager Probe (A)/Voyager Probe (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28A%29/Voyager%20Probe%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Voyager%20Probe%20%28A%29/Voyager%20Probe%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Voyager Probe (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28A%29/Voyager%20Probe%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Voyager Probe (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28A%29/Voyager%20Probe%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89733,
+    "triangles": 29911,
+    "materials": 16,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.05,
+        0,
+        -0.1683
+      ],
+      "max": [
+        0.05,
+        0.2092,
+        0.1683
+      ],
+      "size": [
+        0.1,
+        0.2092,
+        0.3366
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 285,936 B (29,911 tris) -> WEB 574,272 B (29,911 tris, meshopt) / VR 528,244 B (28,367 tris, 12 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7cf8eefb5a0fca9e4e1b0d1e51c37433124169183e5dbfd2d8034af902311821",
+  "downloaded_at": "2026-12-21T14:12:07Z",
+  "verified_at": "2026-12-21T14:12:07Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "voyager_probe_a"
+  ],
+  "preview_image": "assets/vehicle/nasa_voyager_probe_a/preview.png",
+  "turntable_image": "assets/vehicle/nasa_voyager_probe_a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 94012,
+      "vertices": 55349,
+      "triangles": 28069,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b8577f16270b1014b355d7b4d72e0257dab60336692ed6edefe8d4ac841993f7",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 112432,
+      "vertices": 60597,
+      "triangles": 29911,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e070e38217876cb15eccfd0086714b530941d976ebc9e3f1982143a25e844c1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 112432,
+      "vertices": 60597,
+      "triangles": 29911,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e070e38217876cb15eccfd0086714b530941d976ebc9e3f1982143a25e844c1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 285936,
+      "vertices": 89733,
+      "triangles": 29911,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7cf8eefb5a0fca9e4e1b0d1e51c37433124169183e5dbfd2d8034af902311821"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 528244,
+      "vertices": 55718,
+      "triangles": 28367,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b683012a321e71162b13c849a5133a6b296f0bcdecc347572144c44aebdc6ca4",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 574272,
+      "vertices": 60597,
+      "triangles": 29911,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fac079f5ac8540fe88980a9e1270bd2a487a5ba052dd7334927dac00c9331a48",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_web.glb"
+    }
+  }
+}

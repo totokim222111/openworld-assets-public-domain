@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_neptune",
+  "name": "Neptune",
+  "name_ko": "Neptune (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/neptune/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2023/04/neptuneRaw.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Neptune' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/neptune/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Neptune' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/neptune/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 62831,
+    "triangles": 124549,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2119,
+        0,
+        -0.3111
+      ],
+      "max": [
+        0.2119,
+        1.65,
+        0.3111
+      ],
+      "size": [
+        0.4239,
+        1.65,
+        0.6222
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 38,794,208 B (124,549 tris) -> WEB 3,019,204 B (124,527 tris, meshopt) / VR 3,019,028 B (124,527 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b3d6fbb0124fd22d9cfefb60b93ad56d8d035b92ebc372350e0806442f8976fb",
+  "downloaded_at": "2026-12-21T14:17:16Z",
+  "verified_at": "2026-12-21T14:17:16Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_neptune/preview.png",
+  "turntable_image": "assets/heritage/tds_neptune/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 32148,
+      "vertices": 1355,
+      "triangles": 2482,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "57db37b9664f88578f8c54f8825148673c346c68dacde3de49ce5463f7f79c65",
+      "repo_file": "assets/heritage/tds_neptune/tds_neptune_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune/tds_neptune_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8968564,
+      "vertices": 373647,
+      "triangles": 124549,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6fa4655b8b560fbd5dc1d18fa6d33bbdd563ac3de2e73fe719fecfa5341a6f9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8968564,
+      "vertices": 373647,
+      "triangles": 124549,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6fa4655b8b560fbd5dc1d18fa6d33bbdd563ac3de2e73fe719fecfa5341a6f9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 38794208,
+      "vertices": 62831,
+      "triangles": 124549,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b3d6fbb0124fd22d9cfefb60b93ad56d8d035b92ebc372350e0806442f8976fb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3019028,
+      "vertices": 373557,
+      "triangles": 124527,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "39edb6098a9a96c0c4d3e675a75de225074bf644c4fcaafae21e0eb70769aca3",
+      "repo_file": "assets/heritage/tds_neptune/tds_neptune_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune/tds_neptune_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3019204,
+      "vertices": 373557,
+      "triangles": 124527,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3d90078ab6422d0fcd60e51f3a6c3d9c60427dadf787062ba3ded4e501c8ae39",
+      "repo_file": "assets/heritage/tds_neptune/tds_neptune_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune/tds_neptune_web.glb"
+    }
+  }
+}

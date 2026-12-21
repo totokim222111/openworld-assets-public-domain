@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_sleeping_venus",
+  "name": "Sleeping Venus",
+  "name_ko": "Sleeping Venus (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/sleeping-venus/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2022/06/Sleeping-Venus.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Sleeping Venus' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/sleeping-venus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Sleeping Venus' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/sleeping-venus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 58729,
+    "triangles": 117470,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.3458
+      ],
+      "max": [
+        0.825,
+        0.6082,
+        0.3458
+      ],
+      "size": [
+        1.65,
+        0.6082,
+        0.6917
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 26,661,322 B (117,470 tris) -> WEB 3,109,396 B (117,466 tris, meshopt) / VR 3,109,224 B (117,466 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cd65b62b6a8c80fe924e7bdf85ed42834b79440884c3c3957212a89d8d6e3582",
+  "downloaded_at": "2026-12-21T14:35:27Z",
+  "verified_at": "2026-12-21T14:35:27Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_sleeping_venus/preview.png",
+  "turntable_image": "assets/heritage/tds_sleeping_venus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 29072,
+      "vertices": 1167,
+      "triangles": 2346,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "87b91366ae983869a3a7169fcf210795d4060a346a14173b02122c20b1ea7cf3",
+      "repo_file": "assets/heritage/tds_sleeping_venus/tds_sleeping_venus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_venus/tds_sleeping_venus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8458876,
+      "vertices": 352410,
+      "triangles": 117470,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "25158c659b495ce6ed20273390b282cdc0bcc53d251b97fb501eabe67ae82076"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8458876,
+      "vertices": 352410,
+      "triangles": 117470,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "25158c659b495ce6ed20273390b282cdc0bcc53d251b97fb501eabe67ae82076"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 26661322,
+      "vertices": 58729,
+      "triangles": 117470,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cd65b62b6a8c80fe924e7bdf85ed42834b79440884c3c3957212a89d8d6e3582"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3109224,
+      "vertices": 352398,
+      "triangles": 117466,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8efc2284d855facc2cfd4d5fd2822246692a57e72c99b42b2bbcb6ff196c5eb5",
+      "repo_file": "assets/heritage/tds_sleeping_venus/tds_sleeping_venus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_venus/tds_sleeping_venus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3109396,
+      "vertices": 352398,
+      "triangles": 117466,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d6874a681af49525c2ffcdbb622161a1bd964932859679ccc268353c35b9bb04",
+      "repo_file": "assets/heritage/tds_sleeping_venus/tds_sleeping_venus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_venus/tds_sleeping_venus_web.glb"
+    }
+  }
+}

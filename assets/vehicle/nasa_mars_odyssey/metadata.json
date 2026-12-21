@@ -66,8 +66,8 @@
   },
   "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,801,372 B (8,642 tris) -> WEB 545,160 B (8,642 tris, meshopt) / VR 500,928 B (8,642 tris, 9 drawcalls) + COLLISION mesh.",
   "original_checksum_sha256": "ac0faa8dbfb54aabcbe3d06886c3d98dd29d120fd49b1c9fa6abbfbed22b049a",
-  "downloaded_at": "2026-12-21T13:10:39Z",
-  "verified_at": "2026-12-21T13:10:39Z",
+  "downloaded_at": "2026-12-21T14:09:32Z",
+  "verified_at": "2026-12-21T14:09:32Z",
   "tags": [
     "nasa",
     "spacecraft",

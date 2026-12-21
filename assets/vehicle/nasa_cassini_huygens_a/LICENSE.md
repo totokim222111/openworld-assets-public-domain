@@ -9,8 +9,8 @@
 - **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
 - **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
 - **Copyright Notice**: 'NASA Cassini Huygens (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini-Huygens%20%28A%29/Cassini-Huygens%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
-- **Verified Date**: 2026-12-21T13:11:52Z
-- **Downloaded Date**: 2026-12-21T13:11:52Z
+- **Verified Date**: 2026-12-21T14:11:06Z
+- **Downloaded Date**: 2026-12-21T14:11:06Z
 - **Original SHA-256 Checksum**: `f8bc110e23821021e99b88634843449cc8e98d86d0d8561c612c1cf0404e64e7`
 
 ## Usage Rights Matrix

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_apollo_soyuz",
+  "name": "NASA Apollo Soyuz",
+  "name_ko": "NASA Apollo Soyuz 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Apollo Soyuz/Apollo Soyuz.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Apollo Soyuz/Apollo Soyuz.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Apollo%20Soyuz/Apollo%20Soyuz.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Apollo%20Soyuz/Apollo%20Soyuz.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Apollo Soyuz' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Apollo%20Soyuz/Apollo%20Soyuz.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Apollo Soyuz' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Apollo%20Soyuz/Apollo%20Soyuz.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17349,
+    "triangles": 32996,
+    "materials": 18,
+    "texture_resolution": 1000,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -10.8225,
+        0,
+        -2.562
+      ],
+      "max": [
+        10.8225,
+        9.6335,
+        2.562
+      ],
+      "size": [
+        21.6451,
+        9.6335,
+        5.124
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 952,608 B (32,996 tris) -> WEB 243,488 B (32,996 tris, meshopt) / VR 160,392 B (18,003 tris, 18 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4d7d37c8ee02c6649b578900fa3533d92b89e125380a2efaa75f5a66e81d43db",
+  "downloaded_at": "2026-12-21T14:11:41Z",
+  "verified_at": "2026-12-21T14:11:41Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "apollo_soyuz"
+  ],
+  "preview_image": "assets/vehicle/nasa_apollo_soyuz/preview.png",
+  "turntable_image": "assets/vehicle/nasa_apollo_soyuz/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37652,
+      "vertices": 811,
+      "triangles": 1132,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7307c64a033e1d80ffa83abd7fd94f5cbd5ac9fab27237d78a2abdb43c3e2430",
+      "repo_file": "assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 663468,
+      "vertices": 17349,
+      "triangles": 32996,
+      "draw_calls": 18,
+      "texture_max_res": 1000,
+      "compression": "none",
+      "checksum": "a8612102875503597370053126e1240cd4a37f6a65a0ef6fdc4907ecc037a0da"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 659836,
+      "vertices": 17349,
+      "triangles": 32996,
+      "draw_calls": 18,
+      "texture_max_res": 1000,
+      "compression": "none",
+      "checksum": "01a1e02422716442f5603398c5aef7c72e68997e905d4921451c5ee710458a8a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 952608,
+      "vertices": 17349,
+      "triangles": 32996,
+      "draw_calls": 18,
+      "texture_max_res": 1000,
+      "compression": "original",
+      "checksum": "4d7d37c8ee02c6649b578900fa3533d92b89e125380a2efaa75f5a66e81d43db"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 160392,
+      "vertices": 9724,
+      "triangles": 18003,
+      "draw_calls": 18,
+      "texture_max_res": 1000,
+      "compression": "meshopt",
+      "checksum": "eac4a6b465bf2f59c4b0d99b5c7db76acb410e0c0615b7861acd1a8f8acceb79",
+      "repo_file": "assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 243488,
+      "vertices": 17349,
+      "triangles": 32996,
+      "draw_calls": 18,
+      "texture_max_res": 1000,
+      "compression": "meshopt",
+      "checksum": "67afb3a3dcbd37992aa7256a4f61b24ba39ac91d49650bf3780673a565d312d5",
+      "repo_file": "assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_web.glb"
+    }
+  }
+}

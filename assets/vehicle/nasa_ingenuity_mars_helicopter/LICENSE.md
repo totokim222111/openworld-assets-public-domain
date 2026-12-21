@@ -9,8 +9,8 @@
 - **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
 - **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
 - **Copyright Notice**: 'NASA Ingenuity Mars Helicopter' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ingenuity%20Mars%20Helicopter/Ingenuity%20Mars%20Helicopter.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
-- **Verified Date**: 2026-12-21T13:11:42Z
-- **Downloaded Date**: 2026-12-21T13:11:42Z
+- **Verified Date**: 2026-12-21T14:10:53Z
+- **Downloaded Date**: 2026-12-21T14:10:53Z
 - **Original SHA-256 Checksum**: `9e5a5398ab335eae7d46335085301ce46fb7de052300b645debe8bac6d39f2b5`
 
 ## Usage Rights Matrix

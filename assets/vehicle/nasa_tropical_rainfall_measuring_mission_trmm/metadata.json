@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_tropical_rainfall_measuring_mission_trmm",
+  "name": "NASA Tropical Rainfall Measuring Mission (TRMM)",
+  "name_ko": "NASA Tropical Rainfall Measuring Mission (TRMM) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Tropical Rainfall Measuring Mission (TRMM)/Tropical Rainfall Measuring Mission (TRMM).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Tropical Rainfall Measuring Mission (TRMM)/Tropical Rainfall Measuring Mission (TRMM).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tropical%20Rainfall%20Measuring%20Mission%20%28TRMM%29/Tropical%20Rainfall%20Measuring%20Mission%20%28TRMM%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Tropical%20Rainfall%20Measuring%20Mission%20%28TRMM%29/Tropical%20Rainfall%20Measuring%20Mission%20%28TRMM%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Tropical Rainfall Measuring Mission (TRMM)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tropical%20Rainfall%20Measuring%20Mission%20%28TRMM%29/Tropical%20Rainfall%20Measuring%20Mission%20%28TRMM%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Tropical Rainfall Measuring Mission (TRMM)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tropical%20Rainfall%20Measuring%20Mission%20%28TRMM%29/Tropical%20Rainfall%20Measuring%20Mission%20%28TRMM%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 29580,
+    "triangles": 52320,
+    "materials": 23,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1784,
+        0,
+        -0.1879
+      ],
+      "max": [
+        0.1784,
+        1.0116,
+        0.1879
+      ],
+      "size": [
+        0.3568,
+        1.0116,
+        0.3758
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 195,804 B (52,320 tris) -> WEB 537,452 B (44,984 tris, meshopt) / VR 248,256 B (18,374 tris, 12 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2d285eef6c6d16616ef97c0686900f874b08263faae31e8d6bcd6df2c81c6a1d",
+  "downloaded_at": "2026-12-21T14:12:18Z",
+  "verified_at": "2026-12-21T14:12:18Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "tropical_rainfall_measuring_mission_trmm"
+  ],
+  "preview_image": "assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/preview.png",
+  "turntable_image": "assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13628,
+      "vertices": 1490,
+      "triangles": 2122,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a009b2cfc208ac755dedca350e5b855ee85737a1fb474a5f8743847e7acd481",
+      "repo_file": "assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 189276,
+      "vertices": 28798,
+      "triangles": 51402,
+      "draw_calls": 27,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9976068212b12cda2ce98f7ca1a3ff897caf086226a79bb629dd03fb7057e944"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 189276,
+      "vertices": 28798,
+      "triangles": 51402,
+      "draw_calls": 27,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9976068212b12cda2ce98f7ca1a3ff897caf086226a79bb629dd03fb7057e944"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 195804,
+      "vertices": 29580,
+      "triangles": 52320,
+      "draw_calls": 27,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2d285eef6c6d16616ef97c0686900f874b08263faae31e8d6bcd6df2c81c6a1d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 248256,
+      "vertices": 10379,
+      "triangles": 18374,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "619897791fa44062d245e3249f3876a201050750130aa245b1625738c9a88072",
+      "repo_file": "assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 537452,
+      "vertices": 24625,
+      "triangles": 44984,
+      "draw_calls": 27,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a1b137e4e26550c6a202c5b08a6ddd340896813cb143e20165f476d011193a20",
+      "repo_file": "assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_web.glb"
+    }
+  }
+}

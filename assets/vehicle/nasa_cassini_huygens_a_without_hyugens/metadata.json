@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_cassini_huygens_a_without_hyugens",
+  "name": "NASA Cassini Huygens (A) (without Hyugens)",
+  "name_ko": "NASA Cassini Huygens (A) (without Hyugens) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Cassini-Huygens (A)/Cassini-Huygens (A) (without Hyugens).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Cassini-Huygens (A)/Cassini-Huygens (A) (without Hyugens).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini-Huygens%20%28A%29/Cassini-Huygens%20%28A%29%20%28without%20Hyugens%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Cassini-Huygens%20%28A%29/Cassini-Huygens%20%28A%29%20%28without%20Hyugens%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Cassini Huygens (A) (without Hyugens)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini-Huygens%20%28A%29/Cassini-Huygens%20%28A%29%20%28without%20Hyugens%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Cassini Huygens (A) (without Hyugens)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini-Huygens%20%28A%29/Cassini-Huygens%20%28A%29%20%28without%20Hyugens%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 26295,
+    "triangles": 25064,
+    "materials": 8,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -8.9915,
+        0,
+        -6.5532
+      ],
+      "max": [
+        8.9915,
+        11.6626,
+        6.5532
+      ],
+      "size": [
+        17.983,
+        11.6626,
+        13.1065
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,653,316 B (25,064 tris) -> WEB 578,744 B (25,064 tris, meshopt) / VR 454,872 B (18,034 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "87424f2c11b8e0c6a212292221e317396735f5e0876b7bb1204351998dd22f2c",
+  "downloaded_at": "2026-12-21T14:11:10Z",
+  "verified_at": "2026-12-21T14:11:10Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cassini_huygens_a_without_hyugens"
+  ],
+  "preview_image": "assets/vehicle/nasa_cassini_huygens_a_without_hyugens/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cassini_huygens_a_without_hyugens/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20352,
+      "vertices": 6806,
+      "triangles": 4249,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e3f82a1097cba966187fccfa96ae3df8646daaf8e75776422bdb4ede228ebaa1",
+      "repo_file": "assets/vehicle/nasa_cassini_huygens_a_without_hyugens/nasa_cassini_huygens_a_without_hyugens_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassini_huygens_a_without_hyugens/nasa_cassini_huygens_a_without_hyugens_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 255604,
+      "vertices": 26205,
+      "triangles": 25064,
+      "draw_calls": 9,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "550e3a6f3693374507df3c715c5b504e1b22a3d9c3d175f10e4a0ff5b0c7fc8e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 236068,
+      "vertices": 26205,
+      "triangles": 25064,
+      "draw_calls": 9,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b4c6bb00aa356060d1389683c93193a6c78e78f734dd3c6c9474f85f15b493de"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1653316,
+      "vertices": 26295,
+      "triangles": 25064,
+      "draw_calls": 9,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "87424f2c11b8e0c6a212292221e317396735f5e0876b7bb1204351998dd22f2c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 454872,
+      "vertices": 17420,
+      "triangles": 18034,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ed22da53995f9729c501ce5d5c9ba3407779a1e3114872f7b4d00b2252bb0d4d",
+      "repo_file": "assets/vehicle/nasa_cassini_huygens_a_without_hyugens/nasa_cassini_huygens_a_without_hyugens_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassini_huygens_a_without_hyugens/nasa_cassini_huygens_a_without_hyugens_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 578744,
+      "vertices": 26205,
+      "triangles": 25064,
+      "draw_calls": 9,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "125303307c148d1e3484c6c5cbc17411eeb5d0d99b5b965806ecd85987bcd4d2",
+      "repo_file": "assets/vehicle/nasa_cassini_huygens_a_without_hyugens/nasa_cassini_huygens_a_without_hyugens_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassini_huygens_a_without_hyugens/nasa_cassini_huygens_a_without_hyugens_web.glb"
+    }
+  }
+}

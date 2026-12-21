@@ -9,8 +9,8 @@
 - **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
 - **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
 - **Copyright Notice**: 'NASA Mars 2020 Perseverance Rover' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
-- **Verified Date**: 2026-12-21T13:11:04Z
-- **Downloaded Date**: 2026-12-21T13:11:04Z
+- **Verified Date**: 2026-12-21T14:10:02Z
+- **Downloaded Date**: 2026-12-21T14:10:02Z
 - **Original SHA-256 Checksum**: `10db7c03a5e63a5a3b3e7baa6243aa4918ba045fa8ff0a731d0217491adc727f`
 
 ## Usage Rights Matrix

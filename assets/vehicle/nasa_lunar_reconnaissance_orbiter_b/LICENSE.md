@@ -9,8 +9,8 @@
 - **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
 - **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
 - **Copyright Notice**: 'NASA Lunar Reconnaissance Orbiter (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20%28B%29/Lunar%20Reconnaissance%20Orbiter%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
-- **Verified Date**: 2026-12-21T13:11:20Z
-- **Downloaded Date**: 2026-12-21T13:11:20Z
+- **Verified Date**: 2026-12-21T14:10:23Z
+- **Downloaded Date**: 2026-12-21T14:10:23Z
 - **Original SHA-256 Checksum**: `c868a65e36ed293476be3d05e7e60968778c5cf4b2a7aba8859fcc20242a0612`
 
 ## Usage Rights Matrix

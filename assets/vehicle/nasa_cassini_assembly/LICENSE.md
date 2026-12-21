@@ -9,8 +9,8 @@
 - **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
 - **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
 - **Copyright Notice**: 'NASA Cassini Assembly' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini%20Assembly/Cassini%20Assembly.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
-- **Verified Date**: 2026-12-21T13:11:35Z
-- **Downloaded Date**: 2026-12-21T13:11:35Z
+- **Verified Date**: 2026-12-21T14:10:44Z
+- **Downloaded Date**: 2026-12-21T14:10:44Z
 - **Original SHA-256 Checksum**: `517e5811877259b8ff756a6dff0ed0d21b3ac0f7ca892061f26a755cdb266cf7`
 
 ## Usage Rights Matrix

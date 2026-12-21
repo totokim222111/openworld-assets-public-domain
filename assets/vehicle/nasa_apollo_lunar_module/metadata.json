@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_apollo_lunar_module",
+  "name": "NASA Apollo Lunar Module",
+  "name_ko": "NASA Apollo Lunar Module 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Apollo Lunar Module/Apollo Lunar Module.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Apollo Lunar Module/Apollo Lunar Module.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Apollo%20Lunar%20Module/Apollo%20Lunar%20Module.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Apollo%20Lunar%20Module/Apollo%20Lunar%20Module.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Apollo Lunar Module' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Apollo%20Lunar%20Module/Apollo%20Lunar%20Module.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Apollo Lunar Module' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Apollo%20Lunar%20Module/Apollo%20Lunar%20Module.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 64787,
+    "triangles": 97588,
+    "materials": 12,
+    "texture_resolution": 900,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -3.2137,
+        0,
+        -3.2133
+      ],
+      "max": [
+        3.2137,
+        5.0128,
+        3.2133
+      ],
+      "size": [
+        6.4274,
+        5.0128,
+        6.4266
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 716,840 B (97,588 tris) -> WEB 1,018,292 B (46,053 tris, meshopt) / VR 775,188 B (27,331 tris, 157 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "379101dfcee399267addf771709107c35e826b0b9e5233272f123e4c8a585c4e",
+  "downloaded_at": "2026-12-21T14:11:49Z",
+  "verified_at": "2026-12-21T14:11:49Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "apollo_lunar_module"
+  ],
+  "preview_image": "assets/vehicle/nasa_apollo_lunar_module/preview.png",
+  "turntable_image": "assets/vehicle/nasa_apollo_lunar_module/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 183116,
+      "vertices": 5791,
+      "triangles": 6037,
+      "draw_calls": 139,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5e231e963270aa826b053c1ec42fdc9ac88b0f61cf0744da6bc1015b10bcc5cb",
+      "repo_file": "assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 490368,
+      "vertices": 61958,
+      "triangles": 96489,
+      "draw_calls": 157,
+      "texture_max_res": 900,
+      "compression": "none",
+      "checksum": "d649d2fa1419f0222eb966c6d18873303cf1d7015b630ac5e1b5768df05c5b4e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 488252,
+      "vertices": 61958,
+      "triangles": 96489,
+      "draw_calls": 157,
+      "texture_max_res": 900,
+      "compression": "none",
+      "checksum": "40c26162cfe02710eed41241af79ac5b49a53d703202c3bc2b43a568a79e7dae"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 716840,
+      "vertices": 64787,
+      "triangles": 97588,
+      "draw_calls": 157,
+      "texture_max_res": 900,
+      "compression": "original",
+      "checksum": "379101dfcee399267addf771709107c35e826b0b9e5233272f123e4c8a585c4e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 775188,
+      "vertices": 20196,
+      "triangles": 27331,
+      "draw_calls": 157,
+      "texture_max_res": 900,
+      "compression": "meshopt",
+      "checksum": "e0826bff83f1976711cc751d9c13817e10fe0907a1dc38f80e2f0a9e1c3fd9db",
+      "repo_file": "assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1018292,
+      "vertices": 32319,
+      "triangles": 46053,
+      "draw_calls": 157,
+      "texture_max_res": 900,
+      "compression": "meshopt",
+      "checksum": "e6c335453b55af35de35f8e642314a7558d6b0511395a3ccb06cbc7f57fd33ec",
+      "repo_file": "assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_web.glb"
+    }
+  }
+}

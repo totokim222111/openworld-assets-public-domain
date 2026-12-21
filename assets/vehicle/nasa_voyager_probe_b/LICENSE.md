@@ -9,8 +9,8 @@
 - **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
 - **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
 - **Copyright Notice**: 'NASA Voyager Probe (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
-- **Verified Date**: 2026-12-21T13:11:47Z
-- **Downloaded Date**: 2026-12-21T13:11:47Z
+- **Verified Date**: 2026-12-21T14:10:59Z
+- **Downloaded Date**: 2026-12-21T14:10:59Z
 - **Original SHA-256 Checksum**: `bd86ded828dd3f459293aee4ffc3cd0998d8db67439317c8299650a1174c3289`
 
 ## Usage Rights Matrix

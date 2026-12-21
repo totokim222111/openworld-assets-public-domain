@@ -9,8 +9,8 @@
 - **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
 - **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
 - **Copyright Notice**: 'NASA Hubble Space Telescope (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hubble%20Space%20Telescope%20%28B%29/Hubble%20Space%20Telescope%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
-- **Verified Date**: 2026-12-21T13:10:55Z
-- **Downloaded Date**: 2026-12-21T13:10:55Z
+- **Verified Date**: 2026-12-21T14:09:51Z
+- **Downloaded Date**: 2026-12-21T14:09:51Z
 - **Original SHA-256 Checksum**: `fc2690f5806bcbe39ea534735b0afea9bd268ab89203a05c46e8c418ceb88489`
 
 ## Usage Rights Matrix

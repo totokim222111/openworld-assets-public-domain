@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_neptune_restored_by_iustinian_funie",
+  "name": "Neptune Restored By Iustinian Funie",
+  "name_ko": "Neptune Restored By Iustinian Funie (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/neptune-restored-by-iustinian-funie/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2023/04/Neptune_Iustinian_Funie.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Neptune Restored By Iustinian Funie' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/neptune-restored-by-iustinian-funie/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Neptune Restored By Iustinian Funie' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/neptune-restored-by-iustinian-funie/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 107494,
+    "triangles": 215020,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2926,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.2926,
+        0.3888,
+        0.825
+      ],
+      "size": [
+        0.5853,
+        0.3888,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 47,647,419 B (215,020 tris) -> WEB 5,625,744 B (215,020 tris, meshopt) / VR 5,625,568 B (215,020 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2ea4eefa70216430f7ea99f987390adfee7186bbca66f465a9ae219af41e0d18",
+  "downloaded_at": "2026-12-21T14:15:02Z",
+  "verified_at": "2026-12-21T14:15:02Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_neptune_restored_by_iustinian_funie/preview.png",
+  "turntable_image": "assets/heritage/tds_neptune_restored_by_iustinian_funie/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 52392,
+      "vertices": 2135,
+      "triangles": 4296,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "090aecc332d05ae6efa18a21df68413cb7839757799ada53c3a0925d1c714599",
+      "repo_file": "assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 15482476,
+      "vertices": 645060,
+      "triangles": 215020,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d68246426b5ce1f892e56927a3752fe514e756b2f22fd055ab7580d47efa1c04"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 15482476,
+      "vertices": 645060,
+      "triangles": 215020,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d68246426b5ce1f892e56927a3752fe514e756b2f22fd055ab7580d47efa1c04"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 47647419,
+      "vertices": 107494,
+      "triangles": 215020,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2ea4eefa70216430f7ea99f987390adfee7186bbca66f465a9ae219af41e0d18"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5625568,
+      "vertices": 645060,
+      "triangles": 215020,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e75c932e2a19aa3fc13fae5979df7e91e8dc9a80b71501ac358a1d7c0a5c09e3",
+      "repo_file": "assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5625744,
+      "vertices": 645060,
+      "triangles": 215020,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0a7d7b66f5dd07eb5c69984eeb3ba890ff652c8f1dadd29f06210b58b0963991",
+      "repo_file": "assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_web.glb"
+    }
+  }
+}

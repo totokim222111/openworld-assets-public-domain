@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_james_webb_space_telescope_b",
+  "name": "NASA James Webb Space Telescope (B)",
+  "name_ko": "NASA James Webb Space Telescope (B) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/James Webb Space Telescope (B)/James Webb Space Telescope (B).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/James Webb Space Telescope (B)/James Webb Space Telescope (B).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/James%20Webb%20Space%20Telescope%20%28B%29/James%20Webb%20Space%20Telescope%20%28B%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/James%20Webb%20Space%20Telescope%20%28B%29/James%20Webb%20Space%20Telescope%20%28B%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA James Webb Space Telescope (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/James%20Webb%20Space%20Telescope%20%28B%29/James%20Webb%20Space%20Telescope%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA James Webb Space Telescope (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/James%20Webb%20Space%20Telescope%20%28B%29/James%20Webb%20Space%20Telescope%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 297717,
+    "triangles": 99239,
+    "materials": 36,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.4355,
+        0,
+        -10.4981
+      ],
+      "max": [
+        6.4355,
+        11.2569,
+        10.4981
+      ],
+      "size": [
+        12.8709,
+        11.2569,
+        20.9962
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,004,248 B (99,239 tris) -> WEB 1,670,196 B (82,004 tris, meshopt) / VR 1,652,944 B (80,966 tris, 29 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4958e61e5a564f2efcc32cd516b9d36ea0b9bc644f64dbcfe182ce8a422ae526",
+  "downloaded_at": "2026-12-21T14:11:38Z",
+  "verified_at": "2026-12-21T14:11:38Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "james_webb_space_telescope_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_james_webb_space_telescope_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_james_webb_space_telescope_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 286316,
+      "vertices": 175655,
+      "triangles": 80045,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0bc6a15354dba99fe0974a1007c208c9f356338bc526901887713768d27ba559",
+      "repo_file": "assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 375672,
+      "vertices": 192541,
+      "triangles": 93359,
+      "draw_calls": 36,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "843dc468e68be328188021c895dbc34dd386725f58a8246109c75559b5cd3cf9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 375672,
+      "vertices": 192541,
+      "triangles": 93359,
+      "draw_calls": 36,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "843dc468e68be328188021c895dbc34dd386725f58a8246109c75559b5cd3cf9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1004248,
+      "vertices": 297717,
+      "triangles": 99239,
+      "draw_calls": 36,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4958e61e5a564f2efcc32cd516b9d36ea0b9bc644f64dbcfe182ce8a422ae526"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1652944,
+      "vertices": 177089,
+      "triangles": 80966,
+      "draw_calls": 29,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d3b34548732f2888c4f0b104ab9d90e0d3e8711503eb263860976ce66bd0e95c",
+      "repo_file": "assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1670196,
+      "vertices": 178259,
+      "triangles": 82004,
+      "draw_calls": 36,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a808f5cd58badcb76e39eb89c6651777ca0f9c1589b670de871815ce9258cad6",
+      "repo_file": "assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_web.glb"
+    }
+  }
+}

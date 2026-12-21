@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_roasting_of_the_boar",
+  "name": "Roasting Of The Boar",
+  "name_ko": "Roasting Of The Boar (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/roasting-of-the-boar/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2023/03/roasting_lower_Rez.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Roasting Of The Boar' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/roasting-of-the-boar/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Roasting Of The Boar' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/roasting-of-the-boar/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 82875,
+    "triangles": 165788,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7338,
+        0,
+        -0.6244
+      ],
+      "max": [
+        0.7338,
+        1.65,
+        0.6244
+      ],
+      "size": [
+        1.4676,
+        1.65,
+        1.2488
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 35,191,285 B (165,788 tris) -> WEB 4,508,780 B (165,778 tris, meshopt) / VR 4,508,604 B (165,778 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c6d6393a1233b22e800aa0163fce8eea243f1350880cabd1ba2d04177a97ad3c",
+  "downloaded_at": "2026-12-21T14:19:10Z",
+  "verified_at": "2026-12-21T14:19:10Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_roasting_of_the_boar/preview.png",
+  "turntable_image": "assets/heritage/tds_roasting_of_the_boar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 40556,
+      "vertices": 1640,
+      "triangles": 3314,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "75daf38c4e01c28853b098f35396077aa3cd43c92290c44cc0944820577adfcb",
+      "repo_file": "assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11937772,
+      "vertices": 497364,
+      "triangles": 165788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "490a23b98bba417f4bbb60545fbed5c2eabd7f0816b4081713eb5917a3020dcd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 11937772,
+      "vertices": 497364,
+      "triangles": 165788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "490a23b98bba417f4bbb60545fbed5c2eabd7f0816b4081713eb5917a3020dcd"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 35191285,
+      "vertices": 82875,
+      "triangles": 165788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c6d6393a1233b22e800aa0163fce8eea243f1350880cabd1ba2d04177a97ad3c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4508604,
+      "vertices": 497334,
+      "triangles": 165778,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dd762603aeefb20eeea7c05b6e11019aa932223fcf61f9a78f71168019e1d847",
+      "repo_file": "assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4508780,
+      "vertices": 497334,
+      "triangles": 165778,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a3b2f6640f787c0168bef80e8eb01f8a51544cee0f8b15d5ae90ad6e521359ce",
+      "repo_file": "assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_web.glb"
+    }
+  }
+}

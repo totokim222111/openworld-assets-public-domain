@@ -9,8 +9,8 @@
 - **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
 - **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
 - **Copyright Notice**: 'NASA Mars Reconnaissance Orbiter (MRO) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
-- **Verified Date**: 2026-12-21T13:11:25Z
-- **Downloaded Date**: 2026-12-21T13:11:25Z
+- **Verified Date**: 2026-12-21T14:10:30Z
+- **Downloaded Date**: 2026-12-21T14:10:30Z
 - **Original SHA-256 Checksum**: `b195c566d227dec8e42ca2fafcc2a8cc26a127e04ed577e4b9515199d2002d9e`
 
 ## Usage Rights Matrix

@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_pan_and_bacchus",
+  "name": "Pan And Bacchus",
+  "name_ko": "Pan And Bacchus (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/pan-and-bacchus/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2022/12/Pan_raw_threedscans.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Pan And Bacchus' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/pan-and-bacchus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Pan And Bacchus' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/pan-and-bacchus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 91747,
+    "triangles": 183494,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5871,
+        0,
+        -0.6126
+      ],
+      "max": [
+        0.5871,
+        1.65,
+        0.6126
+      ],
+      "size": [
+        1.1742,
+        1.65,
+        1.2252
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 43,207,276 B (183,494 tris) -> WEB 4,915,988 B (183,486 tris, meshopt) / VR 4,915,812 B (183,486 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9ad490968c46356325b6260b9b94b513f63580dcfe75204a5e795e9b50599677",
+  "downloaded_at": "2026-12-21T14:28:57Z",
+  "verified_at": "2026-12-21T14:28:57Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_pan_and_bacchus/preview.png",
+  "turntable_image": "assets/heritage/tds_pan_and_bacchus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44960,
+      "vertices": 1830,
+      "triangles": 3668,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bab504b8ad043d07d4cfd29ca46f07eb0905515f15c793aef38ed183eba1eef5",
+      "repo_file": "assets/heritage/tds_pan_and_bacchus/tds_pan_and_bacchus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_pan_and_bacchus/tds_pan_and_bacchus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 13212604,
+      "vertices": 550482,
+      "triangles": 183494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c31629c65ba2582918809fdf3134f4d0ed369a0c3674b1d21f260a6e8770fb54"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13212604,
+      "vertices": 550482,
+      "triangles": 183494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c31629c65ba2582918809fdf3134f4d0ed369a0c3674b1d21f260a6e8770fb54"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 43207276,
+      "vertices": 91747,
+      "triangles": 183494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9ad490968c46356325b6260b9b94b513f63580dcfe75204a5e795e9b50599677"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4915812,
+      "vertices": 550458,
+      "triangles": 183486,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9d2c22ca686949a5b40521dc7f56a902ee4c687d331cbe106079e2a032ffb6cf",
+      "repo_file": "assets/heritage/tds_pan_and_bacchus/tds_pan_and_bacchus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_pan_and_bacchus/tds_pan_and_bacchus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4915988,
+      "vertices": 550458,
+      "triangles": 183486,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d0679b218c432a3570cec0ef31a89fb86e77f31472614eae8eeed00502457ca1",
+      "repo_file": "assets/heritage/tds_pan_and_bacchus/tds_pan_and_bacchus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_pan_and_bacchus/tds_pan_and_bacchus_web.glb"
+    }
+  }
+}

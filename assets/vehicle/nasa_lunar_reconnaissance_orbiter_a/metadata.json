@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_lunar_reconnaissance_orbiter_a",
+  "name": "NASA Lunar Reconnaissance Orbiter (A)",
+  "name_ko": "NASA Lunar Reconnaissance Orbiter (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Lunar Reconnaissance Orbiter (A)/Lunar Reconnaissance Orbiter (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Lunar Reconnaissance Orbiter (A)/Lunar Reconnaissance Orbiter (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20%28A%29/Lunar%20Reconnaissance%20Orbiter%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20%28A%29/Lunar%20Reconnaissance%20Orbiter%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Lunar Reconnaissance Orbiter (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20%28A%29/Lunar%20Reconnaissance%20Orbiter%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Lunar Reconnaissance Orbiter (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20%28A%29/Lunar%20Reconnaissance%20Orbiter%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 229047,
+    "triangles": 76349,
+    "materials": 34,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -16.6386,
+        0,
+        -16.129
+      ],
+      "max": [
+        16.6386,
+        26.2937,
+        16.129
+      ],
+      "size": [
+        33.2772,
+        26.2937,
+        32.258
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 654,500 B (76,349 tris) -> WEB 1,255,736 B (67,394 tris, meshopt) / VR 1,157,672 B (64,262 tris, 28 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b9547bc7c8c37c44675a80c3c3e27b647a9ff1293cf40030ef36f806b9c616b1",
+  "downloaded_at": "2026-12-21T14:11:54Z",
+  "verified_at": "2026-12-21T14:11:54Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "lunar_reconnaissance_orbiter_a"
+  ],
+  "preview_image": "assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/preview.png",
+  "turntable_image": "assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 183696,
+      "vertices": 131802,
+      "triangles": 62042,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5e8c0e3e6f204b6cee310bd411f867e8caedac6b47be0a6226da652e6e5d327c",
+      "repo_file": "assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 286988,
+      "vertices": 157005,
+      "triangles": 74334,
+      "draw_calls": 55,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "155663fc198fc3df9418e3b2d48b85e36abfa36b70be6cb283400f11c7c7d912"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 286988,
+      "vertices": 157005,
+      "triangles": 74334,
+      "draw_calls": 55,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "155663fc198fc3df9418e3b2d48b85e36abfa36b70be6cb283400f11c7c7d912"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 654500,
+      "vertices": 229047,
+      "triangles": 76349,
+      "draw_calls": 55,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b9547bc7c8c37c44675a80c3c3e27b647a9ff1293cf40030ef36f806b9c616b1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1157672,
+      "vertices": 136892,
+      "triangles": 64262,
+      "draw_calls": 28,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a8331427e444c9ebd09b5108d4970ff7c8062357ab84b1ef47360a6bf5f6fbab",
+      "repo_file": "assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1255736,
+      "vertices": 144520,
+      "triangles": 67394,
+      "draw_calls": 55,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6fef26c8807dadef40c4d2a774bac47c4bea54db82080e08539f7467e64a9458",
+      "repo_file": "assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_web.glb"
+    }
+  }
+}
