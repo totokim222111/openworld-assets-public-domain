@@ -1,0 +1,149 @@
+{
+  "asset_id": "nasa_mars_atmosphere_and_volatile_evolution_mav",
+  "name": "NASA Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)",
+  "name_ko": "NASA Mars Atmosphere and Volatile EvolutioN (MAVEN) (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)/Mars Atmosphere and Volatile EvolutioN (MAVEN) (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)/Mars Atmosphere and Volatile EvolutioN (MAVEN) (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 4214407,
+    "triangles": 1746023,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.7287,
+        0,
+        -2.684
+      ],
+      "max": [
+        6.7287,
+        7.6894,
+        2.684
+      ],
+      "size": [
+        13.4575,
+        7.6894,
+        5.368
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 61.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,465,800 B (1,746,023 tris) -> WEB 13,719,220 B (932,001 tris, meshopt) / VR 13,719,060 B (932,001 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "167484bdb26900ace3185389089f419a4cf9eb04e62f595049fdb4b0968283da",
+  "downloaded_at": "2026-12-21T13:10:29Z",
+  "verified_at": "2026-12-21T13:10:29Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_atmosphere_and_volatile_evolution_mav"
+  ],
+  "preview_image": "assets/vehicle/nasa_mars_atmosphere_and_volatile_evolution_mav/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mars_atmosphere_and_volatile_evolution_mav/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2544548,
+      "vertices": 1866553,
+      "triangles": 931982,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a34b2acb10c8037a89511d73efcea88b779df1c62d6d42fb906ca0ededa97cf5",
+      "repo_file": "assets/vehicle/nasa_mars_atmosphere_and_volatile_evolution_mav/nasa_mars_atmosphere_and_volatile_evolution_mav_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_atmosphere_and_volatile_evolution_mav/nasa_mars_atmosphere_and_volatile_evolution_mav_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2544264,
+      "vertices": 1866572,
+      "triangles": 932001,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "afd3ff6424017ebe72171d4f1747b499bc8e0dd5d792122d2807f81a9c2e6f58"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2661076,
+      "vertices": 2132521,
+      "triangles": 1049695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6816b1d8459dd8d4130dcb036a8d61e329a5b0895790762c47c86de68e929107"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 10465800,
+      "vertices": 4214407,
+      "triangles": 1746023,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "167484bdb26900ace3185389089f419a4cf9eb04e62f595049fdb4b0968283da"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 13719060,
+      "vertices": 1866572,
+      "triangles": 932001,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "acc322a89f5e55b8675ad34d9a134e396d3e5d036588c263252835574f9e7c61",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_mars_atmosphere_and_volatile_evolution_mav_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 13719220,
+      "vertices": 1866572,
+      "triangles": 932001,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "66b3198c5df5f7490ef1dc83b59ab460afb904ace59913c888220272f5ccb2c3",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/nasa_mars_atmosphere_and_volatile_evolution_mav_web.glb"
+    }
+  }
+}

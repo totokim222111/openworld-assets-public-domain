@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_ingenuity_mars_helicopter",
+  "name": "NASA Ingenuity Mars Helicopter",
+  "name_ko": "NASA Ingenuity Mars Helicopter 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Ingenuity Mars Helicopter/Ingenuity Mars Helicopter.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Ingenuity Mars Helicopter/Ingenuity Mars Helicopter.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ingenuity%20Mars%20Helicopter/Ingenuity%20Mars%20Helicopter.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Ingenuity%20Mars%20Helicopter/Ingenuity%20Mars%20Helicopter.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Ingenuity Mars Helicopter' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ingenuity%20Mars%20Helicopter/Ingenuity%20Mars%20Helicopter.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Ingenuity Mars Helicopter' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ingenuity%20Mars%20Helicopter/Ingenuity%20Mars%20Helicopter.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 8512,
+    "triangles": 9124,
+    "materials": 10,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5032,
+        0,
+        -0.5892
+      ],
+      "max": [
+        0.5032,
+        0.582,
+        0.5892
+      ],
+      "size": [
+        1.0063,
+        0.582,
+        1.1785
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,019,408 B (9,124 tris) -> WEB 541,644 B (9,060 tris, meshopt) / VR 458,656 B (9,060 tris, 10 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9e5a5398ab335eae7d46335085301ce46fb7de052300b645debe8bac6d39f2b5",
+  "downloaded_at": "2026-12-21T13:11:42Z",
+  "verified_at": "2026-12-21T13:11:42Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "ingenuity_mars_helicopter"
+  ],
+  "preview_image": "assets/vehicle/nasa_ingenuity_mars_helicopter/preview.png",
+  "turntable_image": "assets/vehicle/nasa_ingenuity_mars_helicopter/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10208,
+      "vertices": 2181,
+      "triangles": 1650,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b003565385a141f003d851e5a1344a32232f2f45b30f9dc25bbdd5e38a68f0df",
+      "repo_file": "assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 396440,
+      "vertices": 8386,
+      "triangles": 9060,
+      "draw_calls": 35,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "08b392948e39d88a0f967c55ae445f7bad88a01ae325276c35d1ba3a29fa80af"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 339144,
+      "vertices": 8386,
+      "triangles": 9060,
+      "draw_calls": 35,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a0b73e322c946c4596a27b391953c0bb2f021245a53faa946821995f88fdc2bc"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2019408,
+      "vertices": 8512,
+      "triangles": 9124,
+      "draw_calls": 35,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9e5a5398ab335eae7d46335085301ce46fb7de052300b645debe8bac6d39f2b5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 458656,
+      "vertices": 8386,
+      "triangles": 9060,
+      "draw_calls": 10,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b475f31862c769b369f5bf3847c52327600bb04a03775ded5136b1bf664e6b3d",
+      "repo_file": "assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 541644,
+      "vertices": 8386,
+      "triangles": 9060,
+      "draw_calls": 35,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a00220c20a52d6cd58e72961e82ba5eaa73f19eeaac24f6a4b5c18a56214c4e8",
+      "repo_file": "assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_web.glb"
+    }
+  }
+}

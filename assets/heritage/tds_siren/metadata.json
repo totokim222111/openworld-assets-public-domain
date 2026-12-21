@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_siren",
+  "name": "Siren",
+  "name_ko": "Siren (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/siren/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2025/10/Siren-1.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Siren' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/siren/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Siren' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/siren/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 249998,
+    "triangles": 500008,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3882,
+        0,
+        -0.6
+      ],
+      "max": [
+        0.3882,
+        1.65,
+        0.6
+      ],
+      "size": [
+        0.7763,
+        1.65,
+        1.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,063,568 B (500,008 tris) -> WEB 12,426,496 B (500,008 tris, meshopt) / VR 12,426,320 B (500,008 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f95d8fb8317311dc5a60b07a14f69fbf5dbb939a74ce60bfefb1d8a7a036ff9e",
+  "downloaded_at": "2026-12-21T13:19:39Z",
+  "verified_at": "2026-12-21T13:19:39Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_siren/preview.png",
+  "turntable_image": "assets/heritage/tds_siren/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 121432,
+      "vertices": 4994,
+      "triangles": 10000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "04c994b3f96d0d0f151d690ccfa5635f7d5fb35896375161baccad5887e650c5",
+      "repo_file": "assets/heritage/tds_siren/tds_siren_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_siren/tds_siren_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 42002388,
+      "vertices": 1500024,
+      "triangles": 500008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7d8fbff3de5bc1eef0786a11bcc6ddfa0a5ec57ce07541d3f3a329d70aea7b76"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 36002124,
+      "vertices": 1500024,
+      "triangles": 500008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "38f1c4e24f89fc61acdd91ea4150ee566990444b429cf8fe2a7c09d1a6e4e711"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 19063568,
+      "vertices": 249998,
+      "triangles": 500008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f95d8fb8317311dc5a60b07a14f69fbf5dbb939a74ce60bfefb1d8a7a036ff9e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 12426320,
+      "vertices": 1500024,
+      "triangles": 500008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "937f64b5380a28db4eeeb5e7d0f1b2b0f882c06dd506aab43df3a3d0f2b3f0d8",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_siren_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12426496,
+      "vertices": 1500024,
+      "triangles": 500008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8e9aa5bfae51a582b5765f5ff36ff938e28d995d17c4e72300ae59aae1f5de7d",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_siren_web.glb"
+    }
+  }
+}

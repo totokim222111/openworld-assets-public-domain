@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mars_global_surveyor",
+  "name": "NASA Mars Global Surveyor",
+  "name_ko": "NASA Mars Global Surveyor 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Mars Global Surveyor/Mars Global Surveyor.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mars Global Surveyor/Mars Global Surveyor.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Global%20Surveyor/Mars%20Global%20Surveyor.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mars%20Global%20Surveyor/Mars%20Global%20Surveyor.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars Global Surveyor' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Global%20Surveyor/Mars%20Global%20Surveyor.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars Global Surveyor' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Global%20Surveyor/Mars%20Global%20Surveyor.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 5080,
+    "triangles": 6194,
+    "materials": 8,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8751,
+        0,
+        -5.2584
+      ],
+      "max": [
+        0.8751,
+        5.1452,
+        5.2584
+      ],
+      "size": [
+        1.7502,
+        5.1452,
+        10.5167
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,921,268 B (6,194 tris) -> WEB 251,752 B (6,194 tris, meshopt) / VR 236,172 B (6,194 tris, 7 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8812c97f2c147e409e883d5196377d596df84de87c08c1453e9e3cfaf082052f",
+  "downloaded_at": "2026-12-21T13:11:44Z",
+  "verified_at": "2026-12-21T13:11:44Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_global_surveyor"
+  ],
+  "preview_image": "assets/vehicle/nasa_mars_global_surveyor/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mars_global_surveyor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6508,
+      "vertices": 1188,
+      "triangles": 978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ad9b56f6df27d037317dc601f4114971b04abfa94543f1c04b3d0c7b78e04c6",
+      "repo_file": "assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 160764,
+      "vertices": 5076,
+      "triangles": 6194,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "da768b5970f3d34ec97818718b6a47a80a1fbcdde714efc311d57596b14b794e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 142704,
+      "vertices": 5076,
+      "triangles": 6194,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "fc189fadba59eea1984f1624ba6dbe0d500021546610d2f936b2a840e5b203d1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1921268,
+      "vertices": 5080,
+      "triangles": 6194,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8812c97f2c147e409e883d5196377d596df84de87c08c1453e9e3cfaf082052f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 236172,
+      "vertices": 5076,
+      "triangles": 6194,
+      "draw_calls": 7,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "12e24f0e97b407632495a1002a09af91d4628b0428ec72da0263cc85974c92b7",
+      "repo_file": "assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 251752,
+      "vertices": 5076,
+      "triangles": 6194,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f531d0255d264df7621a8ce9c49700cb26c233c2851fe33e91b652faa5b61a0a",
+      "repo_file": "assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_web.glb"
+    }
+  }
+}

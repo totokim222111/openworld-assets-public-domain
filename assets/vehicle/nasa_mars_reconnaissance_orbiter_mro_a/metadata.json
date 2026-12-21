@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mars_reconnaissance_orbiter_mro_a",
+  "name": "NASA Mars Reconnaissance Orbiter (MRO) (A)",
+  "name_ko": "NASA Mars Reconnaissance Orbiter (MRO) (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Mars Reconnaissance Orbiter (MRO) (A)/Mars Reconnaissance Orbiter (MRO) (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mars Reconnaissance Orbiter (MRO) (A)/Mars Reconnaissance Orbiter (MRO) (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars Reconnaissance Orbiter (MRO) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars Reconnaissance Orbiter (MRO) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 88200,
+    "triangles": 124062,
+    "materials": 11,
+    "texture_resolution": 1600,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.1638,
+        0,
+        -0.4487
+      ],
+      "max": [
+        0.1638,
+        0.6101,
+        0.4487
+      ],
+      "size": [
+        0.3276,
+        0.6101,
+        0.8974
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 2,652,460 B (124,062 tris) -> WEB 1,299,896 B (45,218 tris, meshopt) / VR 707,500 B (19,406 tris, 23 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b195c566d227dec8e42ca2fafcc2a8cc26a127e04ed577e4b9515199d2002d9e",
+  "downloaded_at": "2026-12-21T13:11:25Z",
+  "verified_at": "2026-12-21T13:11:25Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_reconnaissance_orbiter_mro_a"
+  ],
+  "preview_image": "assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_a/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 58804,
+      "vertices": 9807,
+      "triangles": 5933,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88d8e3b99c1cbe01d537630f9f688b83f7a86021f33685bf270f13f0c8d54a79",
+      "repo_file": "assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_a/nasa_mars_reconnaissance_orbiter_mro_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_a/nasa_mars_reconnaissance_orbiter_mro_a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 835484,
+      "vertices": 84293,
+      "triangles": 117842,
+      "draw_calls": 23,
+      "texture_max_res": 1600,
+      "compression": "none",
+      "checksum": "20fa17ae532314bf0479f7d06f76c852b53aaea491fa649a84c3634e44a70dc5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 774744,
+      "vertices": 88316,
+      "triangles": 124062,
+      "draw_calls": 23,
+      "texture_max_res": 1600,
+      "compression": "none",
+      "checksum": "2b0b44cb7f9289c6717a2a43e3305065f9b479679843a86d63978d9152846ed4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2652460,
+      "vertices": 88200,
+      "triangles": 124062,
+      "draw_calls": 23,
+      "texture_max_res": 1600,
+      "compression": "original",
+      "checksum": "b195c566d227dec8e42ca2fafcc2a8cc26a127e04ed577e4b9515199d2002d9e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 707500,
+      "vertices": 21227,
+      "triangles": 19406,
+      "draw_calls": 23,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "584d954a6bb73f70001b40614e11309aeedcf0c2c58cc6142e6d5b8de7166152",
+      "repo_file": "assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_a/nasa_mars_reconnaissance_orbiter_mro_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_a/nasa_mars_reconnaissance_orbiter_mro_a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1299896,
+      "vertices": 39479,
+      "triangles": 45218,
+      "draw_calls": 23,
+      "texture_max_res": 1600,
+      "compression": "meshopt",
+      "checksum": "44c652f8dad434d930c748aa91441890926117ab9a23acc567ec4a0a19676baf",
+      "repo_file": "assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_a/nasa_mars_reconnaissance_orbiter_mro_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_a/nasa_mars_reconnaissance_orbiter_mro_a_web.glb"
+    }
+  }
+}

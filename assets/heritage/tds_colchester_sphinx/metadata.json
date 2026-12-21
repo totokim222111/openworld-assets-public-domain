@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_colchester_sphinx",
+  "name": "Colchester Sphinx",
+  "name_ko": "Colchester Sphinx (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/colchester-sphinx/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2025/10/Colchester-Sphinx.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Colchester Sphinx' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/colchester-sphinx/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Colchester Sphinx' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/colchester-sphinx/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 249999,
+    "triangles": 499998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3593,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3593,
+        1.4813,
+        0.825
+      ],
+      "size": [
+        0.7187,
+        1.4813,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,174,771 B (499,998 tris) -> WEB 12,519,360 B (499,996 tris, meshopt) / VR 12,519,184 B (499,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "aeda38528bc5dab0041c43918c1472a272768f00df83595336a84d2bceae07f0",
+  "downloaded_at": "2026-12-21T13:21:18Z",
+  "verified_at": "2026-12-21T13:21:18Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_colchester_sphinx/preview.png",
+  "turntable_image": "assets/heritage/tds_colchester_sphinx/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 121496,
+      "vertices": 4997,
+      "triangles": 9998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "96b3705c767d51689df5e71b3bb6b1b110a54b265baf913b2a7b7ec1e6cd22fa",
+      "repo_file": "assets/heritage/tds_colchester_sphinx/tds_colchester_sphinx_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_colchester_sphinx/tds_colchester_sphinx_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 41999144,
+      "vertices": 1499893,
+      "triangles": 499996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f7d3757fd9538de04936a762927dc45c334bd4143e18c4b3f5a4dfa934af93a6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 36001448,
+      "vertices": 1499994,
+      "triangles": 499998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ee6de47d3402f0b4359b544d4d85400d5c585c2609f3480e839ab316e2fca378"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 19174771,
+      "vertices": 249999,
+      "triangles": 499998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "aeda38528bc5dab0041c43918c1472a272768f00df83595336a84d2bceae07f0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 12519184,
+      "vertices": 1499893,
+      "triangles": 499996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2d15714be7261b18090032dc5ea058d3036d64108f08dac80ea26a258fa06b00",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_colchester_sphinx_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12519360,
+      "vertices": 1499893,
+      "triangles": 499996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a5f7688fc581632886d026e6f998c2116da4f5cbe2d80db84209c871539b369f",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_colchester_sphinx_web.glb"
+    }
+  }
+}

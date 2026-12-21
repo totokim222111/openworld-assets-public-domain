@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_space_shuttle_d",
+  "name": "NASA Space Shuttle (D)",
+  "name_ko": "NASA Space Shuttle (D) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Space Shuttle (D)/Space Shuttle (D).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Space Shuttle (D)/Space Shuttle (D).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20%28D%29/Space%20Shuttle%20%28D%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Space%20Shuttle%20%28D%29/Space%20Shuttle%20%28D%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Space Shuttle (D)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20%28D%29/Space%20Shuttle%20%28D%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Space Shuttle (D)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20%28D%29/Space%20Shuttle%20%28D%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13851,
+    "triangles": 19378,
+    "materials": 42,
+    "texture_resolution": 664,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.7355,
+        0,
+        -0.2777
+      ],
+      "max": [
+        0.7355,
+        0.937,
+        0.2777
+      ],
+      "size": [
+        1.4711,
+        0.937,
+        0.5554
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 2,471,932 B (19,378 tris) -> WEB 593,652 B (19,351 tris, meshopt) / VR 524,116 B (17,966 tris, 42 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d0015681ff092d36062fdfed78e2bd1ca0f86e90862840d25bae11c686ce3549",
+  "downloaded_at": "2026-12-21T13:11:28Z",
+  "verified_at": "2026-12-21T13:11:28Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "space_shuttle_d"
+  ],
+  "preview_image": "assets/vehicle/nasa_space_shuttle_d/preview.png",
+  "turntable_image": "assets/vehicle/nasa_space_shuttle_d/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36616,
+      "vertices": 979,
+      "triangles": 1128,
+      "draw_calls": 39,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1010b182933832d23cdf86592fb2e8370edf908d2fb37330a55cd6822cbc58e",
+      "repo_file": "assets/vehicle/nasa_space_shuttle_d/nasa_space_shuttle_d_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_shuttle_d/nasa_space_shuttle_d_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 379936,
+      "vertices": 13695,
+      "triangles": 19351,
+      "draw_calls": 42,
+      "texture_max_res": 664,
+      "compression": "none",
+      "checksum": "4fb0a3115a831e122f7b4f7a28dde0469e54db5e774acd08d592746c77681b37"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 341388,
+      "vertices": 13695,
+      "triangles": 19351,
+      "draw_calls": 42,
+      "texture_max_res": 664,
+      "compression": "none",
+      "checksum": "6870a69018e500d1f14f946a74fed47206cf9fb2cc501a554e2e15349648c8b3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2471932,
+      "vertices": 13851,
+      "triangles": 19378,
+      "draw_calls": 42,
+      "texture_max_res": 664,
+      "compression": "original",
+      "checksum": "d0015681ff092d36062fdfed78e2bd1ca0f86e90862840d25bae11c686ce3549"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 524116,
+      "vertices": 9477,
+      "triangles": 17966,
+      "draw_calls": 42,
+      "texture_max_res": 664,
+      "compression": "meshopt",
+      "checksum": "d8ecc9597c0a56f75ea88694e94c10cc00ad855c186bc1f7542d579f4d1763ed",
+      "repo_file": "assets/vehicle/nasa_space_shuttle_d/nasa_space_shuttle_d_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_shuttle_d/nasa_space_shuttle_d_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 593652,
+      "vertices": 13695,
+      "triangles": 19351,
+      "draw_calls": 42,
+      "texture_max_res": 664,
+      "compression": "meshopt",
+      "checksum": "d08ecc60b67f56f91394806559d32d42bab3b34320f5ec12242cc7999222423a",
+      "repo_file": "assets/vehicle/nasa_space_shuttle_d/nasa_space_shuttle_d_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_shuttle_d/nasa_space_shuttle_d_web.glb"
+    }
+  }
+}

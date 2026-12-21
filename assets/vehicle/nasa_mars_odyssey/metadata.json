@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mars_odyssey",
+  "name": "NASA Mars Odyssey",
+  "name_ko": "NASA Mars Odyssey 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Mars Odyssey/Mars Odyssey.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mars Odyssey/Mars Odyssey.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Odyssey/Mars%20Odyssey.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mars%20Odyssey/Mars%20Odyssey.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars Odyssey' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Odyssey/Mars%20Odyssey.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars Odyssey' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Odyssey/Mars%20Odyssey.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 7783,
+    "triangles": 8642,
+    "materials": 11,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.4575,
+        0,
+        -4.1107
+      ],
+      "max": [
+        3.4575,
+        5.6643,
+        4.1107
+      ],
+      "size": [
+        6.915,
+        5.6643,
+        8.2214
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,801,372 B (8,642 tris) -> WEB 545,160 B (8,642 tris, meshopt) / VR 500,928 B (8,642 tris, 9 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ac0faa8dbfb54aabcbe3d06886c3d98dd29d120fd49b1c9fa6abbfbed22b049a",
+  "downloaded_at": "2026-12-21T13:10:39Z",
+  "verified_at": "2026-12-21T13:10:39Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_odyssey"
+  ],
+  "preview_image": "assets/vehicle/nasa_mars_odyssey/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mars_odyssey/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13992,
+      "vertices": 2545,
+      "triangles": 2431,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2bf18c0065be9cc5b56943080782034dce935bcb63f17262ad98b0add4d86189",
+      "repo_file": "assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 401000,
+      "vertices": 7751,
+      "triangles": 8642,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f6424e865cdb2e95256a440d2ad7197c582497a2bc0ebf3c1b78c37314d1cbf4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 349944,
+      "vertices": 7751,
+      "triangles": 8642,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6ad86f1527c764bffc53c9f80291e91ed91bdef4ba5bd440fe2e14646ad44091"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5801372,
+      "vertices": 7783,
+      "triangles": 8642,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ac0faa8dbfb54aabcbe3d06886c3d98dd29d120fd49b1c9fa6abbfbed22b049a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 500928,
+      "vertices": 7751,
+      "triangles": 8642,
+      "draw_calls": 9,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "42f1eab5fc22947fd4a487c760a549b4d1e740abb99ca16d4367f5ca07a5dbbf",
+      "repo_file": "assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 545160,
+      "vertices": 7751,
+      "triangles": 8642,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9f1cca088dc3a1b54eb240313eca83c3971c831ee81fb183910a2e50f7a99528",
+      "repo_file": "assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_web.glb"
+    }
+  }
+}

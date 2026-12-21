@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mars_2020_perseverance_rover",
+  "name": "NASA Mars 2020 Perseverance Rover",
+  "name_ko": "NASA Mars 2020 Perseverance Rover 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Mars 2020 Perseverance Rover/Mars 2020 Perseverance Rover.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mars 2020 Perseverance Rover/Mars 2020 Perseverance Rover.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars 2020 Perseverance Rover' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars 2020 Perseverance Rover' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 138783,
+    "triangles": 199521,
+    "materials": 47,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -1.3523,
+        0,
+        -1.5541
+      ],
+      "max": [
+        1.3523,
+        1.8455,
+        1.5541
+      ],
+      "size": [
+        2.7046,
+        1.8455,
+        3.1083
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,987,176 B (199,521 tris) -> WEB 2,336,508 B (57,369 tris, meshopt) / VR 2,027,408 B (40,286 tris, 252 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "10db7c03a5e63a5a3b3e7baa6243aa4918ba045fa8ff0a731d0217491adc727f",
+  "downloaded_at": "2026-12-21T13:11:04Z",
+  "verified_at": "2026-12-21T13:11:04Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_2020_perseverance_rover"
+  ],
+  "preview_image": "assets/vehicle/nasa_mars_2020_perseverance_rover/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mars_2020_perseverance_rover/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 459108,
+      "vertices": 19633,
+      "triangles": 15671,
+      "draw_calls": 244,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "468be553b23f93b8b126b171c27292b850113762d98aa509e89278f2d24bb80c",
+      "repo_file": "assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1712920,
+      "vertices": 89083,
+      "triangles": 122294,
+      "draw_calls": 252,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a6fc4288d3c4b7fe9ea5184557ea933179bb1db4f76f8a453e5e2cd2705fade0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1803696,
+      "vertices": 138678,
+      "triangles": 199471,
+      "draw_calls": 252,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "51d32c77d9356050fb5c0b61bc363fec3257c851e14962a9ba13a644ad342e47"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4987176,
+      "vertices": 138783,
+      "triangles": 199521,
+      "draw_calls": 252,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "10db7c03a5e63a5a3b3e7baa6243aa4918ba045fa8ff0a731d0217491adc727f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2027408,
+      "vertices": 38710,
+      "triangles": 40286,
+      "draw_calls": 252,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8e041c50051f50245f082be1e20efa6a68156616fb63ef4027967ae608614447",
+      "repo_file": "assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2336508,
+      "vertices": 48527,
+      "triangles": 57369,
+      "draw_calls": 252,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "29c7ffa23320c48a14fe77065d3d22be32c068ba349b126c29e7f3fd74a10b1d",
+      "repo_file": "assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_web.glb"
+    }
+  }
+}

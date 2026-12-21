@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_seated_sphinx_with_griffin_head",
+  "name": "Seated Sphinx With Griffin Head",
+  "name_ko": "Seated Sphinx With Griffin Head (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/seated-sphinx-with-griffin-head/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2025/10/Seated-Sphinx-with-Griffin-Head.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Seated Sphinx With Griffin Head' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/seated-sphinx-with-griffin-head/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Seated Sphinx With Griffin Head' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/seated-sphinx-with-griffin-head/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 249999,
+    "triangles": 500002,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.375,
+        0,
+        -0.7297
+      ],
+      "max": [
+        0.375,
+        1.65,
+        0.7297
+      ],
+      "size": [
+        0.7501,
+        1.65,
+        1.4595
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,292,056 B (500,002 tris) -> WEB 12,321,468 B (500,000 tris, meshopt) / VR 12,321,288 B (500,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2f97e15a004df8cd45af5320b65591fc932b5cd07a127664f7bca52efbc33cd3",
+  "downloaded_at": "2026-12-21T13:20:26Z",
+  "verified_at": "2026-12-21T13:20:26Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_seated_sphinx_with_griffin_head/preview.png",
+  "turntable_image": "assets/heritage/tds_seated_sphinx_with_griffin_head/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 121580,
+      "vertices": 4998,
+      "triangles": 10000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c68d2f63f657958267f9bd5bd361f33a0faf5b4ff6bf648ba98644180befba07",
+      "repo_file": "assets/heritage/tds_seated_sphinx_with_griffin_head/tds_seated_sphinx_with_griffin_head_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_seated_sphinx_with_griffin_head/tds_seated_sphinx_with_griffin_head_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 42001816,
+      "vertices": 1500000,
+      "triangles": 500000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "52593066ccb3cbbf5c9dce9ec23737f8e4ba569455d852220030967d3f746d59"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 36001796,
+      "vertices": 1500006,
+      "triangles": 500002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c758251711e683a7ab2b9a20e810f697b175b02c9d16e89586cd48917f32683a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 19292056,
+      "vertices": 249999,
+      "triangles": 500002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2f97e15a004df8cd45af5320b65591fc932b5cd07a127664f7bca52efbc33cd3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 12321288,
+      "vertices": 1500000,
+      "triangles": 500000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4125041209a70b9c2a7a922756d3c8360ce2c9b62fee2a5bb3b3521c62144514",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_seated_sphinx_with_griffin_head_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12321468,
+      "vertices": 1500000,
+      "triangles": 500000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "231e37d94ae4de9754dcc95ae969d99857110be709117fe0e6aeecd2dbfbe57d",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_seated_sphinx_with_griffin_head_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_four_headed_sphinx",
+  "name": "Four Headed Sphinx",
+  "name_ko": "Four Headed Sphinx (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Kunsthistorisches Museum Wien via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Kunsthistorisches Museum Wien).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Kunsthistorisches Museum Wien",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Kunsthistorisches Museum Wien",
+  "source_url": "https://threedscans.com/kunsthistorisches-museum-wien/four-headed-sphinx/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2025/10/4headed.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Four Headed Sphinx' courtesy of Kunsthistorisches Museum Wien / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/kunsthistorisches-museum-wien/four-headed-sphinx/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Four Headed Sphinx' courtesy of Kunsthistorisches Museum Wien / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/kunsthistorisches-museum-wien/four-headed-sphinx/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 250370,
+    "triangles": 500800,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3,
+        0,
+        -0.6598
+      ],
+      "max": [
+        0.3,
+        1.65,
+        0.6598
+      ],
+      "size": [
+        0.6,
+        1.65,
+        1.3195
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,961,675 B (500,800 tris) -> WEB 12,813,272 B (500,664 tris, meshopt) / VR 12,813,096 B (500,664 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c32fd3881ff75be3c03ffbb910be9afa2d5173a7fd504b5a3ae63d9ff158dbef",
+  "downloaded_at": "2026-12-21T13:20:52Z",
+  "verified_at": "2026-12-21T13:20:52Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_four_headed_sphinx/preview.png",
+  "turntable_image": "assets/heritage/tds_four_headed_sphinx/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 121792,
+      "vertices": 5017,
+      "triangles": 10014,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "425314d6e5ef032988e0ac59a8d56c69b30ba2ac06a804682a735be0ea677ce5",
+      "repo_file": "assets/heritage/tds_four_headed_sphinx/tds_four_headed_sphinx_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_four_headed_sphinx/tds_four_headed_sphinx_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 42050292,
+      "vertices": 1501692,
+      "triangles": 500664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "037efcc674c866c4758cd7ed57d77066f50da1ac3e96fe41b76542e29eea7822"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 36059152,
+      "vertices": 1502400,
+      "triangles": 500800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "64cd2e3916866ee4b371fa3314f7e05c8ec40ed25b59375c42545345cc1c5f0c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 19961675,
+      "vertices": 250370,
+      "triangles": 500800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c32fd3881ff75be3c03ffbb910be9afa2d5173a7fd504b5a3ae63d9ff158dbef"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 12813096,
+      "vertices": 1501692,
+      "triangles": 500664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ccf83913174bc221e398ed9b1be2659576be54bc804146933bb275ff96db33b7",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_four_headed_sphinx_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12813272,
+      "vertices": 1501692,
+      "triangles": 500664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c1735732af65bbbff834c1e050ed71231671149392761c4ddce06750396f081e",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_four_headed_sphinx_web.glb"
+    }
+  }
+}

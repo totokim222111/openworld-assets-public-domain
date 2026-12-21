@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_cassini_assembly",
+  "name": "NASA Cassini Assembly",
+  "name_ko": "NASA Cassini Assembly 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Cassini Assembly/Cassini Assembly.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Cassini Assembly/Cassini Assembly.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini%20Assembly/Cassini%20Assembly.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Cassini%20Assembly/Cassini%20Assembly.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Cassini Assembly' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini%20Assembly/Cassini%20Assembly.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Cassini Assembly' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini%20Assembly/Cassini%20Assembly.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 396560,
+    "triangles": 453987,
+    "materials": 8,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.3527,
+        0,
+        -0.229
+      ],
+      "max": [
+        0.3527,
+        0.5156,
+        0.229
+      ],
+      "size": [
+        0.7055,
+        0.5156,
+        0.458
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 2,388,308 B (453,987 tris) -> WEB 2,572,524 B (160,494 tris, meshopt) / VR 2,573,916 B (160,667 tris, 32 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "517e5811877259b8ff756a6dff0ed0d21b3ac0f7ca892061f26a755cdb266cf7",
+  "downloaded_at": "2026-12-21T13:11:35Z",
+  "verified_at": "2026-12-21T13:11:35Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cassini_assembly"
+  ],
+  "preview_image": "assets/vehicle/nasa_cassini_assembly/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cassini_assembly/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1145416,
+      "vertices": 68605,
+      "triangles": 156580,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "06484aff1d440d57bb9c369a753fa7c05e199ca99d87c557b49a7f67add073b8",
+      "repo_file": "assets/vehicle/nasa_cassini_assembly/nasa_cassini_assembly_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassini_assembly/nasa_cassini_assembly_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1186584,
+      "vertices": 74380,
+      "triangles": 165634,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "881a98160c292b756316398fb168e4ad3f462ce240cdeb3f722c8b8f04fe3b8b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2368028,
+      "vertices": 395806,
+      "triangles": 453543,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f7e0c288763df80e6012b9fab600ad7f88345ad9141a77b007edc13e870ba967"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2388308,
+      "vertices": 396560,
+      "triangles": 453987,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "517e5811877259b8ff756a6dff0ed0d21b3ac0f7ca892061f26a755cdb266cf7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2573916,
+      "vertices": 71326,
+      "triangles": 160667,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6f2f44ebb044f7ba88da86371b6a992362d66c5527c3725f23c5745b6e081c53",
+      "repo_file": "assets/vehicle/nasa_cassini_assembly/nasa_cassini_assembly_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassini_assembly/nasa_cassini_assembly_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2572524,
+      "vertices": 71280,
+      "triangles": 160494,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fb6a68a15d37a635979a001c725edc8d5ef45305b212b0c3ec4e9f41faeb1d41",
+      "repo_file": "assets/vehicle/nasa_cassini_assembly/nasa_cassini_assembly_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassini_assembly/nasa_cassini_assembly_web.glb"
+    }
+  }
+}

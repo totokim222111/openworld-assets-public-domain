@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_hubble_space_telescope_b",
+  "name": "NASA Hubble Space Telescope (B)",
+  "name_ko": "NASA Hubble Space Telescope (B) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Hubble Space Telescope (B)/Hubble Space Telescope (B).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Hubble Space Telescope (B)/Hubble Space Telescope (B).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hubble%20Space%20Telescope%20%28B%29/Hubble%20Space%20Telescope%20%28B%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Hubble%20Space%20Telescope%20%28B%29/Hubble%20Space%20Telescope%20%28B%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Hubble Space Telescope (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hubble%20Space%20Telescope%20%28B%29/Hubble%20Space%20Telescope%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Hubble Space Telescope (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hubble%20Space%20Telescope%20%28B%29/Hubble%20Space%20Telescope%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 770415,
+    "triangles": 818972,
+    "materials": 0,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.1961,
+        0,
+        -2.3406
+      ],
+      "max": [
+        3.1961,
+        6.3343,
+        2.3406
+      ],
+      "size": [
+        6.3921,
+        6.3343,
+        4.6813
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,140,096 B (818,972 tris) -> WEB 5,332,120 B (236,101 tris, meshopt) / VR 4,649,284 B (338,004 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fc2690f5806bcbe39ea534735b0afea9bd268ab89203a05c46e8c418ceb88489",
+  "downloaded_at": "2026-12-21T13:10:55Z",
+  "verified_at": "2026-12-21T13:10:55Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "hubble_space_telescope_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_hubble_space_telescope_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_hubble_space_telescope_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 982856,
+      "vertices": 343269,
+      "triangles": 271090,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "40ba2cba89b4aae3c5b257927ec7f9c2c6aa4da7d3ba9f46da4a534e8a7098d1",
+      "repo_file": "assets/vehicle/nasa_hubble_space_telescope_b/nasa_hubble_space_telescope_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hubble_space_telescope_b/nasa_hubble_space_telescope_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1858492,
+      "vertices": 283290,
+      "triangles": 257946,
+      "draw_calls": 745,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c83d99c9914010a0c256964c5b212aa7fe05676bb5fe203a32f63fc52a4059da"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3006604,
+      "vertices": 564220,
+      "triangles": 633832,
+      "draw_calls": 745,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "39e1a21ea2167c2299e4df2a289c726d7fbb8d4f2ea94fae1bc48a584f2eec15"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5140096,
+      "vertices": 770415,
+      "triangles": 818972,
+      "draw_calls": 1308,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fc2690f5806bcbe39ea534735b0afea9bd268ab89203a05c46e8c418ceb88489"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4649284,
+      "vertices": 399627,
+      "triangles": 338004,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "61ab9920a0fdc9aa3c5d8a6bfd2f135bc24ac132ee541a69338e80fdc0a2166e",
+      "repo_file": "assets/vehicle/nasa_hubble_space_telescope_b/nasa_hubble_space_telescope_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hubble_space_telescope_b/nasa_hubble_space_telescope_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5332120,
+      "vertices": 270136,
+      "triangles": 236101,
+      "draw_calls": 745,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "688680ff585cdd4a0210afad9b06381712a1467822aee91f6a1c4f08664795c6",
+      "repo_file": "assets/vehicle/nasa_hubble_space_telescope_b/nasa_hubble_space_telescope_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hubble_space_telescope_b/nasa_hubble_space_telescope_b_web.glb"
+    }
+  }
+}

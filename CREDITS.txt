@@ -1,0 +1,143 @@
+# CREDITS — OpenWorld 3D Assets — Public Domain
+# Generated: 2026-12-21T13:25:15Z
+# License Policy: Public Domain / PDM 1.0 / US Federal Public Domain (NASA Media Guidelines). Credit original institution and do not imply institutional endorsement.
+# Include the entries below when using these assets in games, videos, or WebXR worlds.
+========================================================================================
+
+[nasa_juno_a] NASA Juno (A) (NASA Juno (A) 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Juno%20%28A%29/Juno%20%28A%29.glb
+  Credit   : 'NASA Juno (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Juno%20%28A%29/Juno%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_cassini_huygens_a] NASA Cassini Huygens (A) (NASA Cassini Huygens (A) 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini-Huygens%20%28A%29/Cassini-Huygens%20%28A%29.glb
+  Credit   : 'NASA Cassini Huygens (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini-Huygens%20%28A%29/Cassini-Huygens%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_hubble_space_telescope_a] NASA Hubble Space Telescope (A) (NASA Hubble Space Telescope (A) 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hubble%20Space%20Telescope%20%28A%29/Hubble%20Space%20Telescope%20%28A%29.glb
+  Credit   : 'NASA Hubble Space Telescope (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hubble%20Space%20Telescope%20%28A%29/Hubble%20Space%20Telescope%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_ingenuity_mars_helicopter] NASA Ingenuity Mars Helicopter (NASA Ingenuity Mars Helicopter 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ingenuity%20Mars%20Helicopter/Ingenuity%20Mars%20Helicopter.glb
+  Credit   : 'NASA Ingenuity Mars Helicopter' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ingenuity%20Mars%20Helicopter/Ingenuity%20Mars%20Helicopter.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_lunar_reconnaissance_orbiter_b] NASA Lunar Reconnaissance Orbiter (B) (NASA Lunar Reconnaissance Orbiter (B) 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20%28B%29/Lunar%20Reconnaissance%20Orbiter%20%28B%29.glb
+  Credit   : 'NASA Lunar Reconnaissance Orbiter (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20%28B%29/Lunar%20Reconnaissance%20Orbiter%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_mars_2020_perseverance_rover] NASA Mars 2020 Perseverance Rover (NASA Mars 2020 Perseverance Rover 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb
+  Credit   : 'NASA Mars 2020 Perseverance Rover' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_mars_global_surveyor] NASA Mars Global Surveyor (NASA Mars Global Surveyor 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Global%20Surveyor/Mars%20Global%20Surveyor.glb
+  Credit   : 'NASA Mars Global Surveyor' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Global%20Surveyor/Mars%20Global%20Surveyor.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_mars_odyssey] NASA Mars Odyssey (NASA Mars Odyssey 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Odyssey/Mars%20Odyssey.glb
+  Credit   : 'NASA Mars Odyssey' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Odyssey/Mars%20Odyssey.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_mars_reconnaissance_orbiter_mro_a] NASA Mars Reconnaissance Orbiter (MRO) (A) (NASA Mars Reconnaissance Orbiter (MRO) (A) 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29.glb
+  Credit   : 'NASA Mars Reconnaissance Orbiter (MRO) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_pioneer_10] NASA Pioneer 10 (NASA Pioneer 10 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Pioneer%2010/Pioneer%2010.glb
+  Credit   : 'NASA Pioneer 10' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Pioneer%2010/Pioneer%2010.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_voyager_probe_b] NASA Voyager Probe (B) (NASA Voyager Probe (B) 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29.glb
+  Credit   : 'NASA Voyager Probe (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_space_shuttle_d] NASA Space Shuttle (D) (NASA Space Shuttle (D) 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20%28D%29/Space%20Shuttle%20%28D%29.glb
+  Credit   : 'NASA Space Shuttle (D)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20%28D%29/Space%20Shuttle%20%28D%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_james_webb_space_telescope_a] NASA James Webb Space Telescope (A) (NASA James Webb Space Telescope (A) 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/James%20Webb%20Space%20Telescope%20%28A%29/James%20Webb%20Space%20Telescope%20%28A%29.glb
+  Credit   : 'NASA James Webb Space Telescope (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/James%20Webb%20Space%20Telescope%20%28A%29/James%20Webb%20Space%20Telescope%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_cassini_assembly] NASA Cassini Assembly (NASA Cassini Assembly 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini%20Assembly/Cassini%20Assembly.glb
+  Credit   : 'NASA Cassini Assembly' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cassini%20Assembly/Cassini%20Assembly.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[tds_aion] Aion (Aion (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/aion/
+  Credit   : 'Aion' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/aion/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_centaur] Centaur (Centaur (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/centaur/
+  Credit   : 'Centaur' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/centaur/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_colchester_sphinx] Colchester Sphinx (Colchester Sphinx (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/colchester-sphinx/
+  Credit   : 'Colchester Sphinx' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/colchester-sphinx/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_four_headed_sphinx] Four Headed Sphinx (Four Headed Sphinx (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Kunsthistorisches Museum Wien
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/kunsthistorisches-museum-wien/four-headed-sphinx/
+  Credit   : 'Four Headed Sphinx' courtesy of Kunsthistorisches Museum Wien / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/kunsthistorisches-museum-wien/four-headed-sphinx/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_pan] Pan (Pan (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/pan/
+  Credit   : 'Pan' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/pan/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_seated_sphinx_with_griffin_head] Seated Sphinx With Griffin Head (Seated Sphinx With Griffin Head (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/seated-sphinx-with-griffin-head/
+  Credit   : 'Seated Sphinx With Griffin Head' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/seated-sphinx-with-griffin-head/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_siren] Siren (Siren (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/siren/
+  Credit   : 'Siren' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/siren/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[nasa_mars_atmosphere_and_volatile_evolution_mav] NASA Mars Atmosphere and Volatile EvolutioN (MAVEN) (A) (NASA Mars Atmosphere and Volatile EvolutioN (MAVEN) (A) 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29.glb
+  Credit   : 'NASA Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+[nasa_hubble_space_telescope_b] NASA Hubble Space Telescope (B) (NASA Hubble Space Telescope (B) 우주선/탐사선)
+  Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
+  License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+  Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hubble%20Space%20Telescope%20%28B%29/Hubble%20Space%20Telescope%20%28B%29.glb
+  Credit   : 'NASA Hubble Space Telescope (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hubble%20Space%20Telescope%20%28B%29/Hubble%20Space%20Telescope%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
