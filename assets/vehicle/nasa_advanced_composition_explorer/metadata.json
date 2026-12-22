@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_advanced_composition_explorer",
+  "name": "NASA Advanced Composition Explorer",
+  "name_ko": "NASA Advanced Composition Explorer 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Advanced Composition Explorer/Advanced Composition Explorer.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Advanced Composition Explorer/Advanced Composition Explorer.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Advanced%20Composition%20Explorer/Advanced%20Composition%20Explorer.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Advanced%20Composition%20Explorer/Advanced%20Composition%20Explorer.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Advanced Composition Explorer' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Advanced%20Composition%20Explorer/Advanced%20Composition%20Explorer.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Advanced Composition Explorer' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Advanced%20Composition%20Explorer/Advanced%20Composition%20Explorer.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77334,
+    "triangles": 25778,
+    "materials": 27,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4608,
+        0,
+        -0.6727
+      ],
+      "max": [
+        0.4608,
+        0.278,
+        0.6727
+      ],
+      "size": [
+        0.9215,
+        0.278,
+        1.3453
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 2,030,760 B (25,778 tris) -> WEB 374,640 B (25,778 tris, meshopt) / VR 253,108 B (20,926 tris, 27 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b03a394e57b6af3a1f3700f450d94a67dd3eaec8a00e125d2d005bd1359b6e9c",
+  "downloaded_at": "2026-12-22T06:22:42Z",
+  "verified_at": "2026-12-22T06:22:42Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "advanced_composition_explorer"
+  ],
+  "preview_image": "assets/vehicle/nasa_advanced_composition_explorer/preview.png",
+  "turntable_image": "assets/vehicle/nasa_advanced_composition_explorer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 645960,
+      "vertices": 24137,
+      "triangles": 10934,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "adf40fbdc8aaa84a957192edb8d7c14d680afdfcb216edb42181373f26c8bb45",
+      "repo_file": "assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2029484,
+      "vertices": 77334,
+      "triangles": 25778,
+      "draw_calls": 27,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0406e327f8fba6e0daa9f04a1e896a9eea02eaf8e8e05786a0484a270349e916"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2029484,
+      "vertices": 77334,
+      "triangles": 25778,
+      "draw_calls": 27,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0406e327f8fba6e0daa9f04a1e896a9eea02eaf8e8e05786a0484a270349e916"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2030760,
+      "vertices": 77334,
+      "triangles": 25778,
+      "draw_calls": 27,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b03a394e57b6af3a1f3700f450d94a67dd3eaec8a00e125d2d005bd1359b6e9c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 253108,
+      "vertices": 44141,
+      "triangles": 20926,
+      "draw_calls": 27,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "50b433d2bdd64427dc371f346d4baf5b5fd4f723d7ea824602c4455f23cd55dd",
+      "repo_file": "assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 374640,
+      "vertices": 77334,
+      "triangles": 25778,
+      "draw_calls": 27,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "987e5dca6f72205bd7220ef9ed052d3d4c8d5b01bbc6da9ae4e5feea6ed134b1",
+      "repo_file": "assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_web.glb"
+    }
+  }
+}

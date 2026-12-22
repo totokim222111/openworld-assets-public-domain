@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_magellan",
+  "name": "NASA Magellan",
+  "name_ko": "NASA Magellan 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Magellan/Magellan.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Magellan/Magellan.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Magellan/Magellan.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Magellan/Magellan.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Magellan' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Magellan/Magellan.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Magellan' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Magellan/Magellan.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 6656,
+    "triangles": 7364,
+    "materials": 5,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.4493,
+        0,
+        -1.8478
+      ],
+      "max": [
+        4.4493,
+        4.5255,
+        1.8478
+      ],
+      "size": [
+        8.8987,
+        4.5255,
+        3.6957
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,156,768 B (7,364 tris) -> WEB 368,036 B (7,364 tris, meshopt) / VR 337,780 B (7,364 tris, 5 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8a7f61e467309865fb2bb3fc3b2d3efbc0898d9e15eb6afb2fd743b7cd9f5084",
+  "downloaded_at": "2026-12-22T06:19:54Z",
+  "verified_at": "2026-12-22T06:19:54Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "magellan"
+  ],
+  "preview_image": "assets/vehicle/nasa_magellan/preview.png",
+  "turntable_image": "assets/vehicle/nasa_magellan/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6832,
+      "vertices": 1444,
+      "triangles": 1114,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d433fd5c38560d0c9801c4c4dc0f77bf73c8c6ec9d3370d45a735813e2ddad76",
+      "repo_file": "assets/vehicle/nasa_magellan/nasa_magellan_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_magellan/nasa_magellan_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 266380,
+      "vertices": 6250,
+      "triangles": 7364,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3ac4649793d731f01784b279f3542ef11955ae0609c509a38655b9f91091331f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 234792,
+      "vertices": 6250,
+      "triangles": 7364,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "da452c082d24dd3e8d7df6639e348451dfca27f7be0a46a72ce4c6e2ebc2cd52"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3156768,
+      "vertices": 6656,
+      "triangles": 7364,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8a7f61e467309865fb2bb3fc3b2d3efbc0898d9e15eb6afb2fd743b7cd9f5084"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 337780,
+      "vertices": 6250,
+      "triangles": 7364,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bf6bdf43da2e00f5147b6e28a76cac2c76912810e31a4f2c6483b6324f37e4e4",
+      "repo_file": "assets/vehicle/nasa_magellan/nasa_magellan_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_magellan/nasa_magellan_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 368036,
+      "vertices": 6250,
+      "triangles": 7364,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5ac21d7a3c8563a4da1a9c9ed81c7626dac9decfb793949bf00f10bba7f81d43",
+      "repo_file": "assets/vehicle/nasa_magellan/nasa_magellan_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_magellan/nasa_magellan_web.glb"
+    }
+  }
+}

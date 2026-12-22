@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_horned_helmet",
+  "name": "Horned Helmet",
+  "name_ko": "Horned Helmet (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Royal Armouries Museum via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Royal Armouries Museum).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Royal Armouries Museum",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Royal Armouries Museum",
+  "source_url": "https://threedscans.com/royal-armouries-museum/horned-helmet/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2020/01/HornedHelmetDownload.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Horned Helmet' courtesy of Royal Armouries Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/royal-armouries-museum/horned-helmet/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Horned Helmet' courtesy of Royal Armouries Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/royal-armouries-museum/horned-helmet/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 91101,
+    "triangles": 182786,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.557
+      ],
+      "max": [
+        0.825,
+        1.1592,
+        0.557
+      ],
+      "size": [
+        1.65,
+        1.1592,
+        1.1139
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 39,460,494 B (182,786 tris) -> WEB 4,876,760 B (182,702 tris, meshopt) / VR 4,876,584 B (182,702 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5d79dafe8c32bf42b81d5bc8708584ef8d86abc67a6064eb02d494b6114eb3d5",
+  "downloaded_at": "2026-12-22T06:49:21Z",
+  "verified_at": "2026-12-22T06:49:21Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_horned_helmet/preview.png",
+  "turntable_image": "assets/heritage/tds_horned_helmet/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 42272,
+      "vertices": 1655,
+      "triangles": 3570,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "272bec5451cc070279b1f2ebfdb85250eea73ba09e7b152e557fc2390aae52e6",
+      "repo_file": "assets/heritage/tds_horned_helmet/tds_horned_helmet_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_horned_helmet/tds_horned_helmet_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 13161632,
+      "vertices": 548358,
+      "triangles": 182786,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "34f4c1fe6482eacdbbf8f9186799eba06c6b2f4ad90fe03e1c94676badc8b069"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13161632,
+      "vertices": 548358,
+      "triangles": 182786,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "34f4c1fe6482eacdbbf8f9186799eba06c6b2f4ad90fe03e1c94676badc8b069"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 39460494,
+      "vertices": 91101,
+      "triangles": 182786,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5d79dafe8c32bf42b81d5bc8708584ef8d86abc67a6064eb02d494b6114eb3d5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4876584,
+      "vertices": 548106,
+      "triangles": 182702,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "583284a732f4e13baa30f1084f13ddf7f412892d52b0e5d58797c13603033690",
+      "repo_file": "assets/heritage/tds_horned_helmet/tds_horned_helmet_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_horned_helmet/tds_horned_helmet_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4876760,
+      "vertices": 548106,
+      "triangles": 182702,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "19e99bb50e38982d7b4ff60a4a6c90499e1472f44da5d1e37e4b9f1465a1a034",
+      "repo_file": "assets/heritage/tds_horned_helmet/tds_horned_helmet_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_horned_helmet/tds_horned_helmet_web.glb"
+    }
+  }
+}

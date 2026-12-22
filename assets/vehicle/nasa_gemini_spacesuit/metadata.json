@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_gemini_spacesuit",
+  "name": "NASA Gemini Spacesuit",
+  "name_ko": "NASA Gemini Spacesuit 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Gemini Spacesuit/Gemini Spacesuit.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Gemini Spacesuit/Gemini Spacesuit.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gemini%20Spacesuit/Gemini%20Spacesuit.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Gemini%20Spacesuit/Gemini%20Spacesuit.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Gemini Spacesuit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gemini%20Spacesuit/Gemini%20Spacesuit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Gemini Spacesuit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gemini%20Spacesuit/Gemini%20Spacesuit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 61846,
+    "triangles": 114463,
+    "materials": 18,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4976,
+        0,
+        -0.3548
+      ],
+      "max": [
+        0.4976,
+        2.0016,
+        0.3548
+      ],
+      "size": [
+        0.9952,
+        2.0016,
+        0.7095
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,876,516 B (114,463 tris) -> WEB 325,740 B (45,112 tris, meshopt) / VR 160,216 B (18,460 tris, 18 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "972096ada3f5f4bfb54cd636e103f096f4ecf8d5bbc7dae40778c0185fa82266",
+  "downloaded_at": "2026-12-22T06:20:29Z",
+  "verified_at": "2026-12-22T06:20:29Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "gemini_spacesuit"
+  ],
+  "preview_image": "assets/vehicle/nasa_gemini_spacesuit/preview.png",
+  "turntable_image": "assets/vehicle/nasa_gemini_spacesuit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 86480,
+      "vertices": 2806,
+      "triangles": 3007,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c078647962195afb0689d066b1d69d91e5b65ff1998428e7f2bbd4269cf92fd2",
+      "repo_file": "assets/vehicle/nasa_gemini_spacesuit/nasa_gemini_spacesuit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gemini_spacesuit/nasa_gemini_spacesuit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2871532,
+      "vertices": 61846,
+      "triangles": 114463,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "821dceda9eeb5f6db1a65509e88626cad488249f9a7214d22fda407d71f41ef9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2871532,
+      "vertices": 61846,
+      "triangles": 114463,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "821dceda9eeb5f6db1a65509e88626cad488249f9a7214d22fda407d71f41ef9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2876516,
+      "vertices": 61846,
+      "triangles": 114463,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "972096ada3f5f4bfb54cd636e103f096f4ecf8d5bbc7dae40778c0185fa82266"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 160216,
+      "vertices": 11929,
+      "triangles": 18460,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2920a6e9be37990f50c0cf3c4ac24f2650fbbc6a10ebd1a5b4c0b73cad338b43",
+      "repo_file": "assets/vehicle/nasa_gemini_spacesuit/nasa_gemini_spacesuit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gemini_spacesuit/nasa_gemini_spacesuit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 325740,
+      "vertices": 26152,
+      "triangles": 45112,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2349f4ce2aabdd0328ef1c377a5acb66787f07599fb826ebbafdef374595c60e",
+      "repo_file": "assets/vehicle/nasa_gemini_spacesuit/nasa_gemini_spacesuit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gemini_spacesuit/nasa_gemini_spacesuit_web.glb"
+    }
+  }
+}

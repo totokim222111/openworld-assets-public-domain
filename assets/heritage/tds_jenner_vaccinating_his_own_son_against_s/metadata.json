@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_jenner_vaccinating_his_own_son_against_s",
+  "name": "Jenner Vaccinating His Own Son Against Smallpox",
+  "name_ko": "Jenner Vaccinating His Own Son Against Smallpox (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/jenner-vaccinating-his-own-son-against-smallpox/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2021/09/Jenner-Post.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Jenner Vaccinating His Own Son Against Smallpox' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/jenner-vaccinating-his-own-son-against-smallpox/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Jenner Vaccinating His Own Son Against Smallpox' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/jenner-vaccinating-his-own-son-against-smallpox/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 53175,
+    "triangles": 106394,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7004,
+        0,
+        -0.5776
+      ],
+      "max": [
+        0.7004,
+        1.65,
+        0.5776
+      ],
+      "size": [
+        1.4008,
+        1.65,
+        1.1552
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 22,498,385 B (106,394 tris) -> WEB 2,933,544 B (106,386 tris, meshopt) / VR 2,933,368 B (106,386 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ecc1d581ad0ee74fec693222f43f5182f5169e0b88888dc27dec47fc4579251d",
+  "downloaded_at": "2026-12-22T06:26:33Z",
+  "verified_at": "2026-12-22T06:26:33Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/preview.png",
+  "turntable_image": "assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26288,
+      "vertices": 1045,
+      "triangles": 2126,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7c4201c56acc51da4992a9f06241e0694700a74dafdb27737d979008ba4f73de",
+      "repo_file": "assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7661400,
+      "vertices": 319182,
+      "triangles": 106394,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e667d78b2f80b8079de169265fcb431751ec3cc808453dc4dc605df17d7e78ef"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7661400,
+      "vertices": 319182,
+      "triangles": 106394,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e667d78b2f80b8079de169265fcb431751ec3cc808453dc4dc605df17d7e78ef"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 22498385,
+      "vertices": 53175,
+      "triangles": 106394,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ecc1d581ad0ee74fec693222f43f5182f5169e0b88888dc27dec47fc4579251d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2933368,
+      "vertices": 319158,
+      "triangles": 106386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5940fb104eb4ae060e6c8f8f5f0189b30a350ad7d0a09be444b9a7bf9dc5b217",
+      "repo_file": "assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2933544,
+      "vertices": 319158,
+      "triangles": 106386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "df20705dcc08102be372ccf27d877437243e3bf8d44298686c7517558a86c82a",
+      "repo_file": "assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_web.glb"
+    }
+  }
+}

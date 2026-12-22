@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_oceanus",
+  "name": "Oceanus",
+  "name_ko": "Oceanus (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Ferdinandeum Innsbruck via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Ferdinandeum Innsbruck).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Ferdinandeum Innsbruck",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Ferdinandeum Innsbruck",
+  "source_url": "https://threedscans.com/ferdinandeum-innsbruck/oceanus/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2020/07/Oceanus100.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Oceanus' courtesy of Ferdinandeum Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/ferdinandeum-innsbruck/oceanus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Oceanus' courtesy of Ferdinandeum Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/ferdinandeum-innsbruck/oceanus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 79989,
+    "triangles": 160002,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.65,
+        0,
+        -0.4991
+      ],
+      "max": [
+        0.65,
+        1.65,
+        0.4991
+      ],
+      "size": [
+        1.3001,
+        1.65,
+        0.9982
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 78,434,756 B (160,002 tris) -> WEB 4,266,660 B (160,002 tris, meshopt) / VR 4,266,488 B (160,002 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9c91e125089b7d46176be6f5b41208e73903c3c6ab1b52854a89ef6b8f079aed",
+  "downloaded_at": "2026-12-22T06:39:18Z",
+  "verified_at": "2026-12-22T06:39:18Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_oceanus/preview.png",
+  "turntable_image": "assets/heritage/tds_oceanus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 39260,
+      "vertices": 1591,
+      "triangles": 3200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "77f68082c33a3cb1f69855913cb9f4b980af4d23328213d8c541e4161dc0b9ea",
+      "repo_file": "assets/heritage/tds_oceanus/tds_oceanus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_oceanus/tds_oceanus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11521180,
+      "vertices": 480006,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00684061e6ec485cb6cec6f7f8faf00c46b7c71294d39cc923f8b0d47a6252e2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 11521180,
+      "vertices": 480006,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00684061e6ec485cb6cec6f7f8faf00c46b7c71294d39cc923f8b0d47a6252e2"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 78434756,
+      "vertices": 79989,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9c91e125089b7d46176be6f5b41208e73903c3c6ab1b52854a89ef6b8f079aed"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4266488,
+      "vertices": 480006,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "216115b6d806a6c52cf3674ff8a894c467a87959367fbd96fdc0b8d57a6ff8eb",
+      "repo_file": "assets/heritage/tds_oceanus/tds_oceanus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_oceanus/tds_oceanus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4266660,
+      "vertices": 480006,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "382c4605a5dab796d04d17abb8df022fabd63cb2391e0b6aaf68fcd06ab8054a",
+      "repo_file": "assets/heritage/tds_oceanus/tds_oceanus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_oceanus/tds_oceanus_web.glb"
+    }
+  }
+}

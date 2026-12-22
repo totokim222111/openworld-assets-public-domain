@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_gruppe_mit_zwei_windhunden",
+  "name": "Gruppe Mit Zwei Windhunden",
+  "name_ko": "Gruppe Mit Zwei Windhunden (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Ferdinandeum Innsbruck via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Ferdinandeum Innsbruck).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Ferdinandeum Innsbruck",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Ferdinandeum Innsbruck",
+  "source_url": "https://threedscans.com/ferdinandeum-innsbruck/gruppe-mit-zwei-windhunden/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2020/11/Hundepaar.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Gruppe Mit Zwei Windhunden' courtesy of Ferdinandeum Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/ferdinandeum-innsbruck/gruppe-mit-zwei-windhunden/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Gruppe Mit Zwei Windhunden' courtesy of Ferdinandeum Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/ferdinandeum-innsbruck/gruppe-mit-zwei-windhunden/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 64386,
+    "triangles": 128788,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7901,
+        0,
+        -0.5733
+      ],
+      "max": [
+        0.7901,
+        1.65,
+        0.5733
+      ],
+      "size": [
+        1.5802,
+        1.65,
+        1.1467
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 30,391,779 B (128,788 tris) -> WEB 3,486,072 B (128,788 tris, meshopt) / VR 3,485,892 B (128,788 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a5b2c0b25d14e85b5bc4c5fde5b02db8ca79dde567e51aa3a645d626fd3767d0",
+  "downloaded_at": "2026-12-22T06:30:33Z",
+  "verified_at": "2026-12-22T06:30:33Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_gruppe_mit_zwei_windhunden/preview.png",
+  "turntable_image": "assets/heritage/tds_gruppe_mit_zwei_windhunden/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31784,
+      "vertices": 1279,
+      "triangles": 2574,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0e7e1f8389b2373ce5c85ed604a82b22d4c193910bae4da141e1a571fa57b38d",
+      "repo_file": "assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9273772,
+      "vertices": 386364,
+      "triangles": 128788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "204f30e30bb7fb80150390ed892db3d280f8cf9a4833b99ae9dc2dcfdeb222ef"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9273772,
+      "vertices": 386364,
+      "triangles": 128788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "204f30e30bb7fb80150390ed892db3d280f8cf9a4833b99ae9dc2dcfdeb222ef"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 30391779,
+      "vertices": 64386,
+      "triangles": 128788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a5b2c0b25d14e85b5bc4c5fde5b02db8ca79dde567e51aa3a645d626fd3767d0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3485892,
+      "vertices": 386364,
+      "triangles": 128788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e7e1bf1b7b6eee5486f467734b941482b05fdee9951535a16eb0bbf9885088e2",
+      "repo_file": "assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3486072,
+      "vertices": 386364,
+      "triangles": 128788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "44d581c5db6f4466ba570038d6b233b4bf933c85ff5992fb2f8f788fa24611bf",
+      "repo_file": "assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_web.glb"
+    }
+  }
+}

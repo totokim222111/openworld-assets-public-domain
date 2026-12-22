@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_the_townley_greyhounds",
+  "name": "The Townley Greyhounds",
+  "name_ko": "The Townley Greyhounds (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/the-townley-greyhounds/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2020/02/Townley-Greyhounds.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'The Townley Greyhounds' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/the-townley-greyhounds/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'The Townley Greyhounds' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/the-townley-greyhounds/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 101099,
+    "triangles": 202214,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.8142
+      ],
+      "max": [
+        0.825,
+        0.9081,
+        0.8142
+      ],
+      "size": [
+        1.65,
+        0.9081,
+        1.6284
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 42,839,024 B (202,214 tris) -> WEB 5,428,668 B (202,206 tris, meshopt) / VR 5,428,496 B (202,206 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dbf902663423fb634460e1183fa0c08324fd77a108be04be80759f3fba6803d2",
+  "downloaded_at": "2026-12-22T06:42:42Z",
+  "verified_at": "2026-12-22T06:42:42Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_the_townley_greyhounds/preview.png",
+  "turntable_image": "assets/heritage/tds_the_townley_greyhounds/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 49400,
+      "vertices": 2014,
+      "triangles": 4044,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4d656520bcc9c5b1cc892cf424b94020f1d87459067e21e0c8473cf07a59b365",
+      "repo_file": "assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 14560444,
+      "vertices": 606642,
+      "triangles": 202214,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7c2a9ee4a013a8c5fd08dff4567a9156c204d084682832e6b70b259464fcbad6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14560444,
+      "vertices": 606642,
+      "triangles": 202214,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7c2a9ee4a013a8c5fd08dff4567a9156c204d084682832e6b70b259464fcbad6"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 42839024,
+      "vertices": 101099,
+      "triangles": 202214,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "dbf902663423fb634460e1183fa0c08324fd77a108be04be80759f3fba6803d2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5428496,
+      "vertices": 606618,
+      "triangles": 202206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "52005617402e21e3c64179f58332edf03aeb77809caadfad43291a75679ac47f",
+      "repo_file": "assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5428668,
+      "vertices": 606618,
+      "triangles": 202206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4d0908540df77d286dff30c78ff682a2413715bf3d6a8fe0647fe16333642847",
+      "repo_file": "assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_web.glb"
+    }
+  }
+}

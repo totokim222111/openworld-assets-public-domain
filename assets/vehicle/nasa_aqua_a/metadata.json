@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_aqua_a",
+  "name": "NASA Aqua (A)",
+  "name_ko": "NASA Aqua (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Aqua (A)/Aqua (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Aqua (A)/Aqua (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aqua%20%28A%29/Aqua%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Aqua%20%28A%29/Aqua%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Aqua (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aqua%20%28A%29/Aqua%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Aqua (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aqua%20%28A%29/Aqua%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 345426,
+    "triangles": 115142,
+    "materials": 23,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6203,
+        0,
+        -2.171
+      ],
+      "max": [
+        0.6203,
+        2.2961,
+        2.171
+      ],
+      "size": [
+        1.2406,
+        2.2961,
+        4.3421
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,994,440 B (115,142 tris) -> WEB 648,608 B (45,228 tris, meshopt) / VR 317,792 B (19,063 tris, 20 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5b5462b3947ae78e308ba9340d3c14cf13179a23006920b17e9e5ea142f3795a",
+  "downloaded_at": "2026-12-22T06:23:01Z",
+  "verified_at": "2026-12-22T06:23:01Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "aqua_a"
+  ],
+  "preview_image": "assets/vehicle/nasa_aqua_a/preview.png",
+  "turntable_image": "assets/vehicle/nasa_aqua_a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44828,
+      "vertices": 6576,
+      "triangles": 8953,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3a2a57fd44118c79554ceb95ca47b64c3ef347b031482a16e59ef2c51a3ac7ba",
+      "repo_file": "assets/vehicle/nasa_aqua_a/nasa_aqua_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aqua_a/nasa_aqua_a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 406180,
+      "vertices": 67063,
+      "triangles": 114815,
+      "draw_calls": 28,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8ae2fe4575eb8e5431f8d8ec36f90e65ff60a38e577743ff36893e7288d39148"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 405216,
+      "vertices": 67063,
+      "triangles": 114815,
+      "draw_calls": 28,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "355a67dcad87cf5dc3cc9cdd2de28930bfde6918d92ff23ef135f5f9937f9e17"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1994440,
+      "vertices": 345426,
+      "triangles": 115142,
+      "draw_calls": 28,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "5b5462b3947ae78e308ba9340d3c14cf13179a23006920b17e9e5ea142f3795a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 317792,
+      "vertices": 12658,
+      "triangles": 19063,
+      "draw_calls": 20,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5776084bde68afbbca7f93e901ba8a95fb16b2996c23221118f341e98eeb0026",
+      "repo_file": "assets/vehicle/nasa_aqua_a/nasa_aqua_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aqua_a/nasa_aqua_a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 648608,
+      "vertices": 27065,
+      "triangles": 45228,
+      "draw_calls": 28,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e952211599b106917d952292d4ac8a9e09110d5143f73e030b11d8fe400c9a71",
+      "repo_file": "assets/vehicle/nasa_aqua_a/nasa_aqua_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aqua_a/nasa_aqua_a_web.glb"
+    }
+  }
+}

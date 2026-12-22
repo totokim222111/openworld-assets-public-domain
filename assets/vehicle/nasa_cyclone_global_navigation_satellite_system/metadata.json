@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_cyclone_global_navigation_satellite_system",
+  "name": "NASA Cyclone Global Navigation Satellite System (CYGNSS)",
+  "name_ko": "NASA Cyclone Global Navigation Satellite System (CYGNSS) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Cyclone Global Navigation Satellite System (CYGNSS)/Cyclone Global Navigation Satellite System (CYGNSS).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Cyclone Global Navigation Satellite System (CYGNSS)/Cyclone Global Navigation Satellite System (CYGNSS).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cyclone%20Global%20Navigation%20Satellite%20System%20%28CYGNSS%29/Cyclone%20Global%20Navigation%20Satellite%20System%20%28CYGNSS%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Cyclone%20Global%20Navigation%20Satellite%20System%20%28CYGNSS%29/Cyclone%20Global%20Navigation%20Satellite%20System%20%28CYGNSS%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Cyclone Global Navigation Satellite System (CYGNSS)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cyclone%20Global%20Navigation%20Satellite%20System%20%28CYGNSS%29/Cyclone%20Global%20Navigation%20Satellite%20System%20%28CYGNSS%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Cyclone Global Navigation Satellite System (CYGNSS)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cyclone%20Global%20Navigation%20Satellite%20System%20%28CYGNSS%29/Cyclone%20Global%20Navigation%20Satellite%20System%20%28CYGNSS%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 8118,
+    "triangles": 7338,
+    "materials": 6,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7952,
+        0,
+        -0.1221
+      ],
+      "max": [
+        0.7952,
+        0.5121,
+        0.1221
+      ],
+      "size": [
+        1.5905,
+        0.5121,
+        0.2442
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,622,924 B (7,338 tris) -> WEB 278,852 B (7,338 tris, meshopt) / VR 169,644 B (7,338 tris, 6 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "830321f2d30099b4355f835d7ae5a2ab1f9f91c292dd01dfc008b8d4bf64c962",
+  "downloaded_at": "2026-12-22T06:23:47Z",
+  "verified_at": "2026-12-22T06:23:47Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cyclone_global_navigation_satellite_system"
+  ],
+  "preview_image": "assets/vehicle/nasa_cyclone_global_navigation_satellite_system/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cyclone_global_navigation_satellite_system/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10284,
+      "vertices": 2445,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "10d9dcfc722c4004db3f4ee1c2c9cc6e39a26f0e635fd1d5ef84a8257a767c3f",
+      "repo_file": "assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 191812,
+      "vertices": 8094,
+      "triangles": 7338,
+      "draw_calls": 28,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "864e31eafa6d01dce04db40fcf0c3df6d1ceaac010a6919f6dfa4f8d333253bb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 162464,
+      "vertices": 8094,
+      "triangles": 7338,
+      "draw_calls": 28,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e1217178f5cb730a10475ed11cf47fdff95ee765c3ef22ccd8e557f8eecba158"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1622924,
+      "vertices": 8118,
+      "triangles": 7338,
+      "draw_calls": 28,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "830321f2d30099b4355f835d7ae5a2ab1f9f91c292dd01dfc008b8d4bf64c962"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 169644,
+      "vertices": 8094,
+      "triangles": 7338,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b873fc8784499c2aff905bd33c980811e16bd53b1b4cb4b5bc49d56064904192",
+      "repo_file": "assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 278852,
+      "vertices": 8094,
+      "triangles": 7338,
+      "draw_calls": 28,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "0213a4078917856c2879d04120261c1c67990ad9af86c4d020fc8a040fbef3eb",
+      "repo_file": "assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_web.glb"
+    }
+  }
+}

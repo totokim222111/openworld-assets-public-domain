@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_rosetta",
+  "name": "NASA Rosetta",
+  "name_ko": "NASA Rosetta 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Rosetta/Rosetta.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Rosetta/Rosetta.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Rosetta/Rosetta.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Rosetta/Rosetta.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Rosetta' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Rosetta/Rosetta.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Rosetta' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Rosetta/Rosetta.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 20885,
+    "triangles": 17432,
+    "materials": 10,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -15.9796,
+        0,
+        -2.406
+      ],
+      "max": [
+        15.9796,
+        6.9221,
+        2.406
+      ],
+      "size": [
+        31.9591,
+        6.9221,
+        4.812
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,262,728 B (17,432 tris) -> WEB 581,452 B (17,432 tris, meshopt) / VR 513,964 B (17,432 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "92b3a6a2a24b4fce0ea1ba1ecc9b47d699a396422d096ef9e21b9ba97a5125c4",
+  "downloaded_at": "2026-12-22T06:21:37Z",
+  "verified_at": "2026-12-22T06:21:37Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "rosetta"
+  ],
+  "preview_image": "assets/vehicle/nasa_rosetta/preview.png",
+  "turntable_image": "assets/vehicle/nasa_rosetta/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15440,
+      "vertices": 5657,
+      "triangles": 3252,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "51563334eb7a2063bb985e98d5d77771e3881d6c07d51948efdd47b6e80f76da",
+      "repo_file": "assets/vehicle/nasa_rosetta/nasa_rosetta_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_rosetta/nasa_rosetta_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 308512,
+      "vertices": 20885,
+      "triangles": 17432,
+      "draw_calls": 20,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c104a0427b721c9a0103224f904dd1f8f1871d61db77025d559114ff40b2bb11"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 276196,
+      "vertices": 20885,
+      "triangles": 17432,
+      "draw_calls": 20,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "04e40cfdbc0a407a4dc69c53cd54415ebbbd7049dd646bc4373e0e8e8d9f99a7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2262728,
+      "vertices": 20885,
+      "triangles": 17432,
+      "draw_calls": 20,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "92b3a6a2a24b4fce0ea1ba1ecc9b47d699a396422d096ef9e21b9ba97a5125c4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 513964,
+      "vertices": 20885,
+      "triangles": 17432,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "425a8c18dac979d06e86a2cab7697fd7e1a545f7c9279312d741d0d99c853fd8",
+      "repo_file": "assets/vehicle/nasa_rosetta/nasa_rosetta_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_rosetta/nasa_rosetta_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 581452,
+      "vertices": 20885,
+      "triangles": 17432,
+      "draw_calls": 20,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7659d16499876c8a276f4a7f7c3b862cc810c623b5f641d64b1acd92bc6a91ca",
+      "repo_file": "assets/vehicle/nasa_rosetta/nasa_rosetta_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_rosetta/nasa_rosetta_web.glb"
+    }
+  }
+}

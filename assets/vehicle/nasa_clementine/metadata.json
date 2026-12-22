@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_clementine",
+  "name": "NASA Clementine",
+  "name_ko": "NASA Clementine 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Clementine/Clementine.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Clementine/Clementine.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Clementine/Clementine.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Clementine/Clementine.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Clementine' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Clementine/Clementine.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Clementine' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Clementine/Clementine.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 8689,
+    "triangles": 9212,
+    "materials": 7,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.0659,
+        0,
+        -0.8007
+      ],
+      "max": [
+        2.0659,
+        2.1796,
+        0.8007
+      ],
+      "size": [
+        4.1317,
+        2.1796,
+        1.6014
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,025,380 B (9,212 tris) -> WEB 418,328 B (9,212 tris, meshopt) / VR 391,856 B (9,212 tris, 7 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b9d7ed6d3da4c19cce5efcfe72ebf16dc51bcf2375312c76083977f1663cd300",
+  "downloaded_at": "2026-12-22T06:20:00Z",
+  "verified_at": "2026-12-22T06:20:00Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "clementine"
+  ],
+  "preview_image": "assets/vehicle/nasa_clementine/preview.png",
+  "turntable_image": "assets/vehicle/nasa_clementine/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8796,
+      "vertices": 2249,
+      "triangles": 1788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d766ca22a6ee1bbaf2ced1f469d0d3b008516fc76639117d799def40e8bafe81",
+      "repo_file": "assets/vehicle/nasa_clementine/nasa_clementine_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_clementine/nasa_clementine_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 292156,
+      "vertices": 8627,
+      "triangles": 9212,
+      "draw_calls": 7,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "44e9e8ceeb4f825e0614fd4321b577aef517b10a19856375b96a9ae4af06b007"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 260336,
+      "vertices": 8627,
+      "triangles": 9212,
+      "draw_calls": 7,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "841665f87cfa3ea4a16e80f5ec2dc25ddbdf41d3930a077cce181a148103646f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3025380,
+      "vertices": 8689,
+      "triangles": 9212,
+      "draw_calls": 7,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b9d7ed6d3da4c19cce5efcfe72ebf16dc51bcf2375312c76083977f1663cd300"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 391856,
+      "vertices": 8627,
+      "triangles": 9212,
+      "draw_calls": 7,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1a30f9bb3f13494336f7734c8c1874bf08d84cd14f5c53bf4b08656fdf615211",
+      "repo_file": "assets/vehicle/nasa_clementine/nasa_clementine_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_clementine/nasa_clementine_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 418328,
+      "vertices": 8627,
+      "triangles": 9212,
+      "draw_calls": 7,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "14ee9d6bf7c47aaafa77db8ec82c4ac25610fbd7f4a9194a5d636422ced7adb8",
+      "repo_file": "assets/vehicle/nasa_clementine/nasa_clementine_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_clementine/nasa_clementine_web.glb"
+    }
+  }
+}

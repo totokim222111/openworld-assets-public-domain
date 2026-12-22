@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_nancy_grace_roman_space_telescope_a",
+  "name": "NASA Nancy Grace Roman Space Telescope (A)",
+  "name_ko": "NASA Nancy Grace Roman Space Telescope (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Nancy Grace Roman Space Telescope (A)/Nancy Grace Roman Space Telescope (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Nancy Grace Roman Space Telescope (A)/Nancy Grace Roman Space Telescope (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Nancy%20Grace%20Roman%20Space%20Telescope%20%28A%29/Nancy%20Grace%20Roman%20Space%20Telescope%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Nancy%20Grace%20Roman%20Space%20Telescope%20%28A%29/Nancy%20Grace%20Roman%20Space%20Telescope%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Nancy Grace Roman Space Telescope (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Nancy%20Grace%20Roman%20Space%20Telescope%20%28A%29/Nancy%20Grace%20Roman%20Space%20Telescope%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Nancy Grace Roman Space Telescope (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Nancy%20Grace%20Roman%20Space%20Telescope%20%28A%29/Nancy%20Grace%20Roman%20Space%20Telescope%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 904758,
+    "triangles": 301586,
+    "materials": 36,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.7215,
+        0,
+        -1.0351
+      ],
+      "max": [
+        1.7215,
+        1.3052,
+        1.0351
+      ],
+      "size": [
+        3.443,
+        1.3052,
+        2.0702
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 2,672,000 B (301,586 tris) -> WEB 3,511,204 B (219,707 tris, meshopt) / VR 3,382,556 B (212,648 tris, 26 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f92b52b780eb0754a9ccefcec394194361fca59396b409e510beb7226326b471",
+  "downloaded_at": "2026-12-22T06:20:48Z",
+  "verified_at": "2026-12-22T06:20:48Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "nancy_grace_roman_space_telescope_a"
+  ],
+  "preview_image": "assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/preview.png",
+  "turntable_image": "assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 649172,
+      "vertices": 387462,
+      "triangles": 209139,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7430913c47f0478bcce8030d9ca4e96515072742ac8be5bb38484aa26729d256",
+      "repo_file": "assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 815124,
+      "vertices": 440658,
+      "triangles": 239357,
+      "draw_calls": 36,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a9300a8dd9d72df8b7180d5e8654d84e1cb7dd356dfaa9ce45da27608bc4452c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 942016,
+      "vertices": 510615,
+      "triangles": 297612,
+      "draw_calls": 36,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "952f764a1d956822f4443820ec695cf5d476e428592b143c29c2bbd2bba9a4e0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2672000,
+      "vertices": 904758,
+      "triangles": 301586,
+      "draw_calls": 36,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f92b52b780eb0754a9ccefcec394194361fca59396b409e510beb7226326b471"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3382556,
+      "vertices": 397410,
+      "triangles": 212648,
+      "draw_calls": 26,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "63412bc0cb29d47a1e3927465d39b8d13c0d90289a884ab9c8b1db9b5c458591",
+      "repo_file": "assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3511204,
+      "vertices": 417491,
+      "triangles": 219707,
+      "draw_calls": 36,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "873b31efa07f2ee2c1dd953ebeac85ace4cf83f9fe9ff2143dcefc0e18621054",
+      "repo_file": "assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_web.glb"
+    }
+  }
+}

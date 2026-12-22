@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_statue_of_resting_goat",
+  "name": "Statue Of Resting Goat",
+  "name_ko": "Statue Of Resting Goat (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Fondazione Torlonia via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Fondazione Torlonia).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Fondazione Torlonia",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Fondazione Torlonia",
+  "source_url": "https://threedscans.com/fondazione-torlonia/statue-of-resting-goat/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2022/01/GOAT.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Statue Of Resting Goat' courtesy of Fondazione Torlonia / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/fondazione-torlonia/statue-of-resting-goat/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Statue Of Resting Goat' courtesy of Fondazione Torlonia / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/fondazione-torlonia/statue-of-resting-goat/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 39987,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.4015
+      ],
+      "max": [
+        0.825,
+        1.1392,
+        0.4015
+      ],
+      "size": [
+        1.65,
+        1.1392,
+        0.803
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,647,598 B (80,000 tris) -> WEB 2,054,016 B (80,000 tris, meshopt) / VR 2,134,048 B (79,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7569971330981776e75f2d21306786dd925a63a73de9301e7e76efbae02f386e",
+  "downloaded_at": "2026-12-22T06:25:18Z",
+  "verified_at": "2026-12-22T06:25:18Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_statue_of_resting_goat/preview.png",
+  "turntable_image": "assets/heritage/tds_statue_of_resting_goat/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20048,
+      "vertices": 789,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "529fc6c2f6a99365f60bae0b662ce53841562c81f55c28cd8e5da7decf95f060",
+      "repo_file": "assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "49051dc06db6f1fd465912522f1023c06b0edd2c8673d9f895c896aa004d8e28"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "49051dc06db6f1fd465912522f1023c06b0edd2c8673d9f895c896aa004d8e28"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 3647598,
+      "vertices": 39987,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7569971330981776e75f2d21306786dd925a63a73de9301e7e76efbae02f386e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2134048,
+      "vertices": 239985,
+      "triangles": 79996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5c0f8ccea361e0538eb40f32505e5341619fedc1e8cb4204e3800cc178acad58",
+      "repo_file": "assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2054016,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5a3b94eaf15305a25cf4e745dbfe4b8eddbacb109508aacf55bb0dec330db2d7",
+      "repo_file": "assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_web.glb"
+    }
+  }
+}

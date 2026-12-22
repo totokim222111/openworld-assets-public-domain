@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_theodoric_the_great",
+  "name": "Theodoric The Great",
+  "name_ko": "Theodoric The Great (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Court Church Innsbruck via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Court Church Innsbruck).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Court Church Innsbruck",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Court Church Innsbruck",
+  "source_url": "https://threedscans.com/court-church-innsbruck/theodoric-the-great/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2020/02/FullBody_Decimated.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Theodoric The Great' courtesy of Court Church Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/court-church-innsbruck/theodoric-the-great/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Theodoric The Great' courtesy of Court Church Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/court-church-innsbruck/theodoric-the-great/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 82773,
+    "triangles": 165737,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4127,
+        0,
+        -0.3787
+      ],
+      "max": [
+        0.4127,
+        1.65,
+        0.3787
+      ],
+      "size": [
+        0.8255,
+        1.65,
+        0.7574
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 35,353,142 B (165,737 tris) -> WEB 4,383,396 B (165,723 tris, meshopt) / VR 4,383,216 B (165,723 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4f79990e89361f2fbb92ecb7b6aecf2f1d72ad5955e9cca7487190941727f75a",
+  "downloaded_at": "2026-12-22T06:44:23Z",
+  "verified_at": "2026-12-22T06:44:23Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_theodoric_the_great/preview.png",
+  "turntable_image": "assets/heritage/tds_theodoric_the_great/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 40400,
+      "vertices": 1632,
+      "triangles": 3304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c66b777a6b17733c7eb072b2076ad9fd44c765ddf0bae911b53bfe4d421c62ca",
+      "repo_file": "assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11934104,
+      "vertices": 497211,
+      "triangles": 165737,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ebfd5bcb512113edb78335886e1acb7c7c05b7b2cc98d353c2b7dc61dc7383f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 11934104,
+      "vertices": 497211,
+      "triangles": 165737,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ebfd5bcb512113edb78335886e1acb7c7c05b7b2cc98d353c2b7dc61dc7383f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 35353142,
+      "vertices": 82773,
+      "triangles": 165737,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4f79990e89361f2fbb92ecb7b6aecf2f1d72ad5955e9cca7487190941727f75a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4383216,
+      "vertices": 497169,
+      "triangles": 165723,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0f726a2c0d0620fe6ecc0967ae74eb98aa6296afb5711cfea704ec80f633cb01",
+      "repo_file": "assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4383396,
+      "vertices": 497169,
+      "triangles": 165723,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6f598a5f9e9b84d4de292261cf796b5dc1e8483cf5c58ba5c99eea5e28adb02b",
+      "repo_file": "assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_web.glb"
+    }
+  }
+}

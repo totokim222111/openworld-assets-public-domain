@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_deep_space_network_34_meter",
+  "name": "NASA Deep Space Network 34 meter",
+  "name_ko": "NASA Deep Space Network 34 meter 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Deep Space Network 34-meter/Deep Space Network 34-meter.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Deep Space Network 34-meter/Deep Space Network 34-meter.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deep%20Space%20Network%2034-meter/Deep%20Space%20Network%2034-meter.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Deep%20Space%20Network%2034-meter/Deep%20Space%20Network%2034-meter.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Deep Space Network 34 meter' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deep%20Space%20Network%2034-meter/Deep%20Space%20Network%2034-meter.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Deep Space Network 34 meter' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deep%20Space%20Network%2034-meter/Deep%20Space%20Network%2034-meter.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 55637,
+    "triangles": 31842,
+    "materials": 9,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -17.0124,
+        0,
+        -16.9848
+      ],
+      "max": [
+        17.0124,
+        36.7921,
+        16.9848
+      ],
+      "size": [
+        34.0248,
+        36.7921,
+        33.9696
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,903,116 B (31,842 tris) -> WEB 1,209,984 B (31,674 tris, meshopt) / VR 1,117,900 B (28,001 tris, 7 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7a4b71f14da463fb70b5da7757c99fb8868a1f0d82f4c28cf3d57019f051a806",
+  "downloaded_at": "2026-12-22T06:20:09Z",
+  "verified_at": "2026-12-22T06:20:09Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "deep_space_network_34_meter"
+  ],
+  "preview_image": "assets/vehicle/nasa_deep_space_network_34_meter/preview.png",
+  "turntable_image": "assets/vehicle/nasa_deep_space_network_34_meter/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 117684,
+      "vertices": 47736,
+      "triangles": 25236,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e0c7f8dabbb61b75d0f6bc8047340bde63507ac2d4b70b24035969c439a79f4e",
+      "repo_file": "assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 478860,
+      "vertices": 54682,
+      "triangles": 31674,
+      "draw_calls": 13,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e47c183cdf75ab78030e23ac652d766f63bf960e64f5093424bab7e0d71b79ca"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 437556,
+      "vertices": 54682,
+      "triangles": 31674,
+      "draw_calls": 13,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4771c3487e54f443b4b8b255c19363725c225da10cb0ed986fdcf3235387a5f8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2903116,
+      "vertices": 55637,
+      "triangles": 31842,
+      "draw_calls": 13,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "7a4b71f14da463fb70b5da7757c99fb8868a1f0d82f4c28cf3d57019f051a806"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1117900,
+      "vertices": 50880,
+      "triangles": 28001,
+      "draw_calls": 7,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e60ec5595b667e749efea01d8565b7c77da4b8cc47ecbda2eb1f5ff4f05ee5f9",
+      "repo_file": "assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1209984,
+      "vertices": 54682,
+      "triangles": 31674,
+      "draw_calls": 13,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0e19530d089ab01c9a65d98ad6596db944bc276a87e33bf906ffe11c62c7f26a",
+      "repo_file": "assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_web.glb"
+    }
+  }
+}

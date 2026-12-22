@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_henri_iv_enfant",
+  "name": "Henri Iv Enfant",
+  "name_ko": "Henri Iv Enfant (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/henri-iv-enfant/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2018/04/BOSIO_fix.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Henri Iv Enfant' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/henri-iv-enfant/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Henri Iv Enfant' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/henri-iv-enfant/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 40005,
+    "triangles": 79998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4224,
+        0,
+        -0.3231
+      ],
+      "max": [
+        0.4224,
+        1.65,
+        0.3231
+      ],
+      "size": [
+        0.8448,
+        1.65,
+        0.6461
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 18,324,348 B (79,998 tris) -> WEB 2,043,640 B (79,998 tris, meshopt) / VR 2,123,784 B (79,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "43b026c9f48ed45e84724ca3ebf798a7dfe31f8af38842bc21bd75395677ddc0",
+  "downloaded_at": "2026-12-22T06:59:55Z",
+  "verified_at": "2026-12-22T06:59:55Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_henri_iv_enfant/preview.png",
+  "turntable_image": "assets/heritage/tds_henri_iv_enfant/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20240,
+      "vertices": 805,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "877478e18a162402ce538fc7591e205345ea34a72b697598dd67f353ef672a3e",
+      "repo_file": "assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760892,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ae3d96b01127b5732aee7976b44ba41d92e8ca89a36e461797f893b2b43135c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760892,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ae3d96b01127b5732aee7976b44ba41d92e8ca89a36e461797f893b2b43135c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 18324348,
+      "vertices": 40005,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "43b026c9f48ed45e84724ca3ebf798a7dfe31f8af38842bc21bd75395677ddc0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2123784,
+      "vertices": 239988,
+      "triangles": 79996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5ec7ead766d777d5d26a6da815d0f3e2cffb8ecfd949e5b2ee162bc9967ce300",
+      "repo_file": "assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2043640,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e03a179d3d2c7e64e740af495d53d91cf8f867e216df83de0dbf9ae9f15c678d",
+      "repo_file": "assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_web.glb"
+    }
+  }
+}

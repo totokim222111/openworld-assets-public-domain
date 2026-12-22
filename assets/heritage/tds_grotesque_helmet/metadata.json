@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_grotesque_helmet",
+  "name": "Grotesque Helmet",
+  "name_ko": "Grotesque Helmet (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Museums Im Goldenen Dachl via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Museums Im Goldenen Dachl).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Museums Im Goldenen Dachl",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Museums Im Goldenen Dachl",
+  "source_url": "https://threedscans.com/museums-im-goldenen-dachl/grotesque-helmet/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2020/02/HelmetMoustacheDecimated.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Grotesque Helmet' courtesy of Museums Im Goldenen Dachl / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/museums-im-goldenen-dachl/grotesque-helmet/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Grotesque Helmet' courtesy of Museums Im Goldenen Dachl / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/museums-im-goldenen-dachl/grotesque-helmet/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 75263,
+    "triangles": 150660,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.69,
+        0,
+        -0.7905
+      ],
+      "max": [
+        0.69,
+        1.65,
+        0.7905
+      ],
+      "size": [
+        1.38,
+        1.65,
+        1.5811
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 32,075,564 B (150,660 tris) -> WEB 4,125,528 B (150,660 tris, meshopt) / VR 4,125,348 B (150,660 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "441a1201fe89702798f595fbae0132e02149e6d807f8740cd5d430dedaa7c3ef",
+  "downloaded_at": "2026-12-22T06:46:45Z",
+  "verified_at": "2026-12-22T06:46:45Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_grotesque_helmet/preview.png",
+  "turntable_image": "assets/heritage/tds_grotesque_helmet/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36320,
+      "vertices": 1446,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "43d4b049056965d4f5ac0ce39b620e68ac50e3cef33ff9488ee20dbdf43b92a0",
+      "repo_file": "assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10848560,
+      "vertices": 451980,
+      "triangles": 150660,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5929519e64b25a46f11fb334f495cda5cefef27c9671053ec5abc398776527ea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 10848560,
+      "vertices": 451980,
+      "triangles": 150660,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5929519e64b25a46f11fb334f495cda5cefef27c9671053ec5abc398776527ea"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 32075564,
+      "vertices": 75263,
+      "triangles": 150660,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "441a1201fe89702798f595fbae0132e02149e6d807f8740cd5d430dedaa7c3ef"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4125348,
+      "vertices": 451980,
+      "triangles": 150660,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "119057a944da6e9ee3880ade629c5aed18b0d00ab9c70291c0e0c0b9792a49f7",
+      "repo_file": "assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4125528,
+      "vertices": 451980,
+      "triangles": 150660,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8bff1215c7f7ce61abc634832bfaa4477d68b9a25db808d000d7f1228f3fc292",
+      "repo_file": "assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_web.glb"
+    }
+  }
+}

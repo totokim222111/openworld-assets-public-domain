@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_thetis",
+  "name": "Thetis",
+  "name_ko": "Thetis (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Ferdinandeum Innsbruck via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Ferdinandeum Innsbruck).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Ferdinandeum Innsbruck",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Ferdinandeum Innsbruck",
+  "source_url": "https://threedscans.com/ferdinandeum-innsbruck/thetis/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2021/03/Thetis.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Thetis' courtesy of Ferdinandeum Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/ferdinandeum-innsbruck/thetis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Thetis' courtesy of Ferdinandeum Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/ferdinandeum-innsbruck/thetis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 79990,
+    "triangles": 160002,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3729,
+        0,
+        -0.7502
+      ],
+      "max": [
+        0.3729,
+        1.65,
+        0.7502
+      ],
+      "size": [
+        0.7459,
+        1.65,
+        1.5003
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 37,857,592 B (160,002 tris) -> WEB 4,240,256 B (160,000 tris, meshopt) / VR 4,240,084 B (160,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6d75289a6d2a948481bc36e5c7ee9c250876aa6e5cffc711af4732de4987e6a8",
+  "downloaded_at": "2026-12-22T06:28:29Z",
+  "verified_at": "2026-12-22T06:28:29Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_thetis/preview.png",
+  "turntable_image": "assets/heritage/tds_thetis/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 39292,
+      "vertices": 1592,
+      "triangles": 3200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "04c76850e8f4099659ce144ef8d4a1497c3e11c1f217e544d75a55bc9031160d",
+      "repo_file": "assets/heritage/tds_thetis/tds_thetis_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_thetis/tds_thetis_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11521176,
+      "vertices": 480006,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8af261be4f0d12c09a0d59e9a1692e594b6457279c529e64d03e1858213d4742"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 11521176,
+      "vertices": 480006,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8af261be4f0d12c09a0d59e9a1692e594b6457279c529e64d03e1858213d4742"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 37857592,
+      "vertices": 79990,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6d75289a6d2a948481bc36e5c7ee9c250876aa6e5cffc711af4732de4987e6a8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4240084,
+      "vertices": 480000,
+      "triangles": 160000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5deeb27be5d6a0757c5834e0874b3bd062e72d97d66ed0d5855fb8830f1d0169",
+      "repo_file": "assets/heritage/tds_thetis/tds_thetis_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_thetis/tds_thetis_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4240256,
+      "vertices": 480000,
+      "triangles": 160000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c5713c534034391e990be9e5d7fb1f53ad5a662383f900d883c16114c3050b56",
+      "repo_file": "assets/heritage/tds_thetis/tds_thetis_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_thetis/tds_thetis_web.glb"
+    }
+  }
+}

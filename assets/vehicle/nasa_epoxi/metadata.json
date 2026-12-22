@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_epoxi",
+  "name": "NASA EPOXI",
+  "name_ko": "NASA EPOXI 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Deep Impact (EPOXI)/EPOXI.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Deep Impact (EPOXI)/EPOXI.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deep%20Impact%20%28EPOXI%29/EPOXI.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Deep%20Impact%20%28EPOXI%29/EPOXI.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA EPOXI' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deep%20Impact%20%28EPOXI%29/EPOXI.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA EPOXI' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deep%20Impact%20%28EPOXI%29/EPOXI.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 23935,
+    "triangles": 27631,
+    "materials": 9,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.4378,
+        0,
+        -1.9563
+      ],
+      "max": [
+        1.4378,
+        1.9888,
+        1.9563
+      ],
+      "size": [
+        2.8755,
+        1.9888,
+        3.9126
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,870,776 B (27,631 tris) -> WEB 763,028 B (27,619 tris, meshopt) / VR 603,428 B (17,999 tris, 9 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bbf25a4bc5a43fd7f40f4312c04d778568a5007fb03362e4766ce325df71fe4d",
+  "downloaded_at": "2026-12-22T06:20:33Z",
+  "verified_at": "2026-12-22T06:20:33Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "epoxi"
+  ],
+  "preview_image": "assets/vehicle/nasa_epoxi/preview.png",
+  "turntable_image": "assets/vehicle/nasa_epoxi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26164,
+      "vertices": 8165,
+      "triangles": 5212,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "31f8f950504613e6d962075a844e338490fd483dae09b540c881a74c2d679574",
+      "repo_file": "assets/vehicle/nasa_epoxi/nasa_epoxi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_epoxi/nasa_epoxi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 401684,
+      "vertices": 23893,
+      "triangles": 27619,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "fd6ce108db8894c871a176e1d696c23b48e53931f1f312669875bd90cc5a55b8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 362368,
+      "vertices": 23893,
+      "triangles": 27619,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cdd39b6518399727e41eedd3f52a5f7e30289390fa3018bd04ce243c10d8e1a7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2870776,
+      "vertices": 23935,
+      "triangles": 27631,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "bbf25a4bc5a43fd7f40f4312c04d778568a5007fb03362e4766ce325df71fe4d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 603428,
+      "vertices": 17024,
+      "triangles": 17999,
+      "draw_calls": 9,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8728c6a5186ce2bcf64f1b82ba9ec129e2b6a248d1c4a711dffc54b715c9ea6c",
+      "repo_file": "assets/vehicle/nasa_epoxi/nasa_epoxi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_epoxi/nasa_epoxi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 763028,
+      "vertices": 23893,
+      "triangles": 27619,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3830b044238f0a57a4766025dade06cd2677b9f9fd6fa10f89aba9b611776c98",
+      "repo_file": "assets/vehicle/nasa_epoxi/nasa_epoxi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_epoxi/nasa_epoxi_web.glb"
+    }
+  }
+}

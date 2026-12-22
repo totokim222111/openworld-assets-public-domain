@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mercury_surface_space_environment_geochemi",
+  "name": "NASA MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER)",
+  "name_ko": "NASA MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER)/MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER)/MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20%28MESSENGER%29/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20%28MESSENGER%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20%28MESSENGER%29/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20%28MESSENGER%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20%28MESSENGER%29/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20%28MESSENGER%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20%28MESSENGER%29/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20%28MESSENGER%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11226,
+    "triangles": 11572,
+    "materials": 10,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.638,
+        0,
+        -3.4784
+      ],
+      "max": [
+        2.638,
+        2.6395,
+        3.4784
+      ],
+      "size": [
+        5.2761,
+        2.6395,
+        6.9568
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,673,396 B (11,572 tris) -> WEB 412,620 B (11,572 tris, meshopt) / VR 392,220 B (11,572 tris, 11 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c0268bfed0910e68a54c45925aea8edfc6e479d8131a849de7949252e01b9875",
+  "downloaded_at": "2026-12-22T06:20:37Z",
+  "verified_at": "2026-12-22T06:20:37Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mercury_surface_space_environment_geochemi"
+  ],
+  "preview_image": "assets/vehicle/nasa_mercury_surface_space_environment_geochemi/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mercury_surface_space_environment_geochemi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10360,
+      "vertices": 2665,
+      "triangles": 2228,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "87d75312c7bb1a4302d7de04b92a074de570ad3d1ec90f44684630da3626dddd",
+      "repo_file": "assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 240984,
+      "vertices": 11215,
+      "triangles": 11572,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7ce4cd04e792f939d77981428235920d1ef4864146ceaf146ebb9f23d26598ef"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 214764,
+      "vertices": 11215,
+      "triangles": 11572,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d08cbebe028abe9f8a8551838eb8375fbd536a1172b45285a36314f903541ca5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2673396,
+      "vertices": 11226,
+      "triangles": 11572,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c0268bfed0910e68a54c45925aea8edfc6e479d8131a849de7949252e01b9875"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 392220,
+      "vertices": 11215,
+      "triangles": 11572,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "dc1f58b3c69ad0e08d2def9c20cf6e0278230b3202292dac63932c9aeb003f95",
+      "repo_file": "assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 412620,
+      "vertices": 11215,
+      "triangles": 11572,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e9ea23df814d83db0e8918e345d1a24cf176820efefe9f36d5b058487b263ca0",
+      "repo_file": "assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_web.glb"
+    }
+  }
+}

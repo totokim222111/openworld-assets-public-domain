@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_striding_eagle",
+  "name": "Striding Eagle",
+  "name_ko": "Striding Eagle (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Saint Louis Art Museum via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Saint Louis Art Museum).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Saint Louis Art Museum",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Saint Louis Art Museum",
+  "source_url": "https://threedscans.com/saint-louis-art-museum/striding-eagle/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2019/02/Eagle_custom_Normals.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Striding Eagle' courtesy of Saint Louis Art Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/saint-louis-art-museum/striding-eagle/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Striding Eagle' courtesy of Saint Louis Art Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/saint-louis-art-museum/striding-eagle/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 39998,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6262,
+        0,
+        -0.6053
+      ],
+      "max": [
+        0.6262,
+        1.65,
+        0.6053
+      ],
+      "size": [
+        1.2524,
+        1.65,
+        1.2107
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,204,573 B (80,000 tris) -> WEB 2,020,608 B (80,000 tris, meshopt) / VR 2,100,512 B (79,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3049a32e9e2fce535e1cab6df95f9294b7763d691ee3772ab985beeb664d921c",
+  "downloaded_at": "2026-12-22T06:52:55Z",
+  "verified_at": "2026-12-22T06:52:55Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_striding_eagle/preview.png",
+  "turntable_image": "assets/heritage/tds_striding_eagle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20164,
+      "vertices": 798,
+      "triangles": 1600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bfa190513bc4585bcc3a4794f43a693d54c69d3470d085f19bd63b2854b34e47",
+      "repo_file": "assets/heritage/tds_striding_eagle/tds_striding_eagle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_striding_eagle/tds_striding_eagle_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761032,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be44ed7c3478cc414738c0d459a98fbe79f542a97573b6118d89f71825447cde"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761032,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be44ed7c3478cc414738c0d459a98fbe79f542a97573b6118d89f71825447cde"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 11204573,
+      "vertices": 39998,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3049a32e9e2fce535e1cab6df95f9294b7763d691ee3772ab985beeb664d921c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2100512,
+      "vertices": 239954,
+      "triangles": 79996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5aa75df39330606e344f0563e4bb1fe0fa8490d74e56a66efc4e0678ac8d83a7",
+      "repo_file": "assets/heritage/tds_striding_eagle/tds_striding_eagle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_striding_eagle/tds_striding_eagle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2020608,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "15aa0648971f960e068301b8221e226253d8bbfc19651b5be149e63edbe4a2a4",
+      "repo_file": "assets/heritage/tds_striding_eagle/tds_striding_eagle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_striding_eagle/tds_striding_eagle_web.glb"
+    }
+  }
+}

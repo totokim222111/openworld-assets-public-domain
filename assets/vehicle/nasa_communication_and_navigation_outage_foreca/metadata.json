@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_communication_and_navigation_outage_foreca",
+  "name": "NASA Communication and Navigation Outage Forecast System (CNOFS)",
+  "name_ko": "NASA Communication and Navigation Outage Forecast System (CNOFS) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Communication and Navigation Outage Forecast System (CNOFS)/Communication and Navigation Outage Forecast System (CNOFS).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Communication and Navigation Outage Forecast System (CNOFS)/Communication and Navigation Outage Forecast System (CNOFS).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Communication%20and%20Navigation%20Outage%20Forecast%20System%20%28CNOFS%29/Communication%20and%20Navigation%20Outage%20Forecast%20System%20%28CNOFS%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Communication%20and%20Navigation%20Outage%20Forecast%20System%20%28CNOFS%29/Communication%20and%20Navigation%20Outage%20Forecast%20System%20%28CNOFS%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Communication and Navigation Outage Forecast System (CNOFS)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Communication%20and%20Navigation%20Outage%20Forecast%20System%20%28CNOFS%29/Communication%20and%20Navigation%20Outage%20Forecast%20System%20%28CNOFS%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Communication and Navigation Outage Forecast System (CNOFS)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Communication%20and%20Navigation%20Outage%20Forecast%20System%20%28CNOFS%29/Communication%20and%20Navigation%20Outage%20Forecast%20System%20%28CNOFS%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 908889,
+    "triangles": 302963,
+    "materials": 25,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4789,
+        0,
+        -0.4842
+      ],
+      "max": [
+        0.4789,
+        1.477,
+        0.4842
+      ],
+      "size": [
+        0.9579,
+        1.477,
+        0.9684
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,484,180 B (302,963 tris) -> WEB 1,053,892 B (67,692 tris, meshopt) / VR 998,024 B (64,847 tris, 20 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2d4f6c296b59daa80b668c8d51481771648964bfa41c88fbf232c44f19618fbb",
+  "downloaded_at": "2026-12-22T06:24:43Z",
+  "verified_at": "2026-12-22T06:24:43Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "communication_and_navigation_outage_foreca"
+  ],
+  "preview_image": "assets/vehicle/nasa_communication_and_navigation_outage_foreca/preview.png",
+  "turntable_image": "assets/vehicle/nasa_communication_and_navigation_outage_foreca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 156496,
+      "vertices": 112392,
+      "triangles": 62813,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed6714b901b35e75d94b674319d158af7370e230e6522b9f75bc73110d6aad88",
+      "repo_file": "assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 241704,
+      "vertices": 133462,
+      "triangles": 73792,
+      "draw_calls": 25,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c333745a29fabbb8886b9b6982ee4f5146c4bf8ccac8932138beacfdcaf173a5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 241704,
+      "vertices": 133462,
+      "triangles": 73792,
+      "draw_calls": 25,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c333745a29fabbb8886b9b6982ee4f5146c4bf8ccac8932138beacfdcaf173a5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1484180,
+      "vertices": 908889,
+      "triangles": 302963,
+      "draw_calls": 25,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2d4f6c296b59daa80b668c8d51481771648964bfa41c88fbf232c44f19618fbb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 998024,
+      "vertices": 116088,
+      "triangles": 64847,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1906d7d696c8356b41714fd10f7bc985e47bd59fcf5aa4c9ffa4d091c76ba64c",
+      "repo_file": "assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1053892,
+      "vertices": 121745,
+      "triangles": 67692,
+      "draw_calls": 25,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "58f0244441aa642672851a2babeefda066fe9211b06d9eb92052d2bf3cf835dc",
+      "repo_file": "assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_web.glb"
+    }
+  }
+}

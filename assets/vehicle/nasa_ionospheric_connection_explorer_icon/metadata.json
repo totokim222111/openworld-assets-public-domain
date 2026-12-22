@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_ionospheric_connection_explorer_icon",
+  "name": "NASA Ionospheric Connection Explorer (ICON)",
+  "name_ko": "NASA Ionospheric Connection Explorer (ICON) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Ionospheric Connection Explorer (ICON)/Ionospheric Connection Explorer (ICON).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Ionospheric Connection Explorer (ICON)/Ionospheric Connection Explorer (ICON).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ionospheric%20Connection%20Explorer%20%28ICON%29/Ionospheric%20Connection%20Explorer%20%28ICON%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Ionospheric%20Connection%20Explorer%20%28ICON%29/Ionospheric%20Connection%20Explorer%20%28ICON%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Ionospheric Connection Explorer (ICON)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ionospheric%20Connection%20Explorer%20%28ICON%29/Ionospheric%20Connection%20Explorer%20%28ICON%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Ionospheric Connection Explorer (ICON)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ionospheric%20Connection%20Explorer%20%28ICON%29/Ionospheric%20Connection%20Explorer%20%28ICON%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 963753,
+    "triangles": 321251,
+    "materials": 25,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.439,
+        0,
+        -1.6126
+      ],
+      "max": [
+        0.439,
+        1.7776,
+        1.6126
+      ],
+      "size": [
+        0.8779,
+        1.7776,
+        3.2251
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 2,619,708 B (321,251 tris) -> WEB 3,692,372 B (243,732 tris, meshopt) / VR 3,608,992 B (238,535 tris, 22 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1582612097f332d6c171f7e5bff11f17731400c6cf805536ad6b58806619b060",
+  "downloaded_at": "2026-12-22T06:21:17Z",
+  "verified_at": "2026-12-22T06:21:17Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "ionospheric_connection_explorer_icon"
+  ],
+  "preview_image": "assets/vehicle/nasa_ionospheric_connection_explorer_icon/preview.png",
+  "turntable_image": "assets/vehicle/nasa_ionospheric_connection_explorer_icon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 663720,
+      "vertices": 461023,
+      "triangles": 235826,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5781f46e6d4757a9fdd07b903b7f3c6f54affc94f4bb6acfc91f6a6e1139c4df",
+      "repo_file": "assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 834324,
+      "vertices": 511141,
+      "triangles": 258185,
+      "draw_calls": 25,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "626ef11bcaf26eecd33f2216dc43790aabdd55c54c8cf755836b8fb067738ea4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 938640,
+      "vertices": 569998,
+      "triangles": 309982,
+      "draw_calls": 25,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "792d0bc15ec17736b41d7cd71f7ca4f0840bcc134a2740127569ac95c0172cf6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2619708,
+      "vertices": 963753,
+      "triangles": 321251,
+      "draw_calls": 25,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1582612097f332d6c171f7e5bff11f17731400c6cf805536ad6b58806619b060"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3608992,
+      "vertices": 468571,
+      "triangles": 238535,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bdbfbeb08c560619490619020a369a13f1ba5b851164f1d66dd03658edf47997",
+      "repo_file": "assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3692372,
+      "vertices": 484166,
+      "triangles": 243732,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "77276873633a27b33c75befcfc2f91131a1a71b00351119ac849668061db7bbf",
+      "repo_file": "assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_web.glb"
+    }
+  }
+}

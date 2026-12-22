@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_la_nymphe_salmacis",
+  "name": "La Nymphe Salmacis",
+  "name_ko": "La Nymphe Salmacis (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Nouveau Musee National De Monaco via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Nouveau Musee National De Monaco).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Nouveau Musee National De Monaco",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Nouveau Musee National De Monaco",
+  "source_url": "https://threedscans.com/nouveau-musee-national-de-monaco/la-nymphe-salmacis/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2018/04/NYMPH_fix1.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'La Nymphe Salmacis' courtesy of Nouveau Musee National De Monaco / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/nouveau-musee-national-de-monaco/la-nymphe-salmacis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'La Nymphe Salmacis' courtesy of Nouveau Musee National De Monaco / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/nouveau-musee-national-de-monaco/la-nymphe-salmacis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 39997,
+    "triangles": 79998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.5235
+      ],
+      "max": [
+        0.825,
+        1.4569,
+        0.5235
+      ],
+      "size": [
+        1.65,
+        1.4569,
+        1.0469
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 18,484,704 B (79,998 tris) -> WEB 2,099,148 B (79,998 tris, meshopt) / VR 2,179,256 B (79,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8877a169fbeb39fbb4b0a6aa51fa8f0bbc48500ba67080878ec9d47605a0c845",
+  "downloaded_at": "2026-12-22T07:01:25Z",
+  "verified_at": "2026-12-22T07:01:25Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_la_nymphe_salmacis/preview.png",
+  "turntable_image": "assets/heritage/tds_la_nymphe_salmacis/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20140,
+      "vertices": 797,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8abeb9c31614a8776184cc31383b2728906fd5f48f02347c58de18d924e0628b",
+      "repo_file": "assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760892,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "004ace0d03e8eea208fe0c337f60a34e812eaa9846b311399499593b560c3bd3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760892,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "004ace0d03e8eea208fe0c337f60a34e812eaa9846b311399499593b560c3bd3"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 18484704,
+      "vertices": 39997,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8877a169fbeb39fbb4b0a6aa51fa8f0bbc48500ba67080878ec9d47605a0c845"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2179256,
+      "vertices": 239991,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bf19a15a3495f4db6112ccfe4aeefee86bc7ea23eeaa29d16115be207884efc6",
+      "repo_file": "assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2099148,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "22f91afce81bba81cb413543d6ee67915be0906b1e004fa28cd6f9445673ba83",
+      "repo_file": "assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_web.glb"
+    }
+  }
+}

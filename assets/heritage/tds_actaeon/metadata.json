@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_actaeon",
+  "name": "Actaeon",
+  "name_ko": "Actaeon (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/actaeon/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2022/01/Actaeon.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Actaeon' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/actaeon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Actaeon' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/actaeon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 39999,
+    "triangles": 79998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5462,
+        0,
+        -0.249
+      ],
+      "max": [
+        0.5462,
+        1.65,
+        0.249
+      ],
+      "size": [
+        1.0923,
+        1.65,
+        0.498
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,102,496 B (79,998 tris) -> WEB 2,022,584 B (79,998 tris, meshopt) / VR 2,102,748 B (79,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2e7b9ffee933f5a3c69c36f2bd0e459b30aa5107d199ebe1d9e63bcdee04e3df",
+  "downloaded_at": "2026-12-22T06:25:34Z",
+  "verified_at": "2026-12-22T06:25:34Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_actaeon/preview.png",
+  "turntable_image": "assets/heritage/tds_actaeon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20168,
+      "vertices": 799,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ded9fd4d351eec347561e738758e97db8124d31954019809493a5bda2cbd104d",
+      "repo_file": "assets/heritage/tds_actaeon/tds_actaeon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_actaeon/tds_actaeon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760892,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed200302d66301bc8958122eba48107dd29e8b70445d61e4f754568a51c8f283"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760892,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed200302d66301bc8958122eba48107dd29e8b70445d61e4f754568a51c8f283"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4102496,
+      "vertices": 39999,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2e7b9ffee933f5a3c69c36f2bd0e459b30aa5107d199ebe1d9e63bcdee04e3df"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2102748,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "446a1d00915448a2a6a05c0a54445d3c9b43e86892a320152a3e1ddfecce2509",
+      "repo_file": "assets/heritage/tds_actaeon/tds_actaeon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_actaeon/tds_actaeon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2022584,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9b1e15e106e71dfc6d0f8d3bcefd320fed986ceccf92d805f1191ec8c3567f0b",
+      "repo_file": "assets/heritage/tds_actaeon/tds_actaeon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_actaeon/tds_actaeon_web.glb"
+    }
+  }
+}

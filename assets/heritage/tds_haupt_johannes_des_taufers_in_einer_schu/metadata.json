@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_haupt_johannes_des_taufers_in_einer_schu",
+  "name": "Haupt Johannes Des Taufers In Einer Schussel",
+  "name_ko": "Haupt Johannes Des Taufers In Einer Schussel (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Bode Museum via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Bode Museum).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Bode Museum",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Bode Museum",
+  "source_url": "https://threedscans.com/bode-museum/haupt-johannes-des-taufers-in-einer-schussel/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2019/12/John_the_Baptist.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Haupt Johannes Des Taufers In Einer Schussel' courtesy of Bode Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/bode-museum/haupt-johannes-des-taufers-in-einer-schussel/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Haupt Johannes Des Taufers In Einer Schussel' courtesy of Bode Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/bode-museum/haupt-johannes-des-taufers-in-einer-schussel/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 60001,
+    "triangles": 119998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.5058
+      ],
+      "max": [
+        0.825,
+        1.611,
+        0.5058
+      ],
+      "size": [
+        1.65,
+        1.611,
+        1.0116
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,454,676 B (119,998 tris) -> WEB 3,246,888 B (119,998 tris, meshopt) / VR 3,246,708 B (119,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6085bfbba6a07f4ee1cc3baaa7665eda853b4295462a2ec99e32d2f91564b7eb",
+  "downloaded_at": "2026-12-22T06:50:52Z",
+  "verified_at": "2026-12-22T06:50:52Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/preview.png",
+  "turntable_image": "assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 29792,
+      "vertices": 1201,
+      "triangles": 2398,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5103e5836467ca7c3ef093724729ea28a7141e5b3d24a9a864d6ca2a3e7d4952",
+      "repo_file": "assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8640892,
+      "vertices": 359994,
+      "triangles": 119998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "20f2867d8b1257483037ebbf8f079f093ea7784c0c881faa9bb896a050fd6692"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8640892,
+      "vertices": 359994,
+      "triangles": 119998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "20f2867d8b1257483037ebbf8f079f093ea7784c0c881faa9bb896a050fd6692"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 20454676,
+      "vertices": 60001,
+      "triangles": 119998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6085bfbba6a07f4ee1cc3baaa7665eda853b4295462a2ec99e32d2f91564b7eb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3246708,
+      "vertices": 359990,
+      "triangles": 119998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "da5aff315edf5db99a71652c8cb434e9af41ac1299e98f3e120ac5b3ae1ae48b",
+      "repo_file": "assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3246888,
+      "vertices": 359990,
+      "triangles": 119998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e69273b9e6f06d3259035550bbde9f39dda67e70660d7d035243b4ecfdde51dd",
+      "repo_file": "assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_web.glb"
+    }
+  }
+}

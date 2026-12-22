@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_portrait_of_a_man",
+  "name": "Portrait Of A Man",
+  "name_ko": "Portrait Of A Man (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/portrait-of-a-man/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2017/01/Bearded-Man.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Portrait Of A Man' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/portrait-of-a-man/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Portrait Of A Man' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/portrait-of-a-man/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 40002,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6073,
+        0,
+        -0.5384
+      ],
+      "max": [
+        0.6073,
+        1.65,
+        0.5384
+      ],
+      "size": [
+        1.2146,
+        1.65,
+        1.0768
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 38,424,835 B (80,000 tris) -> WEB 2,125,892 B (80,000 tris, meshopt) / VR 2,206,060 B (80,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f7617995041cd4f86754edfef14d797a838c0947ed29b2473104dea9939ed3f2",
+  "downloaded_at": "2026-12-22T07:05:40Z",
+  "verified_at": "2026-12-22T07:05:40Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_portrait_of_a_man/preview.png",
+  "turntable_image": "assets/heritage/tds_portrait_of_a_man/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20212,
+      "vertices": 802,
+      "triangles": 1600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "efe39ee1b39ac10f2bb69d0b448d7807447d196838c7692b3a1b220d9766e5af",
+      "repo_file": "assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "80fec20887c350b7060c3ba6c26f55a1440dcf70f989473f490c7117838b53a4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "80fec20887c350b7060c3ba6c26f55a1440dcf70f989473f490c7117838b53a4"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 38424835,
+      "vertices": 40002,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f7617995041cd4f86754edfef14d797a838c0947ed29b2473104dea9939ed3f2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2206060,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "788eaa4289d48f5666039e3575f4f5b418cdd476d9a797530a1e16172e8bd641",
+      "repo_file": "assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2125892,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d2672cdc25ed32431d718c558e14d590c17276a0d3b4fbb78e7340819ffcc49f",
+      "repo_file": "assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_web.glb"
+    }
+  }
+}

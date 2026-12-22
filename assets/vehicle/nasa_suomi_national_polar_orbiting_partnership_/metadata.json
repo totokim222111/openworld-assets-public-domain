@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_suomi_national_polar_orbiting_partnership_",
+  "name": "NASA Suomi National Polar orbiting Partnership (Suomi NPP)",
+  "name_ko": "NASA Suomi National Polar orbiting Partnership (Suomi NPP) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Suomi National Polar-orbiting Partnership (Suomi NPP)/Suomi National Polar-orbiting Partnership (Suomi NPP).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Suomi National Polar-orbiting Partnership (Suomi NPP)/Suomi National Polar-orbiting Partnership (Suomi NPP).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Suomi%20National%20Polar-orbiting%20Partnership%20%28Suomi%20NPP%29/Suomi%20National%20Polar-orbiting%20Partnership%20%28Suomi%20NPP%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Suomi%20National%20Polar-orbiting%20Partnership%20%28Suomi%20NPP%29/Suomi%20National%20Polar-orbiting%20Partnership%20%28Suomi%20NPP%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Suomi National Polar orbiting Partnership (Suomi NPP)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Suomi%20National%20Polar-orbiting%20Partnership%20%28Suomi%20NPP%29/Suomi%20National%20Polar-orbiting%20Partnership%20%28Suomi%20NPP%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Suomi National Polar orbiting Partnership (Suomi NPP)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Suomi%20National%20Polar-orbiting%20Partnership%20%28Suomi%20NPP%29/Suomi%20National%20Polar-orbiting%20Partnership%20%28Suomi%20NPP%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 4037,
+    "triangles": 4024,
+    "materials": 6,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2843,
+        0,
+        -4.4794
+      ],
+      "max": [
+        1.2843,
+        4.1833,
+        4.4794
+      ],
+      "size": [
+        2.5687,
+        4.1833,
+        8.9588
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,283,576 B (4,024 tris) -> WEB 222,532 B (4,016 tris, meshopt) / VR 204,492 B (4,016 tris, 5 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "885278277ed8fa864368803b7da2046292754bff01033055d56fe86e8b951ee4",
+  "downloaded_at": "2026-12-22T06:21:30Z",
+  "verified_at": "2026-12-22T06:21:30Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "suomi_national_polar_orbiting_partnership_"
+  ],
+  "preview_image": "assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/preview.png",
+  "turntable_image": "assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7396,
+      "vertices": 1858,
+      "triangles": 1295,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e58d0f936673c42432bbcf2687f18c5e86b42595a7c66a7ba7f5574c4c1f055d",
+      "repo_file": "assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 156444,
+      "vertices": 4027,
+      "triangles": 4016,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ead2a077eca84a0f553fd87a578bc1007a124a1d8c3b4cc402e5b00f255a08a6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 137616,
+      "vertices": 4027,
+      "triangles": 4016,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "685664bf35b9b38c5ba84c4f45ca000d655e07c68f6f544ddd031f66a64c3c72"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2283576,
+      "vertices": 4037,
+      "triangles": 4024,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "885278277ed8fa864368803b7da2046292754bff01033055d56fe86e8b951ee4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 204492,
+      "vertices": 4027,
+      "triangles": 4016,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "270b68376ad39eea8cd31440339b79438b5161ea82e3b0071ea2e39da90af624",
+      "repo_file": "assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 222532,
+      "vertices": 4027,
+      "triangles": 4016,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "da3cd8607f0aedfcf0fdc9b58f78b9ea0af5f6cfe52f198f2b75904a29206499",
+      "repo_file": "assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__web.glb"
+    }
+  }
+}

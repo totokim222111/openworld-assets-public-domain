@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_pan_et_oursons",
+  "name": "Pan Et Oursons",
+  "name_ko": "Pan Et Oursons (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/pan-et-oursons/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2017/07/pan_edited_.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Pan Et Oursons' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/pan-et-oursons/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Pan Et Oursons' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/pan-et-oursons/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 95981,
+    "triangles": 192002,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3087,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3087,
+        0.715,
+        0.825
+      ],
+      "size": [
+        0.6174,
+        0.715,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 39,319,443 B (192,002 tris) -> WEB 5,040,676 B (191,980 tris, meshopt) / VR 5,040,496 B (191,980 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "437b024a9d75a23698963c7d0952f7535abb30d6a0605f136a6a7fd4f2977fe8",
+  "downloaded_at": "2026-12-22T07:03:49Z",
+  "verified_at": "2026-12-22T07:03:49Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_pan_et_oursons/preview.png",
+  "turntable_image": "assets/heritage/tds_pan_et_oursons/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 46812,
+      "vertices": 1899,
+      "triangles": 3838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fb403d34ed7df2a8ef37f1372488764cb3669b27604d277978f97c3c4d2058ad",
+      "repo_file": "assets/heritage/tds_pan_et_oursons/tds_pan_et_oursons_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_pan_et_oursons/tds_pan_et_oursons_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 13825184,
+      "vertices": 576006,
+      "triangles": 192002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a290d57778f3a4e0b85e8eb1ad66cd83753ce75f553e51c1c497a73ffcba0492"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13825184,
+      "vertices": 576006,
+      "triangles": 192002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a290d57778f3a4e0b85e8eb1ad66cd83753ce75f553e51c1c497a73ffcba0492"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 39319443,
+      "vertices": 95981,
+      "triangles": 192002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "437b024a9d75a23698963c7d0952f7535abb30d6a0605f136a6a7fd4f2977fe8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5040496,
+      "vertices": 575940,
+      "triangles": 191980,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4f454ad53a299d44928edf51ba47dc233ec0f2d8164c83fd9735bcfb661187ab",
+      "repo_file": "assets/heritage/tds_pan_et_oursons/tds_pan_et_oursons_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_pan_et_oursons/tds_pan_et_oursons_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5040676,
+      "vertices": 575940,
+      "triangles": 191980,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "28005029fdd923a4260cee7095ef31e7c46e00ab9d293ef23907514f2f8e24c0",
+      "repo_file": "assets/heritage/tds_pan_et_oursons/tds_pan_et_oursons_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_pan_et_oursons/tds_pan_et_oursons_web.glb"
+    }
+  }
+}

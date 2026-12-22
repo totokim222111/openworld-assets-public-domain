@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_solid_rocket_booster",
+  "name": "NASA Solid Rocket Booster",
+  "name_ko": "NASA Solid Rocket Booster 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Space Shuttle Parts/Solid Rocket Booster.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Space Shuttle Parts/Solid Rocket Booster.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20Parts/Solid%20Rocket%20Booster.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Space%20Shuttle%20Parts/Solid%20Rocket%20Booster.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Solid Rocket Booster' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20Parts/Solid%20Rocket%20Booster.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Solid Rocket Booster' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20Parts/Solid%20Rocket%20Booster.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12408,
+    "triangles": 4136,
+    "materials": 1,
+    "texture_resolution": 3600,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8906,
+        0,
+        -0.1147
+      ],
+      "max": [
+        0.8906,
+        0.2294,
+        0.1147
+      ],
+      "size": [
+        1.7812,
+        0.2294,
+        0.2294
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 86.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 2,665,460 B (4,136 tris) -> WEB 178,560 B (4,136 tris, meshopt) / VR 173,152 B (4,136 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eb68e0c9e4c492e9e013f84746863a21e1fb9df6b74310f8bcb8daa53585a68d",
+  "downloaded_at": "2026-12-22T06:20:52Z",
+  "verified_at": "2026-12-22T06:20:52Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "solid_rocket_booster"
+  ],
+  "preview_image": "assets/vehicle/nasa_solid_rocket_booster/preview.png",
+  "turntable_image": "assets/vehicle/nasa_solid_rocket_booster/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 168152,
+      "vertices": 5995,
+      "triangles": 3846,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5d1b6bcc8712d0f868adacdcb45309541d8b9a886d5c72292b69a68ce481471c",
+      "repo_file": "assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 441516,
+      "vertices": 12408,
+      "triangles": 4136,
+      "draw_calls": 1,
+      "texture_max_res": 3600,
+      "compression": "none",
+      "checksum": "a6316ab54e91f61f9efb7a162345e12b8a5a298dbcbd0a7c678d92cbf9376cb8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 439872,
+      "vertices": 12408,
+      "triangles": 4136,
+      "draw_calls": 1,
+      "texture_max_res": 3600,
+      "compression": "none",
+      "checksum": "b51ab0d8c6b77599e39a384716c11a9dbf7ba2d41abe2d3d7dd86b0c375f88ab"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2665460,
+      "vertices": 12408,
+      "triangles": 4136,
+      "draw_calls": 1,
+      "texture_max_res": 3600,
+      "compression": "original",
+      "checksum": "eb68e0c9e4c492e9e013f84746863a21e1fb9df6b74310f8bcb8daa53585a68d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 173152,
+      "vertices": 12408,
+      "triangles": 4136,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d6234885711e594e622ce1bfaac8d6ab46b3b0b137bdc7a366b015231eb44f7e",
+      "repo_file": "assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 178560,
+      "vertices": 12408,
+      "triangles": 4136,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "b03ad5ed5744ccd2d0b33e2cf9f3e8d6a7c29ebb5bf5d9a2d153851363df8edc",
+      "repo_file": "assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_web.glb"
+    }
+  }
+}

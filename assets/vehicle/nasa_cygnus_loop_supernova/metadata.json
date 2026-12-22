@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_cygnus_loop_supernova",
+  "name": "NASA Cygnus Loop Supernova",
+  "name_ko": "NASA Cygnus Loop Supernova 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Cygnus Loop Supernova/Cygnus Loop Supernova.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Cygnus Loop Supernova/Cygnus Loop Supernova.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cygnus%20Loop%20Supernova/Cygnus%20Loop%20Supernova.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Cygnus%20Loop%20Supernova/Cygnus%20Loop%20Supernova.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Cygnus Loop Supernova' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cygnus%20Loop%20Supernova/Cygnus%20Loop%20Supernova.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Cygnus Loop Supernova' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cygnus%20Loop%20Supernova/Cygnus%20Loop%20Supernova.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 820639,
+    "triangles": 285088,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -12.921,
+        0,
+        -12.7885
+      ],
+      "max": [
+        12.921,
+        13.9897,
+        12.7885
+      ],
+      "size": [
+        25.842,
+        13.9897,
+        25.5771
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,888,172 B (285,088 tris) -> WEB 7,501,200 B (269,744 tris, meshopt) / VR 7,501,056 B (269,744 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9a8ad57446daa970ed8b2b269f2953662dff46910e9b85d7273014d7d16a2a5b",
+  "downloaded_at": "2026-12-22T06:20:26Z",
+  "verified_at": "2026-12-22T06:20:26Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cygnus_loop_supernova"
+  ],
+  "preview_image": "assets/vehicle/nasa_cygnus_loop_supernova/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cygnus_loop_supernova/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1111372,
+      "vertices": 798641,
+      "triangles": 269744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2c13eba989dbc66d9c6c42236f4761150cb7054e18ddefba19a1a1423bdfcb69",
+      "repo_file": "assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1111500,
+      "vertices": 798641,
+      "triangles": 269744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3821652e4403929b53a5367b10c32187463fb93961a0b2ecb1ffa0aae2317fd5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1133244,
+      "vertices": 806691,
+      "triangles": 285088,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "252256459c564ed55c243d0df49541df1ea97434162a9dfdf9551a86bcb3bdb4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2888172,
+      "vertices": 820639,
+      "triangles": 285088,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9a8ad57446daa970ed8b2b269f2953662dff46910e9b85d7273014d7d16a2a5b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7501056,
+      "vertices": 798641,
+      "triangles": 269744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3006064484d15729da46b1b86732bd0366780f7d47ce69b097ddc50637dde051",
+      "repo_file": "assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7501200,
+      "vertices": 798641,
+      "triangles": 269744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1bc1759be96b3fd9f811f13f8806b10aa4a09c27e20912b7fd86b9e299d3b72f",
+      "repo_file": "assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_web.glb"
+    }
+  }
+}

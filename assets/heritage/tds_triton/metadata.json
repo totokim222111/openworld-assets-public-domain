@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_triton",
+  "name": "Triton",
+  "name_ko": "Triton (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Ferdinandeum Innsbruck via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Ferdinandeum Innsbruck).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Ferdinandeum Innsbruck",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Ferdinandeum Innsbruck",
+  "source_url": "https://threedscans.com/ferdinandeum-innsbruck/triton/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2020/08/200720_Triton-2.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Triton' courtesy of Ferdinandeum Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/ferdinandeum-innsbruck/triton/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Triton' courtesy of Ferdinandeum Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/ferdinandeum-innsbruck/triton/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 79987,
+    "triangles": 160002,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4918,
+        0,
+        -0.4923
+      ],
+      "max": [
+        0.4918,
+        1.65,
+        0.4923
+      ],
+      "size": [
+        0.9835,
+        1.65,
+        0.9845
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 38,164,529 B (160,002 tris) -> WEB 4,209,744 B (160,002 tris, meshopt) / VR 4,209,568 B (160,002 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c38088153e9b2d0cb0ab9ca8cd77e2d4f6d49b6f8533722f3ef41beef070e8ed",
+  "downloaded_at": "2026-12-22T06:33:23Z",
+  "verified_at": "2026-12-22T06:33:23Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_triton/preview.png",
+  "turntable_image": "assets/heritage/tds_triton/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 39248,
+      "vertices": 1588,
+      "triangles": 3200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "281a5f27ad27b32a556eb76b5b8bf292a623d0abf79ccb68e7a7937d5763ccf5",
+      "repo_file": "assets/heritage/tds_triton/tds_triton_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_triton/tds_triton_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11521180,
+      "vertices": 480006,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e0a31f46e58fbdd1759860328288f4d1f56d661ed78936309c4343a5c9e97426"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 11521180,
+      "vertices": 480006,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e0a31f46e58fbdd1759860328288f4d1f56d661ed78936309c4343a5c9e97426"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 38164529,
+      "vertices": 79987,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c38088153e9b2d0cb0ab9ca8cd77e2d4f6d49b6f8533722f3ef41beef070e8ed"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4209568,
+      "vertices": 480006,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e6addda429f134c5def4fcc00c91b0e7c49d19253c2cb28f059043b2d2fb0d89",
+      "repo_file": "assets/heritage/tds_triton/tds_triton_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_triton/tds_triton_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4209744,
+      "vertices": 480006,
+      "triangles": 160002,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cb0f041ac6494ccc2bc89d11cf2c7f89ee41386d965f3fdb4236721dbb5a7788",
+      "repo_file": "assets/heritage/tds_triton/tds_triton_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_triton/tds_triton_web.glb"
+    }
+  }
+}

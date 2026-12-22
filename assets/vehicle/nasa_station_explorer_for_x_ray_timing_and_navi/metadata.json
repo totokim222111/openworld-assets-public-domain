@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_station_explorer_for_x_ray_timing_and_navi",
+  "name": "NASA Station Explorer for X Ray Timing and Navigation (SEXTANT)",
+  "name_ko": "NASA Station Explorer for X Ray Timing and Navigation (SEXTANT) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Station Explorer for X-Ray Timing and Navigation (SEXTANT)/Station Explorer for X-Ray Timing and Navigation (SEXTANT).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Station Explorer for X-Ray Timing and Navigation (SEXTANT)/Station Explorer for X-Ray Timing and Navigation (SEXTANT).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Station%20Explorer%20for%20X-Ray%20Timing%20and%20Navigation%20%28SEXTANT%29/Station%20Explorer%20for%20X-Ray%20Timing%20and%20Navigation%20%28SEXTANT%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Station%20Explorer%20for%20X-Ray%20Timing%20and%20Navigation%20%28SEXTANT%29/Station%20Explorer%20for%20X-Ray%20Timing%20and%20Navigation%20%28SEXTANT%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Station Explorer for X Ray Timing and Navigation (SEXTANT)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Station%20Explorer%20for%20X-Ray%20Timing%20and%20Navigation%20%28SEXTANT%29/Station%20Explorer%20for%20X-Ray%20Timing%20and%20Navigation%20%28SEXTANT%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Station Explorer for X Ray Timing and Navigation (SEXTANT)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Station%20Explorer%20for%20X-Ray%20Timing%20and%20Navigation%20%28SEXTANT%29/Station%20Explorer%20for%20X-Ray%20Timing%20and%20Navigation%20%28SEXTANT%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1024164,
+    "triangles": 341388,
+    "materials": 10,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5803,
+        0,
+        -0.7938
+      ],
+      "max": [
+        0.5803,
+        1.055,
+        0.7938
+      ],
+      "size": [
+        1.1605,
+        1.055,
+        1.5875
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 2,632,772 B (341,388 tris) -> WEB 3,951,568 B (339,407 tris, meshopt) / VR 3,932,800 B (339,407 tris, 7 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "349f31f9a897ec1d9b5c8f1ea5abce90bfeb0889c52b2b535c3d556312d1d9e4",
+  "downloaded_at": "2026-12-22T06:21:03Z",
+  "verified_at": "2026-12-22T06:21:03Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "station_explorer_for_x_ray_timing_and_navi"
+  ],
+  "preview_image": "assets/vehicle/nasa_station_explorer_for_x_ray_timing_and_navi/preview.png",
+  "turntable_image": "assets/vehicle/nasa_station_explorer_for_x_ray_timing_and_navi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 833880,
+      "vertices": 519750,
+      "triangles": 339246,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4317663abdf19e83ac42c823227a1ef897f380a04600540147b6c652871b43c4",
+      "repo_file": "assets/vehicle/nasa_station_explorer_for_x_ray_timing_and_navi/nasa_station_explorer_for_x_ray_timing_and_navi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_station_explorer_for_x_ray_timing_and_navi/nasa_station_explorer_for_x_ray_timing_and_navi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 853776,
+      "vertices": 519947,
+      "triangles": 339412,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "daf5cf58dc2985b306814b1941a38f60b3fb6d16aa0c2d596d9518928e326fbb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 858532,
+      "vertices": 523872,
+      "triangles": 340508,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e8b46cab9b969bba201bca17e0362554aa04b41de13910e254e8ade75f4ddf17"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2632772,
+      "vertices": 1024164,
+      "triangles": 341388,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "349f31f9a897ec1d9b5c8f1ea5abce90bfeb0889c52b2b535c3d556312d1d9e4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3932800,
+      "vertices": 519942,
+      "triangles": 339407,
+      "draw_calls": 7,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "43f609a654e8b9555f04d7ba8e5cbd3cd436a8a47cb8379c49e51ca1e274185d",
+      "repo_file": "assets/vehicle/nasa_station_explorer_for_x_ray_timing_and_navi/nasa_station_explorer_for_x_ray_timing_and_navi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_station_explorer_for_x_ray_timing_and_navi/nasa_station_explorer_for_x_ray_timing_and_navi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3951568,
+      "vertices": 519942,
+      "triangles": 339407,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "619399bd21cbf4978cb91d8f49bad6ff1380eeaf8173c5f9633241daa1e87f66",
+      "repo_file": "assets/vehicle/nasa_station_explorer_for_x_ray_timing_and_navi/nasa_station_explorer_for_x_ray_timing_and_navi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_station_explorer_for_x_ray_timing_and_navi/nasa_station_explorer_for_x_ray_timing_and_navi_web.glb"
+    }
+  }
+}
