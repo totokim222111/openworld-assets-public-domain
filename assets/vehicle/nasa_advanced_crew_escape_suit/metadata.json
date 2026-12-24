@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_advanced_crew_escape_suit",
+  "name": "NASA Advanced Crew Escape Suit",
+  "name_ko": "NASA Advanced Crew Escape Suit 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Advanced Crew Escape Suit/Advanced Crew Escape Suit.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Advanced Crew Escape Suit/Advanced Crew Escape Suit.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Advanced%20Crew%20Escape%20Suit/Advanced%20Crew%20Escape%20Suit.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Advanced%20Crew%20Escape%20Suit/Advanced%20Crew%20Escape%20Suit.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Advanced Crew Escape Suit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Advanced%20Crew%20Escape%20Suit/Advanced%20Crew%20Escape%20Suit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Advanced Crew Escape Suit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Advanced%20Crew%20Escape%20Suit/Advanced%20Crew%20Escape%20Suit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 126027,
+    "triangles": 88872,
+    "materials": 14,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4436,
+        0,
+        -0.2774
+      ],
+      "max": [
+        0.4436,
+        1.9958,
+        0.2774
+      ],
+      "size": [
+        0.8871,
+        1.9958,
+        0.5549
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 858,408 B (88,872 tris) -> WEB 549,960 B (53,933 tris, meshopt) / VR 340,176 B (32,932 tris, 14 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6017772d557c30ea86e2e3a7651ad2089499f3d0c577b983467650616bfaebeb",
+  "downloaded_at": "2026-12-24T08:11:06Z",
+  "verified_at": "2026-12-24T08:11:06Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "advanced_crew_escape_suit"
+  ],
+  "preview_image": "assets/vehicle/nasa_advanced_crew_escape_suit/preview.png",
+  "turntable_image": "assets/vehicle/nasa_advanced_crew_escape_suit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 71164,
+      "vertices": 6839,
+      "triangles": 23434,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1896bf3db0ce05e38eff5b93174dca5dda9049c4c5ca66b5959c2a891fe156ae",
+      "repo_file": "assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 256992,
+      "vertices": 55176,
+      "triangles": 88174,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fb10a2f2b5c5b64ae65306b44267d32fac66d53216247b10e1a9d022115f5063"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 256992,
+      "vertices": 55176,
+      "triangles": 88174,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fb10a2f2b5c5b64ae65306b44267d32fac66d53216247b10e1a9d022115f5063"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 858408,
+      "vertices": 126027,
+      "triangles": 88872,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6017772d557c30ea86e2e3a7651ad2089499f3d0c577b983467650616bfaebeb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 340176,
+      "vertices": 12922,
+      "triangles": 32932,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "db3c89817bb19f32135abfc52a94ca2b501edec686e04a35d02a4b0bffab8687",
+      "repo_file": "assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 549960,
+      "vertices": 24968,
+      "triangles": 53933,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a59686d1ec8449c1c5fcfeb52a537add8a5c5cb1b6d6b3cb3d754496d5fb93cd",
+      "repo_file": "assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_web.glb"
+    }
+  }
+}

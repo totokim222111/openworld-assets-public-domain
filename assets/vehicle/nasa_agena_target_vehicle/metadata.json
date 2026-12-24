@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_agena_target_vehicle",
+  "name": "NASA Agena Target Vehicle",
+  "name_ko": "NASA Agena Target Vehicle 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Agena Target Vehicle/Agena Target Vehicle.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Agena Target Vehicle/Agena Target Vehicle.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Agena%20Target%20Vehicle/Agena%20Target%20Vehicle.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Agena%20Target%20Vehicle/Agena%20Target%20Vehicle.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Agena Target Vehicle' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Agena%20Target%20Vehicle/Agena%20Target%20Vehicle.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Agena Target Vehicle' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Agena%20Target%20Vehicle/Agena%20Target%20Vehicle.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 20281,
+    "triangles": 31290,
+    "materials": 10,
+    "texture_resolution": 3000,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -2.6166,
+        0,
+        -13.6251
+      ],
+      "max": [
+        2.6166,
+        12.5879,
+        13.6251
+      ],
+      "size": [
+        5.2333,
+        12.5879,
+        27.2502
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,156,596 B (31,290 tris) -> WEB 308,544 B (31,290 tris, meshopt) / VR 245,120 B (18,239 tris, 61 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1aa57601b20e7a6d59d71d5da51378e417f69b0a9005d17fa435b1466fe4a6a6",
+  "downloaded_at": "2026-12-24T08:10:20Z",
+  "verified_at": "2026-12-24T08:10:20Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "agena_target_vehicle"
+  ],
+  "preview_image": "assets/vehicle/nasa_agena_target_vehicle/preview.png",
+  "turntable_image": "assets/vehicle/nasa_agena_target_vehicle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 104532,
+      "vertices": 1641,
+      "triangles": 1688,
+      "draw_calls": 61,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3e5c3a019a67650288c5c5b383d51f7ef71f1b55855228b787dd0f0caac64d32",
+      "repo_file": "assets/vehicle/nasa_agena_target_vehicle/nasa_agena_target_vehicle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_agena_target_vehicle/nasa_agena_target_vehicle_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 730572,
+      "vertices": 20281,
+      "triangles": 31290,
+      "draw_calls": 61,
+      "texture_max_res": 3000,
+      "compression": "none",
+      "checksum": "db7b685a0a62cf8875599a02f093027cfead4962e548b3fd61be3a1c63531ee2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 729076,
+      "vertices": 20281,
+      "triangles": 31290,
+      "draw_calls": 61,
+      "texture_max_res": 3000,
+      "compression": "none",
+      "checksum": "d18757a7a8e2a451094f5fd22a0f2f982b38921603a0d4d11a15c9d4a9b3c1db"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1156596,
+      "vertices": 20281,
+      "triangles": 31290,
+      "draw_calls": 61,
+      "texture_max_res": 3000,
+      "compression": "original",
+      "checksum": "1aa57601b20e7a6d59d71d5da51378e417f69b0a9005d17fa435b1466fe4a6a6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 245120,
+      "vertices": 12376,
+      "triangles": 18239,
+      "draw_calls": 61,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a69acfa216f68407bb29a259cd0ab3b51539a940219979297e7ac05ef5ea65b9",
+      "repo_file": "assets/vehicle/nasa_agena_target_vehicle/nasa_agena_target_vehicle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_agena_target_vehicle/nasa_agena_target_vehicle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 308544,
+      "vertices": 20281,
+      "triangles": 31290,
+      "draw_calls": 61,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "d05202e0055be540f794c879288fa305ce711e3fba64401265e7369c8385df56",
+      "repo_file": "assets/vehicle/nasa_agena_target_vehicle/nasa_agena_target_vehicle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_agena_target_vehicle/nasa_agena_target_vehicle_web.glb"
+    }
+  }
+}

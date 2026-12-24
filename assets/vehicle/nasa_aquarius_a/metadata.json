@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_aquarius_a",
+  "name": "NASA Aquarius (A)",
+  "name_ko": "NASA Aquarius (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Aquarius (A)/Aquarius (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Aquarius (A)/Aquarius (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28A%29/Aquarius%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Aquarius%20%28A%29/Aquarius%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Aquarius (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28A%29/Aquarius%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Aquarius (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aquarius%20%28A%29/Aquarius%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 363489,
+    "triangles": 121163,
+    "materials": 69,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.9311,
+        0,
+        -5.3318
+      ],
+      "max": [
+        3.9311,
+        4.5403,
+        5.3318
+      ],
+      "size": [
+        7.8623,
+        4.5403,
+        10.6636
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,137,428 B (121,163 tris) -> WEB 2,024,268 B (109,965 tris, meshopt) / VR 1,939,916 B (108,256 tris, 30 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dc81055c83e5da56d3ae57f4c967010be64ad5d01cee4cdb0a88c85c2b628116",
+  "downloaded_at": "2026-12-24T08:10:26Z",
+  "verified_at": "2026-12-24T08:10:26Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "aquarius_a"
+  ],
+  "preview_image": "assets/vehicle/nasa_aquarius_a/preview.png",
+  "turntable_image": "assets/vehicle/nasa_aquarius_a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 328548,
+      "vertices": 225756,
+      "triangles": 106956,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69dc2ec55c3bb6e32e90e000bd805e906265a8d0620402273e1160fb960da806",
+      "repo_file": "assets/vehicle/nasa_aquarius_a/nasa_aquarius_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_a/nasa_aquarius_a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 435864,
+      "vertices": 245194,
+      "triangles": 118518,
+      "draw_calls": 69,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "94621be18efff3695e2a7d3486edc3264eb8fb5a64dbbd9e57d1f95c1e1b7ee5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 435864,
+      "vertices": 245194,
+      "triangles": 118518,
+      "draw_calls": 69,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "94621be18efff3695e2a7d3486edc3264eb8fb5a64dbbd9e57d1f95c1e1b7ee5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1137428,
+      "vertices": 363489,
+      "triangles": 121163,
+      "draw_calls": 69,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "dc81055c83e5da56d3ae57f4c967010be64ad5d01cee4cdb0a88c85c2b628116"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1939916,
+      "vertices": 228108,
+      "triangles": 108256,
+      "draw_calls": 30,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f260825d44c910d5c32ab23cb7e0f5c4b633cc7ba2aeec55ef3c72269f7425de",
+      "repo_file": "assets/vehicle/nasa_aquarius_a/nasa_aquarius_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_a/nasa_aquarius_a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2024268,
+      "vertices": 231489,
+      "triangles": 109965,
+      "draw_calls": 69,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4d9eda3aff256d86ec0996a5767da982a3de90770b848b493d7016226adcc8c6",
+      "repo_file": "assets/vehicle/nasa_aquarius_a/nasa_aquarius_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_a/nasa_aquarius_a_web.glb"
+    }
+  }
+}

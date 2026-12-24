@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_astronaut",
+  "name": "NASA Astronaut",
+  "name_ko": "NASA Astronaut 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Astronaut/Astronaut.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Astronaut/Astronaut.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Astronaut/Astronaut.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Astronaut/Astronaut.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Astronaut' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Astronaut/Astronaut.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Astronaut' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Astronaut/Astronaut.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 19143,
+    "triangles": 6381,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.4547,
+        0,
+        -13.8005
+      ],
+      "max": [
+        34.4547,
+        74.2627,
+        13.8005
+      ],
+      "size": [
+        68.9093,
+        74.2627,
+        27.6009
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 762,988 B (6,381 tris) -> WEB 132,052 B (6,379 tris, meshopt) / VR 127,020 B (6,379 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d18c141410542b935113d1c25a9271d90c40d44015a64295b7b68a30f0ce2820",
+  "downloaded_at": "2026-12-24T08:11:17Z",
+  "verified_at": "2026-12-24T08:11:17Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "astronaut"
+  ],
+  "preview_image": "assets/vehicle/nasa_astronaut/preview.png",
+  "turntable_image": "assets/vehicle/nasa_astronaut/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5712,
+      "vertices": 698,
+      "triangles": 808,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c495b15c3b31c0c9c533241689321c5d50027a725bfeab520389fc8c14e431b5",
+      "repo_file": "assets/vehicle/nasa_astronaut/nasa_astronaut_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_astronaut/nasa_astronaut_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 60664,
+      "vertices": 4329,
+      "triangles": 6379,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "85c95ac355a79c038ea4d376a827db73c67d053260eb44f04101a89280eecc7d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 55868,
+      "vertices": 4329,
+      "triangles": 6379,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4e86ffa0a324047d4b6aaedf3e06667a5271a0663169794212f0775b6ef33f6a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 762988,
+      "vertices": 19143,
+      "triangles": 6381,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "d18c141410542b935113d1c25a9271d90c40d44015a64295b7b68a30f0ce2820"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 127020,
+      "vertices": 4329,
+      "triangles": 6379,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5d8e5e59ed74dea89be82179d52d8c862ce4eb86642a5d371b365cdd8b421661",
+      "repo_file": "assets/vehicle/nasa_astronaut/nasa_astronaut_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_astronaut/nasa_astronaut_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 132052,
+      "vertices": 4329,
+      "triangles": 6379,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "20fdc94e6ae8d9bf90e64fe4c19269ce2c66955cf8f4049311dcf74261ae53cb",
+      "repo_file": "assets/vehicle/nasa_astronaut/nasa_astronaut_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_astronaut/nasa_astronaut_web.glb"
+    }
+  }
+}

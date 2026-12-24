@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_chandra_x_ray_observatory",
+  "name": "NASA Chandra X ray Observatory",
+  "name_ko": "NASA Chandra X ray Observatory 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Chandra X-ray Observatory/Chandra X-ray Observatory.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Chandra X-ray Observatory/Chandra X-ray Observatory.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Chandra%20X-ray%20Observatory/Chandra%20X-ray%20Observatory.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Chandra%20X-ray%20Observatory/Chandra%20X-ray%20Observatory.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Chandra X ray Observatory' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Chandra%20X-ray%20Observatory/Chandra%20X-ray%20Observatory.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Chandra X ray Observatory' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Chandra%20X-ray%20Observatory/Chandra%20X-ray%20Observatory.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 29716,
+    "triangles": 30132,
+    "materials": 5,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.8899,
+        0,
+        -9.7535
+      ],
+      "max": [
+        6.8899,
+        5.1377,
+        9.7535
+      ],
+      "size": [
+        13.7798,
+        5.1377,
+        19.507
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 998,500 B (30,132 tris) -> WEB 488,200 B (29,570 tris, meshopt) / VR 347,380 B (17,915 tris, 5 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9383f44fc4c6eba73c40b0c2cfe33c08c90f1fb5230274bfdaa98e0c9f116a34",
+  "downloaded_at": "2026-12-24T08:10:47Z",
+  "verified_at": "2026-12-24T08:10:47Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "chandra_x_ray_observatory"
+  ],
+  "preview_image": "assets/vehicle/nasa_chandra_x_ray_observatory/preview.png",
+  "turntable_image": "assets/vehicle/nasa_chandra_x_ray_observatory/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 29112,
+      "vertices": 8829,
+      "triangles": 7216,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "16ae9617bc443a4fb00af39779ac12ee8b879adc14faa15f44b107140fa18c38",
+      "repo_file": "assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 166124,
+      "vertices": 29784,
+      "triangles": 29570,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "54745db5876e9b9de86b71ee985aa9e64eca2c44b4258f142f7912073bd745aa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 156800,
+      "vertices": 29784,
+      "triangles": 29570,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ed02e4ee4a4bb651cc10ab4d972c019acd7d48f5a46873dfded52c8a331e7c25"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 998500,
+      "vertices": 29716,
+      "triangles": 30132,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9383f44fc4c6eba73c40b0c2cfe33c08c90f1fb5230274bfdaa98e0c9f116a34"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 347380,
+      "vertices": 18289,
+      "triangles": 17915,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d8064a42ba013f5daafff22dbd4e418d6e1efe18d50bba9963d50797fa4d567c",
+      "repo_file": "assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 488200,
+      "vertices": 29784,
+      "triangles": 29570,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d34bf596f314a2b8f0e5a6832fc3a8fb31e875bf72c2529cf017de15057c7e1a",
+      "repo_file": "assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_web.glb"
+    }
+  }
+}

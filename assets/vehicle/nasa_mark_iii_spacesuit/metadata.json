@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mark_iii_spacesuit",
+  "name": "NASA Mark III Spacesuit",
+  "name_ko": "NASA Mark III Spacesuit 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Mark III Spacesuit/Mark III Spacesuit.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mark III Spacesuit/Mark III Spacesuit.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mark%20III%20Spacesuit/Mark%20III%20Spacesuit.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mark%20III%20Spacesuit/Mark%20III%20Spacesuit.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mark III Spacesuit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mark%20III%20Spacesuit/Mark%20III%20Spacesuit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mark III Spacesuit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mark%20III%20Spacesuit/Mark%20III%20Spacesuit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 101935,
+    "triangles": 69202,
+    "materials": 14,
+    "texture_resolution": 700,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5566,
+        0,
+        -0.5653
+      ],
+      "max": [
+        0.5566,
+        1.9897,
+        0.5653
+      ],
+      "size": [
+        1.1132,
+        1.9897,
+        1.1306
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 894,092 B (69,202 tris) -> WEB 562,420 B (44,987 tris, meshopt) / VR 278,376 B (18,424 tris, 9 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "885a4a83bd9d18f3886c8201845e384c0a9acb0cb487fb2897846d9f0438ab51",
+  "downloaded_at": "2026-12-24T08:11:05Z",
+  "verified_at": "2026-12-24T08:11:05Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mark_iii_spacesuit"
+  ],
+  "preview_image": "assets/vehicle/nasa_mark_iii_spacesuit/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mark_iii_spacesuit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23428,
+      "vertices": 3667,
+      "triangles": 4466,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ce73005c6712b57780a6c6e0664cb9ed050f607c70f8d9fbf922335c076bc777",
+      "repo_file": "assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 229132,
+      "vertices": 41397,
+      "triangles": 67921,
+      "draw_calls": 14,
+      "texture_max_res": 700,
+      "compression": "none",
+      "checksum": "45ab019dae99f53d2e3dff2e89d3f8355dcd975686914f2b3ef3bca3a6d1f2d7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 227448,
+      "vertices": 41397,
+      "triangles": 67921,
+      "draw_calls": 14,
+      "texture_max_res": 700,
+      "compression": "none",
+      "checksum": "3239c351fbca0bd3c7e62d9b790180e9d92597df538d9a65c63997724c933cf0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 894092,
+      "vertices": 101935,
+      "triangles": 69202,
+      "draw_calls": 14,
+      "texture_max_res": 700,
+      "compression": "original",
+      "checksum": "885a4a83bd9d18f3886c8201845e384c0a9acb0cb487fb2897846d9f0438ab51"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 278376,
+      "vertices": 11931,
+      "triangles": 18424,
+      "draw_calls": 9,
+      "texture_max_res": 700,
+      "compression": "meshopt",
+      "checksum": "9b659adeca9c193f3577975be585492646784904b92c3bfec698ddf64cc56b1b",
+      "repo_file": "assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 562420,
+      "vertices": 26316,
+      "triangles": 44987,
+      "draw_calls": 14,
+      "texture_max_res": 700,
+      "compression": "meshopt",
+      "checksum": "6232f34ef87b84cafb29ca6de2e6df37f7fa54bc0c6afec54487c4de949ba4c0",
+      "repo_file": "assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_web.glb"
+    }
+  }
+}

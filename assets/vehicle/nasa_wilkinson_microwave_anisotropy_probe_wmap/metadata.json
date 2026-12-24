@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_wilkinson_microwave_anisotropy_probe_wmap",
+  "name": "NASA Wilkinson Microwave Anisotropy Probe (WMAP)",
+  "name_ko": "NASA Wilkinson Microwave Anisotropy Probe (WMAP) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Wilkinson Microwave Anisotropy Probe (WMAP)/Wilkinson Microwave Anisotropy Probe (WMAP).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Wilkinson Microwave Anisotropy Probe (WMAP)/Wilkinson Microwave Anisotropy Probe (WMAP).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Wilkinson%20Microwave%20Anisotropy%20Probe%20%28WMAP%29/Wilkinson%20Microwave%20Anisotropy%20Probe%20%28WMAP%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Wilkinson%20Microwave%20Anisotropy%20Probe%20%28WMAP%29/Wilkinson%20Microwave%20Anisotropy%20Probe%20%28WMAP%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Wilkinson Microwave Anisotropy Probe (WMAP)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Wilkinson%20Microwave%20Anisotropy%20Probe%20%28WMAP%29/Wilkinson%20Microwave%20Anisotropy%20Probe%20%28WMAP%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Wilkinson Microwave Anisotropy Probe (WMAP)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Wilkinson%20Microwave%20Anisotropy%20Probe%20%28WMAP%29/Wilkinson%20Microwave%20Anisotropy%20Probe%20%28WMAP%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 335238,
+    "triangles": 111746,
+    "materials": 61,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.3916,
+        0,
+        -1.4128
+      ],
+      "max": [
+        1.3916,
+        2.0762,
+        1.4128
+      ],
+      "size": [
+        2.7832,
+        2.0762,
+        2.8257
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,180,264 B (111,746 tris) -> WEB 1,878,548 B (101,516 tris, meshopt) / VR 1,836,488 B (100,803 tris, 38 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e229741cec91e370cbc8be74bf41b66eff4f164ca18b0e08dbd6d6ed4f59aeca",
+  "downloaded_at": "2026-12-24T08:10:13Z",
+  "verified_at": "2026-12-24T08:10:13Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "wilkinson_microwave_anisotropy_probe_wmap"
+  ],
+  "preview_image": "assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/preview.png",
+  "turntable_image": "assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 327352,
+      "vertices": 197643,
+      "triangles": 100330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5f38c5ee35356920801b4f76586ea0d7d65abaf731551d031ce5d466c5cc28cf",
+      "repo_file": "assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 433832,
+      "vertices": 210450,
+      "triangles": 110253,
+      "draw_calls": 61,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "58ae55e05ba233cb4f0480c09032f8e65de6c7be0b4f5c8d3eb9268f0faf3b66"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 433832,
+      "vertices": 210450,
+      "triangles": 110253,
+      "draw_calls": 61,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "58ae55e05ba233cb4f0480c09032f8e65de6c7be0b4f5c8d3eb9268f0faf3b66"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1180264,
+      "vertices": 335238,
+      "triangles": 111746,
+      "draw_calls": 61,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e229741cec91e370cbc8be74bf41b66eff4f164ca18b0e08dbd6d6ed4f59aeca"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1836488,
+      "vertices": 198203,
+      "triangles": 100803,
+      "draw_calls": 38,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "af39e4dedd90338a22e3c84a32213592373b7747737f746e67431262c7995443",
+      "repo_file": "assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1878548,
+      "vertices": 198930,
+      "triangles": 101516,
+      "draw_calls": 61,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4510e1ac3fb69e77a141baad57d089f23ad507e2c4a27e34397e4328c1d778eb",
+      "repo_file": "assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_web.glb"
+    }
+  }
+}

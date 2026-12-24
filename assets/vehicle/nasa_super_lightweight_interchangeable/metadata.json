@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_super_lightweight_interchangeable",
+  "name": "NASA Super Lightweight Interchangeable",
+  "name_ko": "NASA Super Lightweight Interchangeable 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Super Lightweight Interchangeable/Super Lightweight Interchangeable.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Super Lightweight Interchangeable/Super Lightweight Interchangeable.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Super%20Lightweight%20Interchangeable/Super%20Lightweight%20Interchangeable.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Super%20Lightweight%20Interchangeable/Super%20Lightweight%20Interchangeable.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Super Lightweight Interchangeable' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Super%20Lightweight%20Interchangeable/Super%20Lightweight%20Interchangeable.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Super Lightweight Interchangeable' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Super%20Lightweight%20Interchangeable/Super%20Lightweight%20Interchangeable.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11322,
+    "triangles": 5444,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9663,
+        0,
+        -0.5476
+      ],
+      "max": [
+        0.9663,
+        1.7345,
+        0.5476
+      ],
+      "size": [
+        1.9327,
+        1.7345,
+        1.0951
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,129,164 B (5,444 tris) -> WEB 229,320 B (5,444 tris, meshopt) / VR 220,144 B (5,444 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3e775cc7044c35ddaffb8fadb39224709836e78e41d37daf9adee2c3fe6f52b7",
+  "downloaded_at": "2026-12-24T08:10:27Z",
+  "verified_at": "2026-12-24T08:10:27Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "super_lightweight_interchangeable"
+  ],
+  "preview_image": "assets/vehicle/nasa_super_lightweight_interchangeable/preview.png",
+  "turntable_image": "assets/vehicle/nasa_super_lightweight_interchangeable/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20952,
+      "vertices": 10048,
+      "triangles": 5444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a24c695787b1f466281ce4933e9c6023765bb683a32e9026750835b6941f994c",
+      "repo_file": "assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 96564,
+      "vertices": 10100,
+      "triangles": 5444,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2623d5e9a3ec8f21fa15822f3a9863da8e28e52ca6d5c07c8450ed59eb4d4efb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 88636,
+      "vertices": 10100,
+      "triangles": 5444,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "da39f613a315a8aefec9f9a782ddf5bf813bdf54a296041b28c8026ae372954f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1129164,
+      "vertices": 11322,
+      "triangles": 5444,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "3e775cc7044c35ddaffb8fadb39224709836e78e41d37daf9adee2c3fe6f52b7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 220144,
+      "vertices": 10100,
+      "triangles": 5444,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d1357ce0adb039d7619436dbcf75b5dbc85a53df02c23ba04f7e94f4b9228765",
+      "repo_file": "assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 229320,
+      "vertices": 10100,
+      "triangles": 5444,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d15848269ef4e6486e6b1b503a0a0cac148d4e9b5e2ed373b3b64b39dd594086",
+      "repo_file": "assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_web.glb"
+    }
+  }
+}

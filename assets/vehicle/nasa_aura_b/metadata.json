@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_aura_b",
+  "name": "NASA Aura (B)",
+  "name_ko": "NASA Aura (B) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Aura (B)/Aura (B).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Aura (B)/Aura (B).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aura%20%28B%29/Aura%20%28B%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Aura%20%28B%29/Aura%20%28B%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Aura (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aura%20%28B%29/Aura%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Aura (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Aura%20%28B%29/Aura%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 83382,
+    "triangles": 86821,
+    "materials": 6,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.6859,
+        0,
+        -2.6551
+      ],
+      "max": [
+        4.6859,
+        18.6996,
+        2.6551
+      ],
+      "size": [
+        9.3718,
+        18.6996,
+        5.3102
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,411,492 B (86,821 tris) -> WEB 919,776 B (45,169 tris, meshopt) / VR 505,092 B (19,884 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "819806ea72c7739c74545604b6a684531f0e0141af7ce08b1867a54ec392eaa2",
+  "downloaded_at": "2026-12-24T08:09:38Z",
+  "verified_at": "2026-12-24T08:09:38Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "aura_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_aura_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_aura_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 74440,
+      "vertices": 19567,
+      "triangles": 15736,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "21b63fc4d6f2671c133d33e63f4c562b28d29d0cced10bcd5e2638a0fcb7dfd4",
+      "repo_file": "assets/vehicle/nasa_aura_b/nasa_aura_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aura_b/nasa_aura_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 428796,
+      "vertices": 72265,
+      "triangles": 86455,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4256c85010811677be57903ce99268c6cd239c95f1ced165ca4bebd0abf4c46a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 422760,
+      "vertices": 72265,
+      "triangles": 86455,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "689a3dc9bad82c408f4b8a87088021b5c0e7acf7d9d8456bd1f9c2122ce7215f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1411492,
+      "vertices": 83382,
+      "triangles": 86821,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "819806ea72c7739c74545604b6a684531f0e0141af7ce08b1867a54ec392eaa2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 505092,
+      "vertices": 24228,
+      "triangles": 19884,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "120cc810a3557200c7862c64a763ea49c938abdf89e69860321b4e8c37ef4534",
+      "repo_file": "assets/vehicle/nasa_aura_b/nasa_aura_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aura_b/nasa_aura_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 919776,
+      "vertices": 42609,
+      "triangles": 45169,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7b0ef52f98100bda85ff5871fc2405a3c24b7cf79d5b88643ef425fa7462bb47",
+      "repo_file": "assets/vehicle/nasa_aura_b/nasa_aura_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aura_b/nasa_aura_b_web.glb"
+    }
+  }
+}

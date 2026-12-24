@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_deep_space_1",
+  "name": "NASA Deep Space 1",
+  "name_ko": "NASA Deep Space 1 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Deep Space 1/Deep Space 1.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Deep Space 1/Deep Space 1.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deep%20Space%201/Deep%20Space%201.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Deep%20Space%201/Deep%20Space%201.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Deep Space 1' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deep%20Space%201/Deep%20Space%201.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Deep Space 1' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deep%20Space%201/Deep%20Space%201.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14343,
+    "triangles": 13800,
+    "materials": 5,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -5.9002,
+        0,
+        -0.9811
+      ],
+      "max": [
+        5.9002,
+        2.2181,
+        0.9811
+      ],
+      "size": [
+        11.8004,
+        2.2181,
+        1.9622
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 934,676 B (13,800 tris) -> WEB 273,236 B (13,800 tris, meshopt) / VR 267,464 B (13,800 tris, 5 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "86751b676520496d6508c31e3d4baeeb7aca01331fb1e1ad819bb50584c07c12",
+  "downloaded_at": "2026-12-24T08:10:55Z",
+  "verified_at": "2026-12-24T08:10:55Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "deep_space_1"
+  ],
+  "preview_image": "assets/vehicle/nasa_deep_space_1/preview.png",
+  "turntable_image": "assets/vehicle/nasa_deep_space_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14280,
+      "vertices": 4752,
+      "triangles": 2909,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "738c5657eb37849f61b1a9f4442a2fff33fc5a1050ade4d2a18c905d14bd37bf",
+      "repo_file": "assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 93912,
+      "vertices": 14315,
+      "triangles": 13800,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "81ae9a66868675b1f9f44fb9a1c0ac5f42c133a325e29c122b6fca85372cd8b5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 88204,
+      "vertices": 14315,
+      "triangles": 13800,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2c5d4e9a5a031f6d7ec9e848c1735f28ec37a3be29a576ad07e6067241d0f028"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 934676,
+      "vertices": 14343,
+      "triangles": 13800,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "86751b676520496d6508c31e3d4baeeb7aca01331fb1e1ad819bb50584c07c12"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 267464,
+      "vertices": 14315,
+      "triangles": 13800,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "930e1a30c8b2b9c32ff74499c4e705fd0ba92779aef06bde64f6c68329806072",
+      "repo_file": "assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 273236,
+      "vertices": 14315,
+      "triangles": 13800,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "77b30d2bce864ac03e2eeb4740e9af3fe0b31f5ebaa26341c201ee5706a3a12f",
+      "repo_file": "assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_polar_operational_environmental_satellite_",
+  "name": "NASA Polar Operational Environmental Satellite (POES)",
+  "name_ko": "NASA Polar Operational Environmental Satellite (POES) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Polar Operational Environmental Satellite (POES)/Polar Operational Environmental Satellite (POES).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Polar Operational Environmental Satellite (POES)/Polar Operational Environmental Satellite (POES).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Polar%20Operational%20Environmental%20Satellite%20%28POES%29/Polar%20Operational%20Environmental%20Satellite%20%28POES%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Polar%20Operational%20Environmental%20Satellite%20%28POES%29/Polar%20Operational%20Environmental%20Satellite%20%28POES%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Polar Operational Environmental Satellite (POES)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Polar%20Operational%20Environmental%20Satellite%20%28POES%29/Polar%20Operational%20Environmental%20Satellite%20%28POES%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Polar Operational Environmental Satellite (POES)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Polar%20Operational%20Environmental%20Satellite%20%28POES%29/Polar%20Operational%20Environmental%20Satellite%20%28POES%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 368751,
+    "triangles": 122917,
+    "materials": 19,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.99,
+        0,
+        -2.0414
+      ],
+      "max": [
+        1.99,
+        2.6883,
+        2.0414
+      ],
+      "size": [
+        3.98,
+        2.6883,
+        4.0828
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,158,944 B (122,917 tris) -> WEB 2,664,872 B (116,593 tris, meshopt) / VR 2,651,860 B (116,575 tris, 15 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "30a8bfdb6585bb87e27d8a847046a55f8c299456e3752d1b00786942c59035aa",
+  "downloaded_at": "2026-12-24T08:10:17Z",
+  "verified_at": "2026-12-24T08:10:17Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "polar_operational_environmental_satellite_"
+  ],
+  "preview_image": "assets/vehicle/nasa_polar_operational_environmental_satellite_/preview.png",
+  "turntable_image": "assets/vehicle/nasa_polar_operational_environmental_satellite_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 391468,
+      "vertices": 298424,
+      "triangles": 116295,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c1775c67dfa09810c955729928ed8f97fbc4f93099728eb517f41e8221de5fae",
+      "repo_file": "assets/vehicle/nasa_polar_operational_environmental_satellite_/nasa_polar_operational_environmental_satellite__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_polar_operational_environmental_satellite_/nasa_polar_operational_environmental_satellite__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 426712,
+      "vertices": 303202,
+      "triangles": 120644,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6b417c1c4210a5e19987d30813904c9faf077006d206323d205385059360c588"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 434804,
+      "vertices": 306111,
+      "triangles": 122839,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be449d2a0f6c9190f74082897c5827ce1d560917bc6fa29679e0bed11addab1f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1158944,
+      "vertices": 368751,
+      "triangles": 122917,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "30a8bfdb6585bb87e27d8a847046a55f8c299456e3752d1b00786942c59035aa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2651860,
+      "vertices": 298743,
+      "triangles": 116575,
+      "draw_calls": 15,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "281591ba4a41502cbf43febf4eb52ba04f5094c6fab26c3c2ab84adeab9dcfa4",
+      "repo_file": "assets/vehicle/nasa_polar_operational_environmental_satellite_/nasa_polar_operational_environmental_satellite__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_polar_operational_environmental_satellite_/nasa_polar_operational_environmental_satellite__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2664872,
+      "vertices": 298761,
+      "triangles": 116593,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "874dfbe827889ce794ad2bd58f82aa0bb1317de33dfc966ab15a780fbc6cfb4b",
+      "repo_file": "assets/vehicle/nasa_polar_operational_environmental_satellite_/nasa_polar_operational_environmental_satellite__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_polar_operational_environmental_satellite_/nasa_polar_operational_environmental_satellite__web.glb"
+    }
+  }
+}

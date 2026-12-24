@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_international_x_ray_observatory",
+  "name": "NASA International X ray Observatory",
+  "name_ko": "NASA International X ray Observatory 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/International X-ray Observatory/International X-ray Observatory.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/International X-ray Observatory/International X-ray Observatory.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/International%20X-ray%20Observatory/International%20X-ray%20Observatory.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/International%20X-ray%20Observatory/International%20X-ray%20Observatory.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA International X ray Observatory' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/International%20X-ray%20Observatory/International%20X-ray%20Observatory.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA International X ray Observatory' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/International%20X-ray%20Observatory/International%20X-ray%20Observatory.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 378570,
+    "triangles": 126190,
+    "materials": 33,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -14.3832,
+        0,
+        -5.5627
+      ],
+      "max": [
+        14.3832,
+        53.5572,
+        5.5627
+      ],
+      "size": [
+        28.7664,
+        53.5572,
+        11.1254
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,224,540 B (126,190 tris) -> WEB 2,039,556 B (117,036 tris, meshopt) / VR 2,002,048 B (114,582 tris, 31 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "683e80cc4e5ce943a39a8cca12d05468b867e36688dd38a09934a9e6159bf322",
+  "downloaded_at": "2026-12-24T08:09:58Z",
+  "verified_at": "2026-12-24T08:09:58Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "international_x_ray_observatory"
+  ],
+  "preview_image": "assets/vehicle/nasa_international_x_ray_observatory/preview.png",
+  "turntable_image": "assets/vehicle/nasa_international_x_ray_observatory/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 372324,
+      "vertices": 184825,
+      "triangles": 113027,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ef05b9a5c3ec11edae4174b63d1f30076f5c37635e7b0d12c187de21e8f1f54",
+      "repo_file": "assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 453124,
+      "vertices": 206802,
+      "triangles": 124362,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "08c17a7c563f8eab35ddb92cac62577a6c542ba2cf1ca2989d5a69f381abb52c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 458408,
+      "vertices": 319453,
+      "triangles": 125863,
+      "draw_calls": 33,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "708a26e131e399c6986949c6238aae038508dea6bfd2748919e59629d4a64325"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1224540,
+      "vertices": 378570,
+      "triangles": 126190,
+      "draw_calls": 33,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "683e80cc4e5ce943a39a8cca12d05468b867e36688dd38a09934a9e6159bf322"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2002048,
+      "vertices": 187798,
+      "triangles": 114582,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b9a53251f7e71ca59be763f56d5c18c83137d6acc0e798b26fa19263eb31900b",
+      "repo_file": "assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2039556,
+      "vertices": 193200,
+      "triangles": 117036,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "956a379001ae002d78bc0fdd0c3cc4830dc3c695c50f1d2e35becd7359b09d27",
+      "repo_file": "assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_web.glb"
+    }
+  }
+}

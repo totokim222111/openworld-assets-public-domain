@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_interstellar_boundary_explorer_ibex",
+  "name": "NASA Interstellar Boundary Explorer (IBEX)",
+  "name_ko": "NASA Interstellar Boundary Explorer (IBEX) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Interstellar Boundary Explorer (IBEX)/Interstellar Boundary Explorer (IBEX).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Interstellar Boundary Explorer (IBEX)/Interstellar Boundary Explorer (IBEX).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Interstellar%20Boundary%20Explorer%20%28IBEX%29/Interstellar%20Boundary%20Explorer%20%28IBEX%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Interstellar%20Boundary%20Explorer%20%28IBEX%29/Interstellar%20Boundary%20Explorer%20%28IBEX%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Interstellar Boundary Explorer (IBEX)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Interstellar%20Boundary%20Explorer%20%28IBEX%29/Interstellar%20Boundary%20Explorer%20%28IBEX%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Interstellar Boundary Explorer (IBEX)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Interstellar%20Boundary%20Explorer%20%28IBEX%29/Interstellar%20Boundary%20Explorer%20%28IBEX%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 5894,
+    "triangles": 8976,
+    "materials": 5,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7618,
+        0,
+        -0.7635
+      ],
+      "max": [
+        0.7618,
+        0.9804,
+        0.7635
+      ],
+      "size": [
+        1.5236,
+        0.9804,
+        1.527
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,306,616 B (8,976 tris) -> WEB 282,012 B (8,976 tris, meshopt) / VR 264,804 B (8,976 tris, 4 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6ce15c60467673f599c7085ed5152a07d0335628109741848ce64835e3786406",
+  "downloaded_at": "2026-12-24T08:09:55Z",
+  "verified_at": "2026-12-24T08:09:55Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "interstellar_boundary_explorer_ibex"
+  ],
+  "preview_image": "assets/vehicle/nasa_interstellar_boundary_explorer_ibex/preview.png",
+  "turntable_image": "assets/vehicle/nasa_interstellar_boundary_explorer_ibex/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5944,
+      "vertices": 834,
+      "triangles": 931,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2d97089b05ce4e3b3298f2358b20f9ac132080092d06ea42cb00e46a78c3746b",
+      "repo_file": "assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 187068,
+      "vertices": 5648,
+      "triangles": 8976,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7c427a4558bffe6077f8fdca49f6f8f179111e1d91fbbae85e17998159c51a2c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 166120,
+      "vertices": 5648,
+      "triangles": 8976,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "65b5e749c975701282146300f6a518085d88ee9d6b214fcd6748ad60f8a5890b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1306616,
+      "vertices": 5894,
+      "triangles": 8976,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6ce15c60467673f599c7085ed5152a07d0335628109741848ce64835e3786406"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 264804,
+      "vertices": 5648,
+      "triangles": 8976,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "473afae9154fcad04488e40378c6b55f4ef68d691cf22fff3f43524620160273",
+      "repo_file": "assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 282012,
+      "vertices": 5648,
+      "triangles": 8976,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b5bc3e671e9012f65951c63b97c6e57474ce1d20a7a698a5dacc24bee76d9f21",
+      "repo_file": "assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_web.glb"
+    }
+  }
+}

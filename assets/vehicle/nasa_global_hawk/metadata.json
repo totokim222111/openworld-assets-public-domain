@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_global_hawk",
+  "name": "NASA Global Hawk",
+  "name_ko": "NASA Global Hawk 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Global Hawk/Global Hawk.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Global Hawk/Global Hawk.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Global%20Hawk/Global%20Hawk.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Global%20Hawk/Global%20Hawk.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Global Hawk' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Global%20Hawk/Global%20Hawk.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Global Hawk' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Global%20Hawk/Global%20Hawk.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 25855,
+    "triangles": 37120,
+    "materials": 6,
+    "texture_resolution": 1768,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.0873,
+        0,
+        -1.0259
+      ],
+      "max": [
+        2.0873,
+        0.7465,
+        1.0259
+      ],
+      "size": [
+        4.1745,
+        0.7465,
+        2.0517
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,184,092 B (37,120 tris) -> WEB 439,604 B (36,736 tris, meshopt) / VR 262,936 B (17,992 tris, 6 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "75b62cc2fa101fc517b8be4ebe79a7cc5206bcce38efbf104dde7414c810b667",
+  "downloaded_at": "2026-12-24T08:10:06Z",
+  "verified_at": "2026-12-24T08:10:06Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "global_hawk"
+  ],
+  "preview_image": "assets/vehicle/nasa_global_hawk/preview.png",
+  "turntable_image": "assets/vehicle/nasa_global_hawk/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9108,
+      "vertices": 2076,
+      "triangles": 1568,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5c439476c2fff036c97e6d040ff3bbdba74bd1f6f9852ea42a8b9d0dc3d0df2a",
+      "repo_file": "assets/vehicle/nasa_global_hawk/nasa_global_hawk_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_global_hawk/nasa_global_hawk_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 127092,
+      "vertices": 25466,
+      "triangles": 36736,
+      "draw_calls": 6,
+      "texture_max_res": 1768,
+      "compression": "none",
+      "checksum": "afbe3a862b41bd62ff7e630359a15f30032f339ac7bae7786034b6a9841f2bf2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 126384,
+      "vertices": 25466,
+      "triangles": 36736,
+      "draw_calls": 6,
+      "texture_max_res": 1768,
+      "compression": "none",
+      "checksum": "cc5da1ca9582b7ae521d7ff6bad0548eb3a290ca69d36bd3c670e92f11d4c000"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1184092,
+      "vertices": 25855,
+      "triangles": 37120,
+      "draw_calls": 6,
+      "texture_max_res": 1768,
+      "compression": "original",
+      "checksum": "75b62cc2fa101fc517b8be4ebe79a7cc5206bcce38efbf104dde7414c810b667"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 262936,
+      "vertices": 13916,
+      "triangles": 17992,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f7a31162f6fddacd870f79f8e3da2dcfca7a4811825f5f0d067ff38e6e88c66b",
+      "repo_file": "assets/vehicle/nasa_global_hawk/nasa_global_hawk_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_global_hawk/nasa_global_hawk_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 439604,
+      "vertices": 25466,
+      "triangles": 36736,
+      "draw_calls": 6,
+      "texture_max_res": 1768,
+      "compression": "meshopt",
+      "checksum": "c3f6799f70cd187995da970f4da8f4683829c6e2ca109eabce881ad202036bbc",
+      "repo_file": "assets/vehicle/nasa_global_hawk/nasa_global_hawk_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_global_hawk/nasa_global_hawk_web.glb"
+    }
+  }
+}

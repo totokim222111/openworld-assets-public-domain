@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_deuxchiensdemeutealattache",
+  "name": "Deuxchiensdemeutealattache",
+  "name_ko": "Deuxchiensdemeutealattache (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Depot Des Sculptures De La Ville De Paris via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Depot Des Sculptures De La Ville De Paris).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Depot Des Sculptures De La Ville De Paris",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Depot Des Sculptures De La Ville De Paris",
+  "source_url": "https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/deuxchiensdemeutealattache/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/10/Georges-Lucien-Vacossin.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Deuxchiensdemeutealattache' courtesy of Depot Des Sculptures De La Ville De Paris / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/deuxchiensdemeutealattache/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Deuxchiensdemeutealattache' courtesy of Depot Des Sculptures De La Ville De Paris / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/deuxchiensdemeutealattache/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 100011,
+    "triangles": 199999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.6806
+      ],
+      "max": [
+        0.825,
+        1.3519,
+        0.6806
+      ],
+      "size": [
+        1.65,
+        1.3519,
+        1.3611
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 45,227,134 B (199,999 tris) -> WEB 5,326,104 B (199,991 tris, meshopt) / VR 5,325,932 B (199,991 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f9dc8156f55d4624f400064f46167c4d0cf226a4f415d7d6f1006dd8a911e51f",
+  "downloaded_at": "2026-12-24T08:17:57Z",
+  "verified_at": "2026-12-24T08:17:57Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_deuxchiensdemeutealattache/preview.png",
+  "turntable_image": "assets/heritage/tds_deuxchiensdemeutealattache/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 49064,
+      "vertices": 2008,
+      "triangles": 3996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c7245243540a075b221c622b3b0e95745762decb10374aa3fb07d08ad1ea23e",
+      "repo_file": "assets/heritage/tds_deuxchiensdemeutealattache/tds_deuxchiensdemeutealattache_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_deuxchiensdemeutealattache/tds_deuxchiensdemeutealattache_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 14400964,
+      "vertices": 599997,
+      "triangles": 199999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "362ad85b8627b3653c0fa40b5599716612ec9e07bfad039d740ce2bd8a92ba3f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14400964,
+      "vertices": 599997,
+      "triangles": 199999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "362ad85b8627b3653c0fa40b5599716612ec9e07bfad039d740ce2bd8a92ba3f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 45227134,
+      "vertices": 100011,
+      "triangles": 199999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f9dc8156f55d4624f400064f46167c4d0cf226a4f415d7d6f1006dd8a911e51f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5325932,
+      "vertices": 599973,
+      "triangles": 199991,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1af02242f1534610604b9d42a3d4c16fe3c25787a3584483060044ab067f41b2",
+      "repo_file": "assets/heritage/tds_deuxchiensdemeutealattache/tds_deuxchiensdemeutealattache_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_deuxchiensdemeutealattache/tds_deuxchiensdemeutealattache_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5326104,
+      "vertices": 599973,
+      "triangles": 199991,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6bab16ed8fd4bfecccaab523e74962abba863ffe4b156f85049ab93a476751a4",
+      "repo_file": "assets/heritage/tds_deuxchiensdemeutealattache/tds_deuxchiensdemeutealattache_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_deuxchiensdemeutealattache/tds_deuxchiensdemeutealattache_web.glb"
+    }
+  }
+}

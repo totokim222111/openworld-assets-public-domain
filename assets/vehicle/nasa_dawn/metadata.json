@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_dawn",
+  "name": "NASA Dawn",
+  "name_ko": "NASA Dawn 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Dawn/Dawn.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Dawn/Dawn.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Dawn/Dawn.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Dawn/Dawn.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Dawn' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Dawn/Dawn.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Dawn' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Dawn/Dawn.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 20776,
+    "triangles": 32096,
+    "materials": 6,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -9.8492,
+        0,
+        -1.1076
+      ],
+      "max": [
+        9.8492,
+        2.2001,
+        1.1076
+      ],
+      "size": [
+        19.6985,
+        2.2001,
+        2.2153
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 927,020 B (32,096 tris) -> WEB 522,956 B (32,096 tris, meshopt) / VR 322,128 B (18,092 tris, 6 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "411249aed791994b6a2014894ad6bd7ca0445dbcf6d5342af9edc5df988f04b7",
+  "downloaded_at": "2026-12-24T08:11:02Z",
+  "verified_at": "2026-12-24T08:11:02Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "dawn"
+  ],
+  "preview_image": "assets/vehicle/nasa_dawn/preview.png",
+  "turntable_image": "assets/vehicle/nasa_dawn/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15448,
+      "vertices": 3106,
+      "triangles": 3526,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ec0e308de67584538974dc37750688bb19e06e11a82508b6d0517c7bb219481",
+      "repo_file": "assets/vehicle/nasa_dawn/nasa_dawn_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dawn/nasa_dawn_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 186436,
+      "vertices": 20711,
+      "triangles": 32096,
+      "draw_calls": 10,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8cf2f5b4eb1920d853c7e411013e0f47ca4c2ea188c3af71664a2cbe8165b302"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 180136,
+      "vertices": 20711,
+      "triangles": 32096,
+      "draw_calls": 10,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4facc54cb1cdddb6c3152aa09f2e00eebfe3df9b1b96b98b8ddba54f37ef95df"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 927020,
+      "vertices": 20776,
+      "triangles": 32096,
+      "draw_calls": 10,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "411249aed791994b6a2014894ad6bd7ca0445dbcf6d5342af9edc5df988f04b7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 322128,
+      "vertices": 12099,
+      "triangles": 18092,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "156f16807423a1d520bb74bea325f66af3daafcbe4093e2985ae5879f6e8c790",
+      "repo_file": "assets/vehicle/nasa_dawn/nasa_dawn_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dawn/nasa_dawn_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 522956,
+      "vertices": 20711,
+      "triangles": 32096,
+      "draw_calls": 10,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f99d125a6d27dedf6ef54a1a68ba9191cb4f2cd136ad276759bc58c5a5de70d8",
+      "repo_file": "assets/vehicle/nasa_dawn/nasa_dawn_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dawn/nasa_dawn_web.glb"
+    }
+  }
+}

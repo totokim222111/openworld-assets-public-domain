@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_drameaudesert",
+  "name": "Drameaudesert",
+  "name_ko": "Drameaudesert (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Depot Des Sculptures De La Ville De Paris via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Depot Des Sculptures De La Ville De Paris).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Depot Des Sculptures De La Ville De Paris",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Depot Des Sculptures De La Ville De Paris",
+  "source_url": "https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/drameaudesert/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/10/Georges-Gardet.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Drameaudesert' courtesy of Depot Des Sculptures De La Ville De Paris / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/drameaudesert/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Drameaudesert' courtesy of Depot Des Sculptures De La Ville De Paris / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/drameaudesert/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 39981,
+    "triangles": 79999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.517
+      ],
+      "max": [
+        0.825,
+        0.9305,
+        0.517
+      ],
+      "size": [
+        1.65,
+        0.9305,
+        1.034
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 17,256,801 B (79,999 tris) -> WEB 2,096,828 B (79,999 tris, meshopt) / VR 2,176,428 B (79,983 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "35da82f65884dfd68c5c48ef0ee70c7ba782df8c533bf85d831e7174873c7526",
+  "downloaded_at": "2026-12-24T08:15:26Z",
+  "verified_at": "2026-12-24T08:15:26Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_drameaudesert/preview.png",
+  "turntable_image": "assets/heritage/tds_drameaudesert/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20088,
+      "vertices": 794,
+      "triangles": 1596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "694de2dd52adff6c675b9b41da6a8229417322156a006c420d8825ccefd63fca",
+      "repo_file": "assets/heritage/tds_drameaudesert/tds_drameaudesert_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_drameaudesert/tds_drameaudesert_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760956,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e61d12f239466bdacf18209ce4501f7765ace475baa837d72135062e88f15c3a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760956,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e61d12f239466bdacf18209ce4501f7765ace475baa837d72135062e88f15c3a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 17256801,
+      "vertices": 39981,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "35da82f65884dfd68c5c48ef0ee70c7ba782df8c533bf85d831e7174873c7526"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2176428,
+      "vertices": 239949,
+      "triangles": 79983,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5a2e450c6f5b296f2379bb2c1d4d2d6317cd8a40d92ed40bb23633facbff91f8",
+      "repo_file": "assets/heritage/tds_drameaudesert/tds_drameaudesert_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_drameaudesert/tds_drameaudesert_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2096828,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "852e4bfabc7abc796effb9ec5d03aabc85e4cccb5cd270b3bfa7f01f178cdefb",
+      "repo_file": "assets/heritage/tds_drameaudesert/tds_drameaudesert_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_drameaudesert/tds_drameaudesert_web.glb"
+    }
+  }
+}

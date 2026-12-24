@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_external_tank",
+  "name": "NASA External tank",
+  "name_ko": "NASA External tank 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Space Shuttle Parts/External tank.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Space Shuttle Parts/External tank.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20Parts/External%20tank.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Space%20Shuttle%20Parts/External%20tank.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA External tank' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20Parts/External%20tank.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA External tank' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Shuttle%20Parts/External%20tank.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 18978,
+    "triangles": 6326,
+    "materials": 24,
+    "texture_resolution": 3576,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9398,
+        0,
+        -0.194
+      ],
+      "max": [
+        0.9398,
+        0.3796,
+        0.194
+      ],
+      "size": [
+        1.8797,
+        0.3796,
+        0.388
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 86.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 848,352 B (6,326 tris) -> WEB 269,040 B (6,326 tris, meshopt) / VR 253,708 B (6,326 tris, 9 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ee2d727e23d796dd94a29dcbce03d645faea485b006edbb7319abdbf445d5ee7",
+  "downloaded_at": "2026-12-24T08:11:08Z",
+  "verified_at": "2026-12-24T08:11:08Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "external_tank"
+  ],
+  "preview_image": "assets/vehicle/nasa_external_tank/preview.png",
+  "turntable_image": "assets/vehicle/nasa_external_tank/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 241488,
+      "vertices": 8563,
+      "triangles": 5793,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5dcabc460d7646866384a532fe8657e04b23b552fc9883931854fccf6132668d",
+      "repo_file": "assets/vehicle/nasa_external_tank/nasa_external_tank_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_external_tank/nasa_external_tank_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 611072,
+      "vertices": 18978,
+      "triangles": 6326,
+      "draw_calls": 24,
+      "texture_max_res": 3576,
+      "compression": "none",
+      "checksum": "5af94293597a5add88c9620751ff251ce2a5d8cb36bd5953bad1f0c87e43014a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 610348,
+      "vertices": 18978,
+      "triangles": 6326,
+      "draw_calls": 24,
+      "texture_max_res": 3576,
+      "compression": "none",
+      "checksum": "e9b069ce7e7184401a016371432c15059b3ce7b33fe01d0269f57ac70ace3ea8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 848352,
+      "vertices": 18978,
+      "triangles": 6326,
+      "draw_calls": 24,
+      "texture_max_res": 3576,
+      "compression": "original",
+      "checksum": "ee2d727e23d796dd94a29dcbce03d645faea485b006edbb7319abdbf445d5ee7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 253708,
+      "vertices": 18978,
+      "triangles": 6326,
+      "draw_calls": 9,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "aef421a3b780945d0dafb0639be3f9e420bcf8d0e510c1c82130c1a315f670c3",
+      "repo_file": "assets/vehicle/nasa_external_tank/nasa_external_tank_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_external_tank/nasa_external_tank_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 269040,
+      "vertices": 18978,
+      "triangles": 6326,
+      "draw_calls": 24,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "1be6d6d36cc7abf78e9e960b12eaa67f0f25de0768a4268be19b1182b2347992",
+      "repo_file": "assets/vehicle/nasa_external_tank/nasa_external_tank_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_external_tank/nasa_external_tank_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_atlas_7_aurora_7",
+  "name": "NASA Atlas 7 (Aurora 7)",
+  "name_ko": "NASA Atlas 7 (Aurora 7) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Atlas 7 (Aurora 7)/Atlas 7 (Aurora 7).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Atlas 7 (Aurora 7)/Atlas 7 (Aurora 7).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Atlas%207%20%28Aurora%207%29/Atlas%207%20%28Aurora%207%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Atlas%207%20%28Aurora%207%29/Atlas%207%20%28Aurora%207%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Atlas 7 (Aurora 7)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Atlas%207%20%28Aurora%207%29/Atlas%207%20%28Aurora%207%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Atlas 7 (Aurora 7)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Atlas%207%20%28Aurora%207%29/Atlas%207%20%28Aurora%207%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 95168,
+    "triangles": 164622,
+    "materials": 9,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -2.997,
+        0,
+        -2.997
+      ],
+      "max": [
+        2.997,
+        9.2347,
+        2.997
+      ],
+      "size": [
+        5.994,
+        9.2347,
+        5.994
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,026,872 B (164,622 tris) -> WEB 1,143,984 B (52,554 tris, meshopt) / VR 1,123,348 B (51,267 tris, 181 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ece496043849dfa312ced6f5692a5d85d749d7fed1680897a60e746fa735581b",
+  "downloaded_at": "2026-12-24T08:10:39Z",
+  "verified_at": "2026-12-24T08:10:39Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "atlas_7_aurora_7"
+  ],
+  "preview_image": "assets/vehicle/nasa_atlas_7_aurora_7/preview.png",
+  "turntable_image": "assets/vehicle/nasa_atlas_7_aurora_7/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 277084,
+      "vertices": 9851,
+      "triangles": 13865,
+      "draw_calls": 181,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "adb3675574f7c10f8a6bcb48dbed0637533e5433e1a7a5d50a0cb84f7f781953",
+      "repo_file": "assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 675332,
+      "vertices": 70299,
+      "triangles": 119809,
+      "draw_calls": 181,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9a0b54c405c7ed0344b0b11532e5d3768012ce940baee68a34fcb5ddb6a4ee37"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 712008,
+      "vertices": 77050,
+      "triangles": 133118,
+      "draw_calls": 181,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "33adda22e6d552d2a19caa01dd619911444be3839808b92870729ec0cbfa06c9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1026872,
+      "vertices": 95168,
+      "triangles": 164622,
+      "draw_calls": 222,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ece496043849dfa312ced6f5692a5d85d749d7fed1680897a60e746fa735581b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1123348,
+      "vertices": 30094,
+      "triangles": 51267,
+      "draw_calls": 181,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b8e3188bf95616ca2c620814dcc1612c79c991d8b1ebb5fa14d49abafa8bf417",
+      "repo_file": "assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1143984,
+      "vertices": 31100,
+      "triangles": 52554,
+      "draw_calls": 181,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "511413ef37dfa42d73a47a177be2e088a9bf2e03c3db5f1c017ab7c03ffd2c7f",
+      "repo_file": "assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_web.glb"
+    }
+  }
+}

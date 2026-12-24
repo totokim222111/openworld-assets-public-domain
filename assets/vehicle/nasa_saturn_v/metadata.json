@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_saturn_v",
+  "name": "NASA Saturn V",
+  "name_ko": "NASA Saturn V 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Saturn V/Saturn V.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Saturn V/Saturn V.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Saturn%20V/Saturn%20V.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Saturn%20V/Saturn%20V.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Saturn V' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Saturn%20V/Saturn%20V.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Saturn V' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Saturn%20V/Saturn%20V.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 22416,
+    "triangles": 34814,
+    "materials": 13,
+    "texture_resolution": 1000,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -1.0072,
+        0,
+        -1.0072
+      ],
+      "max": [
+        1.0072,
+        12.9868,
+        1.0072
+      ],
+      "size": [
+        2.0143,
+        12.9868,
+        2.0143
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 927,212 B (34,814 tris) -> WEB 290,640 B (34,814 tris, meshopt) / VR 240,940 B (19,052 tris, 52 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6c44497bce54ee0b09d0edb8e33a6f484762a320dab1c54b383e434f5bba06b5",
+  "downloaded_at": "2026-12-24T08:11:00Z",
+  "verified_at": "2026-12-24T08:11:00Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "saturn_v"
+  ],
+  "preview_image": "assets/vehicle/nasa_saturn_v/preview.png",
+  "turntable_image": "assets/vehicle/nasa_saturn_v/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 139908,
+      "vertices": 3501,
+      "triangles": 3265,
+      "draw_calls": 48,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "86803f4f3ae25d540cf30c49afc09e4c400e48f7fa7a02a38880e1576988d0b0",
+      "repo_file": "assets/vehicle/nasa_saturn_v/nasa_saturn_v_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_saturn_v/nasa_saturn_v_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 649452,
+      "vertices": 22416,
+      "triangles": 34814,
+      "draw_calls": 52,
+      "texture_max_res": 1000,
+      "compression": "none",
+      "checksum": "549270044fa51dc08486ad21e9b0a74f6b805392d3aebe923df4ba55f161225a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 648476,
+      "vertices": 22416,
+      "triangles": 34814,
+      "draw_calls": 52,
+      "texture_max_res": 1000,
+      "compression": "none",
+      "checksum": "f9ed73c3259b3875ecacaff6e192af6dabe3f411f6c4c3e4b5d589ca1be178f5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 927212,
+      "vertices": 22416,
+      "triangles": 34814,
+      "draw_calls": 52,
+      "texture_max_res": 1000,
+      "compression": "original",
+      "checksum": "6c44497bce54ee0b09d0edb8e33a6f484762a320dab1c54b383e434f5bba06b5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 240940,
+      "vertices": 14171,
+      "triangles": 19052,
+      "draw_calls": 52,
+      "texture_max_res": 1000,
+      "compression": "meshopt",
+      "checksum": "1685544350720abeaa3a3cc8575de469071c300042169e7bed56cacc4871acf8",
+      "repo_file": "assets/vehicle/nasa_saturn_v/nasa_saturn_v_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_saturn_v/nasa_saturn_v_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 290640,
+      "vertices": 22416,
+      "triangles": 34814,
+      "draw_calls": 52,
+      "texture_max_res": 1000,
+      "compression": "meshopt",
+      "checksum": "47e38825f1c9cdc2f1121fa0e7ac160c7b70a14d3c69b1fe6ba06ca1e50eb3d1",
+      "repo_file": "assets/vehicle/nasa_saturn_v/nasa_saturn_v_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_saturn_v/nasa_saturn_v_web.glb"
+    }
+  }
+}

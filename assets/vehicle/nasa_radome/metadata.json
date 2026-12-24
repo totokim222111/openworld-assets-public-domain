@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_radome",
+  "name": "NASA Radome",
+  "name_ko": "NASA Radome 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Radome/Radome.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Radome/Radome.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Radome/Radome.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Radome/Radome.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Radome' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Radome/Radome.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Radome' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Radome/Radome.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 248,
+    "triangles": 272,
+    "materials": 2,
+    "texture_resolution": 1600,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -9.8304,
+        0,
+        -9.8223
+      ],
+      "max": [
+        9.8304,
+        22,
+        9.8223
+      ],
+      "size": [
+        19.6607,
+        22,
+        19.6446
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 824,128 B (272 tris) -> WEB 47,140 B (272 tris, meshopt) / VR 32,980 B (272 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "20bd4eaf15070beaf7dc571667123a85f75939272b7c6d84a3552a94d9d6406e",
+  "downloaded_at": "2026-12-24T08:11:12Z",
+  "verified_at": "2026-12-24T08:11:12Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "radome"
+  ],
+  "preview_image": "assets/vehicle/nasa_radome/preview.png",
+  "turntable_image": "assets/vehicle/nasa_radome/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3980,
+      "vertices": 248,
+      "triangles": 272,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "da4a32eb4b9be17b8be3e99283ff099371f5e993ad0553ff130b652b76673889",
+      "repo_file": "assets/vehicle/nasa_radome/nasa_radome_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radome/nasa_radome_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 38888,
+      "vertices": 248,
+      "triangles": 272,
+      "draw_calls": 2,
+      "texture_max_res": 1600,
+      "compression": "none",
+      "checksum": "83bc8550c266cdeb5ab5dac5206c6a4f9e85cf6ed4901f374d52cbf481639502"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 34476,
+      "vertices": 248,
+      "triangles": 272,
+      "draw_calls": 2,
+      "texture_max_res": 1600,
+      "compression": "none",
+      "checksum": "2cf1eac3b8bf16c66c7676d7fc61a1d361454453ee4370fb68a1e47c458acddc"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 824128,
+      "vertices": 248,
+      "triangles": 272,
+      "draw_calls": 2,
+      "texture_max_res": 1600,
+      "compression": "original",
+      "checksum": "20bd4eaf15070beaf7dc571667123a85f75939272b7c6d84a3552a94d9d6406e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 32980,
+      "vertices": 248,
+      "triangles": 272,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f7a3d2abda6e3fc9347ceeed98ef0f73ede8112e41c382c74e500a2fd62ce4ee",
+      "repo_file": "assets/vehicle/nasa_radome/nasa_radome_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radome/nasa_radome_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 47140,
+      "vertices": 248,
+      "triangles": 272,
+      "draw_calls": 2,
+      "texture_max_res": 1600,
+      "compression": "meshopt",
+      "checksum": "edafe4d8743c95499ac58bc008890cba9e91871c6c69064f3131f4affff9e1f9",
+      "repo_file": "assets/vehicle/nasa_radome/nasa_radome_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radome/nasa_radome_web.glb"
+    }
+  }
+}

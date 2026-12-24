@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_ice_clouds_and_land_elevation_satellite_ic",
+  "name": "NASA Ice, Clouds, and Land Elevation Satellite (ICESat) (A)",
+  "name_ko": "NASA Ice, Clouds, and Land Elevation Satellite (ICESat) (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Ice, Clouds, and Land Elevation Satellite (ICESat) (A)/Ice, Clouds, and Land Elevation Satellite (ICESat) (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Ice, Clouds, and Land Elevation Satellite (ICESat) (A)/Ice, Clouds, and Land Elevation Satellite (ICESat) (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite%20%28ICESat%29%20%28A%29/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite%20%28ICESat%29%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite%20%28ICESat%29%20%28A%29/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite%20%28ICESat%29%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Ice, Clouds, and Land Elevation Satellite (ICESat) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite%20%28ICESat%29%20%28A%29/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite%20%28ICESat%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Ice, Clouds, and Land Elevation Satellite (ICESat) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite%20%28ICESat%29%20%28A%29/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite%20%28ICESat%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 2928,
+    "triangles": 976,
+    "materials": 9,
+    "texture_resolution": 1600,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -17.8,
+        0,
+        -5.8216
+      ],
+      "max": [
+        17.8,
+        10.4472,
+        5.8216
+      ],
+      "size": [
+        35.6,
+        10.4472,
+        11.6433
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,151,936 B (976 tris) -> WEB 169,772 B (976 tris, meshopt) / VR 91,412 B (976 tris, 5 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8843f2a22fd0f836b9d2374f60909276d28cb6909ca36f52db82fe01684958b1",
+  "downloaded_at": "2026-12-24T08:10:22Z",
+  "verified_at": "2026-12-24T08:10:22Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "ice_clouds_and_land_elevation_satellite_ic"
+  ],
+  "preview_image": "assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/preview.png",
+  "turntable_image": "assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 35684,
+      "vertices": 1228,
+      "triangles": 846,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ef2c4b5c879a0f4da9dd16f1e348a2991cd1057fa2756e700bed17a9f54bdbb0",
+      "repo_file": "assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 233900,
+      "vertices": 2928,
+      "triangles": 976,
+      "draw_calls": 9,
+      "texture_max_res": 1600,
+      "compression": "none",
+      "checksum": "14f291bbdabff1b3dd8cf739bea06f3594095f4a340d6b64d26e65b1b3f1f15c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 209116,
+      "vertices": 2928,
+      "triangles": 976,
+      "draw_calls": 9,
+      "texture_max_res": 1600,
+      "compression": "none",
+      "checksum": "32e55efcd0b5e6a003d41a57ac4801633b6dd5a2f9f80f1dc017216243959d29"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1151936,
+      "vertices": 2928,
+      "triangles": 976,
+      "draw_calls": 9,
+      "texture_max_res": 1600,
+      "compression": "original",
+      "checksum": "8843f2a22fd0f836b9d2374f60909276d28cb6909ca36f52db82fe01684958b1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 91412,
+      "vertices": 2928,
+      "triangles": 976,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "03aef7f59f2f0e5146f52b130c5b5a7efa08775949d031ada2c57f9ec3e40157",
+      "repo_file": "assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 169772,
+      "vertices": 2928,
+      "triangles": 976,
+      "draw_calls": 9,
+      "texture_max_res": 1600,
+      "compression": "meshopt",
+      "checksum": "0474d4b100c656ba8f5107936b0c592c34998ca40e4a548793b1f62fe53384ad",
+      "repo_file": "assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_web.glb"
+    }
+  }
+}

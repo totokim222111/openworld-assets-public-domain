@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_habitat_demonstration_unit_part_2",
+  "name": "NASA Habitat Demonstration Unit (part 2)",
+  "name_ko": "NASA Habitat Demonstration Unit (part 2) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Habitat Demonstration Unit/Habitat Demonstration Unit (part 2).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Habitat Demonstration Unit/Habitat Demonstration Unit (part 2).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Habitat%20Demonstration%20Unit/Habitat%20Demonstration%20Unit%20%28part%202%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Habitat%20Demonstration%20Unit/Habitat%20Demonstration%20Unit%20%28part%202%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Habitat Demonstration Unit (part 2)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Habitat%20Demonstration%20Unit/Habitat%20Demonstration%20Unit%20%28part%202%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Habitat Demonstration Unit (part 2)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Habitat%20Demonstration%20Unit/Habitat%20Demonstration%20Unit%20%28part%202%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 5099,
+    "triangles": 4320,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3282,
+        0,
+        -0.2293
+      ],
+      "max": [
+        0.3282,
+        0.2264,
+        0.2293
+      ],
+      "size": [
+        0.6564,
+        0.2264,
+        0.4585
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 710,988 B (4,320 tris) -> WEB 147,752 B (4,320 tris, meshopt) / VR 139,400 B (4,320 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "616226ee31094ae1d71d1a4f974d6c7421c0227bca28b118de4dd97ce0495649",
+  "downloaded_at": "2026-12-24T08:11:19Z",
+  "verified_at": "2026-12-24T08:11:19Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "habitat_demonstration_unit_part_2"
+  ],
+  "preview_image": "assets/vehicle/nasa_habitat_demonstration_unit_part_2/preview.png",
+  "turntable_image": "assets/vehicle/nasa_habitat_demonstration_unit_part_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9232,
+      "vertices": 2273,
+      "triangles": 1920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "35e73096e792e84a6bfefa8faf04497e7125182ec46a4cd3b9fbe1f4d6da036d",
+      "repo_file": "assets/vehicle/nasa_habitat_demonstration_unit_part_2/nasa_habitat_demonstration_unit_part_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_habitat_demonstration_unit_part_2/nasa_habitat_demonstration_unit_part_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 82832,
+      "vertices": 5038,
+      "triangles": 4320,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f69c4f7f486c3ec5a21cdc26a0e060d487983533e90a182fd4a8b95ff433bb3a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 72020,
+      "vertices": 5038,
+      "triangles": 4320,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ff611cdbc2b6bfd24a5f5c74ce8f2bc8bb979aefd0302b1ae9b98e33e6e9df3c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 710988,
+      "vertices": 5099,
+      "triangles": 4320,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "616226ee31094ae1d71d1a4f974d6c7421c0227bca28b118de4dd97ce0495649"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 139400,
+      "vertices": 5038,
+      "triangles": 4320,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c31d02e14136805cd745f2614a0a53d608ccfc06ff790185784a8b2bd787ca5d",
+      "repo_file": "assets/vehicle/nasa_habitat_demonstration_unit_part_2/nasa_habitat_demonstration_unit_part_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_habitat_demonstration_unit_part_2/nasa_habitat_demonstration_unit_part_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 147752,
+      "vertices": 5038,
+      "triangles": 4320,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e92233dcb92b433ee0e572f67b52397668964c68f24a3eefb060d7c7b8134d11",
+      "repo_file": "assets/vehicle/nasa_habitat_demonstration_unit_part_2/nasa_habitat_demonstration_unit_part_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_habitat_demonstration_unit_part_2/nasa_habitat_demonstration_unit_part_2_web.glb"
+    }
+  }
+}

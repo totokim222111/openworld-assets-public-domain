@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_gantry",
+  "name": "NASA Gantry",
+  "name_ko": "NASA Gantry 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Gantry/Gantry.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Gantry/Gantry.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gantry/Gantry.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Gantry/Gantry.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Gantry' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gantry/Gantry.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Gantry' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gantry/Gantry.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 176490,
+    "triangles": 172602,
+    "materials": 3,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -10.1671,
+        0,
+        -7.0053
+      ],
+      "max": [
+        10.1671,
+        18.1605,
+        7.0053
+      ],
+      "size": [
+        20.3343,
+        18.1605,
+        14.0107
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 61.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,386,348 B (172,602 tris) -> WEB 1,282,940 B (48,805 tris, meshopt) / VR 423,808 B (37,140 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ad89678f80ca08102fa8c730fde6b93a0b700c60a15d69d5de422f839c66eb82",
+  "downloaded_at": "2026-12-24T08:09:45Z",
+  "verified_at": "2026-12-24T08:09:45Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "gantry"
+  ],
+  "preview_image": "assets/vehicle/nasa_gantry/preview.png",
+  "turntable_image": "assets/vehicle/nasa_gantry/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 81256,
+      "vertices": 31582,
+      "triangles": 28015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4cf64af147476e289780f26c518420676086b02f4e35b4a84e20fc7ed653169d",
+      "repo_file": "assets/vehicle/nasa_gantry/nasa_gantry_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gantry/nasa_gantry_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 851296,
+      "vertices": 105057,
+      "triangles": 119851,
+      "draw_calls": 714,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be8949c956aa379688188262cf494c7caaa0540ef1273fb296cc79aaabaaf412"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 864236,
+      "vertices": 146343,
+      "triangles": 171472,
+      "draw_calls": 714,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9ffbf6c55c49f8e05d89575a37935f3d2d5da7a4d8ed411c72385c3c44679ef8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1386348,
+      "vertices": 176490,
+      "triangles": 172602,
+      "draw_calls": 728,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ad89678f80ca08102fa8c730fde6b93a0b700c60a15d69d5de422f839c66eb82"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 423808,
+      "vertices": 40442,
+      "triangles": 37140,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4cac4dd5ef95be4828930abf4fd335540efb911be3e01e5e0caca1a5842953ad",
+      "repo_file": "assets/vehicle/nasa_gantry/nasa_gantry_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gantry/nasa_gantry_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1282940,
+      "vertices": 50255,
+      "triangles": 48805,
+      "draw_calls": 714,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "70d6c0a5e56edc537b0499b114b1cf4ce108645672b33a04d79820e2d61c59d9",
+      "repo_file": "assets/vehicle/nasa_gantry/nasa_gantry_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gantry/nasa_gantry_web.glb"
+    }
+  }
+}

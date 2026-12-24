@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_g292_0_1_8_supernova_remnant",
+  "name": "NASA G292.0+1.8 Supernova Remnant",
+  "name_ko": "NASA G292.0+1.8 Supernova Remnant 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/G292.0+1.8 Supernova Remnant/G292.0+1.8 Supernova Remnant.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/G292.0+1.8 Supernova Remnant/G292.0+1.8 Supernova Remnant.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/G292.0%2B1.8%20Supernova%20Remnant/G292.0%2B1.8%20Supernova%20Remnant.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/G292.0%2B1.8%20Supernova%20Remnant/G292.0%2B1.8%20Supernova%20Remnant.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA G292.0+1.8 Supernova Remnant' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/G292.0%2B1.8%20Supernova%20Remnant/G292.0%2B1.8%20Supernova%20Remnant.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA G292.0+1.8 Supernova Remnant' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/G292.0%2B1.8%20Supernova%20Remnant/G292.0%2B1.8%20Supernova%20Remnant.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 312443,
+    "triangles": 122304,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.0588,
+        0,
+        -7.5377
+      ],
+      "max": [
+        7.0588,
+        15.7242,
+        7.5377
+      ],
+      "size": [
+        14.1175,
+        15.7242,
+        15.0754
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,200,552 B (122,304 tris) -> WEB 3,111,260 B (115,062 tris, meshopt) / VR 3,111,108 B (115,062 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "20973fcaa3bd36cbaa8cfc4f347f31bb97b56513ffd686d7b53bd1508a4af2da",
+  "downloaded_at": "2026-12-24T08:10:03Z",
+  "verified_at": "2026-12-24T08:10:03Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "g292_0_1_8_supernova_remnant"
+  ],
+  "preview_image": "assets/vehicle/nasa_g292_0_1_8_supernova_remnant/preview.png",
+  "turntable_image": "assets/vehicle/nasa_g292_0_1_8_supernova_remnant/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 488496,
+      "vertices": 303458,
+      "triangles": 115062,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d986322af350c283cb4a6d19183e5989f569cafc1267df1dbbf2c5fb9479bf38",
+      "repo_file": "assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 491076,
+      "vertices": 304796,
+      "triangles": 115968,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1957e733eed016ae46be4bcee0c08ff6bd453612a0f302e70372735dc3b3ca13"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 505620,
+      "vertices": 310331,
+      "triangles": 122072,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "76c3c538156b89d09bea319b9ab18ad563a6506e223f0fead935e87adb1a02e8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1200552,
+      "vertices": 312443,
+      "triangles": 122304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "20973fcaa3bd36cbaa8cfc4f347f31bb97b56513ffd686d7b53bd1508a4af2da"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3111108,
+      "vertices": 303458,
+      "triangles": 115062,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "475dcb6fd94ff04f7cc73579d806a59e5a8c686ac7dce9573ea7988d96711331",
+      "repo_file": "assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3111260,
+      "vertices": 303458,
+      "triangles": 115062,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dfefdf613baeed7c3542e93f4fcff29e6f03b2b235e8723a638b5ea34e4170be",
+      "repo_file": "assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_web.glb"
+    }
+  }
+}

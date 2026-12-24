@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_anna_retable",
+  "name": "Anna Retable",
+  "name_ko": "Anna Retable (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Utrecht via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Utrecht).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Utrecht",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Utrecht",
+  "source_url": "https://threedscans.com/utrecht/anna-retable/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/10/Anna_te_Drieen_FINAL.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Anna Retable' courtesy of Utrecht / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/utrecht/anna-retable/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Anna Retable' courtesy of Utrecht / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/utrecht/anna-retable/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 89979,
+    "triangles": 179986,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6337,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.6337,
+        0.2556,
+        0.825
+      ],
+      "size": [
+        1.2673,
+        0.2556,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 81,494,280 B (179,986 tris) -> WEB 4,735,356 B (179,968 tris, meshopt) / VR 4,735,176 B (179,968 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7038df05b90a10bbd988c4b3072694b954ff8ebfc207488aac6f664d456e6e62",
+  "downloaded_at": "2026-12-24T08:13:34Z",
+  "verified_at": "2026-12-24T08:13:34Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_anna_retable/preview.png",
+  "turntable_image": "assets/heritage/tds_anna_retable/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44076,
+      "vertices": 1791,
+      "triangles": 3598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b8283275884863e4abad8acfe9a96b969dc61447c75f275150de7339e9fe7d6c",
+      "repo_file": "assets/heritage/tds_anna_retable/tds_anna_retable_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_anna_retable/tds_anna_retable_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12960032,
+      "vertices": 539958,
+      "triangles": 179986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9499c7f83e126c2637b43d5b3d010b8adb482246dfae1c818aa63a76a2dfa7d2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12960032,
+      "vertices": 539958,
+      "triangles": 179986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9499c7f83e126c2637b43d5b3d010b8adb482246dfae1c818aa63a76a2dfa7d2"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 81494280,
+      "vertices": 89979,
+      "triangles": 179986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7038df05b90a10bbd988c4b3072694b954ff8ebfc207488aac6f664d456e6e62"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4735176,
+      "vertices": 539753,
+      "triangles": 179968,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "190624c97704253dd8d03d1a116638ae83ee3df655eec2a6f00b1cd884ccbf4e",
+      "repo_file": "assets/heritage/tds_anna_retable/tds_anna_retable_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_anna_retable/tds_anna_retable_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4735356,
+      "vertices": 539753,
+      "triangles": 179968,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "77def3049e605480a77c32169b2fa13946b17d59f600f955f51ffa3cce2ed6b6",
+      "repo_file": "assets/heritage/tds_anna_retable/tds_anna_retable_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_anna_retable/tds_anna_retable_web.glb"
+    }
+  }
+}

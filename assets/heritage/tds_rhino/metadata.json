@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_rhino",
+  "name": "Rhino",
+  "name_ko": "Rhino (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Depot Des Sculptures De La Ville De Paris via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Depot Des Sculptures De La Ville De Paris).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Depot Des Sculptures De La Ville De Paris",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Depot Des Sculptures De La Ville De Paris",
+  "source_url": "https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/rhino/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/10/Alfred-Jacquemart.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Rhino' courtesy of Depot Des Sculptures De La Ville De Paris / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/rhino/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Rhino' courtesy of Depot Des Sculptures De La Ville De Paris / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/rhino/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 112775,
+    "triangles": 225664,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5464,
+        0,
+        -0.7097
+      ],
+      "max": [
+        0.5464,
+        1.65,
+        0.7097
+      ],
+      "size": [
+        1.0927,
+        1.65,
+        1.4193
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 53,476,347 B (225,664 tris) -> WEB 5,993,168 B (225,660 tris, meshopt) / VR 5,992,992 B (225,660 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1feefe53d978840d268a0b55b6a34b0b920f3caef1261c279e0990209de50f4d",
+  "downloaded_at": "2026-12-24T08:15:06Z",
+  "verified_at": "2026-12-24T08:15:06Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_rhino/preview.png",
+  "turntable_image": "assets/heritage/tds_rhino/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 55068,
+      "vertices": 2252,
+      "triangles": 4512,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7642b4afb3bdcdca7fdf46be12836804ddcdf858963933f279ebe28175e9f101",
+      "repo_file": "assets/heritage/tds_rhino/tds_rhino_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_rhino/tds_rhino_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 16248844,
+      "vertices": 676992,
+      "triangles": 225664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ca818439da9074395b3141c1bff0e36fcddbc5c9716bfba7e67c95c279a1610f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 16248844,
+      "vertices": 676992,
+      "triangles": 225664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ca818439da9074395b3141c1bff0e36fcddbc5c9716bfba7e67c95c279a1610f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 53476347,
+      "vertices": 112775,
+      "triangles": 225664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1feefe53d978840d268a0b55b6a34b0b920f3caef1261c279e0990209de50f4d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5992992,
+      "vertices": 676980,
+      "triangles": 225660,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d0e5c2da5f232e09b4d5789ce26aff3f9e06148c713a35b95c0d656f25f7f4a5",
+      "repo_file": "assets/heritage/tds_rhino/tds_rhino_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_rhino/tds_rhino_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5993168,
+      "vertices": 676980,
+      "triangles": 225660,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ef456a67c44f9652e76dc5f0746fab61066043b148a06b08fbe783e2188c0a13",
+      "repo_file": "assets/heritage/tds_rhino/tds_rhino_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_rhino/tds_rhino_web.glb"
+    }
+  }
+}

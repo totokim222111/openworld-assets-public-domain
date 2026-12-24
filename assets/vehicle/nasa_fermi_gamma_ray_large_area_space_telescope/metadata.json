@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_fermi_gamma_ray_large_area_space_telescope",
+  "name": "NASA Fermi Gamma ray Large Area Space Telescope",
+  "name_ko": "NASA Fermi Gamma ray Large Area Space Telescope 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Fermi Gamma-ray Large Area Space Telescope/Fermi Gamma-ray Large Area Space Telescope.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Fermi Gamma-ray Large Area Space Telescope/Fermi Gamma-ray Large Area Space Telescope.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Fermi Gamma ray Large Area Space Telescope' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Fermi Gamma ray Large Area Space Telescope' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 518364,
+    "triangles": 172788,
+    "materials": 27,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.2729,
+        0,
+        -31.1539
+      ],
+      "max": [
+        4.2729,
+        12.0982,
+        31.1539
+      ],
+      "size": [
+        8.5458,
+        12.0982,
+        62.3077
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,379,016 B (172,788 tris) -> WEB 2,696,564 B (154,265 tris, meshopt) / VR 2,014,232 B (152,507 tris, 25 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d345f3b0595f7792f699acf33b28d7401cb53cc2a20b735bca00e95644e3813c",
+  "downloaded_at": "2026-12-24T08:09:50Z",
+  "verified_at": "2026-12-24T08:09:50Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "fermi_gamma_ray_large_area_space_telescope"
+  ],
+  "preview_image": "assets/vehicle/nasa_fermi_gamma_ray_large_area_space_telescope/preview.png",
+  "turntable_image": "assets/vehicle/nasa_fermi_gamma_ray_large_area_space_telescope/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 380100,
+      "vertices": 330320,
+      "triangles": 151262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b9258ee643d3aba416984be174b4984bfb0562e8cbb2cd9bf92de4c146ef19f7",
+      "repo_file": "assets/vehicle/nasa_fermi_gamma_ray_large_area_space_telescope/nasa_fermi_gamma_ray_large_area_space_telescope_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_fermi_gamma_ray_large_area_space_telescope/nasa_fermi_gamma_ray_large_area_space_telescope_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 465148,
+      "vertices": 346501,
+      "triangles": 160040,
+      "draw_calls": 29,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f4e17ae5f0a1eeb9d78deea1104832962a99e40d54f103e3d80be2876a76c300"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 510732,
+      "vertices": 363160,
+      "triangles": 172518,
+      "draw_calls": 30,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f67235d0d0ab8332ee3a36923b0038139eb3c9947e5fe26b6155476fa76a83d4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1379016,
+      "vertices": 518364,
+      "triangles": 172788,
+      "draw_calls": 30,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d345f3b0595f7792f699acf33b28d7401cb53cc2a20b735bca00e95644e3813c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2014232,
+      "vertices": 332625,
+      "triangles": 152507,
+      "draw_calls": 25,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5eba03134440022cd00946951509dba6db9e3af91b79b5bb14dde47c9bee311e",
+      "repo_file": "assets/vehicle/nasa_fermi_gamma_ray_large_area_space_telescope/nasa_fermi_gamma_ray_large_area_space_telescope_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_fermi_gamma_ray_large_area_space_telescope/nasa_fermi_gamma_ray_large_area_space_telescope_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2696564,
+      "vertices": 336091,
+      "triangles": 154265,
+      "draw_calls": 29,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b47ecf20bfabe2c86c9aac3efbb738811e3f1dd6ea7c374c7ae276feb174bb40",
+      "repo_file": "assets/vehicle/nasa_fermi_gamma_ray_large_area_space_telescope/nasa_fermi_gamma_ray_large_area_space_telescope_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_fermi_gamma_ray_large_area_space_telescope/nasa_fermi_gamma_ray_large_area_space_telescope_web.glb"
+    }
+  }
+}

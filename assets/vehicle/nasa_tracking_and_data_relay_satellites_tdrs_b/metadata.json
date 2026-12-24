@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_tracking_and_data_relay_satellites_tdrs_b",
+  "name": "NASA Tracking and Data Relay Satellites (TDRS) (B)",
+  "name_ko": "NASA Tracking and Data Relay Satellites (TDRS) (B) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Tracking and Data Relay Satellites (TDRS) (B)/Tracking and Data Relay Satellites (TDRS) (B).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Tracking and Data Relay Satellites (TDRS) (B)/Tracking and Data Relay Satellites (TDRS) (B).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tracking%20and%20Data%20Relay%20Satellites%20%28TDRS%29%20%28B%29/Tracking%20and%20Data%20Relay%20Satellites%20%28TDRS%29%20%28B%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Tracking%20and%20Data%20Relay%20Satellites%20%28TDRS%29%20%28B%29/Tracking%20and%20Data%20Relay%20Satellites%20%28TDRS%29%20%28B%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Tracking and Data Relay Satellites (TDRS) (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tracking%20and%20Data%20Relay%20Satellites%20%28TDRS%29%20%28B%29/Tracking%20and%20Data%20Relay%20Satellites%20%28TDRS%29%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Tracking and Data Relay Satellites (TDRS) (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tracking%20and%20Data%20Relay%20Satellites%20%28TDRS%29%20%28B%29/Tracking%20and%20Data%20Relay%20Satellites%20%28TDRS%29%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 29926,
+    "triangles": 20014,
+    "materials": 5,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -10.9469,
+        0,
+        -7.5667
+      ],
+      "max": [
+        10.9469,
+        14.745,
+        7.5667
+      ],
+      "size": [
+        21.8938,
+        14.745,
+        15.1334
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 975,956 B (20,014 tris) -> WEB 504,036 B (20,010 tris, meshopt) / VR 466,872 B (18,010 tris, 4 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ece0a822767ff7f4cde2a2c5cc5042fa4740528bdbb59095a32b049377f70f30",
+  "downloaded_at": "2026-12-24T08:10:53Z",
+  "verified_at": "2026-12-24T08:10:53Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "tracking_and_data_relay_satellites_tdrs_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 48528,
+      "vertices": 25894,
+      "triangles": 14045,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc21ef0a06effe33817e5beedf1118c3087025ad2d8d68c66ce7f637aa3e06d4",
+      "repo_file": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_b/nasa_tracking_and_data_relay_satellites_tdrs_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_b/nasa_tracking_and_data_relay_satellites_tdrs_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 149944,
+      "vertices": 29504,
+      "triangles": 20010,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9a39abecc19e3cf730f06c6eeb5b121191a6405efedd3b71c93bcf52058873ce"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 137068,
+      "vertices": 29504,
+      "triangles": 20010,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f8fd0049541830a76f00be1f317f3c13df4bd2f7f3c13c52cc8f4a3955d36d85"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 975956,
+      "vertices": 29926,
+      "triangles": 20014,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ece0a822767ff7f4cde2a2c5cc5042fa4740528bdbb59095a32b049377f70f30"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 466872,
+      "vertices": 28220,
+      "triangles": 18010,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "527cf29a29d30925bce2c0b295fc654693dea1b91f31221de7354e8891711cc4",
+      "repo_file": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_b/nasa_tracking_and_data_relay_satellites_tdrs_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_b/nasa_tracking_and_data_relay_satellites_tdrs_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 504036,
+      "vertices": 29504,
+      "triangles": 20010,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "eb42e6ac5d877072cbde0df6fd0bed7db2469863b2c53485c3da995ee7f0a224",
+      "repo_file": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_b/nasa_tracking_and_data_relay_satellites_tdrs_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_b/nasa_tracking_and_data_relay_satellites_tdrs_b_web.glb"
+    }
+  }
+}

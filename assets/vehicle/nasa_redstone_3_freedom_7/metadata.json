@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_redstone_3_freedom_7",
+  "name": "NASA Redstone 3 (Freedom 7)",
+  "name_ko": "NASA Redstone 3 (Freedom 7) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Redstone 3 (Freedom 7)/Redstone 3 (Freedom 7).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Redstone 3 (Freedom 7)/Redstone 3 (Freedom 7).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Redstone%203%20%28Freedom%207%29/Redstone%203%20%28Freedom%207%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Redstone%203%20%28Freedom%207%29/Redstone%203%20%28Freedom%207%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Redstone 3 (Freedom 7)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Redstone%203%20%28Freedom%207%29/Redstone%203%20%28Freedom%207%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Redstone 3 (Freedom 7)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Redstone%203%20%28Freedom%207%29/Redstone%203%20%28Freedom%207%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 95004,
+    "triangles": 163880,
+    "materials": 8,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -2.9669,
+        0,
+        -2.9669
+      ],
+      "max": [
+        2.9669,
+        9.2347,
+        2.9669
+      ],
+      "size": [
+        5.9338,
+        9.2347,
+        5.9338
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,028,400 B (163,880 tris) -> WEB 1,168,352 B (53,959 tris, meshopt) / VR 1,164,376 B (53,720 tris, 182 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1c6d1e6a26a3eefabd7158469240767ebcf4140ca8e1ee11f3092ae51f3ecc2d",
+  "downloaded_at": "2026-12-24T08:10:36Z",
+  "verified_at": "2026-12-24T08:10:36Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "redstone_3_freedom_7"
+  ],
+  "preview_image": "assets/vehicle/nasa_redstone_3_freedom_7/preview.png",
+  "turntable_image": "assets/vehicle/nasa_redstone_3_freedom_7/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 281364,
+      "vertices": 10362,
+      "triangles": 14844,
+      "draw_calls": 182,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d9aad8946829fca8b5060ad85a2a4e2ac0f283e85ea54966fc6a89257ffe16bd",
+      "repo_file": "assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 678712,
+      "vertices": 70624,
+      "triangles": 119839,
+      "draw_calls": 182,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bc1c7f2c222beacc55501d8a324cb72da098257f5c7ecedf3b6dd3b7a43b1014"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 712780,
+      "vertices": 76943,
+      "triangles": 132376,
+      "draw_calls": 182,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e600e8eacf7bd02ced40f55f6a2757093b5f52395099f35ccc3be0f608e05b1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1028400,
+      "vertices": 95004,
+      "triangles": 163880,
+      "draw_calls": 223,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1c6d1e6a26a3eefabd7158469240767ebcf4140ca8e1ee11f3092ae51f3ecc2d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1164376,
+      "vertices": 31572,
+      "triangles": 53720,
+      "draw_calls": 182,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c307601faea6515a1f7c85f5b427acc2c798a58ec9f7e7a7ae050374f4cd8e30",
+      "repo_file": "assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1168352,
+      "vertices": 31729,
+      "triangles": 53959,
+      "draw_calls": 182,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "918210afabf0a177221171fa712cde46d463a99d741b2e960f08c3f472e90d9c",
+      "repo_file": "assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_web.glb"
+    }
+  }
+}

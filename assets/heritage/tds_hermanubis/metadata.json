@@ -1,0 +1,151 @@
+{
+  "asset_id": "tds_hermanubis",
+  "name": "Hermanubis",
+  "name_ko": "Hermanubis (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Vatican Museums via Three D Scans (Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 스캔 (Vatican Museums).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Vatican Museums",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Vatican Museums",
+  "source_url": "https://threedscans.com/vatican-museums/hermanubis/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2017/01/Hermanubis.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Hermanubis' courtesy of Vatican Museums / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vatican-museums/hermanubis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Hermanubis' courtesy of Vatican Museums / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vatican-museums/hermanubis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 83988,
+    "triangles": 168000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2056,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.2056,
+        0.62,
+        0.825
+      ],
+      "size": [
+        0.4112,
+        0.62,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 78,462,835 B (168,000 tris) -> WEB 4,412,032 B (167,996 tris, meshopt) / VR 4,411,856 B (167,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b3aaa9f32193b109e615ed796ba1df2b8790b9ce3e4e859f84017fe7c91438c4",
+  "downloaded_at": "2026-12-24T08:12:27Z",
+  "verified_at": "2026-12-24T08:12:27Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물"
+  ],
+  "preview_image": "assets/heritage/tds_hermanubis/preview.png",
+  "turntable_image": "assets/heritage/tds_hermanubis/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 41196,
+      "vertices": 1670,
+      "triangles": 3360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a482b7ec8fe9385a2fff79d97fe9f5427f33c0b590ece66acbfa2f21de075f0f",
+      "repo_file": "assets/heritage/tds_hermanubis/tds_hermanubis_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_hermanubis/tds_hermanubis_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12097040,
+      "vertices": 504000,
+      "triangles": 168000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f9abce0f401adcd4890d38dbca21c646af5c2ead719627470445b71f5d912002"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12097040,
+      "vertices": 504000,
+      "triangles": 168000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f9abce0f401adcd4890d38dbca21c646af5c2ead719627470445b71f5d912002"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 78462835,
+      "vertices": 83988,
+      "triangles": 168000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b3aaa9f32193b109e615ed796ba1df2b8790b9ce3e4e859f84017fe7c91438c4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4411856,
+      "vertices": 503988,
+      "triangles": 167996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c412f95e9d08afa2b46b3e1bf259234b8bd709481eefcccecfe2ac57959ada51",
+      "repo_file": "assets/heritage/tds_hermanubis/tds_hermanubis_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_hermanubis/tds_hermanubis_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4412032,
+      "vertices": 503988,
+      "triangles": 167996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "745f22299ddb4aa33185cdcf211b123ac022bd566047d406529a68f57526475b",
+      "repo_file": "assets/heritage/tds_hermanubis/tds_hermanubis_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_hermanubis/tds_hermanubis_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_gemini",
+  "name": "NASA Gemini",
+  "name_ko": "NASA Gemini 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Gemini/Gemini.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Gemini/Gemini.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gemini/Gemini.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Gemini/Gemini.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Gemini' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gemini/Gemini.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Gemini' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gemini/Gemini.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 22582,
+    "triangles": 38840,
+    "materials": 11,
+    "texture_resolution": 1500,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -3.6076,
+        0,
+        -3.6031
+      ],
+      "max": [
+        3.6076,
+        13.6737,
+        3.6031
+      ],
+      "size": [
+        7.2151,
+        13.6737,
+        7.2062
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,387,812 B (38,840 tris) -> WEB 455,128 B (38,840 tris, meshopt) / VR 332,304 B (18,423 tris, 94 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e580e90ac2eb13d029e262e9d638c32980d7f8a48a6830d272ce080576110758",
+  "downloaded_at": "2026-12-24T08:09:41Z",
+  "verified_at": "2026-12-24T08:09:41Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "gemini"
+  ],
+  "preview_image": "assets/vehicle/nasa_gemini/preview.png",
+  "turntable_image": "assets/vehicle/nasa_gemini/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 148764,
+      "vertices": 2164,
+      "triangles": 2150,
+      "draw_calls": 94,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b227627e9db8d36f2a0012f62159c5525154d145402721d6759c693dbbd9a606",
+      "repo_file": "assets/vehicle/nasa_gemini/nasa_gemini_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gemini/nasa_gemini_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1041656,
+      "vertices": 22582,
+      "triangles": 38840,
+      "draw_calls": 94,
+      "texture_max_res": 1500,
+      "compression": "none",
+      "checksum": "9a7b7f5f25d3a6720a64b069d44d8b92d8296cf275ed31b14cc856d954d7d7fc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1035244,
+      "vertices": 22582,
+      "triangles": 38840,
+      "draw_calls": 94,
+      "texture_max_res": 1500,
+      "compression": "none",
+      "checksum": "b7c69a4b02876054e81bbf8552164e5cfe880f8a4fc7ce491c151985f14cbb17"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1387812,
+      "vertices": 22582,
+      "triangles": 38840,
+      "draw_calls": 94,
+      "texture_max_res": 1500,
+      "compression": "original",
+      "checksum": "e580e90ac2eb13d029e262e9d638c32980d7f8a48a6830d272ce080576110758"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 332304,
+      "vertices": 11493,
+      "triangles": 18423,
+      "draw_calls": 94,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "30084d994879ef770a231c53f549a707214c36dbcb1e72a42a8b26ff332c997e",
+      "repo_file": "assets/vehicle/nasa_gemini/nasa_gemini_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gemini/nasa_gemini_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 455128,
+      "vertices": 22582,
+      "triangles": 38840,
+      "draw_calls": 94,
+      "texture_max_res": 1500,
+      "compression": "meshopt",
+      "checksum": "0c36f0a79daca8384d44ab2927679aef7864d1e73503c7391cb057ed51cf1540",
+      "repo_file": "assets/vehicle/nasa_gemini/nasa_gemini_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gemini/nasa_gemini_web.glb"
+    }
+  }
+}
