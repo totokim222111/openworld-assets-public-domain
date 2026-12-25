@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `nasa_mars_2020_perseverance_rover`
-- **Asset Name**: NASA Mars 2020 Perseverance Rover (NASA Mars 2020 Perseverance Rover 우주선/탐사선)
+- **Asset Name**: NASA Mars 2020 Perseverance Rover (NASA 화성 퍼서비어런스 로버)
 - **Original Author / Creator**: NASA / JPL / Goddard Space Flight Center
 - **Provider / Institution**: NASA 3D Resources
 - **Original Source URL**: https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb

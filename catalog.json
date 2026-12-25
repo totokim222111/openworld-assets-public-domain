@@ -3,7 +3,7 @@
   "license_bucket": "public_domain",
   "license_summary": "Public Domain / PDM 1.0 / US Federal Public Domain (NASA Media Guidelines). Credit original institution and do not imply institutional endorsement.",
   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "generated_at": "2026-12-25T06:01:10Z",
+  "generated_at": "2026-12-25T06:24:09Z",
   "total_assets": 217,
   "assets": [
     {
@@ -7557,7 +7557,7 @@
     {
       "asset_id": "nasa_mars_2020_perseverance_rover",
       "name": "NASA Mars 2020 Perseverance Rover",
-      "name_ko": "NASA Mars 2020 Perseverance Rover 우주선/탐사선",
+      "name_ko": "NASA 화성 퍼서비어런스 로버",
       "description": "Official NASA 3D Resource (3D Models/Mars 2020 Perseverance Rover/Mars 2020 Perseverance Rover.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
       "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mars 2020 Perseverance Rover/Mars 2020 Perseverance Rover.glb).",
       "category": "vehicle",

@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — Public Domain
-# Generated: 2026-12-25T06:00:35Z
+# Generated: 2026-12-25T06:23:59Z
 # License Policy: Public Domain / PDM 1.0 / US Federal Public Domain (NASA Media Guidelines). Credit original institution and do not imply institutional endorsement.
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
@@ -304,7 +304,7 @@
   Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Magellan/Magellan.glb
   Credit   : 'NASA Magellan' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Magellan/Magellan.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
 
-[nasa_mars_2020_perseverance_rover] NASA Mars 2020 Perseverance Rover (NASA Mars 2020 Perseverance Rover 우주선/탐사선)
+[nasa_mars_2020_perseverance_rover] NASA Mars 2020 Perseverance Rover (NASA 화성 퍼서비어런스 로버)
   Provider : NASA 3D Resources | Author: NASA / JPL / Goddard Space Flight Center
   License  : NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
   Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb
