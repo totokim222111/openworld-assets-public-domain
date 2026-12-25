@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_skylab",
+  "name": "NASA Skylab",
+  "name_ko": "NASA Skylab 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Skylab/Skylab.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Skylab/Skylab.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Skylab/Skylab.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Skylab/Skylab.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Skylab' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Skylab/Skylab.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Skylab' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Skylab/Skylab.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15027,
+    "triangles": 25292,
+    "materials": 16,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -19.37,
+        0,
+        -14.9258
+      ],
+      "max": [
+        19.37,
+        11.7814,
+        14.9258
+      ],
+      "size": [
+        38.7401,
+        11.7814,
+        29.8515
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 98,396 B (25,292 tris) -> WEB 303,404 B (25,149 tris, meshopt) / VR 237,336 B (18,020 tris, 16 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6246d3ba63a5950688020609a123c67816b15df1b8b155b43bd8e6a9da8f5b44",
+  "downloaded_at": "2026-12-25T09:35:43Z",
+  "verified_at": "2026-12-25T09:35:43Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "skylab"
+  ],
+  "preview_image": "assets/vehicle/nasa_skylab/preview.png",
+  "turntable_image": "assets/vehicle/nasa_skylab/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19460,
+      "vertices": 1140,
+      "triangles": 1151,
+      "draw_calls": 15,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "169c5ffab89b147ef33c40d53a051f38bd519dffa25180cc51b124f0673d37ff",
+      "repo_file": "assets/vehicle/nasa_skylab/nasa_skylab_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_skylab/nasa_skylab_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 92588,
+      "vertices": 15029,
+      "triangles": 25149,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "284f88a76b74e1a363ccadd6dba6dc5c8de63a351efc9685d7f2956de8361414"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 92588,
+      "vertices": 15029,
+      "triangles": 25149,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "284f88a76b74e1a363ccadd6dba6dc5c8de63a351efc9685d7f2956de8361414"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 98396,
+      "vertices": 15027,
+      "triangles": 25292,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6246d3ba63a5950688020609a123c67816b15df1b8b155b43bd8e6a9da8f5b44"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 237336,
+      "vertices": 10834,
+      "triangles": 18020,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1c55d4fdb9c0999f6ec0179832813a8d359fb467981aa4fb4e7f776a56f084f6",
+      "repo_file": "assets/vehicle/nasa_skylab/nasa_skylab_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_skylab/nasa_skylab_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 303404,
+      "vertices": 15029,
+      "triangles": 25149,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b5c115466eca8f834eb9f52cde5a60421e6b39b177472b9a8d5490a292e8daec",
+      "repo_file": "assets/vehicle/nasa_skylab/nasa_skylab_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_skylab/nasa_skylab_web.glb"
+    }
+  }
+}

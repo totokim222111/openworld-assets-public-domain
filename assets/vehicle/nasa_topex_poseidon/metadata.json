@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_topex_poseidon",
+  "name": "NASA TOPEX Poseidon",
+  "name_ko": "NASA TOPEX Poseidon 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/TOPEX-Poseidon/TOPEX-Poseidon.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/TOPEX-Poseidon/TOPEX-Poseidon.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/TOPEX-Poseidon/TOPEX-Poseidon.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/TOPEX-Poseidon/TOPEX-Poseidon.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA TOPEX Poseidon' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/TOPEX-Poseidon/TOPEX-Poseidon.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA TOPEX Poseidon' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/TOPEX-Poseidon/TOPEX-Poseidon.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 40930,
+    "triangles": 20926,
+    "materials": 22,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.8659,
+        0,
+        -1.1507
+      ],
+      "max": [
+        1.8659,
+        2.7716,
+        1.1507
+      ],
+      "size": [
+        3.7317,
+        2.7716,
+        2.3014
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 214,264 B (20,926 tris) -> WEB 297,848 B (20,926 tris, meshopt) / VR 270,864 B (18,387 tris, 20 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e5ff3cae87bbdc59c07a626bea1907aa24678038e1431ff703e85fe9d5c88c0c",
+  "downloaded_at": "2026-12-25T09:35:02Z",
+  "verified_at": "2026-12-25T09:35:02Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "topex_poseidon"
+  ],
+  "preview_image": "assets/vehicle/nasa_topex_poseidon/preview.png",
+  "turntable_image": "assets/vehicle/nasa_topex_poseidon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15976,
+      "vertices": 4789,
+      "triangles": 3054,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dabd5ac72c655ecb0dc563aeaa8feb5452bd50a50145968ced46fcae806bf478",
+      "repo_file": "assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 92732,
+      "vertices": 20202,
+      "triangles": 20926,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "363f6a17198a7946effde15a8b51a8ecc5af052fb46c3e513eb957882695049c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 92732,
+      "vertices": 20202,
+      "triangles": 20926,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "363f6a17198a7946effde15a8b51a8ecc5af052fb46c3e513eb957882695049c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 214264,
+      "vertices": 40930,
+      "triangles": 20926,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e5ff3cae87bbdc59c07a626bea1907aa24678038e1431ff703e85fe9d5c88c0c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 270864,
+      "vertices": 17994,
+      "triangles": 18387,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3447d2299f5bdde01c4f019e01dd3dcbc0d085d25d96d3ca19b12da9cfe62b5a",
+      "repo_file": "assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 297848,
+      "vertices": 20202,
+      "triangles": 20926,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "afff9b4bc29b2e4f25ef4cd79818627b5784990ba0e1066714e46453d9328891",
+      "repo_file": "assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_web.glb"
+    }
+  }
+}

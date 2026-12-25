@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_constellation_x",
+  "name": "NASA Constellation X",
+  "name_ko": "NASA Constellation X 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Constellation-X/Constellation-X.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Constellation-X/Constellation-X.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Constellation-X/Constellation-X.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Constellation-X/Constellation-X.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Constellation X' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Constellation-X/Constellation-X.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Constellation X' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Constellation-X/Constellation-X.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 70527,
+    "triangles": 23509,
+    "materials": 53,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2501,
+        0,
+        -0.0817
+      ],
+      "max": [
+        0.2501,
+        0.0818,
+        0.0817
+      ],
+      "size": [
+        0.5002,
+        0.0818,
+        0.1633
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 249,696 B (23,509 tris) -> WEB 456,136 B (23,262 tris, meshopt) / VR 381,992 B (21,313 tris, 25 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "98b5b9099566ad1233d9dab68c617fd56931f6aedc3f5c34c8b619c0dd371a4f",
+  "downloaded_at": "2026-12-25T09:34:34Z",
+  "verified_at": "2026-12-25T09:34:34Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "constellation_x"
+  ],
+  "preview_image": "assets/vehicle/nasa_constellation_x/preview.png",
+  "turntable_image": "assets/vehicle/nasa_constellation_x/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 65568,
+      "vertices": 36262,
+      "triangles": 19567,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1fa9a252dbed3b071900f468dacaf662862b4219d73e121dca221d47d7f037d9",
+      "repo_file": "assets/vehicle/nasa_constellation_x/nasa_constellation_x_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_constellation_x/nasa_constellation_x_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 128680,
+      "vertices": 43244,
+      "triangles": 23262,
+      "draw_calls": 53,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a93fa18a5cae44dfd489e6060ae7baabb6f922871235125e6c9a7c6cd89a007"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 128680,
+      "vertices": 43244,
+      "triangles": 23262,
+      "draw_calls": 53,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a93fa18a5cae44dfd489e6060ae7baabb6f922871235125e6c9a7c6cd89a007"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 249696,
+      "vertices": 70527,
+      "triangles": 23509,
+      "draw_calls": 53,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "98b5b9099566ad1233d9dab68c617fd56931f6aedc3f5c34c8b619c0dd371a4f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 381992,
+      "vertices": 38133,
+      "triangles": 21313,
+      "draw_calls": 25,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "884b81f2ad0a4b15ac83b9b2cccbbfa9da3d629687a24aabcb5397533a2c1fc7",
+      "repo_file": "assets/vehicle/nasa_constellation_x/nasa_constellation_x_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_constellation_x/nasa_constellation_x_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 456136,
+      "vertices": 43244,
+      "triangles": 23262,
+      "draw_calls": 53,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c0bcfb637bb593ba834c7647bee0d8eee696b0160deccafc7a06d664084bb956",
+      "repo_file": "assets/vehicle/nasa_constellation_x/nasa_constellation_x_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_constellation_x/nasa_constellation_x_web.glb"
+    }
+  }
+}

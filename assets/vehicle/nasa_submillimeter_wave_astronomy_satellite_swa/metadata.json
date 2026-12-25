@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_submillimeter_wave_astronomy_satellite_swa",
+  "name": "NASA Submillimeter Wave Astronomy Satellite (SWAS)",
+  "name_ko": "NASA Submillimeter Wave Astronomy Satellite (SWAS) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Submillimeter Wave Astronomy Satellite (SWAS)/Submillimeter Wave Astronomy Satellite (SWAS).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Submillimeter Wave Astronomy Satellite (SWAS)/Submillimeter Wave Astronomy Satellite (SWAS).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Submillimeter%20Wave%20Astronomy%20Satellite%20%28SWAS%29/Submillimeter%20Wave%20Astronomy%20Satellite%20%28SWAS%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Submillimeter%20Wave%20Astronomy%20Satellite%20%28SWAS%29/Submillimeter%20Wave%20Astronomy%20Satellite%20%28SWAS%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Submillimeter Wave Astronomy Satellite (SWAS)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Submillimeter%20Wave%20Astronomy%20Satellite%20%28SWAS%29/Submillimeter%20Wave%20Astronomy%20Satellite%20%28SWAS%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Submillimeter Wave Astronomy Satellite (SWAS)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Submillimeter%20Wave%20Astronomy%20Satellite%20%28SWAS%29/Submillimeter%20Wave%20Astronomy%20Satellite%20%28SWAS%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 38724,
+    "triangles": 12908,
+    "materials": 20,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1091,
+        0,
+        -0.4113
+      ],
+      "max": [
+        0.1091,
+        0.3263,
+        0.4113
+      ],
+      "size": [
+        0.2182,
+        0.3263,
+        0.8226
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 150,296 B (12,908 tris) -> WEB 234,156 B (12,756 tris, meshopt) / VR 225,664 B (12,756 tris, 15 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c1d58e66cb2f1185fc98b5941cbfeb3dbdb453b817a87f95e6bf8d176630f5a1",
+  "downloaded_at": "2026-12-25T09:35:18Z",
+  "verified_at": "2026-12-25T09:35:18Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "submillimeter_wave_astronomy_satellite_swa"
+  ],
+  "preview_image": "assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/preview.png",
+  "turntable_image": "assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 34380,
+      "vertices": 18454,
+      "triangles": 10155,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "da72e9b3f005c1ce9c982672ca9e5c13d8000e4ab5b73653a121a5bbf2039aa6",
+      "repo_file": "assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 63244,
+      "vertices": 21992,
+      "triangles": 12756,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b9efe15c3eebfb33b2bce611609c07f33a2cb08e29e28a48cc88af4c7a743a7b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 63244,
+      "vertices": 21992,
+      "triangles": 12756,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b9efe15c3eebfb33b2bce611609c07f33a2cb08e29e28a48cc88af4c7a743a7b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 150296,
+      "vertices": 38724,
+      "triangles": 12908,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c1d58e66cb2f1185fc98b5941cbfeb3dbdb453b817a87f95e6bf8d176630f5a1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 225664,
+      "vertices": 21992,
+      "triangles": 12756,
+      "draw_calls": 15,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fa5b9ef79e5bbb3e15669aba5f5a01e0da40ec842522e0312b49e6c0c85ad705",
+      "repo_file": "assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 234156,
+      "vertices": 21992,
+      "triangles": 12756,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e07b43c5afd76eabaf026aa1fed44b77cf0c29a3ecc736a13e48b1292159c362",
+      "repo_file": "assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_web.glb"
+    }
+  }
+}

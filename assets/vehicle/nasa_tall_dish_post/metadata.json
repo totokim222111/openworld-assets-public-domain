@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_tall_dish_post",
+  "name": "NASA Tall Dish (post)",
+  "name_ko": "NASA Tall Dish (post) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Tall Dish/Tall Dish (post).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Tall Dish/Tall Dish (post).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tall%20Dish/Tall%20Dish%20%28post%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Tall%20Dish/Tall%20Dish%20%28post%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Tall Dish (post)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tall%20Dish/Tall%20Dish%20%28post%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Tall Dish (post)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tall%20Dish/Tall%20Dish%20%28post%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1518,
+    "triangles": 506,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.085,
+        0,
+        -0.085
+      ],
+      "max": [
+        0.085,
+        1.095,
+        0.085
+      ],
+      "size": [
+        0.17,
+        1.095,
+        0.17
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 83.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 244,516 B (506 tris) -> WEB 30,492 B (506 tris, meshopt) / VR 29,756 B (506 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2556ffaa3ee93d60bfa4a33d948d442b999ef7c0ab969c314dd6d4fb39cd3768",
+  "downloaded_at": "2026-12-25T09:34:39Z",
+  "verified_at": "2026-12-25T09:34:39Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "tall_dish_post"
+  ],
+  "preview_image": "assets/vehicle/nasa_tall_dish_post/preview.png",
+  "turntable_image": "assets/vehicle/nasa_tall_dish_post/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 40588,
+      "vertices": 1518,
+      "triangles": 506,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1ef30607d5f7abb963a4dc526424105c06bfae2b156048467b901cfda28bdc72",
+      "repo_file": "assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 61292,
+      "vertices": 1518,
+      "triangles": 506,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b8bb3548efc16844c071226c4f314c9d20fc9270c7c7bf367d746955c0ed9747"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 60160,
+      "vertices": 1518,
+      "triangles": 506,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cc75aadf5434741e68f3f60200c883620177bdf914296412d71248c49f455af7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 244516,
+      "vertices": 1518,
+      "triangles": 506,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2556ffaa3ee93d60bfa4a33d948d442b999ef7c0ab969c314dd6d4fb39cd3768"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 29756,
+      "vertices": 1518,
+      "triangles": 506,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1461be2f2a1cb7c0669ea41c5b23239e26f4c6784f47812f9a406b36df43926c",
+      "repo_file": "assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 30492,
+      "vertices": 1518,
+      "triangles": 506,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "86f35b06f36da531ccc2f5945a798228c1b3de23ec57ca03c555daaa29d792ab",
+      "repo_file": "assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_web.glb"
+    }
+  }
+}

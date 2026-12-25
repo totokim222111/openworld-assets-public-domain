@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_transiting_exoplanet_survey_satellite_tess",
+  "name": "NASA Transiting Exoplanet Survey Satellite (TESS) (A)",
+  "name_ko": "NASA Transiting Exoplanet Survey Satellite (TESS) (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Transiting Exoplanet Survey Satellite (TESS) (A)/Transiting Exoplanet Survey Satellite (TESS) (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Transiting Exoplanet Survey Satellite (TESS) (A)/Transiting Exoplanet Survey Satellite (TESS) (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Transiting%20Exoplanet%20Survey%20Satellite%20%28TESS%29%20%28A%29/Transiting%20Exoplanet%20Survey%20Satellite%20%28TESS%29%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Transiting%20Exoplanet%20Survey%20Satellite%20%28TESS%29%20%28A%29/Transiting%20Exoplanet%20Survey%20Satellite%20%28TESS%29%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Transiting Exoplanet Survey Satellite (TESS) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Transiting%20Exoplanet%20Survey%20Satellite%20%28TESS%29%20%28A%29/Transiting%20Exoplanet%20Survey%20Satellite%20%28TESS%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Transiting Exoplanet Survey Satellite (TESS) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Transiting%20Exoplanet%20Survey%20Satellite%20%28TESS%29%20%28A%29/Transiting%20Exoplanet%20Survey%20Satellite%20%28TESS%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 54942,
+    "triangles": 18314,
+    "materials": 10,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -18.55,
+        0,
+        -7.9846
+      ],
+      "max": [
+        18.55,
+        18.2663,
+        7.9846
+      ],
+      "size": [
+        37.1,
+        18.2663,
+        15.9691
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 206,576 B (18,314 tris) -> WEB 309,796 B (18,314 tris, meshopt) / VR 295,500 B (17,935 tris, 9 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2b82a0191af6f06081368bb59d6cbb63b13ad8f019cd7ad08229e911e5b9ee6a",
+  "downloaded_at": "2026-12-25T09:35:07Z",
+  "verified_at": "2026-12-25T09:35:07Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "transiting_exoplanet_survey_satellite_tess"
+  ],
+  "preview_image": "assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/preview.png",
+  "turntable_image": "assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 48964,
+      "vertices": 28744,
+      "triangles": 15326,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bef6b76be71a65eb47bfc099809aff02d82e4a441486dad214437b8467fa2e79",
+      "repo_file": "assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 72004,
+      "vertices": 31776,
+      "triangles": 18314,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "74c69d25c1c66cedd23c881d28d8767dce4069fb0e17099ea167c86bf4d11026"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 72004,
+      "vertices": 31776,
+      "triangles": 18314,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "74c69d25c1c66cedd23c881d28d8767dce4069fb0e17099ea167c86bf4d11026"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 206576,
+      "vertices": 54942,
+      "triangles": 18314,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2b82a0191af6f06081368bb59d6cbb63b13ad8f019cd7ad08229e911e5b9ee6a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 295500,
+      "vertices": 31387,
+      "triangles": 17935,
+      "draw_calls": 9,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "51b24ad2295de4855a6ff962f667e6e71ceacf2e85f8e5939a8ac1fb3597ca66",
+      "repo_file": "assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 309796,
+      "vertices": 31776,
+      "triangles": 18314,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e59afa2ee9019bf56bfb57af41380461a52fa6425592e224441f16f8b8b1406a",
+      "repo_file": "assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_web.glb"
+    }
+  }
+}

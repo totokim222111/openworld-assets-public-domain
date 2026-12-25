@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_pistol_grip_tool",
+  "name": "NASA Pistol Grip Tool",
+  "name_ko": "NASA Pistol Grip Tool 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Pistol Grip Tool/Pistol Grip Tool.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Pistol Grip Tool/Pistol Grip Tool.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Pistol%20Grip%20Tool/Pistol%20Grip%20Tool.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Pistol%20Grip%20Tool/Pistol%20Grip%20Tool.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Pistol Grip Tool' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Pistol%20Grip%20Tool/Pistol%20Grip%20Tool.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Pistol Grip Tool' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Pistol%20Grip%20Tool/Pistol%20Grip%20Tool.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 2114,
+    "triangles": 976,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2921,
+        0,
+        -7.6894
+      ],
+      "max": [
+        1.2921,
+        11.8878,
+        7.6894
+      ],
+      "size": [
+        2.5843,
+        11.8878,
+        15.3788
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 236,300 B (976 tris) -> WEB 53,216 B (976 tris, meshopt) / VR 51,044 B (976 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "597e57c1520aef51d0edced9991497c85bbe8f551bbd44e2e03c936892c285c9",
+  "downloaded_at": "2026-12-25T09:34:44Z",
+  "verified_at": "2026-12-25T09:34:44Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "pistol_grip_tool"
+  ],
+  "preview_image": "assets/vehicle/nasa_pistol_grip_tool/preview.png",
+  "turntable_image": "assets/vehicle/nasa_pistol_grip_tool/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5328,
+      "vertices": 1928,
+      "triangles": 960,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8c34d54c64132f01a1dcb8c154d460b428f068d9140a5e3e6af4f905a23f4ff2",
+      "repo_file": "assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 27820,
+      "vertices": 1940,
+      "triangles": 976,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ca3c16fc9faa941acd846d5fd5905bbcf8b76672fce8cbe328c0bad8bb5cdf33"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 24784,
+      "vertices": 1940,
+      "triangles": 976,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d761f7ed08d6bf0529e30697ebae07fac1e906bb1b8f9ecc10cc919a1da402ac"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 236300,
+      "vertices": 2114,
+      "triangles": 976,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "597e57c1520aef51d0edced9991497c85bbe8f551bbd44e2e03c936892c285c9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 51044,
+      "vertices": 1940,
+      "triangles": 976,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "59c2029c2ebec72e8ae2c62ce836a014692d4d450053f75eb687ef06b61e5320",
+      "repo_file": "assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 53216,
+      "vertices": 1940,
+      "triangles": 976,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "713d01bf96b7189efe66730ba9daabaeef68a7b73c7dfc0710bbebda3bc88018",
+      "repo_file": "assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_web.glb"
+    }
+  }
+}

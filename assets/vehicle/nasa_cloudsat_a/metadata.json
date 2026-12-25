@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_cloudsat_a",
+  "name": "NASA CloudSat (A)",
+  "name_ko": "NASA CloudSat (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/CloudSat (A)/CloudSat (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/CloudSat (A)/CloudSat (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/CloudSat%20%28A%29/CloudSat%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/CloudSat%20%28A%29/CloudSat%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA CloudSat (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/CloudSat%20%28A%29/CloudSat%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA CloudSat (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/CloudSat%20%28A%29/CloudSat%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 64967,
+    "triangles": 73915,
+    "materials": 19,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3116,
+        0,
+        -0.8607
+      ],
+      "max": [
+        0.3116,
+        0.766,
+        0.8607
+      ],
+      "size": [
+        0.6232,
+        0.766,
+        1.7214
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 267,656 B (73,915 tris) -> WEB 599,720 B (44,992 tris, meshopt) / VR 288,480 B (18,004 tris, 18 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "293aab60f12decc020fe7e19ddd0837b0643067425a4ad09f01ffd8a380e7423",
+  "downloaded_at": "2026-12-25T09:34:29Z",
+  "verified_at": "2026-12-25T09:34:29Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cloudsat_a"
+  ],
+  "preview_image": "assets/vehicle/nasa_cloudsat_a/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cloudsat_a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9776,
+      "vertices": 1435,
+      "triangles": 1429,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "989706820d6a7064c4278f52fce2b1dcce1597d389eadbd73bda54a96a56e9e5",
+      "repo_file": "assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 260540,
+      "vertices": 60193,
+      "triangles": 69153,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "789d59b44c04c4638c8f77d5eb705a60781695d519f4d211e9a786fca7b9eaab"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 260540,
+      "vertices": 60193,
+      "triangles": 69153,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "789d59b44c04c4638c8f77d5eb705a60781695d519f4d211e9a786fca7b9eaab"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 267656,
+      "vertices": 64967,
+      "triangles": 73915,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "293aab60f12decc020fe7e19ddd0837b0643067425a4ad09f01ffd8a380e7423"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 288480,
+      "vertices": 16407,
+      "triangles": 18004,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ea83944fec81d779f46cf3a7dd1beccab477bf4f6028edcdf58235f2dae94c84",
+      "repo_file": "assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 599720,
+      "vertices": 39562,
+      "triangles": 44992,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ac0478cab636c99292e164269f21e2543f84ed63c0900090de01ab6869141fec",
+      "repo_file": "assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_web.glb"
+    }
+  }
+}

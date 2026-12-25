@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_space_exploration_vehicle",
+  "name": "NASA Space Exploration Vehicle",
+  "name_ko": "NASA Space Exploration Vehicle 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Space Exploration Vehicle/Space Exploration Vehicle.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Space Exploration Vehicle/Space Exploration Vehicle.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Exploration%20Vehicle/Space%20Exploration%20Vehicle.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Space%20Exploration%20Vehicle/Space%20Exploration%20Vehicle.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Space Exploration Vehicle' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Exploration%20Vehicle/Space%20Exploration%20Vehicle.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Space Exploration Vehicle' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Exploration%20Vehicle/Space%20Exploration%20Vehicle.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 605140,
+    "triangles": 413198,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.0192,
+        0,
+        -2.955
+      ],
+      "max": [
+        2.0192,
+        3.9685,
+        2.955
+      ],
+      "size": [
+        4.0385,
+        3.9685,
+        5.91
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 22,431,576 B (413,198 tris) -> WEB 2,018,976 B (51,632 tris, meshopt) / VR 1,553,688 B (51,626 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "09dcfbd45a475440de4ca2405fe3be4f784dee6f12e752bad5faa9f6db6c4a8d",
+  "downloaded_at": "2026-12-25T09:36:21Z",
+  "verified_at": "2026-12-25T09:36:21Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "space_exploration_vehicle"
+  ],
+  "preview_image": "assets/vehicle/nasa_space_exploration_vehicle/preview.png",
+  "turntable_image": "assets/vehicle/nasa_space_exploration_vehicle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 209044,
+      "vertices": 57848,
+      "triangles": 46404,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "db1151b177eb5e3bb25b293cf1b371c5544971bc5d07939cfc3a2eba1620d050",
+      "repo_file": "assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2130788,
+      "vertices": 131883,
+      "triangles": 120000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "dc6fdc48f14633b7dfe13be8baca562aa01d523832968b00897485ad89539ba1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2652080,
+      "vertices": 354415,
+      "triangles": 412999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "2837867c97543d2a4a183d6dc81ef9f8b8368010f72e4b4e587cb0f07a9f0194"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 22431576,
+      "vertices": 605140,
+      "triangles": 413198,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "09dcfbd45a475440de4ca2405fe3be4f784dee6f12e752bad5faa9f6db6c4a8d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1553688,
+      "vertices": 66934,
+      "triangles": 51626,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "31d609ac294a352a56f437d87606d44700a17289f8b39d37762dfeb583bb010c",
+      "repo_file": "assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2018976,
+      "vertices": 66979,
+      "triangles": 51632,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "d6f97366c80585f9c056b4e4214df49e9e33ece78bbb892890d06386ca50f164",
+      "repo_file": "assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_web.glb"
+    }
+  }
+}

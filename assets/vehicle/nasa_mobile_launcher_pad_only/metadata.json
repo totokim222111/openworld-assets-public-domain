@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mobile_launcher_pad_only",
+  "name": "NASA Mobile Launcher (pad only)",
+  "name_ko": "NASA Mobile Launcher (pad only) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Mobile Launcher/Mobile Launcher (pad only).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mobile Launcher/Mobile Launcher (pad only).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mobile%20Launcher/Mobile%20Launcher%20%28pad%20only%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mobile%20Launcher/Mobile%20Launcher%20%28pad%20only%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mobile Launcher (pad only)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mobile%20Launcher/Mobile%20Launcher%20%28pad%20only%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mobile Launcher (pad only)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mobile%20Launcher/Mobile%20Launcher%20%28pad%20only%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17625,
+    "triangles": 11652,
+    "materials": 2,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.5097,
+        0,
+        -0.4336
+      ],
+      "max": [
+        0.5097,
+        0.4965,
+        0.4336
+      ],
+      "size": [
+        1.0194,
+        0.4965,
+        0.8671
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 149,408 B (11,652 tris) -> WEB 284,764 B (11,652 tris, meshopt) / VR 284,524 B (11,652 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b1678b4a1b9c286726b5efda03e0d1803e96edda4b723d94865dbe4946d6fcc6",
+  "downloaded_at": "2026-12-25T09:35:24Z",
+  "verified_at": "2026-12-25T09:35:24Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mobile_launcher_pad_only"
+  ],
+  "preview_image": "assets/vehicle/nasa_mobile_launcher_pad_only/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mobile_launcher_pad_only/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24248,
+      "vertices": 8740,
+      "triangles": 5102,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "07a72d5b01855cde1015159b6a2acaafe3fefe4a09ed4f722513527bd0e1381d",
+      "repo_file": "assets/vehicle/nasa_mobile_launcher_pad_only/nasa_mobile_launcher_pad_only_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mobile_launcher_pad_only/nasa_mobile_launcher_pad_only_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 79568,
+      "vertices": 17376,
+      "triangles": 11652,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ac1198148c81548102b6d850f0e5920ef30a597274583c9c29db21fb8f7e589f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 79156,
+      "vertices": 17376,
+      "triangles": 11652,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0028d88611be1d83f1ce169d696a476da857d2c45ec3be7c40156cf3856d7957"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 149408,
+      "vertices": 17625,
+      "triangles": 11652,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "b1678b4a1b9c286726b5efda03e0d1803e96edda4b723d94865dbe4946d6fcc6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 284524,
+      "vertices": 17376,
+      "triangles": 11652,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ff1d79f249f778389616225a882029f0006b962bbfb45a00b15691f93ae6a506",
+      "repo_file": "assets/vehicle/nasa_mobile_launcher_pad_only/nasa_mobile_launcher_pad_only_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mobile_launcher_pad_only/nasa_mobile_launcher_pad_only_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 284764,
+      "vertices": 17376,
+      "triangles": 11652,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b0c4a27d4749146704a49964e0b05f7fd1147382526bedb774cc4ff2f07d8a2d",
+      "repo_file": "assets/vehicle/nasa_mobile_launcher_pad_only/nasa_mobile_launcher_pad_only_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mobile_launcher_pad_only/nasa_mobile_launcher_pad_only_web.glb"
+    }
+  }
+}

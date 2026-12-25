@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mobile_launcher_assembled",
+  "name": "NASA Mobile Launcher (assembled)",
+  "name_ko": "NASA Mobile Launcher (assembled) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Mobile Launcher/Mobile Launcher (assembled).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mobile Launcher/Mobile Launcher (assembled).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mobile%20Launcher/Mobile%20Launcher%20%28assembled%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mobile%20Launcher/Mobile%20Launcher%20%28assembled%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mobile Launcher (assembled)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mobile%20Launcher/Mobile%20Launcher%20%28assembled%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mobile Launcher (assembled)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mobile%20Launcher/Mobile%20Launcher%20%28assembled%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 30277,
+    "triangles": 19296,
+    "materials": 2,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.5097,
+        0,
+        -0.4336
+      ],
+      "max": [
+        0.5097,
+        2.4643,
+        0.4336
+      ],
+      "size": [
+        1.0194,
+        2.4643,
+        0.8672
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 198,480 B (19,296 tris) -> WEB 517,968 B (19,276 tris, meshopt) / VR 495,264 B (17,999 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "411ad36727a4290123431e77ca7a4622dcd534e2e76eb1134dc19fc07dd5be65",
+  "downloaded_at": "2026-12-25T09:35:13Z",
+  "verified_at": "2026-12-25T09:35:13Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mobile_launcher_assembled"
+  ],
+  "preview_image": "assets/vehicle/nasa_mobile_launcher_assembled/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mobile_launcher_assembled/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31400,
+      "vertices": 12815,
+      "triangles": 7403,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d9e806d2c37d375dac9199979d270aa0f13742d76162f009f4e73aa1df989b9a",
+      "repo_file": "assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 107336,
+      "vertices": 30212,
+      "triangles": 19276,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "89ef33c69920a5025ef075b37431ca995f04fc1eb075b43a7dfadaee6872880d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 106928,
+      "vertices": 30212,
+      "triangles": 19276,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0ed2336da6d7463d06e8ac2ade6437a3b24f69b56aa8b27c0b229719ca249c2c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 198480,
+      "vertices": 30277,
+      "triangles": 19296,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "411ad36727a4290123431e77ca7a4622dcd534e2e76eb1134dc19fc07dd5be65"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 495264,
+      "vertices": 28864,
+      "triangles": 17999,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "aeda6ed21b3d9090078c929fe22486f34edaefa125388da13b1c3eb8b75b2e1a",
+      "repo_file": "assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 517968,
+      "vertices": 30212,
+      "triangles": 19276,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f6faee8a58d8ee4a4b94a02200f2965ac0031afa1e975cd518cbb346f7d6a74a",
+      "repo_file": "assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_web.glb"
+    }
+  }
+}

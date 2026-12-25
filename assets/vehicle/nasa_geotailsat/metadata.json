@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_geotailsat",
+  "name": "NASA GeoTailSAT",
+  "name_ko": "NASA GeoTailSAT 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/GeoTailSAT/GeoTailSAT.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/GeoTailSAT/GeoTailSAT.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/GeoTailSAT/GeoTailSAT.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/GeoTailSAT/GeoTailSAT.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA GeoTailSAT' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/GeoTailSAT/GeoTailSAT.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA GeoTailSAT' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/GeoTailSAT/GeoTailSAT.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 28248,
+    "triangles": 9416,
+    "materials": 12,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.7455,
+        0,
+        -0.5971
+      ],
+      "max": [
+        2.7455,
+        10.5107,
+        0.5971
+      ],
+      "size": [
+        5.4909,
+        10.5107,
+        1.1943
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 91,504 B (9,416 tris) -> WEB 179,048 B (9,416 tris, meshopt) / VR 174,508 B (9,416 tris, 10 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3b39a3fc157731421869dab707dd5c4d3d829ab0b727b2a6cc8bc211fd96a8ad",
+  "downloaded_at": "2026-12-25T09:35:48Z",
+  "verified_at": "2026-12-25T09:35:48Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "geotailsat"
+  ],
+  "preview_image": "assets/vehicle/nasa_geotailsat/preview.png",
+  "turntable_image": "assets/vehicle/nasa_geotailsat/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27960,
+      "vertices": 16748,
+      "triangles": 8289,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3bc136dc5ded91ffc46549e5dc80d9cce79e46d18c76e5c603067f5d57044e5e",
+      "repo_file": "assets/vehicle/nasa_geotailsat/nasa_geotailsat_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geotailsat/nasa_geotailsat_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 40464,
+      "vertices": 18438,
+      "triangles": 9416,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a1518b45a83530635a7d389c8c2a38504602fe259e7703f8e2cee08e03068c97"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 40464,
+      "vertices": 18438,
+      "triangles": 9416,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a1518b45a83530635a7d389c8c2a38504602fe259e7703f8e2cee08e03068c97"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 91504,
+      "vertices": 28248,
+      "triangles": 9416,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3b39a3fc157731421869dab707dd5c4d3d829ab0b727b2a6cc8bc211fd96a8ad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 174508,
+      "vertices": 18438,
+      "triangles": 9416,
+      "draw_calls": 10,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3456442a83c39985e84d2f4ce4bb413ba68c87ed22196dde79cf6af21eaaf1fb",
+      "repo_file": "assets/vehicle/nasa_geotailsat/nasa_geotailsat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geotailsat/nasa_geotailsat_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 179048,
+      "vertices": 18438,
+      "triangles": 9416,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1be3da057cf7116efce1c5269019a0ae312116d484497fb4c7eff05c9b04d707",
+      "repo_file": "assets/vehicle/nasa_geotailsat/nasa_geotailsat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geotailsat/nasa_geotailsat_web.glb"
+    }
+  }
+}

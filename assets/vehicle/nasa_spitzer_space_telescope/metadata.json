@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_spitzer_space_telescope",
+  "name": "NASA Spitzer Space Telescope",
+  "name_ko": "NASA Spitzer Space Telescope 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Spitzer Space Telescope/Spitzer Space Telescope.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Spitzer Space Telescope/Spitzer Space Telescope.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Spitzer%20Space%20Telescope/Spitzer%20Space%20Telescope.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Spitzer%20Space%20Telescope/Spitzer%20Space%20Telescope.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Spitzer Space Telescope' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Spitzer%20Space%20Telescope/Spitzer%20Space%20Telescope.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Spitzer Space Telescope' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Spitzer%20Space%20Telescope/Spitzer%20Space%20Telescope.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 41072,
+    "triangles": 62256,
+    "materials": 43,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8086,
+        0,
+        -1.0531
+      ],
+      "max": [
+        0.8086,
+        4.4878,
+        1.0531
+      ],
+      "size": [
+        1.6171,
+        4.4878,
+        2.1062
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 251,388 B (62,256 tris) -> WEB 674,132 B (45,451 tris, meshopt) / VR 394,988 B (20,778 tris, 37 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fa0b7c89fd2c8632d981d3a0ad471dc70620dda4e663788409b251e0f6e6f558",
+  "downloaded_at": "2026-12-25T09:34:31Z",
+  "verified_at": "2026-12-25T09:34:31Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "spitzer_space_telescope"
+  ],
+  "preview_image": "assets/vehicle/nasa_spitzer_space_telescope/preview.png",
+  "turntable_image": "assets/vehicle/nasa_spitzer_space_telescope/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25296,
+      "vertices": 3262,
+      "triangles": 4260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dedc974be77e5f050cc8de868ef0374acc63325c22714c771058bf1763cdcef2",
+      "repo_file": "assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 245192,
+      "vertices": 40881,
+      "triangles": 62256,
+      "draw_calls": 43,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "59dc50a845ffb9888c986483599fbfbbc0bfaf27b59dfc386b701ec7ce2aade6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 245192,
+      "vertices": 40881,
+      "triangles": 62256,
+      "draw_calls": 43,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "59dc50a845ffb9888c986483599fbfbbc0bfaf27b59dfc386b701ec7ce2aade6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 251388,
+      "vertices": 41072,
+      "triangles": 62256,
+      "draw_calls": 43,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fa0b7c89fd2c8632d981d3a0ad471dc70620dda4e663788409b251e0f6e6f558"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 394988,
+      "vertices": 16470,
+      "triangles": 20778,
+      "draw_calls": 37,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6d4a1fc2da9bfee15f2c176d91abe431bf326fba91ee3457a187a4ef236e9068",
+      "repo_file": "assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 674132,
+      "vertices": 30828,
+      "triangles": 45451,
+      "draw_calls": 43,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6cf9f62ff923df46ac61a4a700771df4b4592227b01aca90a169cba62eb1798f",
+      "repo_file": "assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_web.glb"
+    }
+  }
+}

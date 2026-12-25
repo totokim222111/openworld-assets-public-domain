@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_solar_and_heliospheric_observatory",
+  "name": "NASA Solar and Heliospheric Observatory",
+  "name_ko": "NASA Solar and Heliospheric Observatory 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Solar and Heliospheric Observatory/Solar and Heliospheric Observatory.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Solar and Heliospheric Observatory/Solar and Heliospheric Observatory.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20and%20Heliospheric%20Observatory/Solar%20and%20Heliospheric%20Observatory.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Solar%20and%20Heliospheric%20Observatory/Solar%20and%20Heliospheric%20Observatory.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Solar and Heliospheric Observatory' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20and%20Heliospheric%20Observatory/Solar%20and%20Heliospheric%20Observatory.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Solar and Heliospheric Observatory' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20and%20Heliospheric%20Observatory/Solar%20and%20Heliospheric%20Observatory.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17977,
+    "triangles": 26547,
+    "materials": 31,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -21.6343,
+        0,
+        -8.6719
+      ],
+      "max": [
+        21.6343,
+        14.4281,
+        8.6719
+      ],
+      "size": [
+        43.2685,
+        14.4281,
+        17.3439
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 83,268 B (26,547 tris) -> WEB 291,812 B (26,539 tris, meshopt) / VR 236,780 B (18,556 tris, 20 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fac23d6f1032bf08833b08d81a9c945f81e2883ca974f37ff7d99fb94a320d93",
+  "downloaded_at": "2026-12-25T09:35:51Z",
+  "verified_at": "2026-12-25T09:35:51Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "solar_and_heliospheric_observatory"
+  ],
+  "preview_image": "assets/vehicle/nasa_solar_and_heliospheric_observatory/preview.png",
+  "turntable_image": "assets/vehicle/nasa_solar_and_heliospheric_observatory/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7900,
+      "vertices": 964,
+      "triangles": 1085,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7681ba4145ef151562d3d90f37db63b455638f3392fcd5801191ed492e4490d1",
+      "repo_file": "assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 81320,
+      "vertices": 17973,
+      "triangles": 26539,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "831e39f5849b355ea9eefdeb8220e41b539369276459ea07328439e96bb1bfbf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 81320,
+      "vertices": 17973,
+      "triangles": 26539,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "831e39f5849b355ea9eefdeb8220e41b539369276459ea07328439e96bb1bfbf"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 83268,
+      "vertices": 17977,
+      "triangles": 26547,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fac23d6f1032bf08833b08d81a9c945f81e2883ca974f37ff7d99fb94a320d93"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 236780,
+      "vertices": 13563,
+      "triangles": 18556,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3ee2cf27bb04dc7314f729d45e25354523abe723b218911540558cd56e591de4",
+      "repo_file": "assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 291812,
+      "vertices": 17973,
+      "triangles": 26539,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "54a606b1163d01b938e0f18a1fff0cdca29d05caa7ade620de2e0fff77ee6cad",
+      "repo_file": "assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_web.glb"
+    }
+  }
+}

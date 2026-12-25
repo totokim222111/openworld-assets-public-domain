@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_total_ozone_mapping_spectrometer_toms",
+  "name": "NASA Total Ozone Mapping Spectrometer (TOMS)",
+  "name_ko": "NASA Total Ozone Mapping Spectrometer (TOMS) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Total Ozone Mapping Spectrometer (TOMS)/Total Ozone Mapping Spectrometer (TOMS).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Total Ozone Mapping Spectrometer (TOMS)/Total Ozone Mapping Spectrometer (TOMS).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Total%20Ozone%20Mapping%20Spectrometer%20%28TOMS%29/Total%20Ozone%20Mapping%20Spectrometer%20%28TOMS%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Total%20Ozone%20Mapping%20Spectrometer%20%28TOMS%29/Total%20Ozone%20Mapping%20Spectrometer%20%28TOMS%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Total Ozone Mapping Spectrometer (TOMS)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Total%20Ozone%20Mapping%20Spectrometer%20%28TOMS%29/Total%20Ozone%20Mapping%20Spectrometer%20%28TOMS%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Total Ozone Mapping Spectrometer (TOMS)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Total%20Ozone%20Mapping%20Spectrometer%20%28TOMS%29/Total%20Ozone%20Mapping%20Spectrometer%20%28TOMS%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 33031,
+    "triangles": 22842,
+    "materials": 14,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -19.459,
+        0,
+        -6.187
+      ],
+      "max": [
+        19.459,
+        24.2209,
+        6.187
+      ],
+      "size": [
+        38.9181,
+        24.2209,
+        12.3741
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 98,620 B (22,842 tris) -> WEB 311,504 B (21,056 tris, meshopt) / VR 269,540 B (18,011 tris, 12 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "36578255a65849073c12d596d255a2fc2042730576bfb433bb9073eb66d287d2",
+  "downloaded_at": "2026-12-25T09:35:39Z",
+  "verified_at": "2026-12-25T09:35:39Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "total_ozone_mapping_spectrometer_toms"
+  ],
+  "preview_image": "assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/preview.png",
+  "turntable_image": "assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11312,
+      "vertices": 1897,
+      "triangles": 1426,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a0db673b83ec804a90b121e1f96171586ae9b4f467fc9b9261ea5ead77f51ada",
+      "repo_file": "assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 92872,
+      "vertices": 31353,
+      "triangles": 21056,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a878693b187fe14c3d49c3b9c39bdc6c2c2b7bbb1da731043a337fd2fa38cf4f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 92872,
+      "vertices": 31353,
+      "triangles": 21056,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a878693b187fe14c3d49c3b9c39bdc6c2c2b7bbb1da731043a337fd2fa38cf4f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 98620,
+      "vertices": 33031,
+      "triangles": 22842,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "36578255a65849073c12d596d255a2fc2042730576bfb433bb9073eb66d287d2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 269540,
+      "vertices": 26527,
+      "triangles": 18011,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e608e248dc66ad9479df51fca5e0809d202a94ee1037e95ad22a573a78587032",
+      "repo_file": "assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 311504,
+      "vertices": 31353,
+      "triangles": 21056,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f8fcaaa42d2e4f01f0f6a92578a9131f2c98eeaf2f2343dd1bce4940c37b4d2a",
+      "repo_file": "assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_ares_1_b",
+  "name": "NASA Ares 1 (B)",
+  "name_ko": "NASA Ares 1 (B) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Ares 1 (B)/Ares 1 (B).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Ares 1 (B)/Ares 1 (B).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ares%201%20%28B%29/Ares%201%20%28B%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Ares%201%20%28B%29/Ares%201%20%28B%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Ares 1 (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ares%201%20%28B%29/Ares%201%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Ares 1 (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Ares%201%20%28B%29/Ares%201%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13992,
+    "triangles": 4664,
+    "materials": 9,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3489,
+        0,
+        -4.8852
+      ],
+      "max": [
+        0.3489,
+        10.0082,
+        4.8852
+      ],
+      "size": [
+        0.6979,
+        10.0082,
+        9.7703
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 99,136 B (4,664 tris) -> WEB 85,924 B (4,664 tris, meshopt) / VR 80,748 B (4,664 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "40a1cafe13b916d4a4c17ebb06bfad22138eaa38beb5ece883d15ceb25a1ee35",
+  "downloaded_at": "2026-12-25T09:35:38Z",
+  "verified_at": "2026-12-25T09:35:38Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "ares_1_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_ares_1_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_ares_1_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7476,
+      "vertices": 1124,
+      "triangles": 1142,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8a804f5a4c0ca53ba0562b14d2fb8d7970a0562c7128b245fe5c9f58bf9b5772",
+      "repo_file": "assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 27684,
+      "vertices": 3711,
+      "triangles": 4664,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "000ae1b9e9312668c3c1c621440afb8448d7484e880e0397c6e8d90c898b2cf5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 27684,
+      "vertices": 3711,
+      "triangles": 4664,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "000ae1b9e9312668c3c1c621440afb8448d7484e880e0397c6e8d90c898b2cf5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 99136,
+      "vertices": 13992,
+      "triangles": 4664,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "40a1cafe13b916d4a4c17ebb06bfad22138eaa38beb5ece883d15ceb25a1ee35"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 80748,
+      "vertices": 3711,
+      "triangles": 4664,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "39dc30190f27bf5d5233e9519cdd72b183e4c4ab703ce0fd774bb17e32dde901",
+      "repo_file": "assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 85924,
+      "vertices": 3711,
+      "triangles": 4664,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e95ef3f577dcf7106f1cdde76b725b98a3e7d827557e594bd53c485fe354fe4b",
+      "repo_file": "assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_web.glb"
+    }
+  }
+}

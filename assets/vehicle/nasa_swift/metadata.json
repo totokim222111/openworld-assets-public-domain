@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_swift",
+  "name": "NASA Swift",
+  "name_ko": "NASA Swift 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Swift/Swift.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Swift/Swift.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Swift/Swift.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Swift/Swift.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Swift' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Swift/Swift.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Swift' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Swift/Swift.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 53693,
+    "triangles": 38032,
+    "materials": 56,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -19.9577,
+        0,
+        -14.1311
+      ],
+      "max": [
+        19.9577,
+        29.4403,
+        14.1311
+      ],
+      "size": [
+        39.9154,
+        29.4403,
+        28.2621
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 211,404 B (38,032 tris) -> WEB 660,980 B (38,032 tris, meshopt) / VR 361,268 B (18,582 tris, 36 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e7074fe1590550747fbcd6803b0c6086b4f57cafd8e3d93789f0b0b7e59b0372",
+  "downloaded_at": "2026-12-25T09:35:06Z",
+  "verified_at": "2026-12-25T09:35:06Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "swift"
+  ],
+  "preview_image": "assets/vehicle/nasa_swift/preview.png",
+  "turntable_image": "assets/vehicle/nasa_swift/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16024,
+      "vertices": 2339,
+      "triangles": 1515,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5e27bb01c5847c56dc6a4227776a2ab336aba1578181500edfa64dbbf222c59f",
+      "repo_file": "assets/vehicle/nasa_swift/nasa_swift_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_swift/nasa_swift_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 207012,
+      "vertices": 53618,
+      "triangles": 38032,
+      "draw_calls": 56,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3b945e4229e0c92d16279a2f3f72d9a5876e4920022ba167d0f2695465b039a4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 207012,
+      "vertices": 53618,
+      "triangles": 38032,
+      "draw_calls": 56,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3b945e4229e0c92d16279a2f3f72d9a5876e4920022ba167d0f2695465b039a4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 211404,
+      "vertices": 53693,
+      "triangles": 38032,
+      "draw_calls": 56,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e7074fe1590550747fbcd6803b0c6086b4f57cafd8e3d93789f0b0b7e59b0372"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 361268,
+      "vertices": 25830,
+      "triangles": 18582,
+      "draw_calls": 36,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "39b91451b19cdb0b95f84e82b56b794950f48682a7074ea4b9f4cf9f4e3986d0",
+      "repo_file": "assets/vehicle/nasa_swift/nasa_swift_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_swift/nasa_swift_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 660980,
+      "vertices": 53618,
+      "triangles": 38032,
+      "draw_calls": 56,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9b9e45f3e9e554bc5530e484ac1761ef51d9da4456590049b47747a813ce2be9",
+      "repo_file": "assets/vehicle/nasa_swift/nasa_swift_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_swift/nasa_swift_web.glb"
+    }
+  }
+}

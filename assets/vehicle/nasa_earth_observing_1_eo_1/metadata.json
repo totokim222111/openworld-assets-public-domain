@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_earth_observing_1_eo_1",
+  "name": "NASA Earth Observing 1 (EO 1)",
+  "name_ko": "NASA Earth Observing 1 (EO 1) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Earth Observing-1 (EO-1)/Earth Observing-1 (EO-1).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Earth Observing-1 (EO-1)/Earth Observing-1 (EO-1).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Earth%20Observing-1%20%28EO-1%29/Earth%20Observing-1%20%28EO-1%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Earth%20Observing-1%20%28EO-1%29/Earth%20Observing-1%20%28EO-1%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Earth Observing 1 (EO 1)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Earth%20Observing-1%20%28EO-1%29/Earth%20Observing-1%20%28EO-1%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Earth Observing 1 (EO 1)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Earth%20Observing-1%20%28EO-1%29/Earth%20Observing-1%20%28EO-1%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 28449,
+    "triangles": 37775,
+    "materials": 75,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5447,
+        0,
+        -0.6447
+      ],
+      "max": [
+        0.5447,
+        0.4278,
+        0.6447
+      ],
+      "size": [
+        1.0893,
+        0.4278,
+        1.2895
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 224,580 B (37,775 tris) -> WEB 640,468 B (37,775 tris, meshopt) / VR 398,316 B (18,614 tris, 73 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2d26422a45147e86c93c535979b1d9ae16d34fc0171f661dec051bca61c14a74",
+  "downloaded_at": "2026-12-25T09:34:58Z",
+  "verified_at": "2026-12-25T09:34:58Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "earth_observing_1_eo_1"
+  ],
+  "preview_image": "assets/vehicle/nasa_earth_observing_1_eo_1/preview.png",
+  "turntable_image": "assets/vehicle/nasa_earth_observing_1_eo_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15828,
+      "vertices": 2145,
+      "triangles": 2401,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5b1d7e397dc1be5c193b53c11ff8c570b051ace1b2c78514bb47752bb900735e",
+      "repo_file": "assets/vehicle/nasa_earth_observing_1_eo_1/nasa_earth_observing_1_eo_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_earth_observing_1_eo_1/nasa_earth_observing_1_eo_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 221632,
+      "vertices": 28499,
+      "triangles": 37775,
+      "draw_calls": 82,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "479e03e77453711fde2abeae1e265964a513f43e45c7a87a074657e5e8c0cc14"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 221632,
+      "vertices": 28499,
+      "triangles": 37775,
+      "draw_calls": 82,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "479e03e77453711fde2abeae1e265964a513f43e45c7a87a074657e5e8c0cc14"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 224580,
+      "vertices": 28449,
+      "triangles": 37775,
+      "draw_calls": 82,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2d26422a45147e86c93c535979b1d9ae16d34fc0171f661dec051bca61c14a74"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 398316,
+      "vertices": 14213,
+      "triangles": 18614,
+      "draw_calls": 73,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "17fa29c9f1122afb39e2d59b912db8b66e26e8276b0bb5947af0177bdd32a18f",
+      "repo_file": "assets/vehicle/nasa_earth_observing_1_eo_1/nasa_earth_observing_1_eo_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_earth_observing_1_eo_1/nasa_earth_observing_1_eo_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 640468,
+      "vertices": 28499,
+      "triangles": 37775,
+      "draw_calls": 82,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "415e21bfaca7fdc9e94453e73ef7af3dabc1233f637f4003f1fa8c6f5b155cf9",
+      "repo_file": "assets/vehicle/nasa_earth_observing_1_eo_1/nasa_earth_observing_1_eo_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_earth_observing_1_eo_1/nasa_earth_observing_1_eo_1_web.glb"
+    }
+  }
+}

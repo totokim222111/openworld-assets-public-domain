@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_far_ultraviolet_spectroscopic_explorer",
+  "name": "NASA Far Ultraviolet Spectroscopic Explorer",
+  "name_ko": "NASA Far Ultraviolet Spectroscopic Explorer 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Far Ultraviolet Spectroscopic Explorer/Far Ultraviolet Spectroscopic Explorer.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Far Ultraviolet Spectroscopic Explorer/Far Ultraviolet Spectroscopic Explorer.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Far%20Ultraviolet%20Spectroscopic%20Explorer/Far%20Ultraviolet%20Spectroscopic%20Explorer.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Far%20Ultraviolet%20Spectroscopic%20Explorer/Far%20Ultraviolet%20Spectroscopic%20Explorer.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Far Ultraviolet Spectroscopic Explorer' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Far%20Ultraviolet%20Spectroscopic%20Explorer/Far%20Ultraviolet%20Spectroscopic%20Explorer.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Far Ultraviolet Spectroscopic Explorer' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Far%20Ultraviolet%20Spectroscopic%20Explorer/Far%20Ultraviolet%20Spectroscopic%20Explorer.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 67347,
+    "triangles": 22449,
+    "materials": 28,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1982,
+        0,
+        -0.5953
+      ],
+      "max": [
+        0.1982,
+        1.0111,
+        0.5953
+      ],
+      "size": [
+        0.3964,
+        1.0111,
+        1.1906
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 236,704 B (22,449 tris) -> WEB 412,704 B (19,666 tris, meshopt) / VR 372,952 B (18,617 tris, 14 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "056c26e4f48bc362790ebc42c7c85101037c92b4f50a313bbe2783fc7004cdf8",
+  "downloaded_at": "2026-12-25T09:34:42Z",
+  "verified_at": "2026-12-25T09:34:42Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "far_ultraviolet_spectroscopic_explorer"
+  ],
+  "preview_image": "assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/preview.png",
+  "turntable_image": "assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 62580,
+      "vertices": 35626,
+      "triangles": 16488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4a9d2fb57c7ec9493a182f7f97ca11b8a486ddf096ca3624ad137adee781ef35",
+      "repo_file": "assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 93860,
+      "vertices": 39683,
+      "triangles": 19666,
+      "draw_calls": 28,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a47791cd5482f0f310b3cc136d34fb7b5afa3dfd7785bb80db72efc4aee3e45b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 93860,
+      "vertices": 39683,
+      "triangles": 19666,
+      "draw_calls": 28,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a47791cd5482f0f310b3cc136d34fb7b5afa3dfd7785bb80db72efc4aee3e45b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 236704,
+      "vertices": 67347,
+      "triangles": 22449,
+      "draw_calls": 28,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "056c26e4f48bc362790ebc42c7c85101037c92b4f50a313bbe2783fc7004cdf8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 372952,
+      "vertices": 38110,
+      "triangles": 18617,
+      "draw_calls": 14,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "45b5843190c151e676ed7be35a28ad47832bd5dc52a37de6da4c33347dfd5637",
+      "repo_file": "assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 412704,
+      "vertices": 39683,
+      "triangles": 19666,
+      "draw_calls": 28,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ad2066622c0371ba1ab44ecd06ec02661860f0b8dd1b474fccea1c6a387a1a61",
+      "repo_file": "assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_web.glb"
+    }
+  }
+}

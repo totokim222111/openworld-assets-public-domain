@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_polar",
+  "name": "NASA Polar",
+  "name_ko": "NASA Polar 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Polar/Polar.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Polar/Polar.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Polar/Polar.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Polar/Polar.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Polar' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Polar/Polar.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Polar' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Polar/Polar.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 30984,
+    "triangles": 10328,
+    "materials": 11,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -9.412,
+        0,
+        -7.3506
+      ],
+      "max": [
+        9.412,
+        26.9315,
+        7.3506
+      ],
+      "size": [
+        18.8239,
+        26.9315,
+        14.7011
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 98,592 B (10,328 tris) -> WEB 201,784 B (10,328 tris, meshopt) / VR 188,148 B (10,328 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0ffe9e41f6686db7dcaf3144f967f0f419e72b6a90218d955b1654cf0478801d",
+  "downloaded_at": "2026-12-25T09:35:41Z",
+  "verified_at": "2026-12-25T09:35:41Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "polar"
+  ],
+  "preview_image": "assets/vehicle/nasa_polar/preview.png",
+  "turntable_image": "assets/vehicle/nasa_polar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28444,
+      "vertices": 17717,
+      "triangles": 9197,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9409146742426b2a537577f532b283571d6aeef0d335d986f9483da1bbef594e",
+      "repo_file": "assets/vehicle/nasa_polar/nasa_polar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_polar/nasa_polar_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 41852,
+      "vertices": 19296,
+      "triangles": 10328,
+      "draw_calls": 11,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e6c1be30c15871eb6911f8d01690aca27a3ee6d93075dfc22e78bbc4f7ead44"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 41852,
+      "vertices": 19296,
+      "triangles": 10328,
+      "draw_calls": 11,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e6c1be30c15871eb6911f8d01690aca27a3ee6d93075dfc22e78bbc4f7ead44"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 98592,
+      "vertices": 30984,
+      "triangles": 10328,
+      "draw_calls": 11,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0ffe9e41f6686db7dcaf3144f967f0f419e72b6a90218d955b1654cf0478801d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 188148,
+      "vertices": 19296,
+      "triangles": 10328,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "482a85522d48e3d1fed24ebbb99e89c35cb7f8f968be113b6efaafac3316e30a",
+      "repo_file": "assets/vehicle/nasa_polar/nasa_polar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_polar/nasa_polar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 201784,
+      "vertices": 19296,
+      "triangles": 10328,
+      "draw_calls": 11,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6161d3319527d64ef43c514d0c4c8189a62f411c17b9eab44d46f5ff0a24ea17",
+      "repo_file": "assets/vehicle/nasa_polar/nasa_polar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_polar/nasa_polar_web.glb"
+    }
+  }
+}

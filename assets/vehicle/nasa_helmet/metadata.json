@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_helmet",
+  "name": "NASA Helmet",
+  "name_ko": "NASA Helmet 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Helmet/Helmet.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Helmet/Helmet.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Helmet/Helmet.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Helmet/Helmet.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Helmet' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Helmet/Helmet.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Helmet' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Helmet/Helmet.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 39843,
+    "triangles": 64664,
+    "materials": 4,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -7.0332,
+        0,
+        -7.0366
+      ],
+      "max": [
+        7.0332,
+        13.7307,
+        7.0366
+      ],
+      "size": [
+        14.0664,
+        13.7307,
+        14.0732
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 232,496 B (64,664 tris) -> WEB 606,312 B (61,320 tris, meshopt) / VR 589,580 B (59,625 tris, 6 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f73d049627c315e8139ed9d776bb66a4ebc7e9b232d32d2890d649afdf41c53c",
+  "downloaded_at": "2026-12-25T09:34:52Z",
+  "verified_at": "2026-12-25T09:34:52Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "helmet"
+  ],
+  "preview_image": "assets/vehicle/nasa_helmet/preview.png",
+  "turntable_image": "assets/vehicle/nasa_helmet/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 156156,
+      "vertices": 30297,
+      "triangles": 58349,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a9b8a86c585bda1657e995907ac7a92c812e838c769588bd361e3a278f573935",
+      "repo_file": "assets/vehicle/nasa_helmet/nasa_helmet_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_helmet/nasa_helmet_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 169844,
+      "vertices": 39676,
+      "triangles": 64472,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9c7a735bdaeff7fc44f267a4eb66782e75255232178a0dc5641a160955be8b1a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 169844,
+      "vertices": 39676,
+      "triangles": 64472,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9c7a735bdaeff7fc44f267a4eb66782e75255232178a0dc5641a160955be8b1a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 232496,
+      "vertices": 39843,
+      "triangles": 64664,
+      "draw_calls": 7,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f73d049627c315e8139ed9d776bb66a4ebc7e9b232d32d2890d649afdf41c53c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 589580,
+      "vertices": 31057,
+      "triangles": 59625,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2413da6c00cd0fd0454b944dee7632ff63c31134ad7531aadb20266782bd8aa4",
+      "repo_file": "assets/vehicle/nasa_helmet/nasa_helmet_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_helmet/nasa_helmet_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 606312,
+      "vertices": 31944,
+      "triangles": 61320,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d789535b39e1f048496900cb03c44cbc05bc3ac2eb98cb4c4f13b4d4ef23c0a3",
+      "repo_file": "assets/vehicle/nasa_helmet/nasa_helmet_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_helmet/nasa_helmet_web.glb"
+    }
+  }
+}

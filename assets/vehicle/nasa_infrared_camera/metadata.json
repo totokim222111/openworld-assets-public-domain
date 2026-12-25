@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_infrared_camera",
+  "name": "NASA Infrared Camera",
+  "name_ko": "NASA Infrared Camera 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Infrared Camera/Infrared Camera.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Infrared Camera/Infrared Camera.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Infrared%20Camera/Infrared%20Camera.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Infrared%20Camera/Infrared%20Camera.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Infrared Camera' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Infrared%20Camera/Infrared%20Camera.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Infrared Camera' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Infrared%20Camera/Infrared%20Camera.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 25761,
+    "triangles": 36896,
+    "materials": 6,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -1.7786,
+        0,
+        -1.4181
+      ],
+      "max": [
+        1.7786,
+        1.1824,
+        1.4181
+      ],
+      "size": [
+        3.5573,
+        1.1824,
+        2.8362
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 145,640 B (36,896 tris) -> WEB 386,804 B (36,894 tris, meshopt) / VR 202,196 B (18,009 tris, 6 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b525beb765dcf97d5d48907d5f4ca7cadccc4f10ffb1e2b37a74fc28d6116148",
+  "downloaded_at": "2026-12-25T09:35:32Z",
+  "verified_at": "2026-12-25T09:35:32Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "infrared_camera"
+  ],
+  "preview_image": "assets/vehicle/nasa_infrared_camera/preview.png",
+  "turntable_image": "assets/vehicle/nasa_infrared_camera/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10508,
+      "vertices": 1023,
+      "triangles": 935,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d9e6bd4746f6614aea6f07de22068a4b678d034b2c69c2649fb5748ccf0614c3",
+      "repo_file": "assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 94892,
+      "vertices": 25760,
+      "triangles": 36894,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eca8ca06e92b96b591c77a1920b8a8a16ce7a00677c6707cc8e0294fba6ef0fe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 94892,
+      "vertices": 25760,
+      "triangles": 36894,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eca8ca06e92b96b591c77a1920b8a8a16ce7a00677c6707cc8e0294fba6ef0fe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 145640,
+      "vertices": 25761,
+      "triangles": 36896,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b525beb765dcf97d5d48907d5f4ca7cadccc4f10ffb1e2b37a74fc28d6116148"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 202196,
+      "vertices": 11478,
+      "triangles": 18009,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5b1249d9c48b0606bd90ad4f203adcb713d7f37c3b8f9b91f41809a181deaf3b",
+      "repo_file": "assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 386804,
+      "vertices": 25760,
+      "triangles": 36894,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8558020e76ae63c71a6e16eba3d3773bcc7035cbc9263184d94f1c93cfb84fb1",
+      "repo_file": "assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_web.glb"
+    }
+  }
+}

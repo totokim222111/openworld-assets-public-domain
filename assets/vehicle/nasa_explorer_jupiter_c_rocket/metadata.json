@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_explorer_jupiter_c_rocket",
+  "name": "NASA Explorer Jupiter C Rocket",
+  "name_ko": "NASA Explorer Jupiter C Rocket 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Explorer Jupiter-C Rocket/Explorer Jupiter-C Rocket.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Explorer Jupiter-C Rocket/Explorer Jupiter-C Rocket.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Explorer%20Jupiter-C%20Rocket/Explorer%20Jupiter-C%20Rocket.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Explorer%20Jupiter-C%20Rocket/Explorer%20Jupiter-C%20Rocket.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Explorer Jupiter C Rocket' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Explorer%20Jupiter-C%20Rocket/Explorer%20Jupiter-C%20Rocket.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Explorer Jupiter C Rocket' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Explorer%20Jupiter-C%20Rocket/Explorer%20Jupiter-C%20Rocket.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 6388,
+    "triangles": 8933,
+    "materials": 7,
+    "texture_resolution": 1000,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -1.2057,
+        0,
+        -1.2057
+      ],
+      "max": [
+        1.2057,
+        17.4687,
+        1.2057
+      ],
+      "size": [
+        2.4114,
+        17.4687,
+        2.4114
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 149,372 B (8,933 tris) -> WEB 201,504 B (8,375 tris, meshopt) / VR 200,968 B (8,375 tris, 31 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6584639c0cdb982de8bfb24682c3f541789b73a396d11e95e564a78862393460",
+  "downloaded_at": "2026-12-25T09:35:27Z",
+  "verified_at": "2026-12-25T09:35:27Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "explorer_jupiter_c_rocket"
+  ],
+  "preview_image": "assets/vehicle/nasa_explorer_jupiter_c_rocket/preview.png",
+  "turntable_image": "assets/vehicle/nasa_explorer_jupiter_c_rocket/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 55044,
+      "vertices": 2915,
+      "triangles": 4502,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c67dbd38fff866ae28b1fba3ed0750fba7d6966d80253078ab81b38a20617006",
+      "repo_file": "assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 81152,
+      "vertices": 6399,
+      "triangles": 8375,
+      "draw_calls": 31,
+      "texture_max_res": 1000,
+      "compression": "none",
+      "checksum": "d6b5fd36928a660847ea8c65582677aa9faa6a486a68f99466769f9071a7e142"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 80028,
+      "vertices": 6399,
+      "triangles": 8375,
+      "draw_calls": 31,
+      "texture_max_res": 1000,
+      "compression": "none",
+      "checksum": "85dd537a902835e2e06dc3cb14ca89495fca4718cfeb4b0537eebdd7382b2efd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 149372,
+      "vertices": 6388,
+      "triangles": 8933,
+      "draw_calls": 31,
+      "texture_max_res": 1000,
+      "compression": "original",
+      "checksum": "6584639c0cdb982de8bfb24682c3f541789b73a396d11e95e564a78862393460"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 200968,
+      "vertices": 6399,
+      "triangles": 8375,
+      "draw_calls": 31,
+      "texture_max_res": 1000,
+      "compression": "meshopt",
+      "checksum": "20ed9e59ad4343e40c928cbe70ba345b99b6420667cbadc269e87f02bfa300bc",
+      "repo_file": "assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 201504,
+      "vertices": 6399,
+      "triangles": 8375,
+      "draw_calls": 31,
+      "texture_max_res": 1000,
+      "compression": "meshopt",
+      "checksum": "558ccc64fc437a3069254b6f774ed1fd6087ad3c2cdfdfe7eb6fb477496249a4",
+      "repo_file": "assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_web.glb"
+    }
+  }
+}

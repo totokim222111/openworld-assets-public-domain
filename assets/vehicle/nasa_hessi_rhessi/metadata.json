@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_hessi_rhessi",
+  "name": "NASA HESSI RHESSI",
+  "name_ko": "NASA HESSI RHESSI 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/HESSI-RHESSI/HESSI-RHESSI.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/HESSI-RHESSI/HESSI-RHESSI.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/HESSI-RHESSI/HESSI-RHESSI.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/HESSI-RHESSI/HESSI-RHESSI.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA HESSI RHESSI' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/HESSI-RHESSI/HESSI-RHESSI.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA HESSI RHESSI' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/HESSI-RHESSI/HESSI-RHESSI.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 70152,
+    "triangles": 23384,
+    "materials": 35,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3737,
+        0,
+        -0.1481
+      ],
+      "max": [
+        0.3737,
+        0.7471,
+        0.1481
+      ],
+      "size": [
+        0.7473,
+        0.7471,
+        0.2962
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 230,764 B (23,384 tris) -> WEB 380,668 B (23,320 tris, meshopt) / VR 324,828 B (22,192 tris, 11 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7760caeeb166179c8aaecb8699a157274090b624c4d0994a751255c2545df894",
+  "downloaded_at": "2026-12-25T09:34:54Z",
+  "verified_at": "2026-12-25T09:34:54Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "hessi_rhessi"
+  ],
+  "preview_image": "assets/vehicle/nasa_hessi_rhessi/preview.png",
+  "turntable_image": "assets/vehicle/nasa_hessi_rhessi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 58380,
+      "vertices": 32797,
+      "triangles": 19718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c570bb5b7c62d32103941e9185a845c0b4645965aecd05294230f31141b24a52",
+      "repo_file": "assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 99520,
+      "vertices": 39178,
+      "triangles": 23320,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "27efa01430112b0c682b8d963af4f0998877dcee940920a9d5e60201eda20e9a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 99520,
+      "vertices": 39178,
+      "triangles": 23320,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "27efa01430112b0c682b8d963af4f0998877dcee940920a9d5e60201eda20e9a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 230764,
+      "vertices": 70152,
+      "triangles": 23384,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7760caeeb166179c8aaecb8699a157274090b624c4d0994a751255c2545df894"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 324828,
+      "vertices": 37198,
+      "triangles": 22192,
+      "draw_calls": 11,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "141dfd1679ad375f346345be5042c3d6cc8db6572567be61b17bb0869045f0a5",
+      "repo_file": "assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 380668,
+      "vertices": 39178,
+      "triangles": 23320,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a738a513c464f952371b7457a2196733f633041eeb5aef6e5aa5903bd19533ef",
+      "repo_file": "assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_web.glb"
+    }
+  }
+}

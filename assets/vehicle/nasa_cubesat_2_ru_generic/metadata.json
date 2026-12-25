@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_cubesat_2_ru_generic",
+  "name": "NASA CubeSat   2 RU Generic",
+  "name_ko": "NASA CubeSat   2 RU Generic 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/CubeSat - 2 RU Generic/CubeSat - 2 RU Generic.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/CubeSat - 2 RU Generic/CubeSat - 2 RU Generic.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/CubeSat%20-%202%20RU%20Generic/CubeSat%20-%202%20RU%20Generic.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/CubeSat%20-%202%20RU%20Generic/CubeSat%20-%202%20RU%20Generic.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA CubeSat   2 RU Generic' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/CubeSat%20-%202%20RU%20Generic/CubeSat%20-%202%20RU%20Generic.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA CubeSat   2 RU Generic' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/CubeSat%20-%202%20RU%20Generic/CubeSat%20-%202%20RU%20Generic.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 110688,
+    "triangles": 36896,
+    "materials": 18,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.6929,
+        0,
+        -1.107
+      ],
+      "max": [
+        2.6929,
+        5.0015,
+        1.107
+      ],
+      "size": [
+        5.3858,
+        5.0015,
+        2.2139
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 206,108 B (36,896 tris) -> WEB 364,624 B (36,896 tris, meshopt) / VR 249,800 B (19,019 tris, 16 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "30633496ef3aea790ec00782772757c78744ccaf08c9322eca380a6c4ad57ec9",
+  "downloaded_at": "2026-12-25T09:35:10Z",
+  "verified_at": "2026-12-25T09:35:10Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cubesat_2_ru_generic"
+  ],
+  "preview_image": "assets/vehicle/nasa_cubesat_2_ru_generic/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cubesat_2_ru_generic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13172,
+      "vertices": 5801,
+      "triangles": 2708,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5e7e66edac46eea4c450407ae74a1e12d3303b3081f76e6a65ca1daa757d4613",
+      "repo_file": "assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 124512,
+      "vertices": 49508,
+      "triangles": 36896,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb7ee43864de30fa26532311d3e9a89559e24a18cb3f04efcecb3ffc48e54657"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 124512,
+      "vertices": 49508,
+      "triangles": 36896,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb7ee43864de30fa26532311d3e9a89559e24a18cb3f04efcecb3ffc48e54657"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 206108,
+      "vertices": 110688,
+      "triangles": 36896,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "30633496ef3aea790ec00782772757c78744ccaf08c9322eca380a6c4ad57ec9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 249800,
+      "vertices": 31603,
+      "triangles": 19019,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2fa08d6936c240505ef3ebb9c3cd8ac057d14d8f25559f5be742949df2c2ef77",
+      "repo_file": "assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 364624,
+      "vertices": 49508,
+      "triangles": 36896,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "955dabcad3cce202050ca96b1756907dcf8106641f8098a8a5961b0b5a1af574",
+      "repo_file": "assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_web.glb"
+    }
+  }
+}

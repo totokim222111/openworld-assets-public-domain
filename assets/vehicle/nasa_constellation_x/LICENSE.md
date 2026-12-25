@@ -1,0 +1,38 @@
+# License & Provenance Record
+
+- **Asset ID**: `nasa_constellation_x`
+- **Asset Name**: NASA Constellation X (NASA Constellation X 우주선/탐사선)
+- **Original Author / Creator**: NASA / JPL / Goddard Space Flight Center
+- **Provider / Institution**: NASA 3D Resources
+- **Original Source URL**: https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Constellation-X/Constellation-X.glb
+- **Original Download URL**: https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Constellation-X/Constellation-X.glb
+- **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
+- **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
+- **Copyright Notice**: 'NASA Constellation X' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Constellation-X/Constellation-X.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+- **Verified Date**: 2026-12-25T09:34:34Z
+- **Downloaded Date**: 2026-12-25T09:34:34Z
+- **Original SHA-256 Checksum**: `98b5b9099566ad1233d9dab68c617fd56931f6aedc3f5c34c8b619c0dd371a4f`
+
+## Usage Rights Matrix
+
+| Right / Obligation | Status |
+| :--- | :--- |
+| Free Download | `allowed` |
+| Commercial Use | `allowed` |
+| Modification & Optimization | `allowed` |
+| YouTube Monetized Video | `allowed` |
+| Commercial Game | `allowed` |
+| Web / WebXR Client Distribution | `allowed` |
+| Original Asset Redistribution | `allowed` |
+| Derived / Optimized Redistribution | `allowed` |
+| AI Training | `allowed` |
+| Attribution Required | `allowed` |
+| ShareAlike Required | `denied` |
+
+## Required Attribution / Credits
+
+> 'NASA Constellation X' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Constellation-X/Constellation-X.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+## Modifications & Optimization History
+
+Normalized (auto-scaled mm->m (x0.001)); SOURCE 249,696 B (23,509 tris) -> WEB 456,136 B (23,262 tris, meshopt) / VR 381,992 B (21,313 tris, 25 drawcalls) + COLLISION mesh.
