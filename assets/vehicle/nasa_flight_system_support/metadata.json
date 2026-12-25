@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_flight_system_support",
+  "name": "NASA Flight System Support",
+  "name_ko": "NASA Flight System Support 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Flight System Support/Flight System Support.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Flight System Support/Flight System Support.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Flight%20System%20Support/Flight%20System%20Support.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Flight%20System%20Support/Flight%20System%20Support.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Flight System Support' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Flight%20System%20Support/Flight%20System%20Support.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Flight System Support' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Flight%20System%20Support/Flight%20System%20Support.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 3948,
+    "triangles": 1316,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8595,
+        0,
+        -0.4384
+      ],
+      "max": [
+        0.8595,
+        1.8222,
+        0.4384
+      ],
+      "size": [
+        1.7191,
+        1.8222,
+        0.8769
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 443,068 B (1,316 tris) -> WEB 87,632 B (1,316 tris, meshopt) / VR 84,412 B (1,316 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7b07acb8303a2dec1aa33438db12c27c760ab504a833329deb4eb201f0a5b878",
+  "downloaded_at": "2026-12-25T04:20:08Z",
+  "verified_at": "2026-12-25T04:20:08Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "flight_system_support"
+  ],
+  "preview_image": "assets/vehicle/nasa_flight_system_support/preview.png",
+  "turntable_image": "assets/vehicle/nasa_flight_system_support/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 52032,
+      "vertices": 1819,
+      "triangles": 1184,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "abd63701c106d4338a80e027ef38bff5f8ce7c998b2169cb7d48f32e099c6d84",
+      "repo_file": "assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 163996,
+      "vertices": 3948,
+      "triangles": 1316,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8402f48de13250ea741429df1efe5a71e80f84f630707bc49d1cf417624a24e4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 160288,
+      "vertices": 3948,
+      "triangles": 1316,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8574e9aa6d4627287ee84a3fef4bb17b4b0ceb3d51daa13a46334dac940024d4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 443068,
+      "vertices": 3948,
+      "triangles": 1316,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "7b07acb8303a2dec1aa33438db12c27c760ab504a833329deb4eb201f0a5b878"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 84412,
+      "vertices": 3948,
+      "triangles": 1316,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e9672937d0f9b6fe8b294f1af697e1d459f4948a6372bdabee3e72d5dc720c84",
+      "repo_file": "assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 87632,
+      "vertices": 3948,
+      "triangles": 1316,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9fea027f98fe422f8a42878e14b5b37a2b9a4486c4fc420f0688fe23ad661c5c",
+      "repo_file": "assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_web.glb"
+    }
+  }
+}

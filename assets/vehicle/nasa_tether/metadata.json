@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_tether",
+  "name": "NASA Tether",
+  "name_ko": "NASA Tether 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Tether/Tether.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Tether/Tether.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tether/Tether.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Tether/Tether.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Tether' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tether/Tether.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Tether' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tether/Tether.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11622,
+    "triangles": 19300,
+    "materials": 3,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.164,
+        0,
+        -0.845
+      ],
+      "max": [
+        0.164,
+        0.348,
+        0.845
+      ],
+      "size": [
+        0.328,
+        0.348,
+        1.69
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 491,904 B (19,300 tris) -> WEB 113,696 B (19,300 tris, meshopt) / VR 101,140 B (17,982 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7e5c7abe53f3939b26b5f8755add424713d7a8546c3e3b225ad75ef033f643bb",
+  "downloaded_at": "2026-12-25T04:19:24Z",
+  "verified_at": "2026-12-25T04:19:24Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "tether"
+  ],
+  "preview_image": "assets/vehicle/nasa_tether/preview.png",
+  "turntable_image": "assets/vehicle/nasa_tether/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28264,
+      "vertices": 812,
+      "triangles": 927,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f404ee8821b24f4ff024d74ca58f08d4cfc7078f3ce45cbadb6ac7fece14f257",
+      "repo_file": "assets/vehicle/nasa_tether/nasa_tether_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tether/nasa_tether_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 398036,
+      "vertices": 11622,
+      "triangles": 19300,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e1b0dbb66ab69873472c8d346cfdaa7460fed2027b484945ce71d0c7e2936c5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 398036,
+      "vertices": 11622,
+      "triangles": 19300,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e1b0dbb66ab69873472c8d346cfdaa7460fed2027b484945ce71d0c7e2936c5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 491904,
+      "vertices": 11622,
+      "triangles": 19300,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7e5c7abe53f3939b26b5f8755add424713d7a8546c3e3b225ad75ef033f643bb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 101140,
+      "vertices": 10163,
+      "triangles": 17982,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d5860840c2753fed89deac0b818726ccd5be1304fcbbade5cdccb26cbe8c4fe2",
+      "repo_file": "assets/vehicle/nasa_tether/nasa_tether_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tether/nasa_tether_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 113696,
+      "vertices": 11622,
+      "triangles": 19300,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c7545b4b0bd1c964f6aad01075a7540fe46d71fba9878be78fff661ab465ddb2",
+      "repo_file": "assets/vehicle/nasa_tether/nasa_tether_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tether/nasa_tether_web.glb"
+    }
+  }
+}

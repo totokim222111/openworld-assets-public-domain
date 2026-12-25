@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_cloud_aerosol_lidar_and_infrared_pathfinde",
+  "name": "NASA Cloud Aerosol Lidar and Infrared Pathfinder Satellite (CALIPSO)",
+  "name_ko": "NASA Cloud Aerosol Lidar and Infrared Pathfinder Satellite (CALIPSO) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Cloud-Aerosol Lidar and Infrared Pathfinder Satellite (CALIPSO)/Cloud-Aerosol Lidar and Infrared Pathfinder Satellite (CALIPSO).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Cloud-Aerosol Lidar and Infrared Pathfinder Satellite (CALIPSO)/Cloud-Aerosol Lidar and Infrared Pathfinder Satellite (CALIPSO).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cloud-Aerosol%20Lidar%20and%20Infrared%20Pathfinder%20Satellite%20%28CALIPSO%29/Cloud-Aerosol%20Lidar%20and%20Infrared%20Pathfinder%20Satellite%20%28CALIPSO%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Cloud-Aerosol%20Lidar%20and%20Infrared%20Pathfinder%20Satellite%20%28CALIPSO%29/Cloud-Aerosol%20Lidar%20and%20Infrared%20Pathfinder%20Satellite%20%28CALIPSO%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Cloud Aerosol Lidar and Infrared Pathfinder Satellite (CALIPSO)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cloud-Aerosol%20Lidar%20and%20Infrared%20Pathfinder%20Satellite%20%28CALIPSO%29/Cloud-Aerosol%20Lidar%20and%20Infrared%20Pathfinder%20Satellite%20%28CALIPSO%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Cloud Aerosol Lidar and Infrared Pathfinder Satellite (CALIPSO)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cloud-Aerosol%20Lidar%20and%20Infrared%20Pathfinder%20Satellite%20%28CALIPSO%29/Cloud-Aerosol%20Lidar%20and%20Infrared%20Pathfinder%20Satellite%20%28CALIPSO%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 160717,
+    "triangles": 101051,
+    "materials": 23,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1379,
+        0,
+        -0.2281
+      ],
+      "max": [
+        1.1379,
+        0.5786,
+        0.2281
+      ],
+      "size": [
+        2.2759,
+        0.5786,
+        0.4563
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 536,084 B (101,051 tris) -> WEB 946,072 B (58,142 tris, meshopt) / VR 759,300 B (42,264 tris, 20 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4abd7708d0f2629baf3e58e9d5df634c34692365791e58a7795742854e53de1d",
+  "downloaded_at": "2026-12-25T04:18:27Z",
+  "verified_at": "2026-12-25T04:18:27Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cloud_aerosol_lidar_and_infrared_pathfinde"
+  ],
+  "preview_image": "assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 119640,
+      "vertices": 57626,
+      "triangles": 34956,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed8e2e91d0ad574d3dff8378eee6007303b11134757f5e4c517921b675dcb19f",
+      "repo_file": "assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 341936,
+      "vertices": 118712,
+      "triangles": 97196,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af003cab24eb263fe35ca1e306bf62da59b5ebc1076b16579241654602299ab3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 341936,
+      "vertices": 118712,
+      "triangles": 97196,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af003cab24eb263fe35ca1e306bf62da59b5ebc1076b16579241654602299ab3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 536084,
+      "vertices": 160717,
+      "triangles": 101051,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4abd7708d0f2629baf3e58e9d5df634c34692365791e58a7795742854e53de1d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 759300,
+      "vertices": 69128,
+      "triangles": 42264,
+      "draw_calls": 20,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bf86d7be6faec2373c27015eebbeed5c0f658bb25ec83f8cb4589ee4b6b1afb8",
+      "repo_file": "assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 946072,
+      "vertices": 83270,
+      "triangles": 58142,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a5c4e3f1471011ea73ce200a7e8e31e2d09496fc44cbfbdb3f031447e5197829",
+      "repo_file": "assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_web.glb"
+    }
+  }
+}

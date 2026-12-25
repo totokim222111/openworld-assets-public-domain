@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_cubesat_mirata",
+  "name": "NASA CubeSat   MiRaTa",
+  "name_ko": "NASA CubeSat   MiRaTa 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/CubeSat - MiRaTa/CubeSat - MiRaTa.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/CubeSat - MiRaTa/CubeSat - MiRaTa.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/CubeSat%20-%20MiRaTa/CubeSat%20-%20MiRaTa.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/CubeSat%20-%20MiRaTa/CubeSat%20-%20MiRaTa.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA CubeSat   MiRaTa' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/CubeSat%20-%20MiRaTa/CubeSat%20-%20MiRaTa.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA CubeSat   MiRaTa' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/CubeSat%20-%20MiRaTa/CubeSat%20-%20MiRaTa.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 257934,
+    "triangles": 85978,
+    "materials": 19,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2315,
+        0,
+        -1.0449
+      ],
+      "max": [
+        1.2315,
+        8.4,
+        1.0449
+      ],
+      "size": [
+        2.4629,
+        8.4,
+        2.0898
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 444,564 B (85,978 tris) -> WEB 708,976 B (49,998 tris, meshopt) / VR 455,164 B (26,897 tris, 17 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a384c73031c6fe2130e5ad0367487f81bf64c5cf56cbe20b1694c373af3baa12",
+  "downloaded_at": "2026-12-25T04:19:56Z",
+  "verified_at": "2026-12-25T04:19:56Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cubesat_mirata"
+  ],
+  "preview_image": "assets/vehicle/nasa_cubesat_mirata/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cubesat_mirata/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 47624,
+      "vertices": 25249,
+      "triangles": 13003,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4cee9443fab1037649672655727cd37ed9fa02258c85a8bc032a4c68149bffc6",
+      "repo_file": "assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 267668,
+      "vertices": 119064,
+      "triangles": 84762,
+      "draw_calls": 65,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a06874ecbef08e2d23215e0051627e45b956b46750bccbb1252187c7a68f3e1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 267668,
+      "vertices": 119064,
+      "triangles": 84762,
+      "draw_calls": 65,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a06874ecbef08e2d23215e0051627e45b956b46750bccbb1252187c7a68f3e1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 444564,
+      "vertices": 257934,
+      "triangles": 85978,
+      "draw_calls": 65,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a384c73031c6fe2130e5ad0367487f81bf64c5cf56cbe20b1694c373af3baa12"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 455164,
+      "vertices": 59429,
+      "triangles": 26897,
+      "draw_calls": 17,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b1c2225a2bcb3f00a4914cc43afeb8b159ce0e20c7b016b0428bdfd493ca6424",
+      "repo_file": "assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 708976,
+      "vertices": 83209,
+      "triangles": 49998,
+      "draw_calls": 65,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d7cd7e7cc3446542affb12af6b14c4f706fe67c5a5f4fc4bc59b6e905cc8823d",
+      "repo_file": "assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_web.glb"
+    }
+  }
+}

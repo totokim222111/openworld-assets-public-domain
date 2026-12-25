@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_1999_rq36_asteroid",
+  "name": "NASA 1999 RQ36 asteroid",
+  "name_ko": "NASA 1999 RQ36 asteroid 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/1999 RQ36 asteroid/1999 RQ36 asteroid.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/1999 RQ36 asteroid/1999 RQ36 asteroid.glb).",
+  "category": "nature",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/1999%20RQ36%20asteroid/1999%20RQ36%20asteroid.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/1999%20RQ36%20asteroid/1999%20RQ36%20asteroid.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA 1999 RQ36 asteroid' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/1999%20RQ36%20asteroid/1999%20RQ36%20asteroid.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA 1999 RQ36 asteroid' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/1999%20RQ36%20asteroid/1999%20RQ36%20asteroid.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 9122,
+    "triangles": 18240,
+    "materials": 2,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.7535,
+        0,
+        -6.5482
+      ],
+      "max": [
+        6.7535,
+        13.0164,
+        6.5482
+      ],
+      "size": [
+        13.5071,
+        13.0164,
+        13.0963
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 329,596 B (18,240 tris) -> WEB 106,788 B (18,240 tris, meshopt) / VR 73,960 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "644af15678447df90c2d9e85674809c7fc70f439e0865418aa6618a8483b7958",
+  "downloaded_at": "2026-12-25T04:20:46Z",
+  "verified_at": "2026-12-25T04:20:46Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "1999_rq36_asteroid"
+  ],
+  "preview_image": "assets/nature/nasa_1999_rq36_asteroid/preview.png",
+  "turntable_image": "assets/nature/nasa_1999_rq36_asteroid/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11980,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f0d7cb3f7ad9638c064808be639ffdb1d4cacf0ffb420326522ab557c8bd7f31",
+      "repo_file": "assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 329576,
+      "vertices": 9122,
+      "triangles": 18240,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fdc593b168c6615761ee0f42b1a6b3ad0d4f30465969c4fcd66cef4b149ec7fe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 329576,
+      "vertices": 9122,
+      "triangles": 18240,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fdc593b168c6615761ee0f42b1a6b3ad0d4f30465969c4fcd66cef4b149ec7fe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 329596,
+      "vertices": 9122,
+      "triangles": 18240,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "644af15678447df90c2d9e85674809c7fc70f439e0865418aa6618a8483b7958"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 73960,
+      "vertices": 6002,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5aff86588ca879a8248b9cc2a972b2542b3b65795ea90a939c594ed274fa40ae",
+      "repo_file": "assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 106788,
+      "vertices": 9122,
+      "triangles": 18240,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "faff74be511243e4ba5be0c74c6aea5822f0feab9c57a8c9212070c1078b6ab9",
+      "repo_file": "assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_web.glb"
+    }
+  }
+}

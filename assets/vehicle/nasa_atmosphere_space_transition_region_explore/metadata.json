@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_atmosphere_space_transition_region_explore",
+  "name": "NASA Atmosphere Space Transition Region Explorer (ASTRE)",
+  "name_ko": "NASA Atmosphere Space Transition Region Explorer (ASTRE) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Atmosphere-Space Transition Region Explorer (ASTRE)/Atmosphere-Space Transition Region Explorer (ASTRE).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Atmosphere-Space Transition Region Explorer (ASTRE)/Atmosphere-Space Transition Region Explorer (ASTRE).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Atmosphere-Space%20Transition%20Region%20Explorer%20%28ASTRE%29/Atmosphere-Space%20Transition%20Region%20Explorer%20%28ASTRE%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Atmosphere-Space%20Transition%20Region%20Explorer%20%28ASTRE%29/Atmosphere-Space%20Transition%20Region%20Explorer%20%28ASTRE%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Atmosphere Space Transition Region Explorer (ASTRE)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Atmosphere-Space%20Transition%20Region%20Explorer%20%28ASTRE%29/Atmosphere-Space%20Transition%20Region%20Explorer%20%28ASTRE%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Atmosphere Space Transition Region Explorer (ASTRE)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Atmosphere-Space%20Transition%20Region%20Explorer%20%28ASTRE%29/Atmosphere-Space%20Transition%20Region%20Explorer%20%28ASTRE%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 200115,
+    "triangles": 66705,
+    "materials": 24,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5501,
+        0,
+        -0.4
+      ],
+      "max": [
+        0.5501,
+        0.7827,
+        0.4
+      ],
+      "size": [
+        1.1002,
+        0.7827,
+        0.8001
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 583,552 B (66,705 tris) -> WEB 1,041,704 B (59,177 tris, meshopt) / VR 856,888 B (52,142 tris, 22 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "124419787b2a44d1364204d71be1044b60a842b69fe7cc244a5c7447fcb66ea6",
+  "downloaded_at": "2026-12-25T04:17:51Z",
+  "verified_at": "2026-12-25T04:17:51Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "atmosphere_space_transition_region_explore"
+  ],
+  "preview_image": "assets/vehicle/nasa_atmosphere_space_transition_region_explore/preview.png",
+  "turntable_image": "assets/vehicle/nasa_atmosphere_space_transition_region_explore/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 127104,
+      "vertices": 92224,
+      "triangles": 47662,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fd6d6cb09272bd785fd08af4a651f71cf4d8eab7a98d7fbe801a4114cb24b364",
+      "repo_file": "assets/vehicle/nasa_atmosphere_space_transition_region_explore/nasa_atmosphere_space_transition_region_explore_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atmosphere_space_transition_region_explore/nasa_atmosphere_space_transition_region_explore_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 266264,
+      "vertices": 129237,
+      "triangles": 66697,
+      "draw_calls": 34,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d7dea095d4700879a4cec02b17aaba9e32c98092b7809227be68ee4fe748786f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 266264,
+      "vertices": 129237,
+      "triangles": 66697,
+      "draw_calls": 34,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d7dea095d4700879a4cec02b17aaba9e32c98092b7809227be68ee4fe748786f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 583552,
+      "vertices": 200115,
+      "triangles": 66705,
+      "draw_calls": 34,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "124419787b2a44d1364204d71be1044b60a842b69fe7cc244a5c7447fcb66ea6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 856888,
+      "vertices": 101019,
+      "triangles": 52142,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e7ec1d2239a035689927eb9d9fa47cc750b52614d395714050511bc889c41dc6",
+      "repo_file": "assets/vehicle/nasa_atmosphere_space_transition_region_explore/nasa_atmosphere_space_transition_region_explore_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atmosphere_space_transition_region_explore/nasa_atmosphere_space_transition_region_explore_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1041704,
+      "vertices": 115034,
+      "triangles": 59177,
+      "draw_calls": 34,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f03128fe3c1c70c7a3959405dcf38672f089646855db7fba386a01c43fb7e5ce",
+      "repo_file": "assets/vehicle/nasa_atmosphere_space_transition_region_explore/nasa_atmosphere_space_transition_region_explore_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atmosphere_space_transition_region_explore/nasa_atmosphere_space_transition_region_explore_web.glb"
+    }
+  }
+}

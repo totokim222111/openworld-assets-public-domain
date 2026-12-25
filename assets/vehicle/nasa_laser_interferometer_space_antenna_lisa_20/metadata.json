@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_laser_interferometer_space_antenna_lisa_20",
+  "name": "NASA Laser Interferometer Space Antenna (LISA) (2006)",
+  "name_ko": "NASA Laser Interferometer Space Antenna (LISA) (2006) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Laser Interferometer Space Antenna (LISA) (2006)/Laser Interferometer Space Antenna (LISA) (2006).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Laser Interferometer Space Antenna (LISA) (2006)/Laser Interferometer Space Antenna (LISA) (2006).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29%20%282006%29/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29%20%282006%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29%20%282006%29/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29%20%282006%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Laser Interferometer Space Antenna (LISA) (2006)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29%20%282006%29/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29%20%282006%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Laser Interferometer Space Antenna (LISA) (2006)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29%20%282006%29/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29%20%282006%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 102186,
+    "triangles": 34062,
+    "materials": 31,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2944,
+        0,
+        -1.2471
+      ],
+      "max": [
+        1.2944,
+        0.6509,
+        1.2471
+      ],
+      "size": [
+        2.5887,
+        0.6509,
+        2.4943
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 300,608 B (34,062 tris) -> WEB 542,552 B (33,869 tris, meshopt) / VR 443,792 B (25,770 tris, 30 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0629c7882df6236331ccbc176a58dba93bce366889276f0199e7b6aa0cd19794",
+  "downloaded_at": "2026-12-25T04:21:01Z",
+  "verified_at": "2026-12-25T04:21:01Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "laser_interferometer_space_antenna_lisa_20"
+  ],
+  "preview_image": "assets/vehicle/nasa_laser_interferometer_space_antenna_lisa_20/preview.png",
+  "turntable_image": "assets/vehicle/nasa_laser_interferometer_space_antenna_lisa_20/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 63168,
+      "vertices": 33112,
+      "triangles": 18696,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cde5a16833d63b96496e7873d53daec194b4dce3a9353ed2de281e07b1338fda",
+      "repo_file": "assets/vehicle/nasa_laser_interferometer_space_antenna_lisa_20/nasa_laser_interferometer_space_antenna_lisa_20_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_laser_interferometer_space_antenna_lisa_20/nasa_laser_interferometer_space_antenna_lisa_20_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 140024,
+      "vertices": 60413,
+      "triangles": 33869,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f378f9adb0110e03a08b3da2722bdb9c520e80989d63e98f58593b6ffdb3fec3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 140024,
+      "vertices": 60413,
+      "triangles": 33869,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f378f9adb0110e03a08b3da2722bdb9c520e80989d63e98f58593b6ffdb3fec3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 300608,
+      "vertices": 102186,
+      "triangles": 34062,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0629c7882df6236331ccbc176a58dba93bce366889276f0199e7b6aa0cd19794"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 443792,
+      "vertices": 46060,
+      "triangles": 25770,
+      "draw_calls": 30,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6758486742cf96859a45c1d3fd05b5d4358f21f65354efe739328fe1e4415367",
+      "repo_file": "assets/vehicle/nasa_laser_interferometer_space_antenna_lisa_20/nasa_laser_interferometer_space_antenna_lisa_20_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_laser_interferometer_space_antenna_lisa_20/nasa_laser_interferometer_space_antenna_lisa_20_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 542552,
+      "vertices": 60413,
+      "triangles": 33869,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9ab97bb683af35546b44652e5b4ceae67749aca2d470ee62bb5bf5b022ddce71",
+      "repo_file": "assets/vehicle/nasa_laser_interferometer_space_antenna_lisa_20/nasa_laser_interferometer_space_antenna_lisa_20_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_laser_interferometer_space_antenna_lisa_20/nasa_laser_interferometer_space_antenna_lisa_20_web.glb"
+    }
+  }
+}

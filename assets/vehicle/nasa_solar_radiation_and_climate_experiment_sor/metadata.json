@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_solar_radiation_and_climate_experiment_sor",
+  "name": "NASA Solar Radiation and Climate Experiment (SORCE)",
+  "name_ko": "NASA Solar Radiation and Climate Experiment (SORCE) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Solar Radiation and Climate Experiment (SORCE)/Solar Radiation and Climate Experiment (SORCE).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Solar Radiation and Climate Experiment (SORCE)/Solar Radiation and Climate Experiment (SORCE).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20Radiation%20and%20Climate%20Experiment%20%28SORCE%29/Solar%20Radiation%20and%20Climate%20Experiment%20%28SORCE%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Solar%20Radiation%20and%20Climate%20Experiment%20%28SORCE%29/Solar%20Radiation%20and%20Climate%20Experiment%20%28SORCE%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Solar Radiation and Climate Experiment (SORCE)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20Radiation%20and%20Climate%20Experiment%20%28SORCE%29/Solar%20Radiation%20and%20Climate%20Experiment%20%28SORCE%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Solar Radiation and Climate Experiment (SORCE)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20Radiation%20and%20Climate%20Experiment%20%28SORCE%29/Solar%20Radiation%20and%20Climate%20Experiment%20%28SORCE%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 60567,
+    "triangles": 115513,
+    "materials": 29,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1478,
+        0,
+        -1.2152
+      ],
+      "max": [
+        1.1478,
+        1.2075,
+        1.2152
+      ],
+      "size": [
+        2.2955,
+        1.2075,
+        2.4304
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 366,492 B (115,513 tris) -> WEB 547,792 B (45,036 tris, meshopt) / VR 230,084 B (18,359 tris, 9 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8ec505080199227d25897f5157f4cd87e60092d69b16079deb3ca32caa2ce10d",
+  "downloaded_at": "2026-12-25T04:20:24Z",
+  "verified_at": "2026-12-25T04:20:24Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "solar_radiation_and_climate_experiment_sor"
+  ],
+  "preview_image": "assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/preview.png",
+  "turntable_image": "assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13344,
+      "vertices": 1648,
+      "triangles": 2524,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "26eb75a2ddd4c061b5f6396dbf825451ae27c7c78b0011db7a97194c0ca263e5",
+      "repo_file": "assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 358228,
+      "vertices": 60550,
+      "triangles": 115508,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "96082315eebe824ccc9e3ab3ae3201f5faa1cc0231c45081eb45bfff6c4667e3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 358228,
+      "vertices": 60550,
+      "triangles": 115508,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "96082315eebe824ccc9e3ab3ae3201f5faa1cc0231c45081eb45bfff6c4667e3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 366492,
+      "vertices": 60567,
+      "triangles": 115513,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8ec505080199227d25897f5157f4cd87e60092d69b16079deb3ca32caa2ce10d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 230084,
+      "vertices": 9827,
+      "triangles": 18359,
+      "draw_calls": 9,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "45f9eb804d7d97fdef2ed705128f37db75c67c6a8ecb1b6041fb01df3f69d144",
+      "repo_file": "assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 547792,
+      "vertices": 23653,
+      "triangles": 45036,
+      "draw_calls": 32,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e45ecd89d76910c81ca481a211bf3c8b22ad042dbec84af13caea88e2ca1c4da",
+      "repo_file": "assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_web.glb"
+    }
+  }
+}

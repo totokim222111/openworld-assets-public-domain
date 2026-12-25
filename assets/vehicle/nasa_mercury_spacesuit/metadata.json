@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mercury_spacesuit",
+  "name": "NASA Mercury Spacesuit",
+  "name_ko": "NASA Mercury Spacesuit 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Mercury Spacesuit/Mercury Spacesuit.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mercury Spacesuit/Mercury Spacesuit.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mercury%20Spacesuit/Mercury%20Spacesuit.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mercury%20Spacesuit/Mercury%20Spacesuit.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mercury Spacesuit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mercury%20Spacesuit/Mercury%20Spacesuit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mercury Spacesuit' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mercury%20Spacesuit/Mercury%20Spacesuit.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 80923,
+    "triangles": 110252,
+    "materials": 17,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4975,
+        0,
+        -0.236
+      ],
+      "max": [
+        0.4975,
+        2.0006,
+        0.236
+      ],
+      "size": [
+        0.9949,
+        2.0006,
+        0.4719
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 513,884 B (110,252 tris) -> WEB 528,804 B (45,109 tris, meshopt) / VR 270,592 B (18,802 tris, 15 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "406c835b4c91bb3f26e52ce5b79a7a1348cb2a22042744325e4be7826ecd7985",
+  "downloaded_at": "2026-12-25T04:19:04Z",
+  "verified_at": "2026-12-25T04:19:04Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mercury_spacesuit"
+  ],
+  "preview_image": "assets/vehicle/nasa_mercury_spacesuit/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mercury_spacesuit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21720,
+      "vertices": 4150,
+      "triangles": 4443,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b3d766917fc6d70069a0799714c8f7e407ba1263d6be82fcb63fb79cb3f4192a",
+      "repo_file": "assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 292816,
+      "vertices": 64590,
+      "triangles": 108640,
+      "draw_calls": 17,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1d6445cc0fe6b4c61e8127fd3f8dfc03b6ceb527a80716dc2679f98e519f0cbe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 292816,
+      "vertices": 64590,
+      "triangles": 108640,
+      "draw_calls": 17,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1d6445cc0fe6b4c61e8127fd3f8dfc03b6ceb527a80716dc2679f98e519f0cbe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 513884,
+      "vertices": 80923,
+      "triangles": 110252,
+      "draw_calls": 17,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "406c835b4c91bb3f26e52ce5b79a7a1348cb2a22042744325e4be7826ecd7985"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 270592,
+      "vertices": 12747,
+      "triangles": 18802,
+      "draw_calls": 15,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d3227fb9a0afe885a7532b1ef0f2d582b1d342ffb66c835b3aef1cc5484270b8",
+      "repo_file": "assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 528804,
+      "vertices": 26713,
+      "triangles": 45109,
+      "draw_calls": 17,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2f45f3a420e85b53816795af4bb2cc6a9d3b208627991013d7f456742924543b",
+      "repo_file": "assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_web.glb"
+    }
+  }
+}

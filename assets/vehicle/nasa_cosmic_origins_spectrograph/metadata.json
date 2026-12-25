@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_cosmic_origins_spectrograph",
+  "name": "NASA Cosmic Origins Spectrograph",
+  "name_ko": "NASA Cosmic Origins Spectrograph 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Cosmic Origins Spectrograph/Cosmic Origins Spectrograph.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Cosmic Origins Spectrograph/Cosmic Origins Spectrograph.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cosmic%20Origins%20Spectrograph/Cosmic%20Origins%20Spectrograph.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Cosmic%20Origins%20Spectrograph/Cosmic%20Origins%20Spectrograph.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Cosmic Origins Spectrograph' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cosmic%20Origins%20Spectrograph/Cosmic%20Origins%20Spectrograph.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Cosmic Origins Spectrograph' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Cosmic%20Origins%20Spectrograph/Cosmic%20Origins%20Spectrograph.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 792,
+    "triangles": 264,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3383,
+        0,
+        -0.7941
+      ],
+      "max": [
+        0.3383,
+        0.6787,
+        0.7941
+      ],
+      "size": [
+        0.6766,
+        0.6787,
+        1.5881
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 440,592 B (264 tris) -> WEB 45,292 B (264 tris, meshopt) / VR 37,300 B (264 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2836937003d309e2d687584f1383ded82cfab6277339eaa95714aa2200f34006",
+  "downloaded_at": "2026-12-25T04:20:11Z",
+  "verified_at": "2026-12-25T04:20:11Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cosmic_origins_spectrograph"
+  ],
+  "preview_image": "assets/vehicle/nasa_cosmic_origins_spectrograph/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cosmic_origins_spectrograph/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2472,
+      "vertices": 333,
+      "triangles": 264,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "26f32384314d5b17cdaab056085f792139ab078f5666346104876589618bf6a2",
+      "repo_file": "assets/vehicle/nasa_cosmic_origins_spectrograph/nasa_cosmic_origins_spectrograph_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cosmic_origins_spectrograph/nasa_cosmic_origins_spectrograph_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 37812,
+      "vertices": 333,
+      "triangles": 264,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "39ba3c73603d000de57a9bd7fcd44e33066819619a0714958c73638417a104b1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 437420,
+      "vertices": 333,
+      "triangles": 264,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1fdce747786837dc00a380c4d7352d2509f453e859cf18e8d4907c94d8b60092"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 440592,
+      "vertices": 792,
+      "triangles": 264,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2836937003d309e2d687584f1383ded82cfab6277339eaa95714aa2200f34006"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37300,
+      "vertices": 333,
+      "triangles": 264,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "761998ffa1dc0579fae44b05084ca6b5c4cd32855579eb0d0c5b447c82509783",
+      "repo_file": "assets/vehicle/nasa_cosmic_origins_spectrograph/nasa_cosmic_origins_spectrograph_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cosmic_origins_spectrograph/nasa_cosmic_origins_spectrograph_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 45292,
+      "vertices": 333,
+      "triangles": 264,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "689b787b868ab0784a81322f33251726574c136a6ce326f74fc8fd3c36301896",
+      "repo_file": "assets/vehicle/nasa_cosmic_origins_spectrograph/nasa_cosmic_origins_spectrograph_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cosmic_origins_spectrograph/nasa_cosmic_origins_spectrograph_web.glb"
+    }
+  }
+}

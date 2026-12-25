@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_solar_dynamics_observatory",
+  "name": "NASA Solar Dynamics Observatory",
+  "name_ko": "NASA Solar Dynamics Observatory 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Solar Dynamics Observatory/Solar Dynamics Observatory.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Solar Dynamics Observatory/Solar Dynamics Observatory.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20Dynamics%20Observatory/Solar%20Dynamics%20Observatory.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Solar%20Dynamics%20Observatory/Solar%20Dynamics%20Observatory.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Solar Dynamics Observatory' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20Dynamics%20Observatory/Solar%20Dynamics%20Observatory.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Solar Dynamics Observatory' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20Dynamics%20Observatory/Solar%20Dynamics%20Observatory.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 152489,
+    "triangles": 272770,
+    "materials": 31,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -18.5084,
+        0,
+        -18.5173
+      ],
+      "max": [
+        18.5084,
+        30.7474,
+        18.5173
+      ],
+      "size": [
+        37.0167,
+        30.7474,
+        37.0347
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 497,844 B (272,770 tris) -> WEB 606,160 B (45,637 tris, meshopt) / VR 355,896 B (21,805 tris, 22 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8ce4607bd65f098eee22f02717a182d6721610c940a961511dfbca832a3eda95",
+  "downloaded_at": "2026-12-25T04:19:17Z",
+  "verified_at": "2026-12-25T04:19:17Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "solar_dynamics_observatory"
+  ],
+  "preview_image": "assets/vehicle/nasa_solar_dynamics_observatory/preview.png",
+  "turntable_image": "assets/vehicle/nasa_solar_dynamics_observatory/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 54024,
+      "vertices": 11139,
+      "triangles": 10254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "76a74bb8b1c11205e716bac079f81d245f48f7861b1850f769d2ab23d87045e0",
+      "repo_file": "assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 339508,
+      "vertices": 75516,
+      "triangles": 120017,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9e886e887585690de83b07021ba40ca8650fce6eab19bde89ab6015f65454c45"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 496956,
+      "vertices": 153791,
+      "triangles": 259277,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "92612d378c6f3c12124cf9018b517fcfde7bbf9f6ebc73a53b2ecddc3a1929c0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 497844,
+      "vertices": 152489,
+      "triangles": 272770,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8ce4607bd65f098eee22f02717a182d6721610c940a961511dfbca832a3eda95"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 355896,
+      "vertices": 18649,
+      "triangles": 21805,
+      "draw_calls": 22,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8a91ae8798e0fe56f0d974b57eb848e9a0e440ac4f583e21a29d7c590fe900b8",
+      "repo_file": "assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 606160,
+      "vertices": 33120,
+      "triangles": 45637,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a0bca5c2b2a38000700a44923400f4aea7c591177a88945b35966cb27e57dccd",
+      "repo_file": "assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_web.glb"
+    }
+  }
+}

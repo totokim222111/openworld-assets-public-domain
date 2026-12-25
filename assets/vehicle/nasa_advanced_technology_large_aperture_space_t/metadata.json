@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_advanced_technology_large_aperture_space_t",
+  "name": "NASA Advanced Technology Large Aperture Space Telescope (ATLAST)",
+  "name_ko": "NASA Advanced Technology Large Aperture Space Telescope (ATLAST) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Advanced Technology Large-Aperture Space Telescope (ATLAST)/Advanced Technology Large-Aperture Space Telescope (ATLAST).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Advanced Technology Large-Aperture Space Telescope (ATLAST)/Advanced Technology Large-Aperture Space Telescope (ATLAST).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Advanced%20Technology%20Large-Aperture%20Space%20Telescope%20%28ATLAST%29/Advanced%20Technology%20Large-Aperture%20Space%20Telescope%20%28ATLAST%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Advanced%20Technology%20Large-Aperture%20Space%20Telescope%20%28ATLAST%29/Advanced%20Technology%20Large-Aperture%20Space%20Telescope%20%28ATLAST%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Advanced Technology Large Aperture Space Telescope (ATLAST)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Advanced%20Technology%20Large-Aperture%20Space%20Telescope%20%28ATLAST%29/Advanced%20Technology%20Large-Aperture%20Space%20Telescope%20%28ATLAST%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Advanced Technology Large Aperture Space Telescope (ATLAST)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Advanced%20Technology%20Large-Aperture%20Space%20Telescope%20%28ATLAST%29/Advanced%20Technology%20Large-Aperture%20Space%20Telescope%20%28ATLAST%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 112222,
+    "triangles": 177747,
+    "materials": 23,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -13.5926,
+        0,
+        -9.7396
+      ],
+      "max": [
+        13.5926,
+        19.4792,
+        9.7396
+      ],
+      "size": [
+        27.1852,
+        19.4792,
+        19.4792
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 465,864 B (177,747 tris) -> WEB 628,940 B (45,093 tris, meshopt) / VR 337,116 B (19,217 tris, 21 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ae0ef66560c6bb45a57f382f54d2898c8ccdce5f9f419ef0c65ac13f1c6f185c",
+  "downloaded_at": "2026-12-25T04:19:47Z",
+  "verified_at": "2026-12-25T04:19:47Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "advanced_technology_large_aperture_space_t"
+  ],
+  "preview_image": "assets/vehicle/nasa_advanced_technology_large_aperture_space_t/preview.png",
+  "turntable_image": "assets/vehicle/nasa_advanced_technology_large_aperture_space_t/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 63628,
+      "vertices": 16069,
+      "triangles": 13968,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "754b4c054bd39b7b63827c4df37bb9b63f99d8bb82c88fbc710364120c26fdf4",
+      "repo_file": "assets/vehicle/nasa_advanced_technology_large_aperture_space_t/nasa_advanced_technology_large_aperture_space_t_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_technology_large_aperture_space_t/nasa_advanced_technology_large_aperture_space_t_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 378600,
+      "vertices": 81377,
+      "triangles": 119990,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "79afc12c2884973c82f9c1992215a89f4adb783f0436be7e798314c17138dd78"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 452364,
+      "vertices": 111457,
+      "triangles": 169491,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d09d5b992ae9f87863e7e8d4c1823314bc1a160de4e9fb8ce4fc963433d56199"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 465864,
+      "vertices": 112222,
+      "triangles": 177747,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ae0ef66560c6bb45a57f382f54d2898c8ccdce5f9f419ef0c65ac13f1c6f185c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 337116,
+      "vertices": 20226,
+      "triangles": 19217,
+      "draw_calls": 21,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bac48a4a3d66c9d4ab603151dbe151e08d061f36e116722ed4664b8665183d74",
+      "repo_file": "assets/vehicle/nasa_advanced_technology_large_aperture_space_t/nasa_advanced_technology_large_aperture_space_t_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_technology_large_aperture_space_t/nasa_advanced_technology_large_aperture_space_t_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 628940,
+      "vertices": 37302,
+      "triangles": 45093,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2a456495b4aac1cf1021c9cfe192c0e222943abf91df2ea806b621eb0ffebb88",
+      "repo_file": "assets/vehicle/nasa_advanced_technology_large_aperture_space_t/nasa_advanced_technology_large_aperture_space_t_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_technology_large_aperture_space_t/nasa_advanced_technology_large_aperture_space_t_web.glb"
+    }
+  }
+}

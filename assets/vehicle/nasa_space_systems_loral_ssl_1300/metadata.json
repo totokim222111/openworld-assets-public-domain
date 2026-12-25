@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_space_systems_loral_ssl_1300",
+  "name": "NASA Space Systems Loral (SSL 1300)",
+  "name_ko": "NASA Space Systems Loral (SSL 1300) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Space Systems Loral (SSL-1300)/Space Systems Loral (SSL-1300).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Space Systems Loral (SSL-1300)/Space Systems Loral (SSL-1300).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Systems%20Loral%20%28SSL-1300%29/Space%20Systems%20Loral%20%28SSL-1300%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Space%20Systems%20Loral%20%28SSL-1300%29/Space%20Systems%20Loral%20%28SSL-1300%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Space Systems Loral (SSL 1300)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Systems%20Loral%20%28SSL-1300%29/Space%20Systems%20Loral%20%28SSL-1300%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Space Systems Loral (SSL 1300)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Space%20Systems%20Loral%20%28SSL-1300%29/Space%20Systems%20Loral%20%28SSL-1300%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 248449,
+    "triangles": 182319,
+    "materials": 31,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.3417,
+        0,
+        -0.4019
+      ],
+      "max": [
+        1.3417,
+        0.6127,
+        0.4019
+      ],
+      "size": [
+        2.6833,
+        0.6127,
+        0.8037
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 510,324 B (182,319 tris) -> WEB 615,236 B (48,752 tris, meshopt) / VR 403,216 B (25,724 tris, 27 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "63cd644d67ee49ab79e313bb6cb0495e9f6072d421a84e116c2c3f9c40bf9c0c",
+  "downloaded_at": "2026-12-25T04:19:10Z",
+  "verified_at": "2026-12-25T04:19:10Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "space_systems_loral_ssl_1300"
+  ],
+  "preview_image": "assets/vehicle/nasa_space_systems_loral_ssl_1300/preview.png",
+  "turntable_image": "assets/vehicle/nasa_space_systems_loral_ssl_1300/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 76988,
+      "vertices": 11824,
+      "triangles": 12964,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d024fcee63460567585260ad495bba94facf2c2d585a176d580b0dc1747c0d49",
+      "repo_file": "assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 385552,
+      "vertices": 164965,
+      "triangles": 119975,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "67f9fc4aabb47a8c00c8663f11e6d09cfc558b154917975b1be1004c896124bc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 509224,
+      "vertices": 247270,
+      "triangles": 181048,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "738d9fa35f719a8013eb7dc883c289bd7135e67fb3cb929b03591c01a9e7ea73"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 510324,
+      "vertices": 248449,
+      "triangles": 182319,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "63cd644d67ee49ab79e313bb6cb0495e9f6072d421a84e116c2c3f9c40bf9c0c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 403216,
+      "vertices": 33224,
+      "triangles": 25724,
+      "draw_calls": 27,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "be7bb05e9efbbb5571a1c297ca7be43bedbaa318464c4f8c4cca6cabdfb7c87f",
+      "repo_file": "assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 615236,
+      "vertices": 67136,
+      "triangles": 48752,
+      "draw_calls": 31,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "de111c2579ee54aaae4ae0d57ff6487ef93164ca3af397f013d646cdbdd5a391",
+      "repo_file": "assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_web.glb"
+    }
+  }
+}

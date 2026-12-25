@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_near_shoemaker",
+  "name": "NASA NEAR Shoemaker",
+  "name_ko": "NASA NEAR Shoemaker 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/NEAR Shoemaker/NEAR Shoemaker.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/NEAR Shoemaker/NEAR Shoemaker.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/NEAR%20Shoemaker/NEAR%20Shoemaker.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/NEAR%20Shoemaker/NEAR%20Shoemaker.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA NEAR Shoemaker' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/NEAR%20Shoemaker/NEAR%20Shoemaker.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA NEAR Shoemaker' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/NEAR%20Shoemaker/NEAR%20Shoemaker.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 7507,
+    "triangles": 9312,
+    "materials": 4,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.6468,
+        0,
+        -2.6468
+      ],
+      "max": [
+        2.6468,
+        2.8646,
+        2.6468
+      ],
+      "size": [
+        5.2936,
+        2.8646,
+        5.2936
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 701,808 B (9,312 tris) -> WEB 195,268 B (9,312 tris, meshopt) / VR 188,688 B (9,312 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f3de2f87c97685b207be97e80d7cdca37d1567dd68204e1feb2d85f90e3adb0c",
+  "downloaded_at": "2026-12-25T04:16:45Z",
+  "verified_at": "2026-12-25T04:16:45Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "near_shoemaker"
+  ],
+  "preview_image": "assets/vehicle/nasa_near_shoemaker/preview.png",
+  "turntable_image": "assets/vehicle/nasa_near_shoemaker/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7848,
+      "vertices": 1775,
+      "triangles": 1249,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "327ac473221b9e724d126483b377c00ed0da7861240046759ae2020d5d1df946",
+      "repo_file": "assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 79972,
+      "vertices": 7478,
+      "triangles": 9312,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b9240ec0ac87c6e3ab1455cc03168d2ff7067a643def7c20dde832541cc48c76"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 73784,
+      "vertices": 7478,
+      "triangles": 9312,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a95bf620c3c5a90cc1358fd292c1d66ad942052e485231932aca7badc9822fc6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 701808,
+      "vertices": 7507,
+      "triangles": 9312,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "f3de2f87c97685b207be97e80d7cdca37d1567dd68204e1feb2d85f90e3adb0c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 188688,
+      "vertices": 7478,
+      "triangles": 9312,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "19e03b54853a72e459a4572b32a1e7e687698096289b3dee000630a2383da272",
+      "repo_file": "assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 195268,
+      "vertices": 7478,
+      "triangles": 9312,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "146aa1cf8b69a2091724096009114de76805d385c6551f638c6b69537e81a097",
+      "repo_file": "assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_web.glb"
+    }
+  }
+}

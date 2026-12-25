@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_firefly",
+  "name": "NASA Firefly",
+  "name_ko": "NASA Firefly 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Firefly/Firefly.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Firefly/Firefly.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Firefly/Firefly.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Firefly/Firefly.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Firefly' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Firefly/Firefly.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Firefly' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Firefly/Firefly.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 63743,
+    "triangles": 25202,
+    "materials": 12,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.9525,
+        0,
+        -8.8475
+      ],
+      "max": [
+        6.9525,
+        13.905,
+        8.8475
+      ],
+      "size": [
+        13.905,
+        13.905,
+        17.695
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 293,692 B (25,202 tris) -> WEB 526,808 B (23,511 tris, meshopt) / VR 358,684 B (18,498 tris, 12 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fb2237d2d3a31a77e643fd4d9eec2229bbd73c325d71e0fc77a39ffe9f397b07",
+  "downloaded_at": "2026-12-25T04:21:03Z",
+  "verified_at": "2026-12-25T04:21:03Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "firefly"
+  ],
+  "preview_image": "assets/vehicle/nasa_firefly/preview.png",
+  "turntable_image": "assets/vehicle/nasa_firefly/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 97440,
+      "vertices": 11042,
+      "triangles": 12323,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0b0841605daba7369c668af87343177d92de1c240277979f4d5b09eed012294c",
+      "repo_file": "assets/vehicle/nasa_firefly/nasa_firefly_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_firefly/nasa_firefly_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 150988,
+      "vertices": 32706,
+      "triangles": 23511,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ebf978bcfa0075045ceac7587b0ed865b88027de968618a6c1f6dba628211036"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 150988,
+      "vertices": 32706,
+      "triangles": 23511,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ebf978bcfa0075045ceac7587b0ed865b88027de968618a6c1f6dba628211036"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 293692,
+      "vertices": 63743,
+      "triangles": 25202,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fb2237d2d3a31a77e643fd4d9eec2229bbd73c325d71e0fc77a39ffe9f397b07"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 358684,
+      "vertices": 15585,
+      "triangles": 18498,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "daa6b4a684a1c43469930f493f2688253a0c1f033c76341077efcf06c3aff711",
+      "repo_file": "assets/vehicle/nasa_firefly/nasa_firefly_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_firefly/nasa_firefly_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 526808,
+      "vertices": 32706,
+      "triangles": 23511,
+      "draw_calls": 12,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "182c16abe7b580d793c1de39cb4d736d6a8881c340e3f19a2e4ae4846715922b",
+      "repo_file": "assets/vehicle/nasa_firefly/nasa_firefly_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_firefly/nasa_firefly_web.glb"
+    }
+  }
+}

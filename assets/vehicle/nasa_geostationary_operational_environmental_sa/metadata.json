@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_geostationary_operational_environmental_sa",
+  "name": "NASA Geostationary Operational Environmental Satellites",
+  "name_ko": "NASA Geostationary Operational Environmental Satellites 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Geostationary Operational Environmental Satellites/Geostationary Operational Environmental Satellites.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Geostationary Operational Environmental Satellites/Geostationary Operational Environmental Satellites.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Geostationary%20Operational%20Environmental%20Satellites/Geostationary%20Operational%20Environmental%20Satellites.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Geostationary%20Operational%20Environmental%20Satellites/Geostationary%20Operational%20Environmental%20Satellites.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Geostationary Operational Environmental Satellites' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Geostationary%20Operational%20Environmental%20Satellites/Geostationary%20Operational%20Environmental%20Satellites.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Geostationary Operational Environmental Satellites' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Geostationary%20Operational%20Environmental%20Satellites/Geostationary%20Operational%20Environmental%20Satellites.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 122805,
+    "triangles": 40935,
+    "materials": 24,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0672,
+        0,
+        -0.0557
+      ],
+      "max": [
+        0.0672,
+        0.122,
+        0.0557
+      ],
+      "size": [
+        0.1344,
+        0.122,
+        0.1114
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 65.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 335,620 B (40,935 tris) -> WEB 583,108 B (40,683 tris, meshopt) / VR 518,208 B (35,247 tris, 18 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e2f690d3d59e101d6a75a8b0bdcbe1cf9f58a058d01eaceede8557460a6e9101",
+  "downloaded_at": "2026-12-25T04:20:44Z",
+  "verified_at": "2026-12-25T04:20:44Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "geostationary_operational_environmental_sa"
+  ],
+  "preview_image": "assets/vehicle/nasa_geostationary_operational_environmental_sa/preview.png",
+  "turntable_image": "assets/vehicle/nasa_geostationary_operational_environmental_sa/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 90120,
+      "vertices": 57662,
+      "triangles": 33108,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c9c4704287b722ade5328321f53b3df4b9fe3c6bbd099891017cac922d15b388",
+      "repo_file": "assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 138788,
+      "vertices": 70079,
+      "triangles": 40683,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "943f030119f4c430de4e5d68d7bcc990fb78ad3b3d5cc9bd495ccfd4c4c6ab77"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 138788,
+      "vertices": 70079,
+      "triangles": 40683,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "943f030119f4c430de4e5d68d7bcc990fb78ad3b3d5cc9bd495ccfd4c4c6ab77"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 335620,
+      "vertices": 122805,
+      "triangles": 40935,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e2f690d3d59e101d6a75a8b0bdcbe1cf9f58a058d01eaceede8557460a6e9101"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 518208,
+      "vertices": 61730,
+      "triangles": 35247,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f6322be0f07acf2e94db22da67cadee27c855cbe0d1675bff6f1f6f2b52d240d",
+      "repo_file": "assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 583108,
+      "vertices": 70079,
+      "triangles": 40683,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5976322b0f69767a13636fe5b72f11b6a023efa795a8a8e171b8428db9c29087",
+      "repo_file": "assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_crew_lock_bag",
+  "name": "NASA Crew Lock Bag",
+  "name_ko": "NASA Crew Lock Bag 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Crew Lock Bag/Crew Lock Bag.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Crew Lock Bag/Crew Lock Bag.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Crew%20Lock%20Bag/Crew%20Lock%20Bag.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Crew%20Lock%20Bag/Crew%20Lock%20Bag.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Crew Lock Bag' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Crew%20Lock%20Bag/Crew%20Lock%20Bag.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Crew Lock Bag' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Crew%20Lock%20Bag/Crew%20Lock%20Bag.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1542,
+    "triangles": 514,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.025,
+        0,
+        -2.7056
+      ],
+      "max": [
+        7.025,
+        15.4634,
+        2.7056
+      ],
+      "size": [
+        14.05,
+        15.4634,
+        5.4112
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 609,256 B (514 tris) -> WEB 52,232 B (514 tris, meshopt) / VR 48,060 B (514 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "abd3be0b79fef602ce9ec603f19980d313dfc46a5974d347a4a5ec201a7baf24",
+  "downloaded_at": "2026-12-25T04:17:13Z",
+  "verified_at": "2026-12-25T04:17:13Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "crew_lock_bag"
+  ],
+  "preview_image": "assets/vehicle/nasa_crew_lock_bag/preview.png",
+  "turntable_image": "assets/vehicle/nasa_crew_lock_bag/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 41220,
+      "vertices": 1542,
+      "triangles": 514,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d3993ab45706edff15bed3f85851c214a3fd7234fe1a83100a67f27251a48535",
+      "repo_file": "assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 84136,
+      "vertices": 1542,
+      "triangles": 514,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9b6b60daf6f22643f6037421d9305068c780f433b56bca63cc2c7c8203ad3b58"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 80084,
+      "vertices": 1542,
+      "triangles": 514,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "138b2032711620679cdafb95b667699fb4ffbb4e4d538d579f7ebc29d79de309"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 609256,
+      "vertices": 1542,
+      "triangles": 514,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "abd3be0b79fef602ce9ec603f19980d313dfc46a5974d347a4a5ec201a7baf24"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 48060,
+      "vertices": 1542,
+      "triangles": 514,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "191549988bca5b7b5767523af088969fcb6c4478a8433ed0728bd2d59298e7c0",
+      "repo_file": "assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 52232,
+      "vertices": 1542,
+      "triangles": 514,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "15c4d1592151bc1b4ad6df38529af67a19fe913b488a30fadb28146dc585a490",
+      "repo_file": "assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_web.glb"
+    }
+  }
+}

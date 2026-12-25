@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_solar_terrestrial_relations_observatory_st",
+  "name": "NASA Solar TErrestrial RElations Observatory (STEREO)",
+  "name_ko": "NASA Solar TErrestrial RElations Observatory (STEREO) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Solar TErrestrial RElations Observatory (STEREO)/Solar TErrestrial RElations Observatory (STEREO).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Solar TErrestrial RElations Observatory (STEREO)/Solar TErrestrial RElations Observatory (STEREO).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20TErrestrial%20RElations%20Observatory%20%28STEREO%29/Solar%20TErrestrial%20RElations%20Observatory%20%28STEREO%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Solar%20TErrestrial%20RElations%20Observatory%20%28STEREO%29/Solar%20TErrestrial%20RElations%20Observatory%20%28STEREO%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Solar TErrestrial RElations Observatory (STEREO)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20TErrestrial%20RElations%20Observatory%20%28STEREO%29/Solar%20TErrestrial%20RElations%20Observatory%20%28STEREO%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Solar TErrestrial RElations Observatory (STEREO)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Solar%20TErrestrial%20RElations%20Observatory%20%28STEREO%29/Solar%20TErrestrial%20RElations%20Observatory%20%28STEREO%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 123507,
+    "triangles": 41169,
+    "materials": 35,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.5711,
+        0,
+        -1.2172
+      ],
+      "max": [
+        1.5711,
+        2.4252,
+        1.2172
+      ],
+      "size": [
+        3.1422,
+        2.4252,
+        2.4345
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 354,212 B (41,169 tris) -> WEB 575,652 B (41,147 tris, meshopt) / VR 466,000 B (30,956 tris, 28 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0215f18b40bebb3652398b60e51cb5d8c6a4100a33a6a31768b9087d6239d9bf",
+  "downloaded_at": "2026-12-25T04:20:29Z",
+  "verified_at": "2026-12-25T04:20:29Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "solar_terrestrial_relations_observatory_st"
+  ],
+  "preview_image": "assets/vehicle/nasa_solar_terrestrial_relations_observatory_st/preview.png",
+  "turntable_image": "assets/vehicle/nasa_solar_terrestrial_relations_observatory_st/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 78152,
+      "vertices": 45636,
+      "triangles": 26848,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "24a3fe81a60c3b0e264e5df6ceec7576d790185953859fe066d73cb59865a690",
+      "repo_file": "assets/vehicle/nasa_solar_terrestrial_relations_observatory_st/nasa_solar_terrestrial_relations_observatory_st_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_terrestrial_relations_observatory_st/nasa_solar_terrestrial_relations_observatory_st_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 161272,
+      "vertices": 68985,
+      "triangles": 41147,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a6dafcf79c02849fb72c9f6585c4cea97a51e1027714e659e917ed8100e6f81"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 161272,
+      "vertices": 68985,
+      "triangles": 41147,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a6dafcf79c02849fb72c9f6585c4cea97a51e1027714e659e917ed8100e6f81"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 354212,
+      "vertices": 123507,
+      "triangles": 41169,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0215f18b40bebb3652398b60e51cb5d8c6a4100a33a6a31768b9087d6239d9bf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 466000,
+      "vertices": 52545,
+      "triangles": 30956,
+      "draw_calls": 28,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8724e7baaab133b6c8da8837e8c7441e8734a34b4930f8105032cef5a424e4d9",
+      "repo_file": "assets/vehicle/nasa_solar_terrestrial_relations_observatory_st/nasa_solar_terrestrial_relations_observatory_st_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_terrestrial_relations_observatory_st/nasa_solar_terrestrial_relations_observatory_st_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 575652,
+      "vertices": 68985,
+      "triangles": 41147,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2ab383e5534c71bd53030d1c60a16ee2a16695a2b37d516d7899101961eba5a8",
+      "repo_file": "assets/vehicle/nasa_solar_terrestrial_relations_observatory_st/nasa_solar_terrestrial_relations_observatory_st_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_terrestrial_relations_observatory_st/nasa_solar_terrestrial_relations_observatory_st_web.glb"
+    }
+  }
+}

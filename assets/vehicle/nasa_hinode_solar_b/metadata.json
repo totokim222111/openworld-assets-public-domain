@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_hinode_solar_b",
+  "name": "NASA Hinode (Solar B)",
+  "name_ko": "NASA Hinode (Solar B) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Hinode (Solar-B)/Hinode (Solar-B).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Hinode (Solar-B)/Hinode (Solar-B).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hinode%20%28Solar-B%29/Hinode%20%28Solar-B%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Hinode%20%28Solar-B%29/Hinode%20%28Solar-B%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Hinode (Solar B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hinode%20%28Solar-B%29/Hinode%20%28Solar-B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Hinode (Solar B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Hinode%20%28Solar-B%29/Hinode%20%28Solar-B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 83648,
+    "triangles": 125548,
+    "materials": 23,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1481,
+        0,
+        -0.2398
+      ],
+      "max": [
+        1.1481,
+        0.525,
+        0.2398
+      ],
+      "size": [
+        2.2962,
+        0.525,
+        0.4796
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 276,248 B (125,548 tris) -> WEB 487,688 B (45,162 tris, meshopt) / VR 249,436 B (18,615 tris, 16 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "104f23212d379541990c28b26999db3bcfb2ef0731285f2366219e5438e125e6",
+  "downloaded_at": "2026-12-25T04:21:13Z",
+  "verified_at": "2026-12-25T04:21:13Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "hinode_solar_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_hinode_solar_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_hinode_solar_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19628,
+      "vertices": 2976,
+      "triangles": 3081,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "09d9cd62e1d05ac7005070d678fd398c9e5442101691ab37cbe060f24c33708b",
+      "repo_file": "assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 271736,
+      "vertices": 79347,
+      "triangles": 117454,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1ce55cd60c275f64d779cd414ca0eaad1d6a63363de5aabb6f471a3e5dcd2aec"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 273580,
+      "vertices": 84011,
+      "triangles": 123651,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ea75abcbe1c3d15977658b45adcbefc9df4478985195f0e903c38cfcf3342137"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 276248,
+      "vertices": 83648,
+      "triangles": 125548,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "104f23212d379541990c28b26999db3bcfb2ef0731285f2366219e5438e125e6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 249436,
+      "vertices": 14354,
+      "triangles": 18615,
+      "draw_calls": 16,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "864d36b49030bb05e0f9b3ffb8bb67d3dbe454a67dcd210585b5da9900b22270",
+      "repo_file": "assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 487688,
+      "vertices": 32056,
+      "triangles": 45162,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a67c3b04cbcdd34b4694991b48cc2069a6e45ed2203acdc1ab032c8a161d5c52",
+      "repo_file": "assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_web.glb"
+    }
+  }
+}

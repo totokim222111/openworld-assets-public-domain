@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_wide_field_infrared_explorer_wire",
+  "name": "NASA Wide Field Infrared Explorer (WIRE)",
+  "name_ko": "NASA Wide Field Infrared Explorer (WIRE) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Wide-Field Infrared Explorer (WIRE)/Wide-Field Infrared Explorer (WIRE).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Wide-Field Infrared Explorer (WIRE)/Wide-Field Infrared Explorer (WIRE).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Wide-Field%20Infrared%20Explorer%20%28WIRE%29/Wide-Field%20Infrared%20Explorer%20%28WIRE%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Wide-Field%20Infrared%20Explorer%20%28WIRE%29/Wide-Field%20Infrared%20Explorer%20%28WIRE%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Wide Field Infrared Explorer (WIRE)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Wide-Field%20Infrared%20Explorer%20%28WIRE%29/Wide-Field%20Infrared%20Explorer%20%28WIRE%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Wide Field Infrared Explorer (WIRE)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Wide-Field%20Infrared%20Explorer%20%28WIRE%29/Wide-Field%20Infrared%20Explorer%20%28WIRE%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 106446,
+    "triangles": 35482,
+    "materials": 35,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -16.2501,
+        0,
+        -10.615
+      ],
+      "max": [
+        16.2501,
+        34.3186,
+        10.615
+      ],
+      "size": [
+        32.5003,
+        34.3186,
+        21.2301
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 375,404 B (35,482 tris) -> WEB 621,704 B (35,482 tris, meshopt) / VR 594,436 B (32,541 tris, 24 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "adffb87ebd6d884f47b8d82b0aa8c37f72dc1c72bf532ba4117a94c392f6b2d0",
+  "downloaded_at": "2026-12-25T04:20:17Z",
+  "verified_at": "2026-12-25T04:20:17Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "wide_field_infrared_explorer_wire"
+  ],
+  "preview_image": "assets/vehicle/nasa_wide_field_infrared_explorer_wire/preview.png",
+  "turntable_image": "assets/vehicle/nasa_wide_field_infrared_explorer_wire/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 95436,
+      "vertices": 58233,
+      "triangles": 29518,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "08f34903b273695568b74bcbd6055d815dc0455a059d5823ec511e0cefc8e17b",
+      "repo_file": "assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 141872,
+      "vertices": 64622,
+      "triangles": 35482,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ea7fc171c4e4158a4f6617411ae96a4eb0b19974099a129716cfee248f5f497"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 141872,
+      "vertices": 64622,
+      "triangles": 35482,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ea7fc171c4e4158a4f6617411ae96a4eb0b19974099a129716cfee248f5f497"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 375404,
+      "vertices": 106446,
+      "triangles": 35482,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "adffb87ebd6d884f47b8d82b0aa8c37f72dc1c72bf532ba4117a94c392f6b2d0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 594436,
+      "vertices": 61452,
+      "triangles": 32541,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "affd529c36657604d6d6a6269cec6e0c14bcb070235a75ccf905aa71652d6432",
+      "repo_file": "assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 621704,
+      "vertices": 64622,
+      "triangles": 35482,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d40cd51182a3b1de5aa59d72d9744f0a60ec1574c2612063e6231626ef3fd1b4",
+      "repo_file": "assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_web.glb"
+    }
+  }
+}

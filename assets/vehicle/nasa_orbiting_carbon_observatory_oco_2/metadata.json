@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_orbiting_carbon_observatory_oco_2",
+  "name": "NASA Orbiting Carbon Observatory (OCO) 2",
+  "name_ko": "NASA Orbiting Carbon Observatory (OCO) 2 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Orbiting Carbon Observatory (OCO) 2/Orbiting Carbon Observatory (OCO) 2.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Orbiting Carbon Observatory (OCO) 2/Orbiting Carbon Observatory (OCO) 2.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Orbiting%20Carbon%20Observatory%20%28OCO%29%202/Orbiting%20Carbon%20Observatory%20%28OCO%29%202.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Orbiting%20Carbon%20Observatory%20%28OCO%29%202/Orbiting%20Carbon%20Observatory%20%28OCO%29%202.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Orbiting Carbon Observatory (OCO) 2' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Orbiting%20Carbon%20Observatory%20%28OCO%29%202/Orbiting%20Carbon%20Observatory%20%28OCO%29%202.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Orbiting Carbon Observatory (OCO) 2' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Orbiting%20Carbon%20Observatory%20%28OCO%29%202/Orbiting%20Carbon%20Observatory%20%28OCO%29%202.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 123012,
+    "triangles": 41004,
+    "materials": 23,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.8137,
+        0,
+        -19.9326
+      ],
+      "max": [
+        3.8137,
+        15.4157,
+        19.9326
+      ],
+      "size": [
+        7.6273,
+        15.4157,
+        39.8653
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 280,060 B (41,004 tris) -> WEB 652,796 B (41,004 tris, meshopt) / VR 479,360 B (27,422 tris, 21 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5aba302aaf91fe1a915f1121683aca6ef7ad65d7a82dad65f363361e5009b1ef",
+  "downloaded_at": "2026-12-25T04:21:08Z",
+  "verified_at": "2026-12-25T04:21:08Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "orbiting_carbon_observatory_oco_2"
+  ],
+  "preview_image": "assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/preview.png",
+  "turntable_image": "assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 54372,
+      "vertices": 34631,
+      "triangles": 17931,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "02edbb299d4fbada17f64ecaf24882ba921aa88fc645cdd3851493907900472a",
+      "repo_file": "assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 149536,
+      "vertices": 79790,
+      "triangles": 41004,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "41d8d2257ad6ba336315e3102996d954919eb4a64b9fc212bbfbd61b3d4a7d73"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 149536,
+      "vertices": 79790,
+      "triangles": 41004,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "41d8d2257ad6ba336315e3102996d954919eb4a64b9fc212bbfbd61b3d4a7d73"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 280060,
+      "vertices": 123012,
+      "triangles": 41004,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5aba302aaf91fe1a915f1121683aca6ef7ad65d7a82dad65f363361e5009b1ef"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 479360,
+      "vertices": 53742,
+      "triangles": 27422,
+      "draw_calls": 21,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6bfcd5dfc08d5405556bd1cfbe0d7f791e04e87fdfb65e4eeb93d4e4c0a026b0",
+      "repo_file": "assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 652796,
+      "vertices": 79790,
+      "triangles": 41004,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2d49af47dec3113966bca1fcb465dc1827dc34491986d82fb0599c9155882413",
+      "repo_file": "assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_web.glb"
+    }
+  }
+}

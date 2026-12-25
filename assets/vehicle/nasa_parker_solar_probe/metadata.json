@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_parker_solar_probe",
+  "name": "NASA Parker Solar Probe",
+  "name_ko": "NASA Parker Solar Probe 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Parker Solar Probe/Parker Solar Probe.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Parker Solar Probe/Parker Solar Probe.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Parker%20Solar%20Probe/Parker%20Solar%20Probe.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Parker%20Solar%20Probe/Parker%20Solar%20Probe.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Parker Solar Probe' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Parker%20Solar%20Probe/Parker%20Solar%20Probe.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Parker Solar Probe' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Parker%20Solar%20Probe/Parker%20Solar%20Probe.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 39233,
+    "triangles": 39257,
+    "materials": 6,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.874,
+        0,
+        -3.3055
+      ],
+      "max": [
+        2.874,
+        5.2631,
+        3.3055
+      ],
+      "size": [
+        5.748,
+        5.2631,
+        6.6111
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 443,572 B (39,257 tris) -> WEB 758,392 B (39,257 tris, meshopt) / VR 473,772 B (21,560 tris, 7 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4d26e84efd29a78c5d07e474f6272bb111668b58da5a7555e305a65c72ddb1c5",
+  "downloaded_at": "2026-12-25T04:20:05Z",
+  "verified_at": "2026-12-25T04:20:05Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "parker_solar_probe"
+  ],
+  "preview_image": "assets/vehicle/nasa_parker_solar_probe/preview.png",
+  "turntable_image": "assets/vehicle/nasa_parker_solar_probe/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 43724,
+      "vertices": 18457,
+      "triangles": 10452,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e37ade59330bca610ca8c02f2e3dadcc90a9dca5640b983f7a81ca57ea021c09",
+      "repo_file": "assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 215068,
+      "vertices": 39159,
+      "triangles": 39257,
+      "draw_calls": 15,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ee6f7a351f207e6674d36525f59020448eb6b1d67be58012143f98d634a8a3c1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 209656,
+      "vertices": 39159,
+      "triangles": 39257,
+      "draw_calls": 15,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ed9d71bb022d34c818c074efcb1015248e4f73ae82b2706e38954b41712782ab"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 443572,
+      "vertices": 39233,
+      "triangles": 39257,
+      "draw_calls": 15,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4d26e84efd29a78c5d07e474f6272bb111668b58da5a7555e305a65c72ddb1c5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 473772,
+      "vertices": 27149,
+      "triangles": 21560,
+      "draw_calls": 7,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f7310e1ff7946c37fd571f406cbc0a41be4aa09c81082d58e8c20aef8d8475cd",
+      "repo_file": "assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 758392,
+      "vertices": 39159,
+      "triangles": 39257,
+      "draw_calls": 15,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "e625e9143d2fad852e6ccd113d561edd0f1cc3ca25531584bd9e8ff8f0e9e47c",
+      "repo_file": "assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_web.glb"
+    }
+  }
+}

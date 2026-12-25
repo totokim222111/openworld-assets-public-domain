@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_suzaku",
+  "name": "NASA Suzaku",
+  "name_ko": "NASA Suzaku 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Suzaku/Suzaku.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Suzaku/Suzaku.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Suzaku/Suzaku.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Suzaku/Suzaku.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Suzaku' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Suzaku/Suzaku.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Suzaku' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Suzaku/Suzaku.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 122175,
+    "triangles": 40725,
+    "materials": 50,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.6079,
+        0,
+        -3.3754
+      ],
+      "max": [
+        2.6079,
+        2.1647,
+        3.3754
+      ],
+      "size": [
+        5.2157,
+        2.1647,
+        6.7509
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 386,852 B (40,725 tris) -> WEB 625,136 B (40,371 tris, meshopt) / VR 499,772 B (30,574 tris, 33 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cf8432fb9127b4cb7b4ef72d12ccb8aec76f225d4e6cea96dbe53a72b0b129ac",
+  "downloaded_at": "2026-12-25T04:20:14Z",
+  "verified_at": "2026-12-25T04:20:14Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "suzaku"
+  ],
+  "preview_image": "assets/vehicle/nasa_suzaku/preview.png",
+  "turntable_image": "assets/vehicle/nasa_suzaku/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 74204,
+      "vertices": 48598,
+      "triangles": 24269,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8af01db9f45ccb081d527fb8ca6309951765da04257b5d29572d5c80d5a47dec",
+      "repo_file": "assets/vehicle/nasa_suzaku/nasa_suzaku_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suzaku/nasa_suzaku_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 167812,
+      "vertices": 78313,
+      "triangles": 40371,
+      "draw_calls": 50,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2667557e4a5e6326f8e78acd038fcbffac8dcc236cbbf41a658dcd27988d4040"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 167812,
+      "vertices": 78313,
+      "triangles": 40371,
+      "draw_calls": 50,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2667557e4a5e6326f8e78acd038fcbffac8dcc236cbbf41a658dcd27988d4040"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 386852,
+      "vertices": 122175,
+      "triangles": 40725,
+      "draw_calls": 50,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cf8432fb9127b4cb7b4ef72d12ccb8aec76f225d4e6cea96dbe53a72b0b129ac"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 499772,
+      "vertices": 60518,
+      "triangles": 30574,
+      "draw_calls": 33,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c36d2ecdd8a09af2504866e927f050fc15285c825da2301afa38b6d8f49128e1",
+      "repo_file": "assets/vehicle/nasa_suzaku/nasa_suzaku_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suzaku/nasa_suzaku_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 625136,
+      "vertices": 78313,
+      "triangles": 40371,
+      "draw_calls": 50,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "647c99f6aefcc11e7228a28db1fb196aae6d1b9f3ba08e2bf0d8ab8f39d77dd1",
+      "repo_file": "assets/vehicle/nasa_suzaku/nasa_suzaku_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suzaku/nasa_suzaku_web.glb"
+    }
+  }
+}

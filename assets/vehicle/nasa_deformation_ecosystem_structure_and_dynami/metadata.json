@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_deformation_ecosystem_structure_and_dynami",
+  "name": "NASA Deformation, Ecosystem Structure, and Dynamics of Ice (DESDynI)",
+  "name_ko": "NASA Deformation, Ecosystem Structure, and Dynamics of Ice (DESDynI) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Deformation, Ecosystem Structure, and Dynamics of Ice (DESDynI)/Deformation, Ecosystem Structure, and Dynamics of Ice (DESDynI).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Deformation, Ecosystem Structure, and Dynamics of Ice (DESDynI)/Deformation, Ecosystem Structure, and Dynamics of Ice (DESDynI).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deformation%2C%20Ecosystem%20Structure%2C%20and%20Dynamics%20of%20Ice%20%28DESDynI%29/Deformation%2C%20Ecosystem%20Structure%2C%20and%20Dynamics%20of%20Ice%20%28DESDynI%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Deformation%2C%20Ecosystem%20Structure%2C%20and%20Dynamics%20of%20Ice%20%28DESDynI%29/Deformation%2C%20Ecosystem%20Structure%2C%20and%20Dynamics%20of%20Ice%20%28DESDynI%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Deformation, Ecosystem Structure, and Dynamics of Ice (DESDynI)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deformation%2C%20Ecosystem%20Structure%2C%20and%20Dynamics%20of%20Ice%20%28DESDynI%29/Deformation%2C%20Ecosystem%20Structure%2C%20and%20Dynamics%20of%20Ice%20%28DESDynI%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Deformation, Ecosystem Structure, and Dynamics of Ice (DESDynI)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Deformation%2C%20Ecosystem%20Structure%2C%20and%20Dynamics%20of%20Ice%20%28DESDynI%29/Deformation%2C%20Ecosystem%20Structure%2C%20and%20Dynamics%20of%20Ice%20%28DESDynI%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 202740,
+    "triangles": 67580,
+    "materials": 32,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.395,
+        0,
+        -10.6403
+      ],
+      "max": [
+        2.395,
+        10.2006,
+        10.6403
+      ],
+      "size": [
+        4.79,
+        10.2006,
+        21.2805
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 449,352 B (67,580 tris) -> WEB 797,956 B (49,208 tris, meshopt) / VR 534,004 B (29,756 tris, 25 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fef03075b3b87da9c35e4022a5c39b630404b571d1114b97ca34d7159a9424f1",
+  "downloaded_at": "2026-12-25T04:19:52Z",
+  "verified_at": "2026-12-25T04:19:52Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "deformation_ecosystem_structure_and_dynami"
+  ],
+  "preview_image": "assets/vehicle/nasa_deformation_ecosystem_structure_and_dynami/preview.png",
+  "turntable_image": "assets/vehicle/nasa_deformation_ecosystem_structure_and_dynami/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 60132,
+      "vertices": 34440,
+      "triangles": 17547,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "efa1ce7cbd591c62d6a53a27f468f3fefe708410316c3d18b34c7f14cc37f871",
+      "repo_file": "assets/vehicle/nasa_deformation_ecosystem_structure_and_dynami/nasa_deformation_ecosystem_structure_and_dynami_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deformation_ecosystem_structure_and_dynami/nasa_deformation_ecosystem_structure_and_dynami_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 267968,
+      "vertices": 130308,
+      "triangles": 67546,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f38d79d07f70b2e3933147dee7c5ec1921f64daa457807952b5f535cf487cc88"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 267968,
+      "vertices": 130308,
+      "triangles": 67546,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f38d79d07f70b2e3933147dee7c5ec1921f64daa457807952b5f535cf487cc88"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 449352,
+      "vertices": 202740,
+      "triangles": 67580,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fef03075b3b87da9c35e4022a5c39b630404b571d1114b97ca34d7159a9424f1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 534004,
+      "vertices": 64929,
+      "triangles": 29756,
+      "draw_calls": 25,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7f6a219325d84bb14702dd83360668024a0b5a88ee275454c1909d72dac5fcf1",
+      "repo_file": "assets/vehicle/nasa_deformation_ecosystem_structure_and_dynami/nasa_deformation_ecosystem_structure_and_dynami_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deformation_ecosystem_structure_and_dynami/nasa_deformation_ecosystem_structure_and_dynami_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 797956,
+      "vertices": 107263,
+      "triangles": 49208,
+      "draw_calls": 35,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cce028fde7dc55008fc670f5a513579cbdbb7845598cd73a357cb6299ad54e3e",
+      "repo_file": "assets/vehicle/nasa_deformation_ecosystem_structure_and_dynami/nasa_deformation_ecosystem_structure_and_dynami_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deformation_ecosystem_structure_and_dynami/nasa_deformation_ecosystem_structure_and_dynami_web.glb"
+    }
+  }
+}
