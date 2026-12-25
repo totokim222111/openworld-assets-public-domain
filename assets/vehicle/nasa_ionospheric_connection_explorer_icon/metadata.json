@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5781f46e6d4757a9fdd07b903b7f3c6f54affc94f4bb6acfc91f6a6e1139c4df",
-      "repo_file": "assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_collision.glb"
+      "checksum": "5781f46e6d4757a9fdd07b903b7f3c6f54affc94f4bb6acfc91f6a6e1139c4df"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 22,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "bdbfbeb08c560619490619020a369a13f1ba5b851164f1d66dd03658edf47997",
-      "repo_file": "assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_vr.glb"
+      "checksum": "bdbfbeb08c560619490619020a369a13f1ba5b851164f1d66dd03658edf47997"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 24,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "77276873633a27b33c75befcfc2f91131a1a71b00351119ac849668061db7bbf",
-      "repo_file": "assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ionospheric_connection_explorer_icon/nasa_ionospheric_connection_explorer_icon_web.glb"
+      "checksum": "77276873633a27b33c75befcfc2f91131a1a71b00351119ac849668061db7bbf"
     }
   }
 }

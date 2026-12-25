@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d986322af350c283cb4a6d19183e5989f569cafc1267df1dbbf2c5fb9479bf38",
-      "repo_file": "assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_collision.glb"
+      "checksum": "d986322af350c283cb4a6d19183e5989f569cafc1267df1dbbf2c5fb9479bf38"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "475dcb6fd94ff04f7cc73579d806a59e5a8c686ac7dce9573ea7988d96711331",
-      "repo_file": "assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_vr.glb"
+      "checksum": "475dcb6fd94ff04f7cc73579d806a59e5a8c686ac7dce9573ea7988d96711331"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "dfefdf613baeed7c3542e93f4fcff29e6f03b2b235e8723a638b5ea34e4170be",
-      "repo_file": "assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_g292_0_1_8_supernova_remnant/nasa_g292_0_1_8_supernova_remnant_web.glb"
+      "checksum": "dfefdf613baeed7c3542e93f4fcff29e6f03b2b235e8723a638b5ea34e4170be"
     }
   }
 }

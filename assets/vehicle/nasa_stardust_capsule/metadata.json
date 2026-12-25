@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "6a6e767c03b2a8578227b2ed93c59948ff52fd3c83e8cf367b201b1b2beca324",
-      "repo_file": "assets/vehicle/nasa_stardust_capsule/nasa_stardust_capsule_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_capsule/nasa_stardust_capsule_collision.glb"
+      "checksum": "6a6e767c03b2a8578227b2ed93c59948ff52fd3c83e8cf367b201b1b2beca324"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 3,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "2a019b3cb20ca1383c6de4a209dbce0dbfb59b939667ea22c54566a6aed6d545",
-      "repo_file": "assets/vehicle/nasa_stardust_capsule/nasa_stardust_capsule_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_capsule/nasa_stardust_capsule_vr.glb"
+      "checksum": "2a019b3cb20ca1383c6de4a209dbce0dbfb59b939667ea22c54566a6aed6d545"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "10c2a90b94b32db80bcf88f981190ef6f385cc20322700b3e6697717c225b631",
-      "repo_file": "assets/vehicle/nasa_stardust_capsule/nasa_stardust_capsule_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_stardust_capsule/nasa_stardust_capsule_web.glb"
+      "checksum": "10c2a90b94b32db80bcf88f981190ef6f385cc20322700b3e6697717c225b631"
     }
   }
 }

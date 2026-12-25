@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "bdf013847130ee0821ab10aeb13ff9898720923c7cc02af8dbab0daae694aff0",
-      "repo_file": "assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_collision.glb"
+      "checksum": "bdf013847130ee0821ab10aeb13ff9898720923c7cc02af8dbab0daae694aff0"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "abd5f657962b5ba22b03009af36ebc11fa33cfb339bc302aa677fdbe2d58a706",
-      "repo_file": "assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_vr.glb"
+      "checksum": "abd5f657962b5ba22b03009af36ebc11fa33cfb339bc302aa677fdbe2d58a706"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "bb04cc45403569650c32fc2d46278ede05346a9a3c0ee8e860afa0eda11bbf48",
-      "repo_file": "assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bp_tauri/nasa_bp_tauri_web.glb"
+      "checksum": "bb04cc45403569650c32fc2d46278ede05346a9a3c0ee8e860afa0eda11bbf48"
     }
   }
 }

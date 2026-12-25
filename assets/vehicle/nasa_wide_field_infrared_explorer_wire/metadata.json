@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "08f34903b273695568b74bcbd6055d815dc0455a059d5823ec511e0cefc8e17b",
-      "repo_file": "assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_collision.glb"
+      "checksum": "08f34903b273695568b74bcbd6055d815dc0455a059d5823ec511e0cefc8e17b"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 24,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "affd529c36657604d6d6a6269cec6e0c14bcb070235a75ccf905aa71652d6432",
-      "repo_file": "assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_vr.glb"
+      "checksum": "affd529c36657604d6d6a6269cec6e0c14bcb070235a75ccf905aa71652d6432"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 35,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d40cd51182a3b1de5aa59d72d9744f0a60ec1574c2612063e6231626ef3fd1b4",
-      "repo_file": "assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wide_field_infrared_explorer_wire/nasa_wide_field_infrared_explorer_wire_web.glb"
+      "checksum": "d40cd51182a3b1de5aa59d72d9744f0a60ec1574c2612063e6231626ef3fd1b4"
     }
   }
 }

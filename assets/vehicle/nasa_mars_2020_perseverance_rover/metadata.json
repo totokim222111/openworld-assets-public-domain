@@ -89,9 +89,7 @@
       "draw_calls": 244,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "468be553b23f93b8b126b171c27292b850113762d98aa509e89278f2d24bb80c",
-      "repo_file": "assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_collision.glb"
+      "checksum": "468be553b23f93b8b126b171c27292b850113762d98aa509e89278f2d24bb80c"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 252,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "8e041c50051f50245f082be1e20efa6a68156616fb63ef4027967ae608614447",
-      "repo_file": "assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_vr.glb"
+      "checksum": "8e041c50051f50245f082be1e20efa6a68156616fb63ef4027967ae608614447"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 252,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "29c7ffa23320c48a14fe77065d3d22be32c068ba349b126c29e7f3fd74a10b1d",
-      "repo_file": "assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_perseverance_rover/nasa_mars_2020_perseverance_rover_web.glb"
+      "checksum": "29c7ffa23320c48a14fe77065d3d22be32c068ba349b126c29e7f3fd74a10b1d"
     }
   }
 }

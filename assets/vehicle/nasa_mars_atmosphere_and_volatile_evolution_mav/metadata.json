@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "a34b2acb10c8037a89511d73efcea88b779df1c62d6d42fb906ca0ededa97cf5",
-      "repo_file": "assets/vehicle/nasa_mars_atmosphere_and_volatile_evolution_mav/nasa_mars_atmosphere_and_volatile_evolution_mav_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_atmosphere_and_volatile_evolution_mav/nasa_mars_atmosphere_and_volatile_evolution_mav_collision.glb"
+      "checksum": "a34b2acb10c8037a89511d73efcea88b779df1c62d6d42fb906ca0ededa97cf5"
     },
     "DESKTOP": {
       "format": "GLB",

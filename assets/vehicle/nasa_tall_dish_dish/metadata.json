@@ -1,0 +1,149 @@
+{
+  "asset_id": "nasa_tall_dish_dish",
+  "name": "NASA Tall Dish (dish)",
+  "name_ko": "NASA Tall Dish (dish) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Tall Dish/Tall Dish (dish).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Tall Dish/Tall Dish (dish).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tall%20Dish/Tall%20Dish%20%28dish%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Tall%20Dish/Tall%20Dish%20%28dish%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Tall Dish (dish)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tall%20Dish/Tall%20Dish%20%28dish%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Tall Dish (dish)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Tall%20Dish/Tall%20Dish%20%28dish%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 38583,
+    "triangles": 12861,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4578,
+        0,
+        -0.4566
+      ],
+      "max": [
+        0.4578,
+        1.044,
+        0.4566
+      ],
+      "size": [
+        0.9157,
+        1.044,
+        0.9132
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 61.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 1,390,916 B (12,861 tris) -> WEB 387,604 B (12,861 tris, meshopt) / VR 387,452 B (12,861 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1aea73242e6d147e143a87e8175b8d4871ea8a4678e5efb86d56ffb1d1a991be",
+  "downloaded_at": "2026-12-25T19:59:07Z",
+  "verified_at": "2026-12-25T19:59:07Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "tall_dish_dish"
+  ],
+  "preview_image": "assets/vehicle/nasa_tall_dish_dish/preview.png",
+  "turntable_image": "assets/vehicle/nasa_tall_dish_dish/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 359808,
+      "vertices": 12440,
+      "triangles": 10017,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "25799407e1ff915fb5ff74ff3a42855ebaaabf5cc70af95f453131d2c625eb49"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1004428,
+      "vertices": 38583,
+      "triangles": 12861,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d229d0d483aaba4717fd1b0801cffe6a3407504cabed89e5849c759618582b78"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1004428,
+      "vertices": 38583,
+      "triangles": 12861,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d229d0d483aaba4717fd1b0801cffe6a3407504cabed89e5849c759618582b78"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1390916,
+      "vertices": 38583,
+      "triangles": 12861,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1aea73242e6d147e143a87e8175b8d4871ea8a4678e5efb86d56ffb1d1a991be"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 387452,
+      "vertices": 38583,
+      "triangles": 12861,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "067b9172db0d9fda082e52f4b1e054b9617585c25c703709c0456b4191c5edec",
+      "repo_file": "assets/vehicle/nasa_tall_dish_dish/nasa_tall_dish_dish_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_dish/nasa_tall_dish_dish_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 387604,
+      "vertices": 38583,
+      "triangles": 12861,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1af2d19a32a4391048f0d18523430d907a031a885fc2b1de352dfbc735d38e6e",
+      "repo_file": "assets/vehicle/nasa_tall_dish_dish/nasa_tall_dish_dish_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_dish/nasa_tall_dish_dish_web.glb"
+    }
+  }
+}

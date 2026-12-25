@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "154f5b33386cbe9b3278a8e0827467871bc624ca65ac73116048b0e009be3761",
-      "repo_file": "assets/vehicle/nasa_spartan_201/nasa_spartan_201_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spartan_201/nasa_spartan_201_collision.glb"
+      "checksum": "154f5b33386cbe9b3278a8e0827467871bc624ca65ac73116048b0e009be3761"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 16,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "878fe83a59b7f41760dd46aa2d517aa3823a6948a919a1e8c19f8d647038086f",
-      "repo_file": "assets/vehicle/nasa_spartan_201/nasa_spartan_201_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spartan_201/nasa_spartan_201_vr.glb"
+      "checksum": "878fe83a59b7f41760dd46aa2d517aa3823a6948a919a1e8c19f8d647038086f"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 27,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "4e6d6baffd24eadc92428704c69a752c89967594c7a801b260956dcd3c4ca548",
-      "repo_file": "assets/vehicle/nasa_spartan_201/nasa_spartan_201_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spartan_201/nasa_spartan_201_web.glb"
+      "checksum": "4e6d6baffd24eadc92428704c69a752c89967594c7a801b260956dcd3c4ca548"
     }
   }
 }

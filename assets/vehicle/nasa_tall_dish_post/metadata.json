@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "1ef30607d5f7abb963a4dc526424105c06bfae2b156048467b901cfda28bdc72",
-      "repo_file": "assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_collision.glb"
+      "checksum": "1ef30607d5f7abb963a4dc526424105c06bfae2b156048467b901cfda28bdc72"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 2,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "1461be2f2a1cb7c0669ea41c5b23239e26f4c6784f47812f9a406b36df43926c",
-      "repo_file": "assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_vr.glb"
+      "checksum": "1461be2f2a1cb7c0669ea41c5b23239e26f4c6784f47812f9a406b36df43926c"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 2,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "86f35b06f36da531ccc2f5945a798228c1b3de23ec57ca03c555daaa29d792ab",
-      "repo_file": "assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_post/nasa_tall_dish_post_web.glb"
+      "checksum": "86f35b06f36da531ccc2f5945a798228c1b3de23ec57ca03c555daaa29d792ab"
     }
   }
 }

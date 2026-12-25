@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "327ac473221b9e724d126483b377c00ed0da7861240046759ae2020d5d1df946",
-      "repo_file": "assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_collision.glb"
+      "checksum": "327ac473221b9e724d126483b377c00ed0da7861240046759ae2020d5d1df946"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 3,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "19e03b54853a72e459a4572b32a1e7e687698096289b3dee000630a2383da272",
-      "repo_file": "assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_vr.glb"
+      "checksum": "19e03b54853a72e459a4572b32a1e7e687698096289b3dee000630a2383da272"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 4,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "146aa1cf8b69a2091724096009114de76805d385c6551f638c6b69537e81a097",
-      "repo_file": "assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_near_shoemaker/nasa_near_shoemaker_web.glb"
+      "checksum": "146aa1cf8b69a2091724096009114de76805d385c6551f638c6b69537e81a097"
     }
   }
 }

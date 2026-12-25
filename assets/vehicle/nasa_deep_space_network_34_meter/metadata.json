@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "e0c7f8dabbb61b75d0f6bc8047340bde63507ac2d4b70b24035969c439a79f4e",
-      "repo_file": "assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_collision.glb"
+      "checksum": "e0c7f8dabbb61b75d0f6bc8047340bde63507ac2d4b70b24035969c439a79f4e"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 7,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "e60ec5595b667e749efea01d8565b7c77da4b8cc47ecbda2eb1f5ff4f05ee5f9",
-      "repo_file": "assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_vr.glb"
+      "checksum": "e60ec5595b667e749efea01d8565b7c77da4b8cc47ecbda2eb1f5ff4f05ee5f9"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 13,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "0e19530d089ab01c9a65d98ad6596db944bc276a87e33bf906ffe11c62c7f26a",
-      "repo_file": "assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_network_34_meter/nasa_deep_space_network_34_meter_web.glb"
+      "checksum": "0e19530d089ab01c9a65d98ad6596db944bc276a87e33bf906ffe11c62c7f26a"
     }
   }
 }

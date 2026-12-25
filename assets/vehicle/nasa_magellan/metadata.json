@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d433fd5c38560d0c9801c4c4dc0f77bf73c8c6ec9d3370d45a735813e2ddad76",
-      "repo_file": "assets/vehicle/nasa_magellan/nasa_magellan_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_magellan/nasa_magellan_collision.glb"
+      "checksum": "d433fd5c38560d0c9801c4c4dc0f77bf73c8c6ec9d3370d45a735813e2ddad76"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "bf6bdf43da2e00f5147b6e28a76cac2c76912810e31a4f2c6483b6324f37e4e4",
-      "repo_file": "assets/vehicle/nasa_magellan/nasa_magellan_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_magellan/nasa_magellan_vr.glb"
+      "checksum": "bf6bdf43da2e00f5147b6e28a76cac2c76912810e31a4f2c6483b6324f37e4e4"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 6,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "5ac21d7a3c8563a4da1a9c9ed81c7626dac9decfb793949bf00f10bba7f81d43",
-      "repo_file": "assets/vehicle/nasa_magellan/nasa_magellan_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_magellan/nasa_magellan_web.glb"
+      "checksum": "5ac21d7a3c8563a4da1a9c9ed81c7626dac9decfb793949bf00f10bba7f81d43"
     }
   }
 }

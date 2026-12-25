@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ff7ce7d9e72dd0dd39060c7c31f4b2dcd1c879da10b0de64079e742fb2a4c082",
-      "repo_file": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_c_/nasa_tracking_and_data_relay_satellites_tdrs_c__collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_c_/nasa_tracking_and_data_relay_satellites_tdrs_c__collision.glb"
+      "checksum": "ff7ce7d9e72dd0dd39060c7c31f4b2dcd1c879da10b0de64079e742fb2a4c082"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 2,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "c81065f5097e0bf9e7b537536527649182de5746a13ab19862fc430fcf837211",
-      "repo_file": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_c_/nasa_tracking_and_data_relay_satellites_tdrs_c__vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_c_/nasa_tracking_and_data_relay_satellites_tdrs_c__vr.glb"
+      "checksum": "c81065f5097e0bf9e7b537536527649182de5746a13ab19862fc430fcf837211"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 2,
       "texture_max_res": 1600,
       "compression": "meshopt",
-      "checksum": "120b5e2684a2f8a2e4e67ba11bcc0f4771e62f0db27bbd5c7239a0ab0de64e99",
-      "repo_file": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_c_/nasa_tracking_and_data_relay_satellites_tdrs_c__web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_c_/nasa_tracking_and_data_relay_satellites_tdrs_c__web.glb"
+      "checksum": "120b5e2684a2f8a2e4e67ba11bcc0f4771e62f0db27bbd5c7239a0ab0de64e99"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ed8e2e91d0ad574d3dff8378eee6007303b11134757f5e4c517921b675dcb19f",
-      "repo_file": "assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_collision.glb"
+      "checksum": "ed8e2e91d0ad574d3dff8378eee6007303b11134757f5e4c517921b675dcb19f"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 20,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "bf86d7be6faec2373c27015eebbeed5c0f658bb25ec83f8cb4589ee4b6b1afb8",
-      "repo_file": "assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_vr.glb"
+      "checksum": "bf86d7be6faec2373c27015eebbeed5c0f658bb25ec83f8cb4589ee4b6b1afb8"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 22,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a5c4e3f1471011ea73ce200a7e8e31e2d09496fc44cbfbdb3f031447e5197829",
-      "repo_file": "assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloud_aerosol_lidar_and_infrared_pathfinde/nasa_cloud_aerosol_lidar_and_infrared_pathfinde_web.glb"
+      "checksum": "a5c4e3f1471011ea73ce200a7e8e31e2d09496fc44cbfbdb3f031447e5197829"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "fabe1b89580572037fff8e98c2960e125b0046dd657bd92ed770b84388de4c5b",
-      "repo_file": "assets/heritage/tds_reclining_pan/tds_reclining_pan_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_reclining_pan/tds_reclining_pan_collision.glb"
+      "checksum": "fabe1b89580572037fff8e98c2960e125b0046dd657bd92ed770b84388de4c5b"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9f622963a90bbb11b31da4c2b22f4f2fcfe3a69abec0886ac4fbd7c606bb70d0",
-      "repo_file": "assets/heritage/tds_reclining_pan/tds_reclining_pan_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_reclining_pan/tds_reclining_pan_vr.glb"
+      "checksum": "9f622963a90bbb11b31da4c2b22f4f2fcfe3a69abec0886ac4fbd7c606bb70d0"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "aa998346255384f41cb1c2eeb2cfc028f97acaa737b0f577b25ba92e872c1ad3",
-      "repo_file": "assets/heritage/tds_reclining_pan/tds_reclining_pan_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_reclining_pan/tds_reclining_pan_web.glb"
+      "checksum": "aa998346255384f41cb1c2eeb2cfc028f97acaa737b0f577b25ba92e872c1ad3"
     }
   }
 }

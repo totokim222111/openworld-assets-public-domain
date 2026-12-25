@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "f0d7cb3f7ad9638c064808be639ffdb1d4cacf0ffb420326522ab557c8bd7f31",
-      "repo_file": "assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_collision.glb"
+      "checksum": "f0d7cb3f7ad9638c064808be639ffdb1d4cacf0ffb420326522ab557c8bd7f31"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5aff86588ca879a8248b9cc2a972b2542b3b65795ea90a939c594ed274fa40ae",
-      "repo_file": "assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_vr.glb"
+      "checksum": "5aff86588ca879a8248b9cc2a972b2542b3b65795ea90a939c594ed274fa40ae"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "faff74be511243e4ba5be0c74c6aea5822f0feab9c57a8c9212070c1078b6ab9",
-      "repo_file": "assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_1999_rq36_asteroid/nasa_1999_rq36_asteroid_web.glb"
+      "checksum": "faff74be511243e4ba5be0c74c6aea5822f0feab9c57a8c9212070c1078b6ab9"
     }
   }
 }

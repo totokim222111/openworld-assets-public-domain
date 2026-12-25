@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "0b26551f7e448321264de21722637a4f2fad0da2ff3dba8e1d95f6a0f19c4692",
-      "repo_file": "assets/vehicle/nasa_crab_nebula/nasa_crab_nebula_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crab_nebula/nasa_crab_nebula_collision.glb"
+      "checksum": "0b26551f7e448321264de21722637a4f2fad0da2ff3dba8e1d95f6a0f19c4692"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "04fa792f1a1e272b2c78059758edd12958127f4393386927c19024cd9e1cef0f",
-      "repo_file": "assets/vehicle/nasa_crab_nebula/nasa_crab_nebula_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crab_nebula/nasa_crab_nebula_vr.glb"
+      "checksum": "04fa792f1a1e272b2c78059758edd12958127f4393386927c19024cd9e1cef0f"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "45ba386f29d29b334898b475db7d6ceebaad06fef1146c67f9c46e5824749197",
-      "repo_file": "assets/vehicle/nasa_crab_nebula/nasa_crab_nebula_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crab_nebula/nasa_crab_nebula_web.glb"
+      "checksum": "45ba386f29d29b334898b475db7d6ceebaad06fef1146c67f9c46e5824749197"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "272bec5451cc070279b1f2ebfdb85250eea73ba09e7b152e557fc2390aae52e6",
-      "repo_file": "assets/heritage/tds_horned_helmet/tds_horned_helmet_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_horned_helmet/tds_horned_helmet_collision.glb"
+      "checksum": "272bec5451cc070279b1f2ebfdb85250eea73ba09e7b152e557fc2390aae52e6"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "583284a732f4e13baa30f1084f13ddf7f412892d52b0e5d58797c13603033690",
-      "repo_file": "assets/heritage/tds_horned_helmet/tds_horned_helmet_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_horned_helmet/tds_horned_helmet_vr.glb"
+      "checksum": "583284a732f4e13baa30f1084f13ddf7f412892d52b0e5d58797c13603033690"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "19e99bb50e38982d7b4ff60a4a6c90499e1472f44da5d1e37e4b9f1465a1a034",
-      "repo_file": "assets/heritage/tds_horned_helmet/tds_horned_helmet_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_horned_helmet/tds_horned_helmet_web.glb"
+      "checksum": "19e99bb50e38982d7b4ff60a4a6c90499e1472f44da5d1e37e4b9f1465a1a034"
     }
   }
 }

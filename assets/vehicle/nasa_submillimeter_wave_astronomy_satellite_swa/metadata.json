@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "da72e9b3f005c1ce9c982672ca9e5c13d8000e4ab5b73653a121a5bbf2039aa6",
-      "repo_file": "assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_collision.glb"
+      "checksum": "da72e9b3f005c1ce9c982672ca9e5c13d8000e4ab5b73653a121a5bbf2039aa6"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 15,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "fa5b9ef79e5bbb3e15669aba5f5a01e0da40ec842522e0312b49e6c0c85ad705",
-      "repo_file": "assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_vr.glb"
+      "checksum": "fa5b9ef79e5bbb3e15669aba5f5a01e0da40ec842522e0312b49e6c0c85ad705"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 20,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e07b43c5afd76eabaf026aa1fed44b77cf0c29a3ecc736a13e48b1292159c362",
-      "repo_file": "assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_submillimeter_wave_astronomy_satellite_swa/nasa_submillimeter_wave_astronomy_satellite_swa_web.glb"
+      "checksum": "e07b43c5afd76eabaf026aa1fed44b77cf0c29a3ecc736a13e48b1292159c362"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "a24c695787b1f466281ce4933e9c6023765bb683a32e9026750835b6941f994c",
-      "repo_file": "assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_collision.glb"
+      "checksum": "a24c695787b1f466281ce4933e9c6023765bb683a32e9026750835b6941f994c"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 2,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "d1357ce0adb039d7619436dbcf75b5dbc85a53df02c23ba04f7e94f4b9228765",
-      "repo_file": "assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_vr.glb"
+      "checksum": "d1357ce0adb039d7619436dbcf75b5dbc85a53df02c23ba04f7e94f4b9228765"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 2,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "d15848269ef4e6486e6b1b503a0a0cac148d4e9b5e2ed373b3b64b39dd594086",
-      "repo_file": "assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_super_lightweight_interchangeable/nasa_super_lightweight_interchangeable_web.glb"
+      "checksum": "d15848269ef4e6486e6b1b503a0a0cac148d4e9b5e2ed373b3b64b39dd594086"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "87d75312c7bb1a4302d7de04b92a074de570ad3d1ec90f44684630da3626dddd",
-      "repo_file": "assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_collision.glb"
+      "checksum": "87d75312c7bb1a4302d7de04b92a074de570ad3d1ec90f44684630da3626dddd"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 11,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "dc1f58b3c69ad0e08d2def9c20cf6e0278230b3202292dac63932c9aeb003f95",
-      "repo_file": "assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_vr.glb"
+      "checksum": "dc1f58b3c69ad0e08d2def9c20cf6e0278230b3202292dac63932c9aeb003f95"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 11,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "e9ea23df814d83db0e8918e345d1a24cf176820efefe9f36d5b058487b263ca0",
-      "repo_file": "assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_surface_space_environment_geochemi/nasa_mercury_surface_space_environment_geochemi_web.glb"
+      "checksum": "e9ea23df814d83db0e8918e345d1a24cf176820efefe9f36d5b058487b263ca0"
     }
   }
 }

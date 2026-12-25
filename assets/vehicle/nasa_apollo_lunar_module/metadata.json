@@ -89,9 +89,7 @@
       "draw_calls": 139,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5e231e963270aa826b053c1ec42fdc9ac88b0f61cf0744da6bc1015b10bcc5cb",
-      "repo_file": "assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_collision.glb"
+      "checksum": "5e231e963270aa826b053c1ec42fdc9ac88b0f61cf0744da6bc1015b10bcc5cb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 157,
       "texture_max_res": 900,
       "compression": "meshopt",
-      "checksum": "e0826bff83f1976711cc751d9c13817e10fe0907a1dc38f80e2f0a9e1c3fd9db",
-      "repo_file": "assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_vr.glb"
+      "checksum": "e0826bff83f1976711cc751d9c13817e10fe0907a1dc38f80e2f0a9e1c3fd9db"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 157,
       "texture_max_res": 900,
       "compression": "meshopt",
-      "checksum": "e6c335453b55af35de35f8e642314a7558d6b0511395a3ccb06cbc7f57fd33ec",
-      "repo_file": "assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_lunar_module/nasa_apollo_lunar_module_web.glb"
+      "checksum": "e6c335453b55af35de35f8e642314a7558d6b0511395a3ccb06cbc7f57fd33ec"
     }
   }
 }

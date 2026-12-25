@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "2db9198b6f04011847d545bd2793c1971255f75e15ad261dc7422296a2aa41aa",
-      "repo_file": "assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_collision.glb"
+      "checksum": "2db9198b6f04011847d545bd2793c1971255f75e15ad261dc7422296a2aa41aa"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 17,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "c4f9f038ad289e9b1f0a57d034419dd157e324991387ed777c1b910d64d232ef",
-      "repo_file": "assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_vr.glb"
+      "checksum": "c4f9f038ad289e9b1f0a57d034419dd157e324991387ed777c1b910d64d232ef"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 23,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "88259561f0585234838cd15c58a977c8276e922f68ff331eb1240e2bb320f7fb",
-      "repo_file": "assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ben_franklin/nasa_ben_franklin_web.glb"
+      "checksum": "88259561f0585234838cd15c58a977c8276e922f68ff331eb1240e2bb320f7fb"
     }
   }
 }

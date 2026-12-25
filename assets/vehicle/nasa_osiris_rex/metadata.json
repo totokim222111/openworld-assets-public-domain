@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "a56284279607cada5bc5175d18f2f9a081a6acc9bf012cbb1afc4411dddec480",
-      "repo_file": "assets/vehicle/nasa_osiris_rex/nasa_osiris_rex_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_osiris_rex/nasa_osiris_rex_collision.glb"
+      "checksum": "a56284279607cada5bc5175d18f2f9a081a6acc9bf012cbb1afc4411dddec480"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 25,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "af50f0d5245066ffd77d4d834e979989801ed67c7db5c49c79ab1ea50846310e",
-      "repo_file": "assets/vehicle/nasa_osiris_rex/nasa_osiris_rex_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_osiris_rex/nasa_osiris_rex_vr.glb"
+      "checksum": "af50f0d5245066ffd77d4d834e979989801ed67c7db5c49c79ab1ea50846310e"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 41,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "f955660ac7409c0330ed640460d722cb578e1d10eb51ee2ee34c369acfbfd9f9",
-      "repo_file": "assets/vehicle/nasa_osiris_rex/nasa_osiris_rex_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_osiris_rex/nasa_osiris_rex_web.glb"
+      "checksum": "f955660ac7409c0330ed640460d722cb578e1d10eb51ee2ee34c369acfbfd9f9"
     }
   }
 }

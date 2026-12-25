@@ -90,9 +90,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "96b3705c767d51689df5e71b3bb6b1b110a54b265baf913b2a7b7ec1e6cd22fa",
-      "repo_file": "assets/heritage/tds_colchester_sphinx/tds_colchester_sphinx_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_colchester_sphinx/tds_colchester_sphinx_collision.glb"
+      "checksum": "96b3705c767d51689df5e71b3bb6b1b110a54b265baf913b2a7b7ec1e6cd22fa"
     },
     "DESKTOP": {
       "format": "GLB",

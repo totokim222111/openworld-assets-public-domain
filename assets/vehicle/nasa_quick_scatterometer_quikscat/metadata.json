@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "af9bd023acafb8e9fa19421137e9e20348d45fbe71b04c7de59b6da6db5193c6",
-      "repo_file": "assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_collision.glb"
+      "checksum": "af9bd023acafb8e9fa19421137e9e20348d45fbe71b04c7de59b6da6db5193c6"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 8,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "41e85df854aab50320b1ddb069f1eadb99a60311032f5165e5c76ba559167acd",
-      "repo_file": "assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_vr.glb"
+      "checksum": "41e85df854aab50320b1ddb069f1eadb99a60311032f5165e5c76ba559167acd"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 15,
       "texture_max_res": 2048,
       "compression": "meshopt",
-      "checksum": "bb08af636f872765167da80f8d30d66a6871c17af033b948d6d24e590658646b",
-      "repo_file": "assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_quick_scatterometer_quikscat/nasa_quick_scatterometer_quikscat_web.glb"
+      "checksum": "bb08af636f872765167da80f8d30d66a6871c17af033b948d6d24e590658646b"
     }
   }
 }

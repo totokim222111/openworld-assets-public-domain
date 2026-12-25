@@ -1,0 +1,149 @@
+{
+  "asset_id": "nasa_gamma_ray_observatory",
+  "name": "NASA Gamma Ray Observatory",
+  "name_ko": "NASA Gamma Ray Observatory 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Gamma Ray Observatory/Gamma Ray Observatory.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Gamma Ray Observatory/Gamma Ray Observatory.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gamma%20Ray%20Observatory/Gamma%20Ray%20Observatory.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Gamma%20Ray%20Observatory/Gamma%20Ray%20Observatory.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Gamma Ray Observatory' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gamma%20Ray%20Observatory/Gamma%20Ray%20Observatory.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Gamma Ray Observatory' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gamma%20Ray%20Observatory/Gamma%20Ray%20Observatory.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12732,
+    "triangles": 4244,
+    "materials": 18,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7558,
+        0,
+        -1.5843
+      ],
+      "max": [
+        0.7558,
+        1.2076,
+        1.5843
+      ],
+      "size": [
+        1.5116,
+        1.2076,
+        3.1686
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 65,368 B (4,244 tris) -> WEB 97,248 B (4,244 tris, meshopt) / VR 91,864 B (4,244 tris, 11 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cb54cbb1ae46edc1da00b3da43922cdd2a011c629f726616b4d535d55026985b",
+  "downloaded_at": "2026-12-25T19:51:30Z",
+  "verified_at": "2026-12-25T19:51:30Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "gamma_ray_observatory"
+  ],
+  "preview_image": "assets/vehicle/nasa_gamma_ray_observatory/preview.png",
+  "turntable_image": "assets/vehicle/nasa_gamma_ray_observatory/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 250628,
+      "vertices": 9356,
+      "triangles": 4166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dec1666103359c9d964122fbe6c86c32ad0a653cd78636d5b963bfe21c2214ee"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 334912,
+      "vertices": 12732,
+      "triangles": 4244,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "99d1298aeadaf4da009b5856aedc7fecf8e67d8ceea4c012bd420c714fceb9c7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 334912,
+      "vertices": 12732,
+      "triangles": 4244,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "99d1298aeadaf4da009b5856aedc7fecf8e67d8ceea4c012bd420c714fceb9c7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 65368,
+      "vertices": 12732,
+      "triangles": 4244,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cb54cbb1ae46edc1da00b3da43922cdd2a011c629f726616b4d535d55026985b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 91864,
+      "vertices": 12732,
+      "triangles": 4244,
+      "draw_calls": 11,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "be760dad055fe8f238e7df87d79cf15207084074775ab1f3a3a997a40c857c14",
+      "repo_file": "assets/vehicle/nasa_gamma_ray_observatory/nasa_gamma_ray_observatory_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gamma_ray_observatory/nasa_gamma_ray_observatory_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 97248,
+      "vertices": 12732,
+      "triangles": 4244,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "30fb8dbe8084cfa2e17350236418bb3109a47a92f0838ef1fd99bb6bed77efd7",
+      "repo_file": "assets/vehicle/nasa_gamma_ray_observatory/nasa_gamma_ray_observatory_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gamma_ray_observatory/nasa_gamma_ray_observatory_web.glb"
+    }
+  }
+}

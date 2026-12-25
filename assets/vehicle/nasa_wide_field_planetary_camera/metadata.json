@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "1990f89ddcadd8c37ae803f0e6ca1264ef60ff977a979da5ca3020a49d2c1a95",
-      "repo_file": "assets/vehicle/nasa_wide_field_planetary_camera/nasa_wide_field_planetary_camera_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wide_field_planetary_camera/nasa_wide_field_planetary_camera_collision.glb"
+      "checksum": "1990f89ddcadd8c37ae803f0e6ca1264ef60ff977a979da5ca3020a49d2c1a95"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "6fee9115f3462b99566800d7c4947a2e56cb225b7c41eb31ed83a6f55b8252c5",
-      "repo_file": "assets/vehicle/nasa_wide_field_planetary_camera/nasa_wide_field_planetary_camera_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wide_field_planetary_camera/nasa_wide_field_planetary_camera_vr.glb"
+      "checksum": "6fee9115f3462b99566800d7c4947a2e56cb225b7c41eb31ed83a6f55b8252c5"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "c4295bcc455324ce2d46316af5af96d52334b3f4c1ddbc5273e1171f491d4984",
-      "repo_file": "assets/vehicle/nasa_wide_field_planetary_camera/nasa_wide_field_planetary_camera_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wide_field_planetary_camera/nasa_wide_field_planetary_camera_web.glb"
+      "checksum": "c4295bcc455324ce2d46316af5af96d52334b3f4c1ddbc5273e1171f491d4984"
     }
   }
 }

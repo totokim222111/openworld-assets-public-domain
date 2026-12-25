@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "125c1b3ac9ae01c236aea6ff023bac974bd9f8cc263f88bf36b6b431866a0ea8",
-      "repo_file": "assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_collision.glb"
+      "checksum": "125c1b3ac9ae01c236aea6ff023bac974bd9f8cc263f88bf36b6b431866a0ea8"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 8,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "352c22808a521de9546a702bc67498f708120b5f4e623b05f9fed0768a1b8fbb",
-      "repo_file": "assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_vr.glb"
+      "checksum": "352c22808a521de9546a702bc67498f708120b5f4e623b05f9fed0768a1b8fbb"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 10,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "bda3b14e6091f66fd6f2c3cb268644b313e1e03655e349dcc38a3cec0eefd519",
-      "repo_file": "assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aquarius_b_compact/nasa_aquarius_b_compact_web.glb"
+      "checksum": "bda3b14e6091f66fd6f2c3cb268644b313e1e03655e349dcc38a3cec0eefd519"
     }
   }
 }

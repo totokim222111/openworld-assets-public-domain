@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "0d92bd80e80ae4480714ae3203400c869e1da8a6ef9cb1cb0ae58229f4889b74",
-      "repo_file": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_a/nasa_tracking_and_data_relay_satellites_tdrs_a_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_a/nasa_tracking_and_data_relay_satellites_tdrs_a_collision.glb"
+      "checksum": "0d92bd80e80ae4480714ae3203400c869e1da8a6ef9cb1cb0ae58229f4889b74"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 13,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "176ea3bd38bf48d23c8971321f30c0759e99c8b3116854eaea10edd9a8c1051b",
-      "repo_file": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_a/nasa_tracking_and_data_relay_satellites_tdrs_a_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_a/nasa_tracking_and_data_relay_satellites_tdrs_a_vr.glb"
+      "checksum": "176ea3bd38bf48d23c8971321f30c0759e99c8b3116854eaea10edd9a8c1051b"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 13,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d8e342b9023b03f8a07bf34cc2a9140652190326cd60ebfea6a4ce435554f38b",
-      "repo_file": "assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_a/nasa_tracking_and_data_relay_satellites_tdrs_a_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tracking_and_data_relay_satellites_tdrs_a/nasa_tracking_and_data_relay_satellites_tdrs_a_web.glb"
+      "checksum": "d8e342b9023b03f8a07bf34cc2a9140652190326cd60ebfea6a4ce435554f38b"
     }
   }
 }

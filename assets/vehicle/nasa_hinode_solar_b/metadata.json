@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "09d9cd62e1d05ac7005070d678fd398c9e5442101691ab37cbe060f24c33708b",
-      "repo_file": "assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_collision.glb"
+      "checksum": "09d9cd62e1d05ac7005070d678fd398c9e5442101691ab37cbe060f24c33708b"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 16,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "864d36b49030bb05e0f9b3ffb8bb67d3dbe454a67dcd210585b5da9900b22270",
-      "repo_file": "assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_vr.glb"
+      "checksum": "864d36b49030bb05e0f9b3ffb8bb67d3dbe454a67dcd210585b5da9900b22270"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 23,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a67c3b04cbcdd34b4694991b48cc2069a6e45ed2203acdc1ab032c8a161d5c52",
-      "repo_file": "assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hinode_solar_b/nasa_hinode_solar_b_web.glb"
+      "checksum": "a67c3b04cbcdd34b4694991b48cc2069a6e45ed2203acdc1ab032c8a161d5c52"
     }
   }
 }

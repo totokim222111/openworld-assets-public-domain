@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "c9c15e9a79f00102897fad44dbded64219c91be5fe14657244f7b230bec77973",
-      "repo_file": "assets/vehicle/nasa_cassiopeia_a_supernova_b_2023/nasa_cassiopeia_a_supernova_b_2023_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassiopeia_a_supernova_b_2023/nasa_cassiopeia_a_supernova_b_2023_collision.glb"
+      "checksum": "c9c15e9a79f00102897fad44dbded64219c91be5fe14657244f7b230bec77973"
     },
     "DESKTOP": {
       "format": "GLB",

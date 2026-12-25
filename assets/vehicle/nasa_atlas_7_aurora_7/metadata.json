@@ -89,9 +89,7 @@
       "draw_calls": 181,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "adb3675574f7c10f8a6bcb48dbed0637533e5433e1a7a5d50a0cb84f7f781953",
-      "repo_file": "assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_collision.glb"
+      "checksum": "adb3675574f7c10f8a6bcb48dbed0637533e5433e1a7a5d50a0cb84f7f781953"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 181,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b8e3188bf95616ca2c620814dcc1612c79c991d8b1ebb5fa14d49abafa8bf417",
-      "repo_file": "assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_vr.glb"
+      "checksum": "b8e3188bf95616ca2c620814dcc1612c79c991d8b1ebb5fa14d49abafa8bf417"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 181,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "511413ef37dfa42d73a47a177be2e088a9bf2e03c3db5f1c017ab7c03ffd2c7f",
-      "repo_file": "assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atlas_7_aurora_7/nasa_atlas_7_aurora_7_web.glb"
+      "checksum": "511413ef37dfa42d73a47a177be2e088a9bf2e03c3db5f1c017ab7c03ffd2c7f"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "877478e18a162402ce538fc7591e205345ea34a72b697598dd67f353ef672a3e",
-      "repo_file": "assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_collision.glb"
+      "checksum": "877478e18a162402ce538fc7591e205345ea34a72b697598dd67f353ef672a3e"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5ec7ead766d777d5d26a6da815d0f3e2cffb8ecfd949e5b2ee162bc9967ce300",
-      "repo_file": "assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_vr.glb"
+      "checksum": "5ec7ead766d777d5d26a6da815d0f3e2cffb8ecfd949e5b2ee162bc9967ce300"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e03a179d3d2c7e64e740af495d53d91cf8f867e216df83de0dbf9ae9f15c678d",
-      "repo_file": "assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_henri_iv_enfant/tds_henri_iv_enfant_web.glb"
+      "checksum": "e03a179d3d2c7e64e740af495d53d91cf8f867e216df83de0dbf9ae9f15c678d"
     }
   }
 }

@@ -90,9 +90,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "04c994b3f96d0d0f151d690ccfa5635f7d5fb35896375161baccad5887e650c5",
-      "repo_file": "assets/heritage/tds_siren/tds_siren_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_siren/tds_siren_collision.glb"
+      "checksum": "04c994b3f96d0d0f151d690ccfa5635f7d5fb35896375161baccad5887e650c5"
     },
     "DESKTOP": {
       "format": "GLB",

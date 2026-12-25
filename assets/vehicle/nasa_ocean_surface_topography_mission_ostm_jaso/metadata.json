@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "73011bda8643e45f3b55cbde8fec261d3791a6473c536d1372e53e1ab2926895",
-      "repo_file": "assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_collision.glb"
+      "checksum": "73011bda8643e45f3b55cbde8fec261d3791a6473c536d1372e53e1ab2926895"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 20,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "4af865432ef58566731c2b502eb112379d17f915fa8440a0e0ae5a878123cd7f",
-      "repo_file": "assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_vr.glb"
+      "checksum": "4af865432ef58566731c2b502eb112379d17f915fa8440a0e0ae5a878123cd7f"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 37,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "37f517f9774ccf88157ccd442a51aced10f892aa2db1b4b4d9bc3a738a728523",
-      "repo_file": "assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ocean_surface_topography_mission_ostm_jaso/nasa_ocean_surface_topography_mission_ostm_jaso_web.glb"
+      "checksum": "37f517f9774ccf88157ccd442a51aced10f892aa2db1b4b4d9bc3a738a728523"
     }
   }
 }

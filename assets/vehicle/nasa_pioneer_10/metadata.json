@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "304f7a18892fc49e339f9ebd30142c7814c96d04f24cf6a0a4db474922e598a7",
-      "repo_file": "assets/vehicle/nasa_pioneer_10/nasa_pioneer_10_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pioneer_10/nasa_pioneer_10_collision.glb"
+      "checksum": "304f7a18892fc49e339f9ebd30142c7814c96d04f24cf6a0a4db474922e598a7"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 10,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "9ad61fd81ec357546ffffe266ce208acf1b95d2fd0d9389063912811fd0bef2f",
-      "repo_file": "assets/vehicle/nasa_pioneer_10/nasa_pioneer_10_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pioneer_10/nasa_pioneer_10_vr.glb"
+      "checksum": "9ad61fd81ec357546ffffe266ce208acf1b95d2fd0d9389063912811fd0bef2f"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 12,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "d9bb2466f488edc33d858e62ced1b953614e8886ec406b4233c6a12b9f0216cc",
-      "repo_file": "assets/vehicle/nasa_pioneer_10/nasa_pioneer_10_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pioneer_10/nasa_pioneer_10_web.glb"
+      "checksum": "d9bb2466f488edc33d858e62ced1b953614e8886ec406b4233c6a12b9f0216cc"
     }
   }
 }

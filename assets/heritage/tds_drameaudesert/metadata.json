@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "694de2dd52adff6c675b9b41da6a8229417322156a006c420d8825ccefd63fca",
-      "repo_file": "assets/heritage/tds_drameaudesert/tds_drameaudesert_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_drameaudesert/tds_drameaudesert_collision.glb"
+      "checksum": "694de2dd52adff6c675b9b41da6a8229417322156a006c420d8825ccefd63fca"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5a2e450c6f5b296f2379bb2c1d4d2d6317cd8a40d92ed40bb23633facbff91f8",
-      "repo_file": "assets/heritage/tds_drameaudesert/tds_drameaudesert_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_drameaudesert/tds_drameaudesert_vr.glb"
+      "checksum": "5a2e450c6f5b296f2379bb2c1d4d2d6317cd8a40d92ed40bb23633facbff91f8"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "852e4bfabc7abc796effb9ec5d03aabc85e4cccb5cd270b3bfa7f01f178cdefb",
-      "repo_file": "assets/heritage/tds_drameaudesert/tds_drameaudesert_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_drameaudesert/tds_drameaudesert_web.glb"
+      "checksum": "852e4bfabc7abc796effb9ec5d03aabc85e4cccb5cd270b3bfa7f01f178cdefb"
     }
   }
 }

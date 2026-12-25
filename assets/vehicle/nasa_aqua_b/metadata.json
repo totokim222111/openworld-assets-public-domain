@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "02d3112fe9e0847c46f9aa26474f6857b1c1f4f980f4aa49ce92b759a462b960",
-      "repo_file": "assets/vehicle/nasa_aqua_b/nasa_aqua_b_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aqua_b/nasa_aqua_b_collision.glb"
+      "checksum": "02d3112fe9e0847c46f9aa26474f6857b1c1f4f980f4aa49ce92b759a462b960"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "3efdcac86c96f630231405835f71d849f31f724662c7a58eb8ad62a1dcd9089b",
-      "repo_file": "assets/vehicle/nasa_aqua_b/nasa_aqua_b_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aqua_b/nasa_aqua_b_vr.glb"
+      "checksum": "3efdcac86c96f630231405835f71d849f31f724662c7a58eb8ad62a1dcd9089b"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 6,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "c5dec9ea87cf428ade954f4d2e7ec8160e77c8a7063a0e64203b02db89c8035d",
-      "repo_file": "assets/vehicle/nasa_aqua_b/nasa_aqua_b_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aqua_b/nasa_aqua_b_web.glb"
+      "checksum": "c5dec9ea87cf428ade954f4d2e7ec8160e77c8a7063a0e64203b02db89c8035d"
     }
   }
 }

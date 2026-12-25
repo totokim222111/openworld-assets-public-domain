@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "4d656520bcc9c5b1cc892cf424b94020f1d87459067e21e0c8473cf07a59b365",
-      "repo_file": "assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_collision.glb"
+      "checksum": "4d656520bcc9c5b1cc892cf424b94020f1d87459067e21e0c8473cf07a59b365"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "52005617402e21e3c64179f58332edf03aeb77809caadfad43291a75679ac47f",
-      "repo_file": "assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_vr.glb"
+      "checksum": "52005617402e21e3c64179f58332edf03aeb77809caadfad43291a75679ac47f"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "4d0908540df77d286dff30c78ff682a2413715bf3d6a8fe0647fe16333642847",
-      "repo_file": "assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_the_townley_greyhounds/tds_the_townley_greyhounds_web.glb"
+      "checksum": "4d0908540df77d286dff30c78ff682a2413715bf3d6a8fe0647fe16333642847"
     }
   }
 }

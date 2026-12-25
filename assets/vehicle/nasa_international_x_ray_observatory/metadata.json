@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "8ef05b9a5c3ec11edae4174b63d1f30076f5c37635e7b0d12c187de21e8f1f54",
-      "repo_file": "assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_collision.glb"
+      "checksum": "8ef05b9a5c3ec11edae4174b63d1f30076f5c37635e7b0d12c187de21e8f1f54"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 31,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b9a53251f7e71ca59be763f56d5c18c83137d6acc0e798b26fa19263eb31900b",
-      "repo_file": "assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_vr.glb"
+      "checksum": "b9a53251f7e71ca59be763f56d5c18c83137d6acc0e798b26fa19263eb31900b"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 32,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "956a379001ae002d78bc0fdd0c3cc4830dc3c695c50f1d2e35becd7359b09d27",
-      "repo_file": "assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_international_x_ray_observatory/nasa_international_x_ray_observatory_web.glb"
+      "checksum": "956a379001ae002d78bc0fdd0c3cc4830dc3c695c50f1d2e35becd7359b09d27"
     }
   }
 }

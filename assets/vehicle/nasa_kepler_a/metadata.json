@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "38a4b41826897b02e942fd03219b2836a3fdcd302bef9e6c20b85bfc9d44f764",
-      "repo_file": "assets/vehicle/nasa_kepler_a/nasa_kepler_a_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kepler_a/nasa_kepler_a_collision.glb"
+      "checksum": "38a4b41826897b02e942fd03219b2836a3fdcd302bef9e6c20b85bfc9d44f764"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "61bd191836df9fc42124a32aaf22afe3f8bb8a400f41e31f8d888a98c61d42ca",
-      "repo_file": "assets/vehicle/nasa_kepler_a/nasa_kepler_a_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kepler_a/nasa_kepler_a_vr.glb"
+      "checksum": "61bd191836df9fc42124a32aaf22afe3f8bb8a400f41e31f8d888a98c61d42ca"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 8,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "ea7eb105f55bf1b55464e5474143c864829d224415486a6f33cfea28a95edebc",
-      "repo_file": "assets/vehicle/nasa_kepler_a/nasa_kepler_a_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kepler_a/nasa_kepler_a_web.glb"
+      "checksum": "ea7eb105f55bf1b55464e5474143c864829d224415486a6f33cfea28a95edebc"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "2c13eba989dbc66d9c6c42236f4761150cb7054e18ddefba19a1a1423bdfcb69",
-      "repo_file": "assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_collision.glb"
+      "checksum": "2c13eba989dbc66d9c6c42236f4761150cb7054e18ddefba19a1a1423bdfcb69"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "3006064484d15729da46b1b86732bd0366780f7d47ce69b097ddc50637dde051",
-      "repo_file": "assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_vr.glb"
+      "checksum": "3006064484d15729da46b1b86732bd0366780f7d47ce69b097ddc50637dde051"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1bc1759be96b3fd9f811f13f8806b10aa4a09c27e20912b7fd86b9e299d3b72f",
-      "repo_file": "assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cygnus_loop_supernova/nasa_cygnus_loop_supernova_web.glb"
+      "checksum": "1bc1759be96b3fd9f811f13f8806b10aa4a09c27e20912b7fd86b9e299d3b72f"
     }
   }
 }

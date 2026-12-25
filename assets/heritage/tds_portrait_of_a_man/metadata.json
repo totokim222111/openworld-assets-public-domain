@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "efe39ee1b39ac10f2bb69d0b448d7807447d196838c7692b3a1b220d9766e5af",
-      "repo_file": "assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_collision.glb"
+      "checksum": "efe39ee1b39ac10f2bb69d0b448d7807447d196838c7692b3a1b220d9766e5af"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "788eaa4289d48f5666039e3575f4f5b418cdd476d9a797530a1e16172e8bd641",
-      "repo_file": "assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_vr.glb"
+      "checksum": "788eaa4289d48f5666039e3575f4f5b418cdd476d9a797530a1e16172e8bd641"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d2672cdc25ed32431d718c558e14d590c17276a0d3b4fbb78e7340819ffcc49f",
-      "repo_file": "assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_portrait_of_a_man/tds_portrait_of_a_man_web.glb"
+      "checksum": "d2672cdc25ed32431d718c558e14d590c17276a0d3b4fbb78e7340819ffcc49f"
     }
   }
 }

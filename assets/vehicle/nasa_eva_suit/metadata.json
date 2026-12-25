@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "60445d742505e2f53fd6b57957ccb1631daca600547e7ab1e7090beb169716b4",
-      "repo_file": "assets/vehicle/nasa_eva_suit/nasa_eva_suit_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_eva_suit/nasa_eva_suit_collision.glb"
+      "checksum": "60445d742505e2f53fd6b57957ccb1631daca600547e7ab1e7090beb169716b4"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 8,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2f58eea7b53d49938edc23fd91caad2ec2b50e88ac10a7d3cf91fad23a3e5ab7",
-      "repo_file": "assets/vehicle/nasa_eva_suit/nasa_eva_suit_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_eva_suit/nasa_eva_suit_vr.glb"
+      "checksum": "2f58eea7b53d49938edc23fd91caad2ec2b50e88ac10a7d3cf91fad23a3e5ab7"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 18,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b24567ca64ce2160c9c1db033b8fe2f0231b0ba540f7bbb1f8724f4f1d095e94",
-      "repo_file": "assets/vehicle/nasa_eva_suit/nasa_eva_suit_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_eva_suit/nasa_eva_suit_web.glb"
+      "checksum": "b24567ca64ce2160c9c1db033b8fe2f0231b0ba540f7bbb1f8724f4f1d095e94"
     }
   }
 }

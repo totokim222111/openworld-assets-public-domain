@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "2d97089b05ce4e3b3298f2358b20f9ac132080092d06ea42cb00e46a78c3746b",
-      "repo_file": "assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_collision.glb"
+      "checksum": "2d97089b05ce4e3b3298f2358b20f9ac132080092d06ea42cb00e46a78c3746b"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 4,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "473afae9154fcad04488e40378c6b55f4ef68d691cf22fff3f43524620160273",
-      "repo_file": "assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_vr.glb"
+      "checksum": "473afae9154fcad04488e40378c6b55f4ef68d691cf22fff3f43524620160273"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "b5bc3e671e9012f65951c63b97c6e57474ce1d20a7a698a5dacc24bee76d9f21",
-      "repo_file": "assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_interstellar_boundary_explorer_ibex/nasa_interstellar_boundary_explorer_ibex_web.glb"
+      "checksum": "b5bc3e671e9012f65951c63b97c6e57474ce1d20a7a698a5dacc24bee76d9f21"
     }
   }
 }

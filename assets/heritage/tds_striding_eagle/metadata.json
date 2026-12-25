@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "bfa190513bc4585bcc3a4794f43a693d54c69d3470d085f19bd63b2854b34e47",
-      "repo_file": "assets/heritage/tds_striding_eagle/tds_striding_eagle_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_striding_eagle/tds_striding_eagle_collision.glb"
+      "checksum": "bfa190513bc4585bcc3a4794f43a693d54c69d3470d085f19bd63b2854b34e47"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5aa75df39330606e344f0563e4bb1fe0fa8490d74e56a66efc4e0678ac8d83a7",
-      "repo_file": "assets/heritage/tds_striding_eagle/tds_striding_eagle_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_striding_eagle/tds_striding_eagle_vr.glb"
+      "checksum": "5aa75df39330606e344f0563e4bb1fe0fa8490d74e56a66efc4e0678ac8d83a7"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "15aa0648971f960e068301b8221e226253d8bbfc19651b5be149e63edbe4a2a4",
-      "repo_file": "assets/heritage/tds_striding_eagle/tds_striding_eagle_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_striding_eagle/tds_striding_eagle_web.glb"
+      "checksum": "15aa0648971f960e068301b8221e226253d8bbfc19651b5be149e63edbe4a2a4"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "40241e7383f9bb50c2ee2568b3baf82d3ad6df6177038e0f1d1d2c1ecbc36c38",
-      "repo_file": "assets/heritage/tds_napoleon_ler/tds_napoleon_ler_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_napoleon_ler/tds_napoleon_ler_collision.glb"
+      "checksum": "40241e7383f9bb50c2ee2568b3baf82d3ad6df6177038e0f1d1d2c1ecbc36c38"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d328b11bf557c713373ca8ca3ac710f6e3911d4f7e94cad096ce83e026a98936",
-      "repo_file": "assets/heritage/tds_napoleon_ler/tds_napoleon_ler_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_napoleon_ler/tds_napoleon_ler_vr.glb"
+      "checksum": "d328b11bf557c713373ca8ca3ac710f6e3911d4f7e94cad096ce83e026a98936"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a0f07ab0f6505c7393d57b38a83e957bf7e2ad9915a3c04d3e39065651f041b8",
-      "repo_file": "assets/heritage/tds_napoleon_ler/tds_napoleon_ler_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_napoleon_ler/tds_napoleon_ler_web.glb"
+      "checksum": "a0f07ab0f6505c7393d57b38a83e957bf7e2ad9915a3c04d3e39065651f041b8"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "c495b15c3b31c0c9c533241689321c5d50027a725bfeab520389fc8c14e431b5",
-      "repo_file": "assets/vehicle/nasa_astronaut/nasa_astronaut_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_astronaut/nasa_astronaut_collision.glb"
+      "checksum": "c495b15c3b31c0c9c533241689321c5d50027a725bfeab520389fc8c14e431b5"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 2,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "5d8e5e59ed74dea89be82179d52d8c862ce4eb86642a5d371b365cdd8b421661",
-      "repo_file": "assets/vehicle/nasa_astronaut/nasa_astronaut_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_astronaut/nasa_astronaut_vr.glb"
+      "checksum": "5d8e5e59ed74dea89be82179d52d8c862ce4eb86642a5d371b365cdd8b421661"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 2,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "20fdc94e6ae8d9bf90e64fe4c19269ce2c66955cf8f4049311dcf74261ae53cb",
-      "repo_file": "assets/vehicle/nasa_astronaut/nasa_astronaut_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_astronaut/nasa_astronaut_web.glb"
+      "checksum": "20fdc94e6ae8d9bf90e64fe4c19269ce2c66955cf8f4049311dcf74261ae53cb"
     }
   }
 }

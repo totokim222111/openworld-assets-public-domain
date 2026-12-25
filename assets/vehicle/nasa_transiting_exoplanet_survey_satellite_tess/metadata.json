@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "bef6b76be71a65eb47bfc099809aff02d82e4a441486dad214437b8467fa2e79",
-      "repo_file": "assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_collision.glb"
+      "checksum": "bef6b76be71a65eb47bfc099809aff02d82e4a441486dad214437b8467fa2e79"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 9,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "51b24ad2295de4855a6ff962f667e6e71ceacf2e85f8e5939a8ac1fb3597ca66",
-      "repo_file": "assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_vr.glb"
+      "checksum": "51b24ad2295de4855a6ff962f667e6e71ceacf2e85f8e5939a8ac1fb3597ca66"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 14,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e59afa2ee9019bf56bfb57af41380461a52fa6425592e224441f16f8b8b1406a",
-      "repo_file": "assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_transiting_exoplanet_survey_satellite_tess/nasa_transiting_exoplanet_survey_satellite_tess_web.glb"
+      "checksum": "e59afa2ee9019bf56bfb57af41380461a52fa6425592e224441f16f8b8b1406a"
     }
   }
 }

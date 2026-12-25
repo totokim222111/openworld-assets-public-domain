@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ea2b692f11336d732cff9857d76addcc7c0d7f7405243976ab7f7b207e3c0278",
-      "repo_file": "assets/vehicle/nasa_orbiter_docking_system/nasa_orbiter_docking_system_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbiter_docking_system/nasa_orbiter_docking_system_collision.glb"
+      "checksum": "ea2b692f11336d732cff9857d76addcc7c0d7f7405243976ab7f7b207e3c0278"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 4,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "1afb35b5189a042abdeec8dd00d75ae19d99abc1d010ef92b24fddf22e27931e",
-      "repo_file": "assets/vehicle/nasa_orbiter_docking_system/nasa_orbiter_docking_system_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbiter_docking_system/nasa_orbiter_docking_system_vr.glb"
+      "checksum": "1afb35b5189a042abdeec8dd00d75ae19d99abc1d010ef92b24fddf22e27931e"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 4,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "3edb5257c1fa85ac6301b6aa4a147b2648237e184cf023c9ccedf583f4c13bab",
-      "repo_file": "assets/vehicle/nasa_orbiter_docking_system/nasa_orbiter_docking_system_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbiter_docking_system/nasa_orbiter_docking_system_web.glb"
+      "checksum": "3edb5257c1fa85ac6301b6aa4a147b2648237e184cf023c9ccedf583f4c13bab"
     }
   }
 }

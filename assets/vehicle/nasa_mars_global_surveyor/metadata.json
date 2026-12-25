@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "3ad9b56f6df27d037317dc601f4114971b04abfa94543f1c04b3d0c7b78e04c6",
-      "repo_file": "assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_collision.glb"
+      "checksum": "3ad9b56f6df27d037317dc601f4114971b04abfa94543f1c04b3d0c7b78e04c6"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 7,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "12e24f0e97b407632495a1002a09af91d4628b0428ec72da0263cc85974c92b7",
-      "repo_file": "assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_vr.glb"
+      "checksum": "12e24f0e97b407632495a1002a09af91d4628b0428ec72da0263cc85974c92b7"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 8,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "f531d0255d264df7621a8ce9c49700cb26c233c2851fe33e91b652faa5b61a0a",
-      "repo_file": "assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor/nasa_mars_global_surveyor_web.glb"
+      "checksum": "f531d0255d264df7621a8ce9c49700cb26c233c2851fe33e91b652faa5b61a0a"
     }
   }
 }

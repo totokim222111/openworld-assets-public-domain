@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "281a5f27ad27b32a556eb76b5b8bf292a623d0abf79ccb68e7a7937d5763ccf5",
-      "repo_file": "assets/heritage/tds_triton/tds_triton_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_triton/tds_triton_collision.glb"
+      "checksum": "281a5f27ad27b32a556eb76b5b8bf292a623d0abf79ccb68e7a7937d5763ccf5"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e6addda429f134c5def4fcc00c91b0e7c49d19253c2cb28f059043b2d2fb0d89",
-      "repo_file": "assets/heritage/tds_triton/tds_triton_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_triton/tds_triton_vr.glb"
+      "checksum": "e6addda429f134c5def4fcc00c91b0e7c49d19253c2cb28f059043b2d2fb0d89"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "cb0f041ac6494ccc2bc89d11cf2c7f89ee41386d965f3fdb4236721dbb5a7788",
-      "repo_file": "assets/heritage/tds_triton/tds_triton_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_triton/tds_triton_web.glb"
+      "checksum": "cb0f041ac6494ccc2bc89d11cf2c7f89ee41386d965f3fdb4236721dbb5a7788"
     }
   }
 }

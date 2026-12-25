@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "87b91366ae983869a3a7169fcf210795d4060a346a14173b02122c20b1ea7cf3",
-      "repo_file": "assets/heritage/tds_sleeping_venus/tds_sleeping_venus_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_venus/tds_sleeping_venus_collision.glb"
+      "checksum": "87b91366ae983869a3a7169fcf210795d4060a346a14173b02122c20b1ea7cf3"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "8efc2284d855facc2cfd4d5fd2822246692a57e72c99b42b2bbcb6ff196c5eb5",
-      "repo_file": "assets/heritage/tds_sleeping_venus/tds_sleeping_venus_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_venus/tds_sleeping_venus_vr.glb"
+      "checksum": "8efc2284d855facc2cfd4d5fd2822246692a57e72c99b42b2bbcb6ff196c5eb5"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d6874a681af49525c2ffcdbb622161a1bd964932859679ccc268353c35b9bb04",
-      "repo_file": "assets/heritage/tds_sleeping_venus/tds_sleeping_venus_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_venus/tds_sleeping_venus_web.glb"
+      "checksum": "d6874a681af49525c2ffcdbb622161a1bd964932859679ccc268353c35b9bb04"
     }
   }
 }

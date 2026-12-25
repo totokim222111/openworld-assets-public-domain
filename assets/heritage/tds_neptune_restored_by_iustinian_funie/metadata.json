@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "090aecc332d05ae6efa18a21df68413cb7839757799ada53c3a0925d1c714599",
-      "repo_file": "assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_collision.glb"
+      "checksum": "090aecc332d05ae6efa18a21df68413cb7839757799ada53c3a0925d1c714599"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e75c932e2a19aa3fc13fae5979df7e91e8dc9a80b71501ac358a1d7c0a5c09e3",
-      "repo_file": "assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_vr.glb"
+      "checksum": "e75c932e2a19aa3fc13fae5979df7e91e8dc9a80b71501ac358a1d7c0a5c09e3"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "0a7d7b66f5dd07eb5c69984eeb3ba890ff652c8f1dadd29f06210b58b0963991",
-      "repo_file": "assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune_restored_by_iustinian_funie/tds_neptune_restored_by_iustinian_funie_web.glb"
+      "checksum": "0a7d7b66f5dd07eb5c69984eeb3ba890ff652c8f1dadd29f06210b58b0963991"
     }
   }
 }

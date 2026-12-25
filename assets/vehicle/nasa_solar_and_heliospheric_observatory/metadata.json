@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "7681ba4145ef151562d3d90f37db63b455638f3392fcd5801191ed492e4490d1",
-      "repo_file": "assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_collision.glb"
+      "checksum": "7681ba4145ef151562d3d90f37db63b455638f3392fcd5801191ed492e4490d1"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 20,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "3ee2cf27bb04dc7314f729d45e25354523abe723b218911540558cd56e591de4",
-      "repo_file": "assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_vr.glb"
+      "checksum": "3ee2cf27bb04dc7314f729d45e25354523abe723b218911540558cd56e591de4"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 31,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "54a606b1163d01b938e0f18a1fff0cdca29d05caa7ade620de2e0fff77ee6cad",
-      "repo_file": "assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_and_heliospheric_observatory/nasa_solar_and_heliospheric_observatory_web.glb"
+      "checksum": "54a606b1163d01b938e0f18a1fff0cdca29d05caa7ade620de2e0fff77ee6cad"
     }
   }
 }

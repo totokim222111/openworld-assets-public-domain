@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "37010723be158d9dd3ae6fb850280245b1bd37beb36d381d8ecc18b563f4906a",
-      "repo_file": "assets/vehicle/nasa_cassini_huygens_b/nasa_cassini_huygens_b_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassini_huygens_b/nasa_cassini_huygens_b_collision.glb"
+      "checksum": "37010723be158d9dd3ae6fb850280245b1bd37beb36d381d8ecc18b563f4906a"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "fce10e07a4ff4c7f6e7ee8bb709649556ea3bdab0b6daf21bca985d286b20f06",
-      "repo_file": "assets/vehicle/nasa_cassini_huygens_b/nasa_cassini_huygens_b_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassini_huygens_b/nasa_cassini_huygens_b_vr.glb"
+      "checksum": "fce10e07a4ff4c7f6e7ee8bb709649556ea3bdab0b6daf21bca985d286b20f06"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 306,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "59b1b4a3ea79c4bd4406c66cfe33f4703aa464ede025ae05d87a9079e5ddae09",
-      "repo_file": "assets/vehicle/nasa_cassini_huygens_b/nasa_cassini_huygens_b_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassini_huygens_b/nasa_cassini_huygens_b_web.glb"
+      "checksum": "59b1b4a3ea79c4bd4406c66cfe33f4703aa464ede025ae05d87a9079e5ddae09"
     }
   }
 }

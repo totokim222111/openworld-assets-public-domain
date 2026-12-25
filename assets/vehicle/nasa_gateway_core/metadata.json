@@ -1,0 +1,149 @@
+{
+  "asset_id": "nasa_gateway_core",
+  "name": "NASA Gateway Core",
+  "name_ko": "NASA Gateway Core 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Gateway/Gateway Core.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Gateway/Gateway Core.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gateway/Gateway%20Core.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Gateway/Gateway%20Core.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Gateway Core' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gateway/Gateway%20Core.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Gateway Core' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gateway/Gateway%20Core.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 117535,
+    "triangles": 92209,
+    "materials": 15,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -9.0686,
+        0,
+        -15.0918
+      ],
+      "max": [
+        9.0686,
+        39.1249,
+        15.0918
+      ],
+      "size": [
+        18.1373,
+        39.1249,
+        30.1837
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 66,214,552 B (92,209 tris) -> WEB 5,003,040 B (51,227 tris, meshopt) / VR 4,355,892 B (52,550 tris, 13 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2817a541047a30554dc8ecf489f82235c034ad034cfa65d75546330b1dae2e05",
+  "downloaded_at": "2026-12-25T19:52:18Z",
+  "verified_at": "2026-12-25T19:52:18Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "gateway_core"
+  ],
+  "preview_image": "assets/vehicle/nasa_gateway_core/preview.png",
+  "turntable_image": "assets/vehicle/nasa_gateway_core/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2453392,
+      "vertices": 79142,
+      "triangles": 46062,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7388d2a4b56c68b720535639b60aea5edb568f8491607f37b4fcc30df1cf9cd6"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7857732,
+      "vertices": 107407,
+      "triangles": 84337,
+      "draw_calls": 45,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2b17d736a4dc7f0c31fcaaefaa4b6eb06f968f1b39f6d82da41d78ceaeae411b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 63781416,
+      "vertices": 107407,
+      "triangles": 84337,
+      "draw_calls": 45,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a2d6dd5f70e7536417f6cad68b273192cfb251886a4f8dd635263f1cf4df8a3b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 66214552,
+      "vertices": 117535,
+      "triangles": 92209,
+      "draw_calls": 59,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2817a541047a30554dc8ecf489f82235c034ad034cfa65d75546330b1dae2e05"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4355892,
+      "vertices": 87051,
+      "triangles": 52550,
+      "draw_calls": 13,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f910ac7b30b424de7a03b52a3c7ecf4244c76a8f1ffb5808bc44ba8f80217c3c",
+      "repo_file": "assets/vehicle/nasa_gateway_core/nasa_gateway_core_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gateway_core/nasa_gateway_core_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5003040,
+      "vertices": 80332,
+      "triangles": 51227,
+      "draw_calls": 44,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f2fdf1898734a263fff70d330395c4463c8caf3abfbdf839bce507ceb2cc39ad",
+      "repo_file": "assets/vehicle/nasa_gateway_core/nasa_gateway_core_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gateway_core/nasa_gateway_core_web.glb"
+    }
+  }
+}

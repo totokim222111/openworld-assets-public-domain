@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5103e5836467ca7c3ef093724729ea28a7141e5b3d24a9a864d6ca2a3e7d4952",
-      "repo_file": "assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_collision.glb"
+      "checksum": "5103e5836467ca7c3ef093724729ea28a7141e5b3d24a9a864d6ca2a3e7d4952"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "da5aff315edf5db99a71652c8cb434e9af41ac1299e98f3e120ac5b3ae1ae48b",
-      "repo_file": "assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_vr.glb"
+      "checksum": "da5aff315edf5db99a71652c8cb434e9af41ac1299e98f3e120ac5b3ae1ae48b"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e69273b9e6f06d3259035550bbde9f39dda67e70660d7d035243b4ecfdde51dd",
-      "repo_file": "assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_haupt_johannes_des_taufers_in_einer_schu/tds_haupt_johannes_des_taufers_in_einer_schu_web.glb"
+      "checksum": "e69273b9e6f06d3259035550bbde9f39dda67e70660d7d035243b4ecfdde51dd"
     }
   }
 }

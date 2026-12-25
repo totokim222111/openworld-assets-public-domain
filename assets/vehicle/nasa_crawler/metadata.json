@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "0a469e7a1d93042b19d8ac845f71b447a94c8e37151a3c069418cdfe2d06d14d",
-      "repo_file": "assets/vehicle/nasa_crawler/nasa_crawler_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crawler/nasa_crawler_collision.glb"
+      "checksum": "0a469e7a1d93042b19d8ac845f71b447a94c8e37151a3c069418cdfe2d06d14d"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 6,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a8b6a32bfaac9aad2780cc824454e5c0319ae15dad43177a17092ceed0578667",
-      "repo_file": "assets/vehicle/nasa_crawler/nasa_crawler_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crawler/nasa_crawler_vr.glb"
+      "checksum": "a8b6a32bfaac9aad2780cc824454e5c0319ae15dad43177a17092ceed0578667"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 6,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "59307d1870b5ac5b0c27e5ef461d68ca1bff200151e6f76e8a66f28c49093a48",
-      "repo_file": "assets/vehicle/nasa_crawler/nasa_crawler_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crawler/nasa_crawler_web.glb"
+      "checksum": "59307d1870b5ac5b0c27e5ef461d68ca1bff200151e6f76e8a66f28c49093a48"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d024fcee63460567585260ad495bba94facf2c2d585a176d580b0dc1747c0d49",
-      "repo_file": "assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_collision.glb"
+      "checksum": "d024fcee63460567585260ad495bba94facf2c2d585a176d580b0dc1747c0d49"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 27,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "be7bb05e9efbbb5571a1c297ca7be43bedbaa318464c4f8c4cca6cabdfb7c87f",
-      "repo_file": "assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_vr.glb"
+      "checksum": "be7bb05e9efbbb5571a1c297ca7be43bedbaa318464c4f8c4cca6cabdfb7c87f"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 31,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "de111c2579ee54aaae4ae0d57ff6487ef93164ca3af397f013d646cdbdd5a391",
-      "repo_file": "assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_systems_loral_ssl_1300/nasa_space_systems_loral_ssl_1300_web.glb"
+      "checksum": "de111c2579ee54aaae4ae0d57ff6487ef93164ca3af397f013d646cdbdd5a391"
     }
   }
 }

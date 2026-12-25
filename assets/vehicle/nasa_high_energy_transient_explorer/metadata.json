@@ -1,0 +1,149 @@
+{
+  "asset_id": "nasa_high_energy_transient_explorer",
+  "name": "NASA High Energy Transient Explorer",
+  "name_ko": "NASA High Energy Transient Explorer 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/High Energy Transient Explorer/High Energy Transient Explorer.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/High Energy Transient Explorer/High Energy Transient Explorer.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/High%20Energy%20Transient%20Explorer/High%20Energy%20Transient%20Explorer.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/High%20Energy%20Transient%20Explorer/High%20Energy%20Transient%20Explorer.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA High Energy Transient Explorer' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/High%20Energy%20Transient%20Explorer/High%20Energy%20Transient%20Explorer.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA High Energy Transient Explorer' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/High%20Energy%20Transient%20Explorer/High%20Energy%20Transient%20Explorer.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13356,
+    "triangles": 4452,
+    "materials": 23,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5375,
+        0,
+        -0.778
+      ],
+      "max": [
+        0.5375,
+        1.0177,
+        0.778
+      ],
+      "size": [
+        1.0751,
+        1.0177,
+        1.556
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 61,836 B (4,452 tris) -> WEB 105,792 B (4,452 tris, meshopt) / VR 96,148 B (4,452 tris, 11 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f514f7cff65c0d4d565408b3f6ba113c4a3b97321a3fe770c89f67820e83922c",
+  "downloaded_at": "2026-12-25T19:52:25Z",
+  "verified_at": "2026-12-25T19:52:25Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "high_energy_transient_explorer"
+  ],
+  "preview_image": "assets/vehicle/nasa_high_energy_transient_explorer/preview.png",
+  "turntable_image": "assets/vehicle/nasa_high_energy_transient_explorer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 215520,
+      "vertices": 7891,
+      "triangles": 4174,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "efc8b81f0e07d137aa6c4246b3d26976ee5da8293a17369d9f485ff19776d4d3"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 360832,
+      "vertices": 13356,
+      "triangles": 4452,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8f85b354b664218c80cae55550363426401d4e517ce3621b9b54bbbebe2623ab"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 360832,
+      "vertices": 13356,
+      "triangles": 4452,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8f85b354b664218c80cae55550363426401d4e517ce3621b9b54bbbebe2623ab"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 61836,
+      "vertices": 13356,
+      "triangles": 4452,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f514f7cff65c0d4d565408b3f6ba113c4a3b97321a3fe770c89f67820e83922c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 96148,
+      "vertices": 13356,
+      "triangles": 4452,
+      "draw_calls": 11,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7f27d4113e01f5319a204a1e6e454b62ab64290b9bd5dc0ab34d0d16d1dcd220",
+      "repo_file": "assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 105792,
+      "vertices": 13356,
+      "triangles": 4452,
+      "draw_calls": 23,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7e9ffca0bc7d3dbca02cb04bb04a0b4dfef20b8dc68f2d9e0c4d1d58a388ed14",
+      "repo_file": "assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_web.glb"
+    }
+  }
+}

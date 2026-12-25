@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "eac434f1e4dd205bd7da921646d3140efdff8c5d67fb11c170d1a5f23a84fe63",
-      "repo_file": "assets/vehicle/nasa_juno_b/nasa_juno_b_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_juno_b/nasa_juno_b_collision.glb"
+      "checksum": "eac434f1e4dd205bd7da921646d3140efdff8c5d67fb11c170d1a5f23a84fe63"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 23,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "be40218d7c3c5423e945258fce7e53563f2230c0d05015e017cc74777a178d98",
-      "repo_file": "assets/vehicle/nasa_juno_b/nasa_juno_b_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_juno_b/nasa_juno_b_vr.glb"
+      "checksum": "be40218d7c3c5423e945258fce7e53563f2230c0d05015e017cc74777a178d98"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 24,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "0ad1e7d30b9ac186b8e006725199580f220d00f3198321dea3553032ccfe93ce",
-      "repo_file": "assets/vehicle/nasa_juno_b/nasa_juno_b_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_juno_b/nasa_juno_b_web.glb"
+      "checksum": "0ad1e7d30b9ac186b8e006725199580f220d00f3198321dea3553032ccfe93ce"
     }
   }
 }

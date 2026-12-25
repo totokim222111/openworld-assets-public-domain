@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "4a9d2fb57c7ec9493a182f7f97ca11b8a486ddf096ca3624ad137adee781ef35",
-      "repo_file": "assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_collision.glb"
+      "checksum": "4a9d2fb57c7ec9493a182f7f97ca11b8a486ddf096ca3624ad137adee781ef35"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 14,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "45b5843190c151e676ed7be35a28ad47832bd5dc52a37de6da4c33347dfd5637",
-      "repo_file": "assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_vr.glb"
+      "checksum": "45b5843190c151e676ed7be35a28ad47832bd5dc52a37de6da4c33347dfd5637"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 28,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ad2066622c0371ba1ab44ecd06ec02661860f0b8dd1b474fccea1c6a387a1a61",
-      "repo_file": "assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_far_ultraviolet_spectroscopic_explorer/nasa_far_ultraviolet_spectroscopic_explorer_web.glb"
+      "checksum": "ad2066622c0371ba1ab44ecd06ec02661860f0b8dd1b474fccea1c6a387a1a61"
     }
   }
 }

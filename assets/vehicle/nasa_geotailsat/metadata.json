@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "3bc136dc5ded91ffc46549e5dc80d9cce79e46d18c76e5c603067f5d57044e5e",
-      "repo_file": "assets/vehicle/nasa_geotailsat/nasa_geotailsat_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geotailsat/nasa_geotailsat_collision.glb"
+      "checksum": "3bc136dc5ded91ffc46549e5dc80d9cce79e46d18c76e5c603067f5d57044e5e"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 10,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "3456442a83c39985e84d2f4ce4bb413ba68c87ed22196dde79cf6af21eaaf1fb",
-      "repo_file": "assets/vehicle/nasa_geotailsat/nasa_geotailsat_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geotailsat/nasa_geotailsat_vr.glb"
+      "checksum": "3456442a83c39985e84d2f4ce4bb413ba68c87ed22196dde79cf6af21eaaf1fb"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 12,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1be3da057cf7116efce1c5269019a0ae312116d484497fb4c7eff05c9b04d707",
-      "repo_file": "assets/vehicle/nasa_geotailsat/nasa_geotailsat_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geotailsat/nasa_geotailsat_web.glb"
+      "checksum": "1be3da057cf7116efce1c5269019a0ae312116d484497fb4c7eff05c9b04d707"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 15,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "169c5ffab89b147ef33c40d53a051f38bd519dffa25180cc51b124f0673d37ff",
-      "repo_file": "assets/vehicle/nasa_skylab/nasa_skylab_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_skylab/nasa_skylab_collision.glb"
+      "checksum": "169c5ffab89b147ef33c40d53a051f38bd519dffa25180cc51b124f0673d37ff"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 16,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1c55d4fdb9c0999f6ec0179832813a8d359fb467981aa4fb4e7f776a56f084f6",
-      "repo_file": "assets/vehicle/nasa_skylab/nasa_skylab_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_skylab/nasa_skylab_vr.glb"
+      "checksum": "1c55d4fdb9c0999f6ec0179832813a8d359fb467981aa4fb4e7f776a56f084f6"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 16,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b5c115466eca8f834eb9f52cde5a60421e6b39b177472b9a8d5490a292e8daec",
-      "repo_file": "assets/vehicle/nasa_skylab/nasa_skylab_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_skylab/nasa_skylab_web.glb"
+      "checksum": "b5c115466eca8f834eb9f52cde5a60421e6b39b177472b9a8d5490a292e8daec"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5f38c5ee35356920801b4f76586ea0d7d65abaf731551d031ce5d466c5cc28cf",
-      "repo_file": "assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_collision.glb"
+      "checksum": "5f38c5ee35356920801b4f76586ea0d7d65abaf731551d031ce5d466c5cc28cf"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 38,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "af39e4dedd90338a22e3c84a32213592373b7747737f746e67431262c7995443",
-      "repo_file": "assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_vr.glb"
+      "checksum": "af39e4dedd90338a22e3c84a32213592373b7747737f746e67431262c7995443"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 61,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "4510e1ac3fb69e77a141baad57d089f23ad507e2c4a27e34397e4328c1d778eb",
-      "repo_file": "assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wilkinson_microwave_anisotropy_probe_wmap/nasa_wilkinson_microwave_anisotropy_probe_wmap_web.glb"
+      "checksum": "4510e1ac3fb69e77a141baad57d089f23ad507e2c4a27e34397e4328c1d778eb"
     }
   }
 }

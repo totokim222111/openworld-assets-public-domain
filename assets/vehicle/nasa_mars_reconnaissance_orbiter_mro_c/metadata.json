@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "0639758f7b01a446ffdc08ed2bdfc67a2e265de3b3987916eb46116c3636978b",
-      "repo_file": "assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_c/nasa_mars_reconnaissance_orbiter_mro_c_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_c/nasa_mars_reconnaissance_orbiter_mro_c_collision.glb"
+      "checksum": "0639758f7b01a446ffdc08ed2bdfc67a2e265de3b3987916eb46116c3636978b"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "b0bfdab49e716786e3b3c41baf1024906760ecf48ea9bc6998e9cf5ec4fafa90",
-      "repo_file": "assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_c/nasa_mars_reconnaissance_orbiter_mro_c_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_c/nasa_mars_reconnaissance_orbiter_mro_c_vr.glb"
+      "checksum": "b0bfdab49e716786e3b3c41baf1024906760ecf48ea9bc6998e9cf5ec4fafa90"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 7,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "cddb9a247f5c5550def4b21fa6438c664b38bbf998e732677c781405be3c48a5",
-      "repo_file": "assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_c/nasa_mars_reconnaissance_orbiter_mro_c_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_reconnaissance_orbiter_mro_c/nasa_mars_reconnaissance_orbiter_mro_c_web.glb"
+      "checksum": "cddb9a247f5c5550def4b21fa6438c664b38bbf998e732677c781405be3c48a5"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "56edac7ede5d5a7b662265bb7c24b36518132f32eb2a618bfaa5a282fe8e0c81",
-      "repo_file": "assets/vehicle/nasa_time_history_of_events_and_macroscale_inte/nasa_time_history_of_events_and_macroscale_inte_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_time_history_of_events_and_macroscale_inte/nasa_time_history_of_events_and_macroscale_inte_collision.glb"
+      "checksum": "56edac7ede5d5a7b662265bb7c24b36518132f32eb2a618bfaa5a282fe8e0c81"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 3,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "c797be74babc69cd4a8467d941a15885d53c504f3c67872898c596e826b7cc1e",
-      "repo_file": "assets/vehicle/nasa_time_history_of_events_and_macroscale_inte/nasa_time_history_of_events_and_macroscale_inte_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_time_history_of_events_and_macroscale_inte/nasa_time_history_of_events_and_macroscale_inte_vr.glb"
+      "checksum": "c797be74babc69cd4a8467d941a15885d53c504f3c67872898c596e826b7cc1e"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 4,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "406083c71812f3b6dd529917fcace49acfd575e51957777b4a58ab21ef782b39",
-      "repo_file": "assets/vehicle/nasa_time_history_of_events_and_macroscale_inte/nasa_time_history_of_events_and_macroscale_inte_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_time_history_of_events_and_macroscale_inte/nasa_time_history_of_events_and_macroscale_inte_web.glb"
+      "checksum": "406083c71812f3b6dd529917fcace49acfd575e51957777b4a58ab21ef782b39"
     }
   }
 }

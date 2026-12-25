@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "02edbb299d4fbada17f64ecaf24882ba921aa88fc645cdd3851493907900472a",
-      "repo_file": "assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_collision.glb"
+      "checksum": "02edbb299d4fbada17f64ecaf24882ba921aa88fc645cdd3851493907900472a"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 21,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6bfcd5dfc08d5405556bd1cfbe0d7f791e04e87fdfb65e4eeb93d4e4c0a026b0",
-      "repo_file": "assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_vr.glb"
+      "checksum": "6bfcd5dfc08d5405556bd1cfbe0d7f791e04e87fdfb65e4eeb93d4e4c0a026b0"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 23,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2d49af47dec3113966bca1fcb465dc1827dc34491986d82fb0599c9155882413",
-      "repo_file": "assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbiting_carbon_observatory_oco_2/nasa_orbiting_carbon_observatory_oco_2_web.glb"
+      "checksum": "2d49af47dec3113966bca1fcb465dc1827dc34491986d82fb0599c9155882413"
     }
   }
 }

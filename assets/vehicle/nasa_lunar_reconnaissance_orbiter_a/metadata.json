@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5e8c0e3e6f204b6cee310bd411f867e8caedac6b47be0a6226da652e6e5d327c",
-      "repo_file": "assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_collision.glb"
+      "checksum": "5e8c0e3e6f204b6cee310bd411f867e8caedac6b47be0a6226da652e6e5d327c"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 28,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a8331427e444c9ebd09b5108d4970ff7c8062357ab84b1ef47360a6bf5f6fbab",
-      "repo_file": "assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_vr.glb"
+      "checksum": "a8331427e444c9ebd09b5108d4970ff7c8062357ab84b1ef47360a6bf5f6fbab"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 55,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6fef26c8807dadef40c4d2a774bac47c4bea54db82080e08539f7467e64a9458",
-      "repo_file": "assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_reconnaissance_orbiter_a/nasa_lunar_reconnaissance_orbiter_a_web.glb"
+      "checksum": "6fef26c8807dadef40c4d2a774bac47c4bea54db82080e08539f7467e64a9458"
     }
   }
 }

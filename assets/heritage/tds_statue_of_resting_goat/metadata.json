@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "529fc6c2f6a99365f60bae0b662ce53841562c81f55c28cd8e5da7decf95f060",
-      "repo_file": "assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_collision.glb"
+      "checksum": "529fc6c2f6a99365f60bae0b662ce53841562c81f55c28cd8e5da7decf95f060"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5c0f8ccea361e0538eb40f32505e5341619fedc1e8cb4204e3800cc178acad58",
-      "repo_file": "assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_vr.glb"
+      "checksum": "5c0f8ccea361e0538eb40f32505e5341619fedc1e8cb4204e3800cc178acad58"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5a3b94eaf15305a25cf4e745dbfe4b8eddbacb109508aacf55bb0dec330db2d7",
-      "repo_file": "assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_statue_of_resting_goat/tds_statue_of_resting_goat_web.glb"
+      "checksum": "5a3b94eaf15305a25cf4e745dbfe4b8eddbacb109508aacf55bb0dec330db2d7"
     }
   }
 }

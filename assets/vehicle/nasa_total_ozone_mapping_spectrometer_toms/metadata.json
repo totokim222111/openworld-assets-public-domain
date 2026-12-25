@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "a0db673b83ec804a90b121e1f96171586ae9b4f467fc9b9261ea5ead77f51ada",
-      "repo_file": "assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_collision.glb"
+      "checksum": "a0db673b83ec804a90b121e1f96171586ae9b4f467fc9b9261ea5ead77f51ada"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 12,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e608e248dc66ad9479df51fca5e0809d202a94ee1037e95ad22a573a78587032",
-      "repo_file": "assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_vr.glb"
+      "checksum": "e608e248dc66ad9479df51fca5e0809d202a94ee1037e95ad22a573a78587032"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 14,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "f8fcaaa42d2e4f01f0f6a92578a9131f2c98eeaf2f2343dd1bce4940c37b4d2a",
-      "repo_file": "assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_total_ozone_mapping_spectrometer_toms/nasa_total_ozone_mapping_spectrometer_toms_web.glb"
+      "checksum": "f8fcaaa42d2e4f01f0f6a92578a9131f2c98eeaf2f2343dd1bce4940c37b4d2a"
     }
   }
 }

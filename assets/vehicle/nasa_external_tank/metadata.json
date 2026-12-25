@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5dcabc460d7646866384a532fe8657e04b23b552fc9883931854fccf6132668d",
-      "repo_file": "assets/vehicle/nasa_external_tank/nasa_external_tank_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_external_tank/nasa_external_tank_collision.glb"
+      "checksum": "5dcabc460d7646866384a532fe8657e04b23b552fc9883931854fccf6132668d"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 9,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "aef421a3b780945d0dafb0639be3f9e420bcf8d0e510c1c82130c1a315f670c3",
-      "repo_file": "assets/vehicle/nasa_external_tank/nasa_external_tank_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_external_tank/nasa_external_tank_vr.glb"
+      "checksum": "aef421a3b780945d0dafb0639be3f9e420bcf8d0e510c1c82130c1a315f670c3"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 24,
       "texture_max_res": 2048,
       "compression": "meshopt",
-      "checksum": "1be6d6d36cc7abf78e9e960b12eaa67f0f25de0768a4268be19b1182b2347992",
-      "repo_file": "assets/vehicle/nasa_external_tank/nasa_external_tank_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_external_tank/nasa_external_tank_web.glb"
+      "checksum": "1be6d6d36cc7abf78e9e960b12eaa67f0f25de0768a4268be19b1182b2347992"
     }
   }
 }

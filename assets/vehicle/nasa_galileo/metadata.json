@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "87537a7e31d855a77f6c824dfc0d2b528dc1ae577d96445392b6fb1e246d8e1d",
-      "repo_file": "assets/vehicle/nasa_galileo/nasa_galileo_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_galileo/nasa_galileo_collision.glb"
+      "checksum": "87537a7e31d855a77f6c824dfc0d2b528dc1ae577d96445392b6fb1e246d8e1d"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 4,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "01573813cbdc8126069ac68adafcdf1566809cf23e3181ee441559efb34c7d47",
-      "repo_file": "assets/vehicle/nasa_galileo/nasa_galileo_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_galileo/nasa_galileo_vr.glb"
+      "checksum": "01573813cbdc8126069ac68adafcdf1566809cf23e3181ee441559efb34c7d47"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 58,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "c203732f4f1890c6c08efd08921e28fbb8c42e0ff7738b6d4c4d3640d98f1f21",
-      "repo_file": "assets/vehicle/nasa_galileo/nasa_galileo_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_galileo/nasa_galileo_web.glb"
+      "checksum": "c203732f4f1890c6c08efd08921e28fbb8c42e0ff7738b6d4c4d3640d98f1f21"
     }
   }
 }

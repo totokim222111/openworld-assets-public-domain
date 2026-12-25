@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "191462b5b679248fc9b652649254387dfdd05db159ce94111c97188031ca1040",
-      "repo_file": "assets/heritage/tds_glycon/tds_glycon_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_glycon/tds_glycon_collision.glb"
+      "checksum": "191462b5b679248fc9b652649254387dfdd05db159ce94111c97188031ca1040"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5925a0edc050cab0585546df629bdf19d8ee9b5dd8f6cb20021ad0b780eab67e",
-      "repo_file": "assets/heritage/tds_glycon/tds_glycon_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_glycon/tds_glycon_vr.glb"
+      "checksum": "5925a0edc050cab0585546df629bdf19d8ee9b5dd8f6cb20021ad0b780eab67e"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9b65e12f0fc06ec3ce65090c05b5039cc1bec6cc3633d29ba024e15f7ac91d65",
-      "repo_file": "assets/heritage/tds_glycon/tds_glycon_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_glycon/tds_glycon_web.glb"
+      "checksum": "9b65e12f0fc06ec3ce65090c05b5039cc1bec6cc3633d29ba024e15f7ac91d65"
     }
   }
 }

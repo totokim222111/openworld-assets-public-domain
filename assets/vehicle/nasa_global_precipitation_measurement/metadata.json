@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "1934863b0aaaef1768d29cbfe13fc2cfd5c52694dd96653e3a506dc82446d16a",
-      "repo_file": "assets/vehicle/nasa_global_precipitation_measurement/nasa_global_precipitation_measurement_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_global_precipitation_measurement/nasa_global_precipitation_measurement_collision.glb"
+      "checksum": "1934863b0aaaef1768d29cbfe13fc2cfd5c52694dd96653e3a506dc82446d16a"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 27,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "03862dea8076c146738f37a45b31a293ab02e3effb10db10de00bde726ab2058",
-      "repo_file": "assets/vehicle/nasa_global_precipitation_measurement/nasa_global_precipitation_measurement_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_global_precipitation_measurement/nasa_global_precipitation_measurement_vr.glb"
+      "checksum": "03862dea8076c146738f37a45b31a293ab02e3effb10db10de00bde726ab2058"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 48,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5635f546ae0e6b27d0e958a3b2c2d7368c0d4f4230ed80fcdb8e7a23c5a8c56c",
-      "repo_file": "assets/vehicle/nasa_global_precipitation_measurement/nasa_global_precipitation_measurement_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_global_precipitation_measurement/nasa_global_precipitation_measurement_web.glb"
+      "checksum": "5635f546ae0e6b27d0e958a3b2c2d7368c0d4f4230ed80fcdb8e7a23c5a8c56c"
     }
   }
 }

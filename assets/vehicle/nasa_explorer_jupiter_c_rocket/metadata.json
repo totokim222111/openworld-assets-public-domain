@@ -89,9 +89,7 @@
       "draw_calls": 31,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "c67dbd38fff866ae28b1fba3ed0750fba7d6966d80253078ab81b38a20617006",
-      "repo_file": "assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_collision.glb"
+      "checksum": "c67dbd38fff866ae28b1fba3ed0750fba7d6966d80253078ab81b38a20617006"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 31,
       "texture_max_res": 1000,
       "compression": "meshopt",
-      "checksum": "20ed9e59ad4343e40c928cbe70ba345b99b6420667cbadc269e87f02bfa300bc",
-      "repo_file": "assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_vr.glb"
+      "checksum": "20ed9e59ad4343e40c928cbe70ba345b99b6420667cbadc269e87f02bfa300bc"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 31,
       "texture_max_res": 1000,
       "compression": "meshopt",
-      "checksum": "558ccc64fc437a3069254b6f774ed1fd6087ad3c2cdfdfe7eb6fb477496249a4",
-      "repo_file": "assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_explorer_jupiter_c_rocket/nasa_explorer_jupiter_c_rocket_web.glb"
+      "checksum": "558ccc64fc437a3069254b6f774ed1fd6087ad3c2cdfdfe7eb6fb477496249a4"
     }
   }
 }

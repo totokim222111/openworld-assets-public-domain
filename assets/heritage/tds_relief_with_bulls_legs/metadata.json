@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "234c9a067337ede30ea6d5fea88cd1ee521d9d52b5a1280cdcf0350d6c0771e7",
-      "repo_file": "assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_collision.glb"
+      "checksum": "234c9a067337ede30ea6d5fea88cd1ee521d9d52b5a1280cdcf0350d6c0771e7"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5d665806edef95230dba7b96cbadde414cc4a86bfca7d0b6414dd17627c67624",
-      "repo_file": "assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_vr.glb"
+      "checksum": "5d665806edef95230dba7b96cbadde414cc4a86bfca7d0b6414dd17627c67624"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b685243781f4e8b9a87cb81ab31fcfd858e8d0f0ada10147452ea8daaeacf2e8",
-      "repo_file": "assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_relief_with_bulls_legs/tds_relief_with_bulls_legs_web.glb"
+      "checksum": "b685243781f4e8b9a87cb81ab31fcfd858e8d0f0ada10147452ea8daaeacf2e8"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "dabd5ac72c655ecb0dc563aeaa8feb5452bd50a50145968ced46fcae806bf478",
-      "repo_file": "assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_collision.glb"
+      "checksum": "dabd5ac72c655ecb0dc563aeaa8feb5452bd50a50145968ced46fcae806bf478"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 20,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "3447d2299f5bdde01c4f019e01dd3dcbc0d085d25d96d3ca19b12da9cfe62b5a",
-      "repo_file": "assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_vr.glb"
+      "checksum": "3447d2299f5bdde01c4f019e01dd3dcbc0d085d25d96d3ca19b12da9cfe62b5a"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 22,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "afff9b4bc29b2e4f25ef4cd79818627b5784990ba0e1066714e46453d9328891",
-      "repo_file": "assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_topex_poseidon/nasa_topex_poseidon_web.glb"
+      "checksum": "afff9b4bc29b2e4f25ef4cd79818627b5784990ba0e1066714e46453d9328891"
     }
   }
 }

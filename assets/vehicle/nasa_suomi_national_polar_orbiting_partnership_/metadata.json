@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "e58d0f936673c42432bbcf2687f18c5e86b42595a7c66a7ba7f5574c4c1f055d",
-      "repo_file": "assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__collision.glb"
+      "checksum": "e58d0f936673c42432bbcf2687f18c5e86b42595a7c66a7ba7f5574c4c1f055d"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "270b68376ad39eea8cd31440339b79438b5161ea82e3b0071ea2e39da90af624",
-      "repo_file": "assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__vr.glb"
+      "checksum": "270b68376ad39eea8cd31440339b79438b5161ea82e3b0071ea2e39da90af624"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 6,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "da3cd8607f0aedfcf0fdc9b58f78b9ea0af5f6cfe52f198f2b75904a29206499",
-      "repo_file": "assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suomi_national_polar_orbiting_partnership_/nasa_suomi_national_polar_orbiting_partnership__web.glb"
+      "checksum": "da3cd8607f0aedfcf0fdc9b58f78b9ea0af5f6cfe52f198f2b75904a29206499"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "7430913c47f0478bcce8030d9ca4e96515072742ac8be5bb38484aa26729d256",
-      "repo_file": "assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_collision.glb"
+      "checksum": "7430913c47f0478bcce8030d9ca4e96515072742ac8be5bb38484aa26729d256"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 26,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "63412bc0cb29d47a1e3927465d39b8d13c0d90289a884ab9c8b1db9b5c458591",
-      "repo_file": "assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_vr.glb"
+      "checksum": "63412bc0cb29d47a1e3927465d39b8d13c0d90289a884ab9c8b1db9b5c458591"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 36,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "873b31efa07f2ee2c1dd953ebeac85ace4cf83f9fe9ff2143dcefc0e18621054",
-      "repo_file": "assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nancy_grace_roman_space_telescope_a/nasa_nancy_grace_roman_space_telescope_a_web.glb"
+      "checksum": "873b31efa07f2ee2c1dd953ebeac85ace4cf83f9fe9ff2143dcefc0e18621054"
     }
   }
 }

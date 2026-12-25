@@ -89,9 +89,7 @@
       "draw_calls": 2,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "da4a32eb4b9be17b8be3e99283ff099371f5e993ad0553ff130b652b76673889",
-      "repo_file": "assets/vehicle/nasa_radome/nasa_radome_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radome/nasa_radome_collision.glb"
+      "checksum": "da4a32eb4b9be17b8be3e99283ff099371f5e993ad0553ff130b652b76673889"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 2,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "f7a3d2abda6e3fc9347ceeed98ef0f73ede8112e41c382c74e500a2fd62ce4ee",
-      "repo_file": "assets/vehicle/nasa_radome/nasa_radome_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radome/nasa_radome_vr.glb"
+      "checksum": "f7a3d2abda6e3fc9347ceeed98ef0f73ede8112e41c382c74e500a2fd62ce4ee"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 2,
       "texture_max_res": 1600,
       "compression": "meshopt",
-      "checksum": "edafe4d8743c95499ac58bc008890cba9e91871c6c69064f3131f4affff9e1f9",
-      "repo_file": "assets/vehicle/nasa_radome/nasa_radome_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radome/nasa_radome_web.glb"
+      "checksum": "edafe4d8743c95499ac58bc008890cba9e91871c6c69064f3131f4affff9e1f9"
     }
   }
 }

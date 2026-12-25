@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "c570bb5b7c62d32103941e9185a845c0b4645965aecd05294230f31141b24a52",
-      "repo_file": "assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_collision.glb"
+      "checksum": "c570bb5b7c62d32103941e9185a845c0b4645965aecd05294230f31141b24a52"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 11,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "141dfd1679ad375f346345be5042c3d6cc8db6572567be61b17bb0869045f0a5",
-      "repo_file": "assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_vr.glb"
+      "checksum": "141dfd1679ad375f346345be5042c3d6cc8db6572567be61b17bb0869045f0a5"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 35,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a738a513c464f952371b7457a2196733f633041eeb5aef6e5aa5903bd19533ef",
-      "repo_file": "assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hessi_rhessi/nasa_hessi_rhessi_web.glb"
+      "checksum": "a738a513c464f952371b7457a2196733f633041eeb5aef6e5aa5903bd19533ef"
     }
   }
 }

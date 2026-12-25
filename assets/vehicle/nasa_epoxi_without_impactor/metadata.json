@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "2d039fa86d01c4bba403d3db5a624483e745b0bdd73f76c50866ee74d81dc803",
-      "repo_file": "assets/vehicle/nasa_epoxi_without_impactor/nasa_epoxi_without_impactor_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_epoxi_without_impactor/nasa_epoxi_without_impactor_collision.glb"
+      "checksum": "2d039fa86d01c4bba403d3db5a624483e745b0bdd73f76c50866ee74d81dc803"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 7,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "e60ea2aa9045d60337f12cd0eebbbdec7edd93bef3001c240b7be9f4fa92bd39",
-      "repo_file": "assets/vehicle/nasa_epoxi_without_impactor/nasa_epoxi_without_impactor_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_epoxi_without_impactor/nasa_epoxi_without_impactor_vr.glb"
+      "checksum": "e60ea2aa9045d60337f12cd0eebbbdec7edd93bef3001c240b7be9f4fa92bd39"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 7,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "b9f29046dcc8f0e8ee5d2b94236660f322b8513044f123e5422bbf75be4e30b4",
-      "repo_file": "assets/vehicle/nasa_epoxi_without_impactor/nasa_epoxi_without_impactor_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_epoxi_without_impactor/nasa_epoxi_without_impactor_web.glb"
+      "checksum": "b9f29046dcc8f0e8ee5d2b94236660f322b8513044f123e5422bbf75be4e30b4"
     }
   }
 }

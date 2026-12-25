@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "9f5a97f373278032d3471179993458a78e6cfc496b6f43dbb5f00221069f4782",
-      "repo_file": "assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_collision.glb"
+      "checksum": "9f5a97f373278032d3471179993458a78e6cfc496b6f43dbb5f00221069f4782"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "b3ba141e7311404447f9279715762a656957e3ae71b14e6474297992b6482adb",
-      "repo_file": "assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_vr.glb"
+      "checksum": "b3ba141e7311404447f9279715762a656957e3ae71b14e6474297992b6482adb"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 2048,
       "compression": "meshopt",
-      "checksum": "68f8bcea95fb51c7a80127eba62bacf41e0c2e092ed77b7332c8c179cbc54d3f",
-      "repo_file": "assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_z2_spacesuit/nasa_z2_spacesuit_web.glb"
+      "checksum": "68f8bcea95fb51c7a80127eba62bacf41e0c2e092ed77b7332c8c179cbc54d3f"
     }
   }
 }

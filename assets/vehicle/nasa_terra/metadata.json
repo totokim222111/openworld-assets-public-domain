@@ -1,0 +1,149 @@
+{
+  "asset_id": "nasa_terra",
+  "name": "NASA Terra",
+  "name_ko": "NASA Terra 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Terra/Terra.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Terra/Terra.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Terra/Terra.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Terra/Terra.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Terra' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Terra/Terra.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Terra' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Terra/Terra.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 333339,
+    "triangles": 117119,
+    "materials": 11,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.8109,
+        0,
+        -13.0269
+      ],
+      "max": [
+        6.8109,
+        10.2766,
+        13.0269
+      ],
+      "size": [
+        13.6218,
+        10.2766,
+        26.0538
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 2,150,600 B (117,119 tris) -> WEB 2,652,448 B (114,249 tris, meshopt) / VR 2,437,940 B (114,219 tris, 9 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8794857595f7a7d416184fe926ecb50e11bf267dbe471d1cf2728a85e8d017fa",
+  "downloaded_at": "2026-12-25T19:59:40Z",
+  "verified_at": "2026-12-25T19:59:40Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "terra"
+  ],
+  "preview_image": "assets/vehicle/nasa_terra/preview.png",
+  "turntable_image": "assets/vehicle/nasa_terra/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9310876,
+      "vertices": 330805,
+      "triangles": 114202,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d4237b03df65add87b540428bffaa05a6dc66d0a7df150c3810b7ea9b46c1291"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8719972,
+      "vertices": 333339,
+      "triangles": 117119,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1c9e3980e9228bb6bece5911e310d775206fbdd97330214b724108c2a373cbaa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8719972,
+      "vertices": 333339,
+      "triangles": 117119,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1c9e3980e9228bb6bece5911e310d775206fbdd97330214b724108c2a373cbaa"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2150600,
+      "vertices": 333339,
+      "triangles": 117119,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8794857595f7a7d416184fe926ecb50e11bf267dbe471d1cf2728a85e8d017fa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2437940,
+      "vertices": 330840,
+      "triangles": 114219,
+      "draw_calls": 9,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "45637c7288ae430a446b25430df576d19631aeb5f60ad45fa01b94e4e482893e",
+      "repo_file": "assets/vehicle/nasa_terra/nasa_terra_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_terra/nasa_terra_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2652448,
+      "vertices": 330870,
+      "triangles": 114249,
+      "draw_calls": 24,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5cbb377875876d15854e5c4b016392295dfde0a63f39b6c193dd7748584b27be",
+      "repo_file": "assets/vehicle/nasa_terra/nasa_terra_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_terra/nasa_terra_web.glb"
+    }
+  }
+}

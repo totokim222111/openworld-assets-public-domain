@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5e7e66edac46eea4c450407ae74a1e12d3303b3081f76e6a65ca1daa757d4613",
-      "repo_file": "assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_collision.glb"
+      "checksum": "5e7e66edac46eea4c450407ae74a1e12d3303b3081f76e6a65ca1daa757d4613"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 16,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2fa08d6936c240505ef3ebb9c3cd8ac057d14d8f25559f5be742949df2c2ef77",
-      "repo_file": "assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_vr.glb"
+      "checksum": "2fa08d6936c240505ef3ebb9c3cd8ac057d14d8f25559f5be742949df2c2ef77"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 18,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "955dabcad3cce202050ca96b1756907dcf8106641f8098a8a5961b0b5a1af574",
-      "repo_file": "assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_2_ru_generic/nasa_cubesat_2_ru_generic_web.glb"
+      "checksum": "955dabcad3cce202050ca96b1756907dcf8106641f8098a8a5961b0b5a1af574"
     }
   }
 }

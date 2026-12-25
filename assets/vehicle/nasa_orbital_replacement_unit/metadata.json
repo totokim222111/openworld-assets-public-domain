@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "a4b46ca956c932a9e4414eff6e8167f20766030663377fc868f0c38a9474f9d0",
-      "repo_file": "assets/vehicle/nasa_orbital_replacement_unit/nasa_orbital_replacement_unit_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbital_replacement_unit/nasa_orbital_replacement_unit_collision.glb"
+      "checksum": "a4b46ca956c932a9e4414eff6e8167f20766030663377fc868f0c38a9474f9d0"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 4,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "b552eb5742636e0fb26df2f179a1eff05f016c89aa02445bdc98cf317378d9f6",
-      "repo_file": "assets/vehicle/nasa_orbital_replacement_unit/nasa_orbital_replacement_unit_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbital_replacement_unit/nasa_orbital_replacement_unit_vr.glb"
+      "checksum": "b552eb5742636e0fb26df2f179a1eff05f016c89aa02445bdc98cf317378d9f6"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 4,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "875af6420182949dfc5c73d495c1bb70dd18847a54987e6e253f8548dc3a0d3a",
-      "repo_file": "assets/vehicle/nasa_orbital_replacement_unit/nasa_orbital_replacement_unit_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orbital_replacement_unit/nasa_orbital_replacement_unit_web.glb"
+      "checksum": "875af6420182949dfc5c73d495c1bb70dd18847a54987e6e253f8548dc3a0d3a"
     }
   }
 }

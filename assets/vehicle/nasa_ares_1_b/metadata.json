@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "8a804f5a4c0ca53ba0562b14d2fb8d7970a0562c7128b245fe5c9f58bf9b5772",
-      "repo_file": "assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_collision.glb"
+      "checksum": "8a804f5a4c0ca53ba0562b14d2fb8d7970a0562c7128b245fe5c9f58bf9b5772"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 8,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "39dc30190f27bf5d5233e9519cdd72b183e4c4ab703ce0fd774bb17e32dde901",
-      "repo_file": "assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_vr.glb"
+      "checksum": "39dc30190f27bf5d5233e9519cdd72b183e4c4ab703ce0fd774bb17e32dde901"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 20,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e95ef3f577dcf7106f1cdde76b725b98a3e7d827557e594bd53c485fe354fe4b",
-      "repo_file": "assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ares_1_b/nasa_ares_1_b_web.glb"
+      "checksum": "e95ef3f577dcf7106f1cdde76b725b98a3e7d827557e594bd53c485fe354fe4b"
     }
   }
 }

@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5c439476c2fff036c97e6d040ff3bbdba74bd1f6f9852ea42a8b9d0dc3d0df2a",
-      "repo_file": "assets/vehicle/nasa_global_hawk/nasa_global_hawk_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_global_hawk/nasa_global_hawk_collision.glb"
+      "checksum": "5c439476c2fff036c97e6d040ff3bbdba74bd1f6f9852ea42a8b9d0dc3d0df2a"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 6,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "f7a31162f6fddacd870f79f8e3da2dcfca7a4811825f5f0d067ff38e6e88c66b",
-      "repo_file": "assets/vehicle/nasa_global_hawk/nasa_global_hawk_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_global_hawk/nasa_global_hawk_vr.glb"
+      "checksum": "f7a31162f6fddacd870f79f8e3da2dcfca7a4811825f5f0d067ff38e6e88c66b"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 6,
       "texture_max_res": 1768,
       "compression": "meshopt",
-      "checksum": "c3f6799f70cd187995da970f4da8f4683829c6e2ca109eabce881ad202036bbc",
-      "repo_file": "assets/vehicle/nasa_global_hawk/nasa_global_hawk_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_global_hawk/nasa_global_hawk_web.glb"
+      "checksum": "c3f6799f70cd187995da970f4da8f4683829c6e2ca109eabce881ad202036bbc"
     }
   }
 }

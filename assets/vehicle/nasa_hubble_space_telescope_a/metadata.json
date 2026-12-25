@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "7c5dd65df6a7b29b22cd215547843f5af3d8b3e015d58c95a10d14f24c008729",
-      "repo_file": "assets/vehicle/nasa_hubble_space_telescope_a/nasa_hubble_space_telescope_a_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hubble_space_telescope_a/nasa_hubble_space_telescope_a_collision.glb"
+      "checksum": "7c5dd65df6a7b29b22cd215547843f5af3d8b3e015d58c95a10d14f24c008729"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "2443691621b59ddca70b7b353f4afc4c57ac0ccef4daf3806f61bb9d9019cc2a",
-      "repo_file": "assets/vehicle/nasa_hubble_space_telescope_a/nasa_hubble_space_telescope_a_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hubble_space_telescope_a/nasa_hubble_space_telescope_a_vr.glb"
+      "checksum": "2443691621b59ddca70b7b353f4afc4c57ac0ccef4daf3806f61bb9d9019cc2a"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "f1f05d0e9418974eb504585dbc00056d17047ea8008758a3d9ba6ef85d776990",
-      "repo_file": "assets/vehicle/nasa_hubble_space_telescope_a/nasa_hubble_space_telescope_a_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hubble_space_telescope_a/nasa_hubble_space_telescope_a_web.glb"
+      "checksum": "f1f05d0e9418974eb504585dbc00056d17047ea8008758a3d9ba6ef85d776990"
     }
   }
 }

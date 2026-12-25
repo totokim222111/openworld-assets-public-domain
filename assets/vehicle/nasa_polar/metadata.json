@@ -89,9 +89,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "9409146742426b2a537577f532b283571d6aeef0d335d986f9483da1bbef594e",
-      "repo_file": "assets/vehicle/nasa_polar/nasa_polar_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_polar/nasa_polar_collision.glb"
+      "checksum": "9409146742426b2a537577f532b283571d6aeef0d335d986f9483da1bbef594e"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -131,9 +129,7 @@
       "draw_calls": 8,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "482a85522d48e3d1fed24ebbb99e89c35cb7f8f968be113b6efaafac3316e30a",
-      "repo_file": "assets/vehicle/nasa_polar/nasa_polar_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_polar/nasa_polar_vr.glb"
+      "checksum": "482a85522d48e3d1fed24ebbb99e89c35cb7f8f968be113b6efaafac3316e30a"
     },
     "WEB": {
       "format": "GLB",
@@ -143,9 +139,7 @@
       "draw_calls": 11,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6161d3319527d64ef43c514d0c4c8189a62f411c17b9eab44d46f5ff0a24ea17",
-      "repo_file": "assets/vehicle/nasa_polar/nasa_polar_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_polar/nasa_polar_web.glb"
+      "checksum": "6161d3319527d64ef43c514d0c4c8189a62f411c17b9eab44d46f5ff0a24ea17"
     }
   }
 }
