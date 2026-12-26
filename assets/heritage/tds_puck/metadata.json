@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_puck",
+  "name": "Puck",
+  "name_ko": "Puck (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Walker Art Gallery via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Walker Art Gallery).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Walker Art Gallery",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Walker Art Gallery",
+  "source_url": "https://threedscans.com/walker-art-gallery/puck/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/06/Puck-on-Toadstool_100MB.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Puck' courtesy of Walker Art Gallery / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/walker-art-gallery/puck/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Puck' courtesy of Walker Art Gallery / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/walker-art-gallery/puck/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1024092,
+    "triangles": 2048228,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -41.6543,
+        0,
+        -81.2343
+      ],
+      "max": [
+        41.6543,
+        100.9329,
+        81.2343
+      ],
+      "size": [
+        83.3086,
+        100.9329,
+        162.4685
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 78,146,888 B (2,048,228 tris) -> WEB 50,136,548 B (2,048,228 tris, meshopt) / VR 50,136,380 B (2,048,228 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d8af13c69acb497f738a132589f8223c532f7a0d1ba8b1c0f633419aed579689",
+  "downloaded_at": "2026-12-26T07:33:31Z",
+  "verified_at": "2026-12-26T07:33:31Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_puck/preview.png",
+  "turntable_image": "assets/heritage/tds_puck/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 492492,
+      "vertices": 20465,
+      "triangles": 40964,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3e27dfddf7f7c7eede780bb7d54a1ac74a80f23e97e24243fde2f4913d1715f4",
+      "repo_file": "assets/heritage/tds_puck/tds_puck_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_puck/tds_puck_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 172026436,
+      "vertices": 6143599,
+      "triangles": 2048228,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "870310247e8dceab0a8ae905a1b17cc3ce727487f00f29266bcbffc98a70a529"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 147473572,
+      "vertices": 6144684,
+      "triangles": 2048228,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0fa5a98cfca3ca98dd06cf7609df2dc62aa91ab6ba9682b0c0750965d2d77ba9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 78146888,
+      "vertices": 1024092,
+      "triangles": 2048228,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d8af13c69acb497f738a132589f8223c532f7a0d1ba8b1c0f633419aed579689"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 50136380,
+      "vertices": 6143599,
+      "triangles": 2048228,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "360045a4eb94549840ace8f34c215ff3cae4c286e1465643a18f28d4e7876964",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_puck_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 50136548,
+      "vertices": 6143599,
+      "triangles": 2048228,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e922c74fa21cabecdf47c5ceef570b643f8f501f47d3d294692fa338674fbd31",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_puck_web.glb"
+    }
+  }
+}

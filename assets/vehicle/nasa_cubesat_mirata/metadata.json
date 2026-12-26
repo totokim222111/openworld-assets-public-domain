@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "4cee9443fab1037649672655727cd37ed9fa02258c85a8bc032a4c68149bffc6"
+      "checksum": "4cee9443fab1037649672655727cd37ed9fa02258c85a8bc032a4c68149bffc6",
+      "repo_file": "assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 17,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b1c2225a2bcb3f00a4914cc43afeb8b159ce0e20c7b016b0428bdfd493ca6424"
+      "checksum": "b1c2225a2bcb3f00a4914cc43afeb8b159ce0e20c7b016b0428bdfd493ca6424",
+      "repo_file": "assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 65,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d7cd7e7cc3446542affb12af6b14c4f706fe67c5a5f4fc4bc59b6e905cc8823d"
+      "checksum": "d7cd7e7cc3446542affb12af6b14c4f706fe67c5a5f4fc4bc59b6e905cc8823d",
+      "repo_file": "assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_mirata/nasa_cubesat_mirata_web.glb"
     }
   }
 }

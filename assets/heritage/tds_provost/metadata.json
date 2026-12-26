@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_provost",
+  "name": "Provost",
+  "name_ko": "Provost (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Musee Carnavalet via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Musee Carnavalet).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Musee Carnavalet",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Musee Carnavalet",
+  "source_url": "https://threedscans.com/musee-carnavalet/provost/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Statue-Provost_1M_Poly.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Provost' courtesy of Musee Carnavalet / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-carnavalet/provost/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Provost' courtesy of Musee Carnavalet / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-carnavalet/provost/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 532170,
+    "triangles": 1064356,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0838,
+        0,
+        -0.9289
+      ],
+      "max": [
+        1.0838,
+        4.3097,
+        0.9289
+      ],
+      "size": [
+        2.1676,
+        4.3097,
+        1.8577
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 25,049,634 B (1,064,356 tris) -> WEB 25,305,808 B (1,063,824 tris, meshopt) / VR 25,305,588 B (1,063,824 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "86bee149bda9c9bb05d5f436f786e1e11e44d5b1dc3cd25615393680f4e82c6e",
+  "downloaded_at": "2026-12-26T09:21:24Z",
+  "verified_at": "2026-12-26T09:21:24Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_provost/preview.png",
+  "turntable_image": "assets/heritage/tds_provost/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 256836,
+      "vertices": 10635,
+      "triangles": 21286,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a2c1c5b2876f648cf7ff883f550f8c963e0fbab51544c4d1065f96dcc0249743",
+      "repo_file": "assets/heritage/tds_provost/tds_provost_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_provost/tds_provost_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 89265860,
+      "vertices": 3187427,
+      "triangles": 1063824,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a982d012ae84327fcadd0d4eb023373588106fd147650f7162800f2999c5746"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 76635188,
+      "vertices": 3193068,
+      "triangles": 1064356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3e7e992f3ba02cb4ee869972c58b099500f224c1bb6cc3b4fb72fb54431e7f63"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 25049634,
+      "vertices": 532170,
+      "triangles": 1064356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "86bee149bda9c9bb05d5f436f786e1e11e44d5b1dc3cd25615393680f4e82c6e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 25305588,
+      "vertices": 3187427,
+      "triangles": 1063824,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d5d5a3f8d2531a48af2bf3e72efd045c288353b6208d68448f1d16360aa743c7",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_provost_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 25305808,
+      "vertices": 3187427,
+      "triangles": 1063824,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "930b073af321255255f31d5b07bf019d56861066e18d596a7f5abb46ee619532",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_provost_web.glb"
+    }
+  }
+}

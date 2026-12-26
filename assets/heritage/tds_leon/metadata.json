@@ -1,0 +1,152 @@
+{
+  "asset_id": "tds_leon",
+  "name": "Seated Lion",
+  "name_ko": "Seated Lion (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/leon/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Lion.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Seated Lion' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/leon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Seated Lion' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/leon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 50665,
+    "triangles": 101330,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.1903,
+        0,
+        -3.0996
+      ],
+      "max": [
+        2.1903,
+        3.5,
+        3.0996
+      ],
+      "size": [
+        4.3806,
+        3.5,
+        6.1993
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,817,932 B (101,330 tris) -> WEB 2,595,232 B (101,330 tris, meshopt) / VR 2,595,048 B (101,330 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8c0cdd6c48ec5a0a5263aa4490f0194f05c20eb9c64a102579fefdda99a74ba2",
+  "downloaded_at": "2026-12-26T09:35:56Z",
+  "verified_at": "2026-12-26T09:35:56Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_leon/preview.png",
+  "turntable_image": "assets/heritage/tds_leon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25396,
+      "vertices": 1013,
+      "triangles": 2026,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "04fdf42c8f98e8c40619b033fd03e38d956f85ec88d3f48ce0e9bc6c0b551404",
+      "repo_file": "assets/heritage/tds_leon/tds_leon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_leon/tds_leon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7296896,
+      "vertices": 303990,
+      "triangles": 101330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fe119a6df5d990345c0d5c3954e5fd4153cea79390a46e4becbc5f9b35286b27"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7296896,
+      "vertices": 303990,
+      "triangles": 101330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fe119a6df5d990345c0d5c3954e5fd4153cea79390a46e4becbc5f9b35286b27"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 3817932,
+      "vertices": 50665,
+      "triangles": 101330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8c0cdd6c48ec5a0a5263aa4490f0194f05c20eb9c64a102579fefdda99a74ba2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2595048,
+      "vertices": 303990,
+      "triangles": 101330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4ae1c14141a65f97b6766d2c667eb6c7dd959ee39f42232ceecd10bdaeec34fe",
+      "repo_file": "assets/heritage/tds_leon/tds_leon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_leon/tds_leon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2595232,
+      "vertices": 303990,
+      "triangles": 101330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "32444c44260af5b8f826ad25df9f49ab6e2a5a2b4de1297daf7ab4ef4fc7157a",
+      "repo_file": "assets/heritage/tds_leon/tds_leon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_leon/tds_leon_web.glb"
+    }
+  }
+}

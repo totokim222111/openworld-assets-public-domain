@@ -1,0 +1,152 @@
+{
+  "asset_id": "tds_helmet",
+  "name": "Saxilby Memorial Helmet",
+  "name_ko": "Saxilby Memorial Helmet (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/helmet/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Saxilby_Memorial_Helmet.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Saxilby Memorial Helmet' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/helmet/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Saxilby Memorial Helmet' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/helmet/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 141037,
+    "triangles": 282090,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.4467,
+        0,
+        -1.2314
+      ],
+      "max": [
+        1.4467,
+        3.5,
+        1.2314
+      ],
+      "size": [
+        2.8935,
+        3.5,
+        2.4629
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,699,411 B (282,090 tris) -> WEB 7,128,408 B (282,086 tris, meshopt) / VR 7,128,220 B (282,086 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d9b519d90dec224f8533299eb011de05add1bc696ce1c34b16b3981092c4a30e",
+  "downloaded_at": "2026-12-26T09:36:24Z",
+  "verified_at": "2026-12-26T09:36:24Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_helmet/preview.png",
+  "turntable_image": "assets/heritage/tds_helmet/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 68724,
+      "vertices": 2810,
+      "triangles": 5640,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d9b5a113de13287716c402b5bd64646a07050ea723d19a7b4c9effec365a209c",
+      "repo_file": "assets/heritage/tds_helmet/tds_helmet_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_helmet/tds_helmet_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 20311704,
+      "vertices": 846270,
+      "triangles": 282090,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f6aae1ad98e8ed4b4ef07cc1be6bcdda0068dc7f99963ad9e4d91437b80026a4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 20311704,
+      "vertices": 846270,
+      "triangles": 282090,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f6aae1ad98e8ed4b4ef07cc1be6bcdda0068dc7f99963ad9e4d91437b80026a4"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10699411,
+      "vertices": 141037,
+      "triangles": 282090,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d9b519d90dec224f8533299eb011de05add1bc696ce1c34b16b3981092c4a30e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7128220,
+      "vertices": 846258,
+      "triangles": 282086,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f01f1a9f3e6cb832c055b85f41fb363cad36366acff689518489552fc7458035",
+      "repo_file": "assets/heritage/tds_helmet/tds_helmet_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_helmet/tds_helmet_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7128408,
+      "vertices": 846258,
+      "triangles": 282086,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fe8e2072513e83ee984fd32277a7114cb7a11952a93ce5f51fe02200b5b86ec2",
+      "repo_file": "assets/heritage/tds_helmet/tds_helmet_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_helmet/tds_helmet_web.glb"
+    }
+  }
+}

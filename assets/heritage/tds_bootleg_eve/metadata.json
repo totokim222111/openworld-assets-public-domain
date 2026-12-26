@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_bootleg_eve",
+  "name": "Bootleg Eve",
+  "name_ko": "Bootleg Eve (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/bootleg-eve/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Bootleg_Eve.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Bootleg Eve' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/bootleg-eve/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Bootleg Eve' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/bootleg-eve/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1650477,
+    "triangles": 3300962,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.8903,
+        0,
+        -100.0548
+      ],
+      "max": [
+        34.8903,
+        63.5189,
+        100.0548
+      ],
+      "size": [
+        69.7807,
+        63.5189,
+        200.1096
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 64,442,222 B (3,300,962 tris) -> WEB 82,735,656 B (3,300,962 tris, meshopt) / VR 82,735,472 B (3,300,962 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a5e0499b985aca923382e4f4d3fc6d3232dce1f591fccc923fa6c66a1f41a683",
+  "downloaded_at": "2026-12-26T08:39:16Z",
+  "verified_at": "2026-12-26T08:39:16Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_bootleg_eve/preview.png",
+  "turntable_image": "assets/heritage/tds_bootleg_eve/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 793232,
+      "vertices": 33005,
+      "triangles": 66018,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e3f917a54f0851cde967557b968006d35601e75a3651a95698da2e4c1cf533f4",
+      "repo_file": "assets/heritage/tds_bootleg_eve/tds_bootleg_eve_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bootleg_eve/tds_bootleg_eve_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 277281960,
+      "vertices": 9902880,
+      "triangles": 3300962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "91092c1b29f2927360c7b48f86b0f2acfe24f12afee83258f00ed3f0628cd6cb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 237670392,
+      "vertices": 9902886,
+      "triangles": 3300962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "651ecdead2a5d36a77516ac09b45bc6089d185ae61468d9526a3a7d2c997eff5"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 64442222,
+      "vertices": 1650477,
+      "triangles": 3300962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a5e0499b985aca923382e4f4d3fc6d3232dce1f591fccc923fa6c66a1f41a683"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 82735472,
+      "vertices": 9902880,
+      "triangles": 3300962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6a491a85a940abfa7039406922774756d2fcf348c000d6864c0ee9b913c9e9fa",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_bootleg_eve_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 82735656,
+      "vertices": 9902880,
+      "triangles": 3300962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e132e2c57612146d1e3aeb1e7d7b58a5a989ca119ecfd384f5e7a3d9615837ce",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_bootleg_eve_web.glb"
+    }
+  }
+}

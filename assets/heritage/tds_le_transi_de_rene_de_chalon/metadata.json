@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_le_transi_de_rene_de_chalon",
+  "name": "Le Transi de Rene de Chalon",
+  "name_ko": "Le Transi de Rene de Chalon (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Musee Des Monuments Francais via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Musee Des Monuments Francais).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Musee Des Monuments Francais",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Musee Des Monuments Francais",
+  "source_url": "https://threedscans.com/musee-des-monuments-francais/le-transi-de-rene-de-chalon/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Le_Transi_De_Rene_De_Chalon.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Le Transi de Rene de Chalon' courtesy of Musee Des Monuments Francais / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-des-monuments-francais/le-transi-de-rene-de-chalon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Le Transi de Rene de Chalon' courtesy of Musee Des Monuments Francais / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-des-monuments-francais/le-transi-de-rene-de-chalon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 494993,
+    "triangles": 990210,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.6187,
+        0,
+        -2.1272
+      ],
+      "max": [
+        3.6187,
+        21.8096,
+        2.1272
+      ],
+      "size": [
+        7.2373,
+        21.8096,
+        4.2545
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 18,624,758 B (990,210 tris) -> WEB 24,247,472 B (990,210 tris, meshopt) / VR 24,247,260 B (990,210 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "78834f9b9ced13daf0f211e09580b752fb118ebbfa676f63957141829622b9a1",
+  "downloaded_at": "2026-12-26T09:22:15Z",
+  "verified_at": "2026-12-26T09:22:15Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_le_transi_de_rene_de_chalon/preview.png",
+  "turntable_image": "assets/heritage/tds_le_transi_de_rene_de_chalon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 237464,
+      "vertices": 9790,
+      "triangles": 19804,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b0b2d7a10cc529bbb7fe8e8ea5b45414286db834e5399c43ef25a4c61893e38d",
+      "repo_file": "assets/heritage/tds_le_transi_de_rene_de_chalon/tds_le_transi_de_rene_de_chalon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_le_transi_de_rene_de_chalon/tds_le_transi_de_rene_de_chalon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 83179024,
+      "vertices": 2970630,
+      "triangles": 990210,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "efa00c1cd6b434f7086ee630261b13afd0e37981a308291187b25172a9306c2d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 71296336,
+      "vertices": 2970630,
+      "triangles": 990210,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7387ac8e403e7d04100caa167fa1d118ac1996bdae9d155f48a69c34ee09c91d"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 18624758,
+      "vertices": 494993,
+      "triangles": 990210,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "78834f9b9ced13daf0f211e09580b752fb118ebbfa676f63957141829622b9a1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 24247260,
+      "vertices": 2970630,
+      "triangles": 990210,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3a7f7433488d86200937a878725d1792700a25643d81faae1290c79597b7f47b",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_le_transi_de_rene_de_chalon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 24247472,
+      "vertices": 2970630,
+      "triangles": 990210,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e6e8560217d2423a1f3b17ee0d467d88b779f0546724df3a98e1d4062922798a",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_le_transi_de_rene_de_chalon_web.glb"
+    }
+  }
+}

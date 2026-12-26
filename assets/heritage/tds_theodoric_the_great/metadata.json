@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "c66b777a6b17733c7eb072b2076ad9fd44c765ddf0bae911b53bfe4d421c62ca"
+      "checksum": "c66b777a6b17733c7eb072b2076ad9fd44c765ddf0bae911b53bfe4d421c62ca",
+      "repo_file": "assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "0f726a2c0d0620fe6ecc0967ae74eb98aa6296afb5711cfea704ec80f633cb01"
+      "checksum": "0f726a2c0d0620fe6ecc0967ae74eb98aa6296afb5711cfea704ec80f633cb01",
+      "repo_file": "assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6f598a5f9e9b84d4de292261cf796b5dc1e8483cf5c58ba5c99eea5e28adb02b"
+      "checksum": "6f598a5f9e9b84d4de292261cf796b5dc1e8483cf5c58ba5c99eea5e28adb02b",
+      "repo_file": "assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_theodoric_the_great/tds_theodoric_the_great_web.glb"
     }
   }
 }

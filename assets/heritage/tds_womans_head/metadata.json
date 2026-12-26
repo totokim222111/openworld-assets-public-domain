@@ -1,0 +1,152 @@
+{
+  "asset_id": "tds_womans_head",
+  "name": "Woman’s Head",
+  "name_ko": "Woman’s Head (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/womans-head/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Womans_Head.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Woman’s Head' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/womans-head/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Woman’s Head' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/womans-head/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 173499,
+    "triangles": 346994,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.934,
+        0,
+        -1.0514
+      ],
+      "max": [
+        0.934,
+        3.5,
+        1.0514
+      ],
+      "size": [
+        1.868,
+        3.5,
+        2.1029
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,138,679 B (346,994 tris) -> WEB 8,501,084 B (346,994 tris, meshopt) / VR 8,500,896 B (346,994 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "047e7fdcbcdf49f7bdb1e9c55d746f7270a525845173f0fc2db3b1908fb5e458",
+  "downloaded_at": "2026-12-26T09:26:06Z",
+  "verified_at": "2026-12-26T09:26:06Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_womans_head/preview.png",
+  "turntable_image": "assets/heritage/tds_womans_head/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 84396,
+      "vertices": 3471,
+      "triangles": 6938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fdae03c07ffa07bb5238494b6b4fb11cfb8e16ce0899b2d035178eb0a92dc856",
+      "repo_file": "assets/heritage/tds_womans_head/tds_womans_head_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_womans_head/tds_womans_head_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 29148828,
+      "vertices": 1040982,
+      "triangles": 346994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c8a585c20385c76989bcc9793ef737c7f3d88ddbd1aca5e5c2ffed916f056a4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 24984736,
+      "vertices": 1040982,
+      "triangles": 346994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1ea72bf47f69b871a2cc44532dd4e8d1402c9ca64a4e7eb5a0ff1662ecad5f59"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 13138679,
+      "vertices": 173499,
+      "triangles": 346994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "047e7fdcbcdf49f7bdb1e9c55d746f7270a525845173f0fc2db3b1908fb5e458"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8500896,
+      "vertices": 1040982,
+      "triangles": 346994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "74fff1f9f0389f48ed8e6f0bc791416979c74dc224e45d99d2be32d4ae06c769",
+      "repo_file": "assets/heritage/tds_womans_head/tds_womans_head_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_womans_head/tds_womans_head_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8501084,
+      "vertices": 1040982,
+      "triangles": 346994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "01f16da738e14d19b46a952f3c017004e78c490b784636a289eca9b19cfc55a1",
+      "repo_file": "assets/heritage/tds_womans_head/tds_womans_head_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_womans_head/tds_womans_head_web.glb"
+    }
+  }
+}

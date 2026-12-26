@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_epicurus_and_metrodorus",
+  "name": "Double Herm with Epicurus and Metrodorus",
+  "name_ko": "Double Herm with Epicurus and Metrodorus (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Vienna via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Vienna).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Vienna",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Vienna",
+  "source_url": "https://threedscans.com/vienna/epicurus-and-metrodorus/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/DH1_Epic-and-Metro.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Double Herm with Epicurus and Metrodorus' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/epicurus-and-metrodorus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Double Herm with Epicurus and Metrodorus' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/epicurus-and-metrodorus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1046978,
+    "triangles": 2093952,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.0194,
+        0,
+        -3.0379
+      ],
+      "max": [
+        2.0194,
+        3.3118,
+        3.0379
+      ],
+      "size": [
+        4.0388,
+        3.3118,
+        6.0758
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 60,750,969 B (2,093,952 tris) -> WEB 46,117,800 B (2,092,358 tris, meshopt) / VR 46,117,596 B (2,092,358 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "42889979cae9ce7e5882f9c5d3a58c673e14d0b774e69a37db8f5ee063018021",
+  "downloaded_at": "2026-12-26T09:38:33Z",
+  "verified_at": "2026-12-26T09:38:33Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_epicurus_and_metrodorus/preview.png",
+  "turntable_image": "assets/heritage/tds_epicurus_and_metrodorus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 503964,
+      "vertices": 20941,
+      "triangles": 41878,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0d15249cc7c264296769a02dc88296641c981e7cd8f972b811ce953d653550f2",
+      "repo_file": "assets/heritage/tds_epicurus_and_metrodorus/tds_epicurus_and_metrodorus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_epicurus_and_metrodorus/tds_epicurus_and_metrodorus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 175701628,
+      "vertices": 6274654,
+      "triangles": 2092358,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "810f0b807555dd57fa7e4070b7e1757efc76e92e015203fed784d344aa952751"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 150766012,
+      "vertices": 6281856,
+      "triangles": 2093952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6f08e7a39936c52eb0f4e4636c9bc20ded78f903f3afcbf7d758f565a1f14758"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 60750969,
+      "vertices": 1046978,
+      "triangles": 2093952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "42889979cae9ce7e5882f9c5d3a58c673e14d0b774e69a37db8f5ee063018021"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 46117596,
+      "vertices": 6274654,
+      "triangles": 2092358,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5e3ff64339360f2f7c43e7f5b92ea7fbd5c87cbd31c29a006ebc785e603e324f",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_epicurus_and_metrodorus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 46117800,
+      "vertices": 6274654,
+      "triangles": 2092358,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "76bdd31f5e7157bb7ed43a7247853b15df0e4da0b8aca5ae08abd92ecbd50740",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_epicurus_and_metrodorus_web.glb"
+    }
+  }
+}

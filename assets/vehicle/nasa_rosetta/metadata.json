@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "51563334eb7a2063bb985e98d5d77771e3881d6c07d51948efdd47b6e80f76da"
+      "checksum": "51563334eb7a2063bb985e98d5d77771e3881d6c07d51948efdd47b6e80f76da",
+      "repo_file": "assets/vehicle/nasa_rosetta/nasa_rosetta_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_rosetta/nasa_rosetta_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 8,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "425a8c18dac979d06e86a2cab7697fd7e1a545f7c9279312d741d0d99c853fd8"
+      "checksum": "425a8c18dac979d06e86a2cab7697fd7e1a545f7c9279312d741d0d99c853fd8",
+      "repo_file": "assets/vehicle/nasa_rosetta/nasa_rosetta_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_rosetta/nasa_rosetta_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 20,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "7659d16499876c8a276f4a7f7c3b862cc810c623b5f641d64b1acd92bc6a91ca"
+      "checksum": "7659d16499876c8a276f4a7f7c3b862cc810c623b5f641d64b1acd92bc6a91ca",
+      "repo_file": "assets/vehicle/nasa_rosetta/nasa_rosetta_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_rosetta/nasa_rosetta_web.glb"
     }
   }
 }

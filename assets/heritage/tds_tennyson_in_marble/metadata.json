@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_tennyson_in_marble",
+  "name": "Tennyson in marble",
+  "name_ko": "Tennyson in marble (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/tennyson-in-marble/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/tennysonbustmarble2.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Tennyson in marble' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/tennyson-in-marble/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Tennyson in marble' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/tennyson-in-marble/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 225275,
+    "triangles": 450546,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0336,
+        0,
+        -0.7934
+      ],
+      "max": [
+        1.0336,
+        3.5,
+        0.7934
+      ],
+      "size": [
+        2.0673,
+        3.5,
+        1.5868
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,972,184 B (450,546 tris) -> WEB 11,080,232 B (450,546 tris, meshopt) / VR 11,080,036 B (450,546 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8918a5a17ec8ba15f4a12ed1786ca67adb3c03a2965066b3a6cf599a077584c2",
+  "downloaded_at": "2026-12-26T07:51:25Z",
+  "verified_at": "2026-12-26T07:51:25Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_tennyson_in_marble/preview.png",
+  "turntable_image": "assets/heritage/tds_tennyson_in_marble/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 109300,
+      "vertices": 4507,
+      "triangles": 9010,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6e36d5811cd173d0094915ec9e41d6b6cf82ec6982b93968c987c76d23d77a9c",
+      "repo_file": "assets/heritage/tds_tennyson_in_marble/tds_tennyson_in_marble_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_tennyson_in_marble/tds_tennyson_in_marble_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 37847176,
+      "vertices": 1351635,
+      "triangles": 450546,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b7882de0b7a19819505f7e30e35260885bf393b1312cfd243add125ed875a11a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 32440528,
+      "vertices": 1351638,
+      "triangles": 450546,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8d4e6516a42aa6ee0cad1b1af65b5fb103c5424f870ead27d0d24f4f32066ba9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 16972184,
+      "vertices": 225275,
+      "triangles": 450546,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8918a5a17ec8ba15f4a12ed1786ca67adb3c03a2965066b3a6cf599a077584c2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 11080036,
+      "vertices": 1351635,
+      "triangles": 450546,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fbbc82078283dbebc06e85ba2cdd271f9591125d3c18461fb39b6189a12788de",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_tennyson_in_marble_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 11080232,
+      "vertices": 1351635,
+      "triangles": 450546,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "93acd59a2050445d63751f3ce55e72d14bab278d7da27dd09afb59dd78d8b7f7",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_tennyson_in_marble_web.glb"
+    }
+  }
+}

@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "7c4201c56acc51da4992a9f06241e0694700a74dafdb27737d979008ba4f73de"
+      "checksum": "7c4201c56acc51da4992a9f06241e0694700a74dafdb27737d979008ba4f73de",
+      "repo_file": "assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5940fb104eb4ae060e6c8f8f5f0189b30a350ad7d0a09be444b9a7bf9dc5b217"
+      "checksum": "5940fb104eb4ae060e6c8f8f5f0189b30a350ad7d0a09be444b9a7bf9dc5b217",
+      "repo_file": "assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "df20705dcc08102be372ccf27d877437243e3bf8d44298686c7517558a86c82a"
+      "checksum": "df20705dcc08102be372ccf27d877437243e3bf8d44298686c7517558a86c82a",
+      "repo_file": "assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_jenner_vaccinating_his_own_son_against_s/tds_jenner_vaccinating_his_own_son_against_s_web.glb"
     }
   }
 }

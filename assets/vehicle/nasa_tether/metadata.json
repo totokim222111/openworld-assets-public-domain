@@ -89,7 +89,9 @@
       "draw_calls": 3,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "f404ee8821b24f4ff024d74ca58f08d4cfc7078f3ce45cbadb6ac7fece14f257"
+      "checksum": "f404ee8821b24f4ff024d74ca58f08d4cfc7078f3ce45cbadb6ac7fece14f257",
+      "repo_file": "assets/vehicle/nasa_tether/nasa_tether_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tether/nasa_tether_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 3,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d5860840c2753fed89deac0b818726ccd5be1304fcbbade5cdccb26cbe8c4fe2"
+      "checksum": "d5860840c2753fed89deac0b818726ccd5be1304fcbbade5cdccb26cbe8c4fe2",
+      "repo_file": "assets/vehicle/nasa_tether/nasa_tether_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tether/nasa_tether_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 3,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "c7545b4b0bd1c964f6aad01075a7540fe46d71fba9878be78fff661ab465ddb2"
+      "checksum": "c7545b4b0bd1c964f6aad01075a7540fe46d71fba9878be78fff661ab465ddb2",
+      "repo_file": "assets/vehicle/nasa_tether/nasa_tether_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tether/nasa_tether_web.glb"
     }
   }
 }

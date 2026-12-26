@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_child_with_goose",
+  "name": "Child With Goose",
+  "name_ko": "Child With Goose (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Institut Fur Klassische Archaologie via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Institut Fur Klassische Archaologie).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Institut Fur Klassische Archaologie",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Institut Fur Klassische Archaologie",
+  "source_url": "https://threedscans.com/institut-fur-klassische-archaologie/child-with-goose/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/05/Child_with_goose.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Child With Goose' courtesy of Institut Fur Klassische Archaologie / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/institut-fur-klassische-archaologie/child-with-goose/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Child With Goose' courtesy of Institut Fur Klassische Archaologie / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/institut-fur-klassische-archaologie/child-with-goose/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 999996,
+    "triangles": 2000012,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.5188,
+        0,
+        -3.6942
+      ],
+      "max": [
+        2.5188,
+        9.2796,
+        3.6942
+      ],
+      "size": [
+        5.0376,
+        9.2796,
+        7.3883
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 37,917,953 B (2,000,012 tris) -> WEB 48,665,284 B (2,000,008 tris, meshopt) / VR 48,665,068 B (2,000,008 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "27226b41f6e8e4b29f2a262426dd82794a3e48586c3dd4ed0bb0b9cd671a32ea",
+  "downloaded_at": "2026-12-26T07:41:46Z",
+  "verified_at": "2026-12-26T07:41:46Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_child_with_goose/preview.png",
+  "turntable_image": "assets/heritage/tds_child_with_goose/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 480972,
+      "vertices": 19988,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "223e17d286fc55e712e28156700bb9c82ed9a90c4ca4b1cea82e41af51957450",
+      "repo_file": "assets/heritage/tds_child_with_goose/tds_child_with_goose_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_child_with_goose/tds_child_with_goose_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 167999780,
+      "vertices": 5999931,
+      "triangles": 2000008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "38e2011097d4d1e52a906114f624d71b7bf0a6e7e047fe8a79ff15d4d02475e9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 144002036,
+      "vertices": 6000036,
+      "triangles": 2000012,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b0dd16c4ad3917e829c9ac0010bf67c4e52566383c42a95226034d949cfad85b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 37917953,
+      "vertices": 999996,
+      "triangles": 2000012,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "27226b41f6e8e4b29f2a262426dd82794a3e48586c3dd4ed0bb0b9cd671a32ea"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 48665068,
+      "vertices": 5999931,
+      "triangles": 2000008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b37d535ea562397814be081ef2b375fdbc779d8e41cc79e3a4293257d1bcb79e",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_child_with_goose_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 48665284,
+      "vertices": 5999931,
+      "triangles": 2000008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "75a75e02b1df4aca523f6a504839cce889b5276da8ca571e4f6a281e29d779ff",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_child_with_goose_web.glb"
+    }
+  }
+}

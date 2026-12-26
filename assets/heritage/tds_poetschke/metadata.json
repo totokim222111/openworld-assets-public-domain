@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_poetschke",
+  "name": "Bust of Johann Wolfgang von Goethe (Photosculpture)",
+  "name_ko": "Bust of Johann Wolfgang von Goethe (Photosculpture) (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Albertina via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Albertina).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Albertina",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Albertina",
+  "source_url": "https://threedscans.com/albertina/poetschke/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Poetsche_Photoskultur_Goethe.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Bust of Johann Wolfgang von Goethe (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/poetschke/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Bust of Johann Wolfgang von Goethe (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/poetschke/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1594983,
+    "triangles": 3189962,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -45.6012,
+        0,
+        -91.05
+      ],
+      "max": [
+        45.6012,
+        72.4025,
+        91.05
+      ],
+      "size": [
+        91.2024,
+        72.4025,
+        182.1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 57,554,655 B (3,189,962 tris) -> WEB 51,915,776 B (2,950,006 tris, meshopt) / VR 51,915,588 B (2,950,006 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9843e4f9bb5d9429bc6cc4b6ac544be7d86f984f69a8ccf2841ab40d64959f10",
+  "downloaded_at": "2026-12-26T07:58:46Z",
+  "verified_at": "2026-12-26T07:58:46Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_poetschke/preview.png",
+  "turntable_image": "assets/heritage/tds_poetschke/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 766728,
+      "vertices": 31897,
+      "triangles": 63790,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b8f9845e08db7276ee0e5878f868d4f5ce1c8a0163db7894c95b148c21fbda18",
+      "repo_file": "assets/heritage/tds_poetschke/tds_poetschke_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_poetschke/tds_poetschke_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 214698620,
+      "vertices": 7470712,
+      "triangles": 2950006,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fb9c69ad3bcad57e2746f22d151931a4588356683e3fd41424e1b96f84f75028"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 229678556,
+      "vertices": 9569886,
+      "triangles": 3189962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6f67866ff311d7353e81677cd2391c8def6fb062c4bdb2480495e1b4c442d744"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 57554655,
+      "vertices": 1594983,
+      "triangles": 3189962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9843e4f9bb5d9429bc6cc4b6ac544be7d86f984f69a8ccf2841ab40d64959f10"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 51915588,
+      "vertices": 7470712,
+      "triangles": 2950006,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "303c78cd3a11363c11bfaecd72e5c17fd2c243a9c92fee5cfa7ec31ff6c4ea0a",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_poetschke_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 51915776,
+      "vertices": 7470712,
+      "triangles": 2950006,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "eda44475d3e01ad3e5278bdd56cc2c366a1a72f7173a05158833442146ca137f",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_poetschke_web.glb"
+    }
+  }
+}

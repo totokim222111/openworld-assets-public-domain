@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_einstein",
+  "name": "Einstein",
+  "name_ko": "Einstein (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/einstein/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Einstein.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Einstein' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/einstein/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Einstein' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/einstein/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 355393,
+    "triangles": 710784,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9575,
+        0,
+        -0.9851
+      ],
+      "max": [
+        0.9575,
+        3.5,
+        0.9851
+      ],
+      "size": [
+        1.9151,
+        3.5,
+        1.9701
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 26,773,718 B (710,784 tris) -> WEB 17,097,756 B (710,782 tris, meshopt) / VR 17,097,564 B (710,782 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "347aeb847982050de9b41d54b4bc53df1f576f83837042a26e56b03ebfbfcd71",
+  "downloaded_at": "2026-12-26T09:39:14Z",
+  "verified_at": "2026-12-26T09:39:14Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_einstein/preview.png",
+  "turntable_image": "assets/heritage/tds_einstein/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 171672,
+      "vertices": 7108,
+      "triangles": 14212,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0551c2a80f1f10fe583073d3f240ca2ab6f5a1b261ad7373f298c2e3a9de2cc2",
+      "repo_file": "assets/heritage/tds_einstein/tds_einstein_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_einstein/tds_einstein_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 59707028,
+      "vertices": 2132346,
+      "triangles": 710782,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "75c0cfa8e453d21b27e9a03e866fd772e6ea1d81d4b7a31dc081655db8f34465"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 51177620,
+      "vertices": 2132352,
+      "triangles": 710784,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9d6aa1c5af7626b5ff3489cbc1c2941d38822a847be2de095bac72573c75242f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 26773718,
+      "vertices": 355393,
+      "triangles": 710784,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "347aeb847982050de9b41d54b4bc53df1f576f83837042a26e56b03ebfbfcd71"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 17097564,
+      "vertices": 2132346,
+      "triangles": 710782,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b1d8b3eccca93d898f993d81809a774f088579979db1f3a961ba26223c4a3a9e",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_einstein_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 17097756,
+      "vertices": 2132346,
+      "triangles": 710782,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a4b8af11b7841193740340b00af802e445b4386d3a513b2be69397a6636c4b2f",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_einstein_web.glb"
+    }
+  }
+}

@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "1feef74d3e0a26bea43d7c89a1dac2927906aa616fa0dc74eb006f262a69a17d"
+      "checksum": "1feef74d3e0a26bea43d7c89a1dac2927906aa616fa0dc74eb006f262a69a17d",
+      "repo_file": "assets/heritage/tds_panther/tds_panther_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_panther/tds_panther_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "bca4a89a48b762d624ce700573921772b3f5cceed1323666b27918a19823ef91"
+      "checksum": "bca4a89a48b762d624ce700573921772b3f5cceed1323666b27918a19823ef91",
+      "repo_file": "assets/heritage/tds_panther/tds_panther_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_panther/tds_panther_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9a904042e7d45dc43f236bb0072f2374f42144a531940257bc263325a08001b5"
+      "checksum": "9a904042e7d45dc43f236bb0072f2374f42144a531940257bc263325a08001b5",
+      "repo_file": "assets/heritage/tds_panther/tds_panther_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_panther/tds_panther_web.glb"
     }
   }
 }

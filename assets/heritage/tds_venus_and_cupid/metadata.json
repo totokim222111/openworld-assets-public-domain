@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_venus_and_cupid",
+  "name": "Venus Kissing Cupid",
+  "name_ko": "Venus Kissing Cupid (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/venus-and-cupid/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Venus_Kissing_Cupid.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Venus Kissing Cupid' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/venus-and-cupid/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Venus Kissing Cupid' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/venus-and-cupid/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 479957,
+    "triangles": 960032,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.4365,
+        0,
+        -0.9841
+      ],
+      "max": [
+        1.4365,
+        3.5,
+        0.9841
+      ],
+      "size": [
+        2.873,
+        3.5,
+        1.9682
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 36,193,233 B (960,032 tris) -> WEB 23,615,188 B (960,014 tris, meshopt) / VR 23,615,000 B (960,014 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4889d0b5359bc03fa1adf22434f2c5818c8a3fca9b5db3f2f836b439a633215c",
+  "downloaded_at": "2026-12-26T09:27:04Z",
+  "verified_at": "2026-12-26T09:27:04Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_venus_and_cupid/preview.png",
+  "turntable_image": "assets/heritage/tds_venus_and_cupid/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 231228,
+      "vertices": 9578,
+      "triangles": 19189,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "517471bbaf70261784a536a1a98d5a4733abca30a368e2078df1fd66aa30cad7",
+      "repo_file": "assets/heritage/tds_venus_and_cupid/tds_venus_and_cupid_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_venus_and_cupid/tds_venus_and_cupid_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 80642352,
+      "vertices": 2880033,
+      "triangles": 960014,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c41c7f7c632fce116f0f233257936a7a729ed47e01a2705faecb071ef50a9e77"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 69123528,
+      "vertices": 2880096,
+      "triangles": 960032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c5080b873adb707da816e93e0d6ce9e9bbb532b9bf6d4cf9d2c8f1e7bd4650da"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 36193233,
+      "vertices": 479957,
+      "triangles": 960032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4889d0b5359bc03fa1adf22434f2c5818c8a3fca9b5db3f2f836b439a633215c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 23615000,
+      "vertices": 2880033,
+      "triangles": 960014,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2b620e1d3dd7b8e360b94ac946a96ad58c3d601993ce94900712cd15337d1cf1",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_venus_and_cupid_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 23615188,
+      "vertices": 2880033,
+      "triangles": 960014,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "02fa8c4bedcb0b443e8bf9f6a79954753e280076aa56635b7734d48d9842c747",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_venus_and_cupid_web.glb"
+    }
+  }
+}

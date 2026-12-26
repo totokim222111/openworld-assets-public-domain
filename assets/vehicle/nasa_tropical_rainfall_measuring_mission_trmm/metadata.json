@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "2a009b2cfc208ac755dedca350e5b855ee85737a1fb474a5f8743847e7acd481"
+      "checksum": "2a009b2cfc208ac755dedca350e5b855ee85737a1fb474a5f8743847e7acd481",
+      "repo_file": "assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 12,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "619897791fa44062d245e3249f3876a201050750130aa245b1625738c9a88072"
+      "checksum": "619897791fa44062d245e3249f3876a201050750130aa245b1625738c9a88072",
+      "repo_file": "assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 27,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a1b137e4e26550c6a202c5b08a6ddd340896813cb143e20165f476d011193a20"
+      "checksum": "a1b137e4e26550c6a202c5b08a6ddd340896813cb143e20165f476d011193a20",
+      "repo_file": "assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tropical_rainfall_measuring_mission_trmm/nasa_tropical_rainfall_measuring_mission_trmm_web.glb"
     }
   }
 }

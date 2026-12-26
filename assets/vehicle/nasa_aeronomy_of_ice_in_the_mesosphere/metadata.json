@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "f2ca0b9ecd840472b7370edb8290277ab27adcaaf965b51010547417f0b6c238"
+      "checksum": "f2ca0b9ecd840472b7370edb8290277ab27adcaaf965b51010547417f0b6c238",
+      "repo_file": "assets/vehicle/nasa_aeronomy_of_ice_in_the_mesosphere/nasa_aeronomy_of_ice_in_the_mesosphere_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aeronomy_of_ice_in_the_mesosphere/nasa_aeronomy_of_ice_in_the_mesosphere_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 18,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2fbb0d314df979faa52bcc5a9807850b3d0bd20229a4b771c4c50d5f349e2fdc"
+      "checksum": "2fbb0d314df979faa52bcc5a9807850b3d0bd20229a4b771c4c50d5f349e2fdc",
+      "repo_file": "assets/vehicle/nasa_aeronomy_of_ice_in_the_mesosphere/nasa_aeronomy_of_ice_in_the_mesosphere_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aeronomy_of_ice_in_the_mesosphere/nasa_aeronomy_of_ice_in_the_mesosphere_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 29,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d34b12bce70a37466484d36453f1f30a062a090cf8ab56c02b266b6623809966"
+      "checksum": "d34b12bce70a37466484d36453f1f30a062a090cf8ab56c02b266b6623809966",
+      "repo_file": "assets/vehicle/nasa_aeronomy_of_ice_in_the_mesosphere/nasa_aeronomy_of_ice_in_the_mesosphere_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aeronomy_of_ice_in_the_mesosphere/nasa_aeronomy_of_ice_in_the_mesosphere_web.glb"
     }
   }
 }

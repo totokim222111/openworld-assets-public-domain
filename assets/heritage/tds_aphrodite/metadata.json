@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_aphrodite",
+  "name": "Aphrodite",
+  "name_ko": "Aphrodite (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/aphrodite/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/aphrodite.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Aphrodite' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/aphrodite/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Aphrodite' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/aphrodite/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 345664,
+    "triangles": 691324,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -28.424,
+        0,
+        -25.555
+      ],
+      "max": [
+        28.424,
+        88.9,
+        25.555
+      ],
+      "size": [
+        56.8479,
+        88.9,
+        51.1099
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 26,584,222 B (691,324 tris) -> WEB 16,950,544 B (691,324 tris, meshopt) / VR 16,950,352 B (691,324 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a68f2f55eaea3240aa4981c8207daec09ab6e96137c11a4be5204132543749f7",
+  "downloaded_at": "2026-12-26T07:52:44Z",
+  "verified_at": "2026-12-26T07:52:44Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_aphrodite/preview.png",
+  "turntable_image": "assets/heritage/tds_aphrodite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 167048,
+      "vertices": 6915,
+      "triangles": 13826,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9aa6d23e327a6e3e59d0dd16ea923bbf77da3fef1d52997bead52d1f34ffb96a",
+      "repo_file": "assets/heritage/tds_aphrodite/tds_aphrodite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_aphrodite/tds_aphrodite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 58071412,
+      "vertices": 2073924,
+      "triangles": 691324,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fbcd9a24477468ae69128d418ac996147cfbe511f19e89fcee590c401876cd47"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 49776508,
+      "vertices": 2073972,
+      "triangles": 691324,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f69d0b0e2672c7043bdd6bebf563a319b2f790007bdc9d24f2b51902822df4da"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 26584222,
+      "vertices": 345664,
+      "triangles": 691324,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a68f2f55eaea3240aa4981c8207daec09ab6e96137c11a4be5204132543749f7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 16950352,
+      "vertices": 2073924,
+      "triangles": 691324,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4ef1d52982b3af9ad555395da352366d2ba54c744a1719e09cde2490c41048db",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_aphrodite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 16950544,
+      "vertices": 2073924,
+      "triangles": 691324,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1c86dd370239eace9df155363aef87ebdc194c14106625d3cdf61900f9d217fc",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_aphrodite_web.glb"
+    }
+  }
+}

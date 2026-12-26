@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "4e9430891b599d6e6e1cec1242bd52cf301989f0bb205f683cef3ddf81c21ecc"
+      "checksum": "4e9430891b599d6e6e1cec1242bd52cf301989f0bb205f683cef3ddf81c21ecc",
+      "repo_file": "assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 28,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "32a380b3543175232da864bfe6538fda82d68ee5ae4f9f5303dba2b622a561e7"
+      "checksum": "32a380b3543175232da864bfe6538fda82d68ee5ae4f9f5303dba2b622a561e7",
+      "repo_file": "assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 32,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "85e07aa987288c07cc0713187a8246ad3455e41bc231b2d22bc942e9c79473bc"
+      "checksum": "85e07aa987288c07cc0713187a8246ad3455e41bc231b2d22bc942e9c79473bc",
+      "repo_file": "assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_lunar_laser_communications_demonstration_l/nasa_lunar_laser_communications_demonstration_l_web.glb"
     }
   }
 }

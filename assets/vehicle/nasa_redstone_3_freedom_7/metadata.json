@@ -89,7 +89,9 @@
       "draw_calls": 182,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d9aad8946829fca8b5060ad85a2a4e2ac0f283e85ea54966fc6a89257ffe16bd"
+      "checksum": "d9aad8946829fca8b5060ad85a2a4e2ac0f283e85ea54966fc6a89257ffe16bd",
+      "repo_file": "assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 182,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "c307601faea6515a1f7c85f5b427acc2c798a58ec9f7e7a7ae050374f4cd8e30"
+      "checksum": "c307601faea6515a1f7c85f5b427acc2c798a58ec9f7e7a7ae050374f4cd8e30",
+      "repo_file": "assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 182,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "918210afabf0a177221171fa712cde46d463a99d741b2e960f08c3f472e90d9c"
+      "checksum": "918210afabf0a177221171fa712cde46d463a99d741b2e960f08c3f472e90d9c",
+      "repo_file": "assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_redstone_3_freedom_7/nasa_redstone_3_freedom_7_web.glb"
     }
   }
 }

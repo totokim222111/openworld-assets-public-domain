@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "57db37b9664f88578f8c54f8825148673c346c68dacde3de49ce5463f7f79c65"
+      "checksum": "57db37b9664f88578f8c54f8825148673c346c68dacde3de49ce5463f7f79c65",
+      "repo_file": "assets/heritage/tds_neptune/tds_neptune_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune/tds_neptune_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "39edb6098a9a96c0c4d3e675a75de225074bf644c4fcaafae21e0eb70769aca3"
+      "checksum": "39edb6098a9a96c0c4d3e675a75de225074bf644c4fcaafae21e0eb70769aca3",
+      "repo_file": "assets/heritage/tds_neptune/tds_neptune_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune/tds_neptune_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "3d90078ab6422d0fcd60e51f3a6c3d9c60427dadf787062ba3ded4e501c8ae39"
+      "checksum": "3d90078ab6422d0fcd60e51f3a6c3d9c60427dadf787062ba3ded4e501c8ae39",
+      "repo_file": "assets/heritage/tds_neptune/tds_neptune_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_neptune/tds_neptune_web.glb"
     }
   }
 }

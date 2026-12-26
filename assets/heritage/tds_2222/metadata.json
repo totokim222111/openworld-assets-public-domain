@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_2222",
+  "name": "Plaster Cast of a section of the bas-relief of Bayon depicting a Naval Battle",
+  "name_ko": "Plaster Cast of a section of the bas-relief of Bayon depicting a Naval Battle (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/2222/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/10/Bas-Relief-Bayon.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Plaster Cast of a section of the bas-relief of Bayon depicting a Naval Battle' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/2222/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Plaster Cast of a section of the bas-relief of Bayon depicting a Naval Battle' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/2222/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1019977,
+    "triangles": 2039952,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.5486,
+        0,
+        -0.0648
+      ],
+      "max": [
+        2.5486,
+        3.3725,
+        0.0648
+      ],
+      "size": [
+        5.0971,
+        3.3725,
+        0.1296
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 78,813,620 B (2,039,952 tris) -> WEB 49,057,708 B (2,039,952 tris, meshopt) / VR 49,057,492 B (2,039,952 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e266648f4d324867e9681b9ffe05e9f4377f2e5b2e4fc6e17fe9685b816c5ea3",
+  "downloaded_at": "2026-12-26T07:09:36Z",
+  "verified_at": "2026-12-26T07:09:36Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_2222/preview.png",
+  "turntable_image": "assets/heritage/tds_2222/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 490732,
+      "vertices": 20401,
+      "triangles": 40798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e67f903bb639f1da99f8572d87f0c0b97d9d021ecac88e2a65dcd1ae5353d914",
+      "repo_file": "assets/heritage/tds_2222/tds_2222_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_2222/tds_2222_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 171356112,
+      "vertices": 6119805,
+      "triangles": 2039952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "56ae73b567c69571e285cb989709b2d7cc56e66a3283fe9772f5565cd641d1d4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 146877744,
+      "vertices": 6119856,
+      "triangles": 2039952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d2248a97020bef1a6642d48e394155f700641d76cc6a38aff4390930fb884899"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 78813620,
+      "vertices": 1019977,
+      "triangles": 2039952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e266648f4d324867e9681b9ffe05e9f4377f2e5b2e4fc6e17fe9685b816c5ea3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 49057492,
+      "vertices": 6119805,
+      "triangles": 2039952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fcfcb63e1829058230d41ea83297c293c44b9999b6b38b014c0879e3605e98ca",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_2222_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 49057708,
+      "vertices": 6119805,
+      "triangles": 2039952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7feaccda3e6ad832724ce44618803e40f4c20027f80df162d0a535f315962a91",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_2222_web.glb"
+    }
+  }
+}

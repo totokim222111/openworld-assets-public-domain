@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "141dd3b423c379b2a43db505eff2d98f866c0e9c478428fc8ea65dac9d68e0cc"
+      "checksum": "141dd3b423c379b2a43db505eff2d98f866c0e9c478428fc8ea65dac9d68e0cc",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 2,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b4bc7cbd74bb6326264037e9b1c0d31df4ea1826ff2c603feefa67b389a1a3a2"
+      "checksum": "b4bc7cbd74bb6326264037e9b1c0d31df4ea1826ff2c603feefa67b389a1a3a2",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 60,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d6b4294a69b1f0022d58b1abc1e992264cc2d0290eaf947b2339d8676815454a"
+      "checksum": "d6b4294a69b1f0022d58b1abc1e992264cc2d0290eaf947b2339d8676815454a",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_b_antenna/nasa_voyager_probe_b_antenna_web.glb"
     }
   }
 }

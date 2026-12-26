@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_athena",
+  "name": "Athena (Minerva Of Arezzo)",
+  "name_ko": "Athena (Minerva Of Arezzo) (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Museo Archeologico Nazionale via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Museo Archeologico Nazionale).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Museo Archeologico Nazionale",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Museo Archeologico Nazionale",
+  "source_url": "https://threedscans.com/museo-archeologico-nazionale/athena/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Athena.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Athena (Minerva Of Arezzo)' courtesy of Museo Archeologico Nazionale / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/museo-archeologico-nazionale/athena/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Athena (Minerva Of Arezzo)' courtesy of Museo Archeologico Nazionale / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/museo-archeologico-nazionale/athena/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1305828,
+    "triangles": 2608341,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.2084,
+        0,
+        -4.3937
+      ],
+      "max": [
+        3.2084,
+        14.0891,
+        4.3937
+      ],
+      "size": [
+        6.4168,
+        14.0891,
+        8.7873
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 49,884,099 B (2,608,341 tris) -> WEB 64,049,900 B (2,608,341 tris, meshopt) / VR 64,049,692 B (2,608,341 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "24577b0b192c4129e23150e753b470084289627b08d7d85308b2165f17b1486e",
+  "downloaded_at": "2026-12-26T09:44:41Z",
+  "verified_at": "2026-12-26T09:44:41Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_athena/preview.png",
+  "turntable_image": "assets/heritage/tds_athena/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 631428,
+      "vertices": 26450,
+      "triangles": 52160,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6f02fc2d7ebe16e79dd0b46b42f2500dd7d01b7a2fdcc8a00fd7422f6f4182f0",
+      "repo_file": "assets/heritage/tds_athena/tds_athena_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_athena/tds_athena_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 219101484,
+      "vertices": 7825004,
+      "triangles": 2608341,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a96e7befaf3b3bdcb132ea1d9daf7a3a3ec85621ab2b5a172f8ad61286e6d56f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 187801676,
+      "vertices": 7825023,
+      "triangles": 2608341,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a00819fa8043c6cb30de97c08c165d04f07077b66dfbfdfeb8d3371a55e36f10"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 49884099,
+      "vertices": 1305828,
+      "triangles": 2608341,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "24577b0b192c4129e23150e753b470084289627b08d7d85308b2165f17b1486e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 64049692,
+      "vertices": 7825004,
+      "triangles": 2608341,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "22b611a6f476a77b7efb6f63e0640d367b307444f363631d6cbc33b5327c5030",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_athena_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 64049900,
+      "vertices": 7825004,
+      "triangles": 2608341,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ce7e257fbb7f899085817ee4c64d35516671836c296f71b1db046ca173544154",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_athena_web.glb"
+    }
+  }
+}

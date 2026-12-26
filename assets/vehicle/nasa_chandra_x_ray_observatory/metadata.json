@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "16ae9617bc443a4fb00af39779ac12ee8b879adc14faa15f44b107140fa18c38"
+      "checksum": "16ae9617bc443a4fb00af39779ac12ee8b879adc14faa15f44b107140fa18c38",
+      "repo_file": "assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "d8064a42ba013f5daafff22dbd4e418d6e1efe18d50bba9963d50797fa4d567c"
+      "checksum": "d8064a42ba013f5daafff22dbd4e418d6e1efe18d50bba9963d50797fa4d567c",
+      "repo_file": "assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 6,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "d34bf596f314a2b8f0e5a6832fc3a8fb31e875bf72c2529cf017de15057c7e1a"
+      "checksum": "d34bf596f314a2b8f0e5a6832fc3a8fb31e875bf72c2529cf017de15057c7e1a",
+      "repo_file": "assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_chandra_x_ray_observatory/nasa_chandra_x_ray_observatory_web.glb"
     }
   }
 }

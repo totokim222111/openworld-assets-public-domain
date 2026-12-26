@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "6d545d478eb2e128c0a9c2ab48765b37951b59ef8aed2978a523c814a18376f8"
+      "checksum": "6d545d478eb2e128c0a9c2ab48765b37951b59ef8aed2978a523c814a18376f8",
+      "repo_file": "assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "fe7b9d8f0d61880b83e7a9d2347967e05fd5f04b1372580c4fa27f6e09b694d8"
+      "checksum": "fe7b9d8f0d61880b83e7a9d2347967e05fd5f04b1372580c4fa27f6e09b694d8",
+      "repo_file": "assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "c283d58db10b48dbf1cee2959b89885a1e931504767720914a1fbd0ab9400a2f"
+      "checksum": "c283d58db10b48dbf1cee2959b89885a1e931504767720914a1fbd0ab9400a2f",
+      "repo_file": "assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_hermaphroditus/tds_sleeping_hermaphroditus_web.glb"
     }
   }
 }

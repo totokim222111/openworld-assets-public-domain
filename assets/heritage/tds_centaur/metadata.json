@@ -90,7 +90,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "cfea25bc748cc22374851e1be3c716fb6e8271623b89c0be62a978f12c5ef952"
+      "checksum": "cfea25bc748cc22374851e1be3c716fb6e8271623b89c0be62a978f12c5ef952",
+      "repo_file": "assets/heritage/tds_centaur/tds_centaur_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_centaur/tds_centaur_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

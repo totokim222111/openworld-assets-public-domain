@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "62f0fb6d33c912ebc554df283af17ef1d4979c92999a2fa5a475f2b0a0f32e45"
+      "checksum": "62f0fb6d33c912ebc554df283af17ef1d4979c92999a2fa5a475f2b0a0f32e45",
+      "repo_file": "assets/vehicle/nasa_cubesat_icecube/nasa_cubesat_icecube_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_icecube/nasa_cubesat_icecube_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 19,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "859f055c9ebae0289416e3f985891de947caa98a7f6c3392b51fa7bfc35481e4"
+      "checksum": "859f055c9ebae0289416e3f985891de947caa98a7f6c3392b51fa7bfc35481e4",
+      "repo_file": "assets/vehicle/nasa_cubesat_icecube/nasa_cubesat_icecube_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_icecube/nasa_cubesat_icecube_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 44,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a683b1cb48b447f88f789a689c5675a92ed25bf3820566c6d53c22fc8d82462f"
+      "checksum": "a683b1cb48b447f88f789a689c5675a92ed25bf3820566c6d53c22fc8d82462f",
+      "repo_file": "assets/vehicle/nasa_cubesat_icecube/nasa_cubesat_icecube_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_icecube/nasa_cubesat_icecube_web.glb"
     }
   }
 }

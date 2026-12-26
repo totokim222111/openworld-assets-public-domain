@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "b7ed6ecffcb0b3674ae9994d956e0e3afe8fb78d6f2b8d43926b5a70d153950f"
+      "checksum": "b7ed6ecffcb0b3674ae9994d956e0e3afe8fb78d6f2b8d43926b5a70d153950f",
+      "repo_file": "assets/vehicle/nasa_radar_satellite_1_radarsat_1/nasa_radar_satellite_1_radarsat_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radar_satellite_1_radarsat_1/nasa_radar_satellite_1_radarsat_1_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 12,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "20a6a4305dc08995dfd85828b7f9539f36eea2d0d14d5ea29c892d88ff5b4727"
+      "checksum": "20a6a4305dc08995dfd85828b7f9539f36eea2d0d14d5ea29c892d88ff5b4727",
+      "repo_file": "assets/vehicle/nasa_radar_satellite_1_radarsat_1/nasa_radar_satellite_1_radarsat_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radar_satellite_1_radarsat_1/nasa_radar_satellite_1_radarsat_1_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 16,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "86e9a86d4d584a21182eb0de5397bf53c1fd0b1cec97ddc34dd7e05d64a92b59"
+      "checksum": "86e9a86d4d584a21182eb0de5397bf53c1fd0b1cec97ddc34dd7e05d64a92b59",
+      "repo_file": "assets/vehicle/nasa_radar_satellite_1_radarsat_1/nasa_radar_satellite_1_radarsat_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radar_satellite_1_radarsat_1/nasa_radar_satellite_1_radarsat_1_web.glb"
     }
   }
 }

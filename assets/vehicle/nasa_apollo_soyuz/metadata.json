@@ -89,7 +89,9 @@
       "draw_calls": 18,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "7307c64a033e1d80ffa83abd7fd94f5cbd5ac9fab27237d78a2abdb43c3e2430"
+      "checksum": "7307c64a033e1d80ffa83abd7fd94f5cbd5ac9fab27237d78a2abdb43c3e2430",
+      "repo_file": "assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 18,
       "texture_max_res": 1000,
       "compression": "meshopt",
-      "checksum": "eac4a6b465bf2f59c4b0d99b5c7db76acb410e0c0615b7861acd1a8f8acceb79"
+      "checksum": "eac4a6b465bf2f59c4b0d99b5c7db76acb410e0c0615b7861acd1a8f8acceb79",
+      "repo_file": "assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 18,
       "texture_max_res": 1000,
       "compression": "meshopt",
-      "checksum": "67afb3a3dcbd37992aa7256a4f61b24ba39ac91d49650bf3780673a565d312d5"
+      "checksum": "67afb3a3dcbd37992aa7256a4f61b24ba39ac91d49650bf3780673a565d312d5",
+      "repo_file": "assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_soyuz/nasa_apollo_soyuz_web.glb"
     }
   }
 }

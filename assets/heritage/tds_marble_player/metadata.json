@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_marble_player",
+  "name": "Marble Player",
+  "name_ko": "Marble Player (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/marble-player/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Marble_Player.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Marble Player' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/marble-player/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Marble Player' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/marble-player/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 222086,
+    "triangles": 444194,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1002,
+        0,
+        -1.0599
+      ],
+      "max": [
+        1.1002,
+        2.5617,
+        1.0599
+      ],
+      "size": [
+        2.2004,
+        2.5617,
+        2.1199
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,764,455 B (444,194 tris) -> WEB 11,042,040 B (444,186 tris, meshopt) / VR 11,041,856 B (444,186 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1593701824bdde9fdcbc2dd85b99173b8dcf033c839d15587622cf2569085569",
+  "downloaded_at": "2026-12-26T09:35:47Z",
+  "verified_at": "2026-12-26T09:35:47Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_marble_player/preview.png",
+  "turntable_image": "assets/heritage/tds_marble_player/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 107576,
+      "vertices": 4433,
+      "triangles": 8878,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "91af77de3e418498f6ca4b76d58c4e96d48e6b44cf0cf6c8def9a84a4342d9b8",
+      "repo_file": "assets/heritage/tds_marble_player/tds_marble_player_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_marble_player/tds_marble_player_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 37310544,
+      "vertices": 1332457,
+      "triangles": 444186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d592339c0e44165392608a067688f73c33ea2b4efa0ccf54d8f2f3b6f02af72e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 31983144,
+      "vertices": 1332582,
+      "triangles": 444194,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aecfb1321d190c54e546982483e0882293d70c66baf4dcd7d056feaf02f77145"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 16764455,
+      "vertices": 222086,
+      "triangles": 444194,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1593701824bdde9fdcbc2dd85b99173b8dcf033c839d15587622cf2569085569"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 11041856,
+      "vertices": 1332457,
+      "triangles": 444186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "79b0594342c988203746496aa658b1d6025eb64d17f6829b489ea9bcbfce0827",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_marble_player_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 11042040,
+      "vertices": 1332457,
+      "triangles": 444186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2847484e6e75cb06f1f7ad0e1816d7fda55bd298d27e054594f46a7169171345",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_marble_player_web.glb"
+    }
+  }
+}

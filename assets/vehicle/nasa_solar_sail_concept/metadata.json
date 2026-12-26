@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ea9a37970daeb75c9f1ec5e3b4d53bb289169b45fe796f5309e4a4e2653d9f93"
+      "checksum": "ea9a37970daeb75c9f1ec5e3b4d53bb289169b45fe796f5309e4a4e2653d9f93",
+      "repo_file": "assets/vehicle/nasa_solar_sail_concept/nasa_solar_sail_concept_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_sail_concept/nasa_solar_sail_concept_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 14,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "64f4c63499eb89eaefc1821764b5b42020f83bd255d860a13be31c09d169a82f"
+      "checksum": "64f4c63499eb89eaefc1821764b5b42020f83bd255d860a13be31c09d169a82f",
+      "repo_file": "assets/vehicle/nasa_solar_sail_concept/nasa_solar_sail_concept_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_sail_concept/nasa_solar_sail_concept_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 16,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "f8d61a14a9981e454d732df87bffdc021fc9023b6548251564b9805d13fb3164"
+      "checksum": "f8d61a14a9981e454d732df87bffdc021fc9023b6548251564b9805d13fb3164",
+      "repo_file": "assets/vehicle/nasa_solar_sail_concept/nasa_solar_sail_concept_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_sail_concept/nasa_solar_sail_concept_web.glb"
     }
   }
 }

@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "8ec0e308de67584538974dc37750688bb19e06e11a82508b6d0517c7bb219481"
+      "checksum": "8ec0e308de67584538974dc37750688bb19e06e11a82508b6d0517c7bb219481",
+      "repo_file": "assets/vehicle/nasa_dawn/nasa_dawn_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dawn/nasa_dawn_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 6,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "156f16807423a1d520bb74bea325f66af3daafcbe4093e2985ae5879f6e8c790"
+      "checksum": "156f16807423a1d520bb74bea325f66af3daafcbe4093e2985ae5879f6e8c790",
+      "repo_file": "assets/vehicle/nasa_dawn/nasa_dawn_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dawn/nasa_dawn_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 10,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "f99d125a6d27dedf6ef54a1a68ba9191cb4f2cd136ad276759bc58c5a5de70d8"
+      "checksum": "f99d125a6d27dedf6ef54a1a68ba9191cb4f2cd136ad276759bc58c5a5de70d8",
+      "repo_file": "assets/vehicle/nasa_dawn/nasa_dawn_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dawn/nasa_dawn_web.glb"
     }
   }
 }

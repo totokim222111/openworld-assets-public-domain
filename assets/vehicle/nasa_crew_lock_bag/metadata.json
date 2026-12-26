@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d3993ab45706edff15bed3f85851c214a3fd7234fe1a83100a67f27251a48535"
+      "checksum": "d3993ab45706edff15bed3f85851c214a3fd7234fe1a83100a67f27251a48535",
+      "repo_file": "assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "191549988bca5b7b5767523af088969fcb6c4478a8433ed0728bd2d59298e7c0"
+      "checksum": "191549988bca5b7b5767523af088969fcb6c4478a8433ed0728bd2d59298e7c0",
+      "repo_file": "assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "15c4d1592151bc1b4ad6df38529af67a19fe913b488a30fadb28146dc585a490"
+      "checksum": "15c4d1592151bc1b4ad6df38529af67a19fe913b488a30fadb28146dc585a490",
+      "repo_file": "assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crew_lock_bag/nasa_crew_lock_bag_web.glb"
     }
   }
 }

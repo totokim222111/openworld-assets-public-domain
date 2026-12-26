@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_sphinx_2",
+  "name": "Sphinx",
+  "name_ko": "Sphinx (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Belvedere via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Belvedere).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Belvedere",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Belvedere",
+  "source_url": "https://threedscans.com/belvedere/sphinx_2/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Sphinx_2.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Sphinx' courtesy of Belvedere / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/belvedere/sphinx_2/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Sphinx' courtesy of Belvedere / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/belvedere/sphinx_2/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1340236,
+    "triangles": 2680522,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.1824,
+        0,
+        -10.4749
+      ],
+      "max": [
+        4.1824,
+        19.155,
+        10.4749
+      ],
+      "size": [
+        8.3648,
+        19.155,
+        20.9497
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 82,001,218 B (2,680,522 tris) -> WEB 61,352,512 B (2,618,286 tris, meshopt) / VR 61,352,300 B (2,618,286 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8862684bd00c5e531117f3f22ed4a4cd5d0d4a5abb1d5be26c8ce2f9528c1154",
+  "downloaded_at": "2026-12-26T08:19:14Z",
+  "verified_at": "2026-12-26T08:19:14Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_sphinx_2/preview.png",
+  "turntable_image": "assets/heritage/tds_sphinx_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 644372,
+      "vertices": 26777,
+      "triangles": 53608,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9a63c7b8dde22ee94115491eb39a74df54fbc996b16e1ddeef3a6375a4308ac3",
+      "repo_file": "assets/heritage/tds_sphinx_2/tds_sphinx_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sphinx_2/tds_sphinx_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 217293212,
+      "vertices": 7744673,
+      "triangles": 2618286,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "937eb416674ae12f9f5bee764b8e1a231aa3e2f5305b0d7e6d7bc47aa4333093"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 192999044,
+      "vertices": 8041566,
+      "triangles": 2680522,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "625d79c4cabd773ca0c1337f7d7d03d5b76ed4136c89e27d77f5288387626556"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 82001218,
+      "vertices": 1340236,
+      "triangles": 2680522,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8862684bd00c5e531117f3f22ed4a4cd5d0d4a5abb1d5be26c8ce2f9528c1154"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 61352300,
+      "vertices": 7744673,
+      "triangles": 2618286,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "faf0c749386f61f5b670de3872e7fe1cad93f7ca8e868b898a6c86f88aa439e4",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_sphinx_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 61352512,
+      "vertices": 7744673,
+      "triangles": 2618286,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "24d6b3b8b0d841ef634603b022a2be733d592150d759cdb4d171d33f7003f8a7",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_sphinx_2_web.glb"
+    }
+  }
+}

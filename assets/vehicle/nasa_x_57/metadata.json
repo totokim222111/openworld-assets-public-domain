@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "a1b85bd41cace0dde0e7c99ed4ca59fc3e5f51ca15b10e474b0abbb08aa4c588"
+      "checksum": "a1b85bd41cace0dde0e7c99ed4ca59fc3e5f51ca15b10e474b0abbb08aa4c588",
+      "repo_file": "assets/vehicle/nasa_x_57/nasa_x_57_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_x_57/nasa_x_57_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

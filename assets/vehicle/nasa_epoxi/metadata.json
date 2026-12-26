@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "31f8f950504613e6d962075a844e338490fd483dae09b540c881a74c2d679574"
+      "checksum": "31f8f950504613e6d962075a844e338490fd483dae09b540c881a74c2d679574",
+      "repo_file": "assets/vehicle/nasa_epoxi/nasa_epoxi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_epoxi/nasa_epoxi_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 9,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "8728c6a5186ce2bcf64f1b82ba9ec129e2b6a248d1c4a711dffc54b715c9ea6c"
+      "checksum": "8728c6a5186ce2bcf64f1b82ba9ec129e2b6a248d1c4a711dffc54b715c9ea6c",
+      "repo_file": "assets/vehicle/nasa_epoxi/nasa_epoxi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_epoxi/nasa_epoxi_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 11,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "3830b044238f0a57a4766025dade06cd2677b9f9fd6fa10f89aba9b611776c98"
+      "checksum": "3830b044238f0a57a4766025dade06cd2677b9f9fd6fa10f89aba9b611776c98",
+      "repo_file": "assets/vehicle/nasa_epoxi/nasa_epoxi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_epoxi/nasa_epoxi_web.glb"
     }
   }
 }

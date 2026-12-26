@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "7a4a83a009a9ccd510526af36bc6f956ab3e9c38b73c717bb44ea084e8ea8fe4"
+      "checksum": "7a4a83a009a9ccd510526af36bc6f956ab3e9c38b73c717bb44ea084e8ea8fe4",
+      "repo_file": "assets/vehicle/nasa_habitat_demonstration_unit_part_1/nasa_habitat_demonstration_unit_part_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_habitat_demonstration_unit_part_1/nasa_habitat_demonstration_unit_part_1_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "46c5a38822702549482b566aab6338ca6bcf5cc2eab07fba932c3e35ac07512b"
+      "checksum": "46c5a38822702549482b566aab6338ca6bcf5cc2eab07fba932c3e35ac07512b",
+      "repo_file": "assets/vehicle/nasa_habitat_demonstration_unit_part_1/nasa_habitat_demonstration_unit_part_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_habitat_demonstration_unit_part_1/nasa_habitat_demonstration_unit_part_1_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "2f50161d989991629a589376653ac176b4df8bb2ecf3a22984672f8144f387c9"
+      "checksum": "2f50161d989991629a589376653ac176b4df8bb2ecf3a22984672f8144f387c9",
+      "repo_file": "assets/vehicle/nasa_habitat_demonstration_unit_part_1/nasa_habitat_demonstration_unit_part_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_habitat_demonstration_unit_part_1/nasa_habitat_demonstration_unit_part_1_web.glb"
     }
   }
 }

@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_bressant",
+  "name": "Bressant",
+  "name_ko": "Bressant (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Musee Carnavalet via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Musee Carnavalet).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Musee Carnavalet",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Musee Carnavalet",
+  "source_url": "https://threedscans.com/musee-carnavalet/bressant/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2015/11/Statue_Bressant_1M_Poly.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Bressant' courtesy of Musee Carnavalet / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-carnavalet/bressant/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Bressant' courtesy of Musee Carnavalet / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-carnavalet/bressant/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 532913,
+    "triangles": 1065838,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2937,
+        0,
+        -1.058
+      ],
+      "max": [
+        1.2937,
+        4.6117,
+        1.058
+      ],
+      "size": [
+        2.5874,
+        4.6117,
+        2.116
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 25,242,463 B (1,065,838 tris) -> WEB 25,400,332 B (1,065,838 tris, meshopt) / VR 25,400,120 B (1,065,838 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d4ef3d4139f7bcdc6ed37c5e86ad45484de56512f875be408e1bd2d5fb1a65dd",
+  "downloaded_at": "2026-12-26T09:46:19Z",
+  "verified_at": "2026-12-26T09:46:19Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_bressant/preview.png",
+  "turntable_image": "assets/heritage/tds_bressant/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 257204,
+      "vertices": 10652,
+      "triangles": 21316,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d52c9e6443963d58ad83c7b72bb2981d6542aa7b2f6966de04dee2e1d55477f4",
+      "repo_file": "assets/heritage/tds_bressant/tds_bressant_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bressant/tds_bressant_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 89531696,
+      "vertices": 3197496,
+      "triangles": 1065838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dadd17c3056e733c7b5412df8ef469a49994c560e49f745fd3a40bc6025a267d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 76741900,
+      "vertices": 3197514,
+      "triangles": 1065838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "21dcf8e042dff1a6d0b188714f4c53748e29272a18251fe97b941a4e7d330870"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 25242463,
+      "vertices": 532913,
+      "triangles": 1065838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d4ef3d4139f7bcdc6ed37c5e86ad45484de56512f875be408e1bd2d5fb1a65dd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 25400120,
+      "vertices": 3197496,
+      "triangles": 1065838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "691a7f9d4b7929d9cf0bd3840ccf9f4c768be541b1ea9bab265ba9f420275de6",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_bressant_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 25400332,
+      "vertices": 3197496,
+      "triangles": 1065838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ee7f8fe41b74d78a7ae226df5a09f507368a3864f887a9f982a59b8ee9601e6b",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_bressant_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_francois_willeme_2",
+  "name": "Bursche im Sakko mit der linken Hand in der Hosentasche (Photosculpture)",
+  "name_ko": "Bursche im Sakko mit der linken Hand in der Hosentasche (Photosculpture) (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Albertina via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Albertina).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Albertina",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Albertina",
+  "source_url": "https://threedscans.com/albertina/francois-willeme-2/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Francois_Willeme_Bursche_Im_Sakko.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Bursche im Sakko mit der linken Hand in der Hosentasche (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/francois-willeme-2/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Bursche im Sakko mit der linken Hand in der Hosentasche (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/francois-willeme-2/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1628171,
+    "triangles": 3256356,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -100,
+        0,
+        -181.2554
+      ],
+      "max": [
+        100,
+        199.9783,
+        181.2554
+      ],
+      "size": [
+        200,
+        199.9783,
+        362.5107
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 74,966,987 B (3,256,356 tris) -> WEB 72,814,492 B (3,256,356 tris, meshopt) / VR 72,814,308 B (3,256,356 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0fd5679ba2d78061f9c35dc5771cb2f5734b91b5a96e0c425f413a3bb28d7ad4",
+  "downloaded_at": "2026-12-26T09:14:02Z",
+  "verified_at": "2026-12-26T09:14:02Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_francois_willeme_2/preview.png",
+  "turntable_image": "assets/heritage/tds_francois_willeme_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 782948,
+      "vertices": 32560,
+      "triangles": 65126,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f7b312f7a23638c61d93a9f7f8f65b68e05dcbb67a0244ed30c5742c098c9b80",
+      "repo_file": "assets/heritage/tds_francois_willeme_2/tds_francois_willeme_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_francois_willeme_2/tds_francois_willeme_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 273535464,
+      "vertices": 9769062,
+      "triangles": 3256356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2cb39606caba443f702bfcc89798f53bc10e15380025519129b557cecaf374c5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 234459164,
+      "vertices": 9769068,
+      "triangles": 3256356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1058e12fb68c7e52a6ce29d275e85619e5dd65afb7b73c3070b2d29a9a0ac74a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 74966987,
+      "vertices": 1628171,
+      "triangles": 3256356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0fd5679ba2d78061f9c35dc5771cb2f5734b91b5a96e0c425f413a3bb28d7ad4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 72814308,
+      "vertices": 9769062,
+      "triangles": 3256356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1d4ed993e407205fea25840d8e9b40b7acf4840f3d8ee8896fd80265c4ecd300",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_francois_willeme_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 72814492,
+      "vertices": 9769062,
+      "triangles": 3256356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b557bf9020e3eab62cee808b59324c1bcc7f0f6d27c9825d94be730394fabfec",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_francois_willeme_2_web.glb"
+    }
+  }
+}

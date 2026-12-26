@@ -1,0 +1,152 @@
+{
+  "asset_id": "tds_fanny_elssler",
+  "name": "Right Foot of the Dancer Fanny Elssler",
+  "name_ko": "Right Foot of the Dancer Fanny Elssler (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Theater Museum via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Theater Museum).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Theater Museum",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Theater Museum",
+  "source_url": "https://threedscans.com/theater-museum/fanny-elssler/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Fuß-Fanny-Elssler_mehr_Details-50T.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Right Foot of the Dancer Fanny Elssler' courtesy of Theater Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/theater-museum/fanny-elssler/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Right Foot of the Dancer Fanny Elssler' courtesy of Theater Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/theater-museum/fanny-elssler/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 50000,
+    "triangles": 100060,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -141.6231,
+        0,
+        -154.8809
+      ],
+      "max": [
+        141.6231,
+        149.2916,
+        154.8809
+      ],
+      "size": [
+        283.2462,
+        149.2916,
+        309.7617
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,423,679 B (100,060 tris) -> WEB 2,468,444 B (100,060 tris, meshopt) / VR 2,468,256 B (100,060 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "150825f1d4e7268e3bcb08da475f12fb4d9abbdb293946ab3c34660f8809b93a",
+  "downloaded_at": "2026-12-26T08:57:35Z",
+  "verified_at": "2026-12-26T08:57:35Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_fanny_elssler/preview.png",
+  "turntable_image": "assets/heritage/tds_fanny_elssler/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25296,
+      "vertices": 1002,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5e7fd3c51418539f54010d2097027752675b7fad170f048e21eb5e1f1c5c602f",
+      "repo_file": "assets/heritage/tds_fanny_elssler/tds_fanny_elssler_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_fanny_elssler/tds_fanny_elssler_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7205656,
+      "vertices": 300180,
+      "triangles": 100060,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d1bc67f5748073206a2760a87efddf8a9539b1ffefc2b3c78c988712a7c49257"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7205656,
+      "vertices": 300180,
+      "triangles": 100060,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d1bc67f5748073206a2760a87efddf8a9539b1ffefc2b3c78c988712a7c49257"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 2423679,
+      "vertices": 50000,
+      "triangles": 100060,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "150825f1d4e7268e3bcb08da475f12fb4d9abbdb293946ab3c34660f8809b93a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2468256,
+      "vertices": 300180,
+      "triangles": 100060,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5a9206535df044d2f8af5fc5bea140706e8dfc710f89a9a6df0c95f5c4822b1d",
+      "repo_file": "assets/heritage/tds_fanny_elssler/tds_fanny_elssler_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_fanny_elssler/tds_fanny_elssler_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2468444,
+      "vertices": 300180,
+      "triangles": 100060,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f8aef53489c8e4dfb0aba621e2ed8fdd1d9a0d9c363c02223c581a43da5dd5a6",
+      "repo_file": "assets/heritage/tds_fanny_elssler/tds_fanny_elssler_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_fanny_elssler/tds_fanny_elssler_web.glb"
+    }
+  }
+}

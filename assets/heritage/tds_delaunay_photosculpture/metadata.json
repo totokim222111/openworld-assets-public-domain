@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_delaunay_photosculpture",
+  "name": "Delaunay Photosculpture",
+  "name_ko": "Delaunay Photosculpture (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Musee Carnavalet via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Musee Carnavalet).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Musee Carnavalet",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Musee Carnavalet",
+  "source_url": "https://threedscans.com/musee-carnavalet/delaunay-photosculpture/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Statue_Delaunay_1M_Poly1.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Delaunay Photosculpture' courtesy of Musee Carnavalet / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-carnavalet/delaunay-photosculpture/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Delaunay Photosculpture' courtesy of Musee Carnavalet / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-carnavalet/delaunay-photosculpture/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 534256,
+    "triangles": 1068520,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1793,
+        0,
+        -1.2376
+      ],
+      "max": [
+        1.1793,
+        4.3828,
+        1.2376
+      ],
+      "size": [
+        2.3587,
+        4.3828,
+        2.4752
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 25,019,627 B (1,068,520 tris) -> WEB 24,946,460 B (1,068,446 tris, meshopt) / VR 24,946,252 B (1,068,446 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "029dfb120672dc1f67f444ee792172662521d0614d551f2d941b2200d5ad6e9f",
+  "downloaded_at": "2026-12-26T09:45:31Z",
+  "verified_at": "2026-12-26T09:45:31Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_delaunay_photosculpture/preview.png",
+  "turntable_image": "assets/heritage/tds_delaunay_photosculpture/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 257892,
+      "vertices": 10681,
+      "triangles": 21370,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6567a55ccbbfe72d282d3c863e78c75dfad4ef1ba77d9a36e2251ec7618a07d2",
+      "repo_file": "assets/heritage/tds_delaunay_photosculpture/tds_delaunay_photosculpture_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_delaunay_photosculpture/tds_delaunay_photosculpture_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 89726080,
+      "vertices": 3204292,
+      "triangles": 1068446,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "447d9b14f4c17c766ada2e260fbe8b2568f60228cabb5a3dc798cfab0eee5e8d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 76934992,
+      "vertices": 3205560,
+      "triangles": 1068520,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bc87f59973a754462165c7e0c887fbc68525dcb746cd6a55dc3fa4ac52d58b5b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 25019627,
+      "vertices": 534256,
+      "triangles": 1068520,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "029dfb120672dc1f67f444ee792172662521d0614d551f2d941b2200d5ad6e9f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 24946252,
+      "vertices": 3204292,
+      "triangles": 1068446,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "990a2717a1b836587a6281c069b8fd01c306efa8b18e1b702a77372c3cd7bf89",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_delaunay_photosculpture_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 24946460,
+      "vertices": 3204292,
+      "triangles": 1068446,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a82ed96b6d62f4bdfd1da2cf41ede832fc2569b2b7e90867efbd017bd2d823ff",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_delaunay_photosculpture_web.glb"
+    }
+  }
+}

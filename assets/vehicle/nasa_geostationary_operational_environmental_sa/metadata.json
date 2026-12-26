@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "c9c4704287b722ade5328321f53b3df4b9fe3c6bbd099891017cac922d15b388"
+      "checksum": "c9c4704287b722ade5328321f53b3df4b9fe3c6bbd099891017cac922d15b388",
+      "repo_file": "assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 18,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "f6322be0f07acf2e94db22da67cadee27c855cbe0d1675bff6f1f6f2b52d240d"
+      "checksum": "f6322be0f07acf2e94db22da67cadee27c855cbe0d1675bff6f1f6f2b52d240d",
+      "repo_file": "assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 24,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5976322b0f69767a13636fe5b72f11b6a023efa795a8a8e171b8428db9c29087"
+      "checksum": "5976322b0f69767a13636fe5b72f11b6a023efa795a8a8e171b8428db9c29087",
+      "repo_file": "assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_geostationary_operational_environmental_sa/nasa_geostationary_operational_environmental_sa_web.glb"
     }
   }
 }

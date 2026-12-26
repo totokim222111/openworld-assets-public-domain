@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_mercury",
+  "name": "Mercury",
+  "name_ko": "Mercury (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/mercury/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Mercury.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Mercury' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/mercury/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Mercury' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/mercury/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 734903,
+    "triangles": 1469936,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2348,
+        0,
+        -0.641
+      ],
+      "max": [
+        1.2348,
+        3.5,
+        0.641
+      ],
+      "size": [
+        2.4695,
+        3.5,
+        1.282
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 55,539,958 B (1,469,936 tris) -> WEB 35,481,172 B (1,469,904 tris, meshopt) / VR 35,480,980 B (1,469,904 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6be5c6303ca0059dfd682f538768ad3144eb1d56abd0b1567a64455ed0292b97",
+  "downloaded_at": "2026-12-26T09:34:21Z",
+  "verified_at": "2026-12-26T09:34:21Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_mercury/preview.png",
+  "turntable_image": "assets/heritage/tds_mercury/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 353252,
+      "vertices": 14656,
+      "triangles": 29379,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0d9b51f1202c50191226437d52bdc293b8ba619f0bc268ea6a696077b9bd59b5",
+      "repo_file": "assets/heritage/tds_mercury/tds_mercury_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_mercury/tds_mercury_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 123473256,
+      "vertices": 4409712,
+      "triangles": 1469904,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7a59e8ddd156c075751f8e8b296f3717eb9cb7ddbeb459cf1ba18889efdf692c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 105836544,
+      "vertices": 4409808,
+      "triangles": 1469936,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "813ec2d23f76fd60df61b70cc3834e9b4a3b9dfd2512b379080ab1033cfa21a0"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 55539958,
+      "vertices": 734903,
+      "triangles": 1469936,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6be5c6303ca0059dfd682f538768ad3144eb1d56abd0b1567a64455ed0292b97"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35480980,
+      "vertices": 4409712,
+      "triangles": 1469904,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "af6e6a47bafce36ac95791c64870d23c881a8067971a2e1d999f731ce06f1a0f",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_mercury_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 35481172,
+      "vertices": 4409712,
+      "triangles": 1469904,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "34372e9c94a170ad294111352d50674772d35cb9fc4fcb106123e74abe4ebdcc",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_mercury_web.glb"
+    }
+  }
+}

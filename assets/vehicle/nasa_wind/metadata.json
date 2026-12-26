@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ded909d9b0f9d9148a49ca3135586f9f109fbbad03f5a74d0733e5f54f283d84"
+      "checksum": "ded909d9b0f9d9148a49ca3135586f9f109fbbad03f5a74d0733e5f54f283d84",
+      "repo_file": "assets/vehicle/nasa_wind/nasa_wind_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wind/nasa_wind_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 17,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a123c213f62b3425ba081743a23979eee12484a3a7de206e622e216ed80e9a03"
+      "checksum": "a123c213f62b3425ba081743a23979eee12484a3a7de206e622e216ed80e9a03",
+      "repo_file": "assets/vehicle/nasa_wind/nasa_wind_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wind/nasa_wind_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 22,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "92f11748a877c2aaeb6799605661da398c8ab74d09be35aa41b3522e3a0d5bf6"
+      "checksum": "92f11748a877c2aaeb6799605661da398c8ab74d09be35aa41b3522e3a0d5bf6",
+      "repo_file": "assets/vehicle/nasa_wind/nasa_wind_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wind/nasa_wind_web.glb"
     }
   }
 }

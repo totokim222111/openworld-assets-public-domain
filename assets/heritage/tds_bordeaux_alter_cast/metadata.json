@@ -1,0 +1,152 @@
+{
+  "asset_id": "tds_bordeaux_alter_cast",
+  "name": "Bordeaux Alter Cast",
+  "name_ko": "Bordeaux Alter Cast (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/bordeaux-alter-cast/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Bordeaux.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Bordeaux Alter Cast' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/bordeaux-alter-cast/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Bordeaux Alter Cast' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/bordeaux-alter-cast/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 180121,
+    "triangles": 360262,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2266,
+        0,
+        -0.2298
+      ],
+      "max": [
+        1.2266,
+        3.5,
+        0.2298
+      ],
+      "size": [
+        2.4533,
+        3.5,
+        0.4597
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,810,650 B (360,262 tris) -> WEB 8,830,844 B (360,260 tris, meshopt) / VR 8,830,648 B (360,260 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7a33ee8ab34cc857bd39dc17fc6e292eb90772e2a3a3588e83d4d987aa5af39e",
+  "downloaded_at": "2026-12-26T07:50:41Z",
+  "verified_at": "2026-12-26T07:50:41Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_bordeaux_alter_cast/preview.png",
+  "turntable_image": "assets/heritage/tds_bordeaux_alter_cast/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 87556,
+      "vertices": 3603,
+      "triangles": 7202,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "359a5eda29e0c1e9c73eaf02738d342618e3bae5ccdf7444d2624490ddc88d00",
+      "repo_file": "assets/heritage/tds_bordeaux_alter_cast/tds_bordeaux_alter_cast_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bordeaux_alter_cast/tds_bordeaux_alter_cast_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 30263188,
+      "vertices": 1080780,
+      "triangles": 360260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0781c2248dff422b7093dceb994372d41e668227ef1b596e570fe3850414361b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 25940044,
+      "vertices": 1080786,
+      "triangles": 360262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "68c40fa351309a5e0ca6e5f7e9935993c7ecd2c58c76a668840aa7872fcb3314"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 13810650,
+      "vertices": 180121,
+      "triangles": 360262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7a33ee8ab34cc857bd39dc17fc6e292eb90772e2a3a3588e83d4d987aa5af39e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8830648,
+      "vertices": 1080780,
+      "triangles": 360260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "36b6bcaa3e76ba39833861f67633997e507e8f44de3d2382f1461056088d83cc",
+      "repo_file": "assets/heritage/tds_bordeaux_alter_cast/tds_bordeaux_alter_cast_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bordeaux_alter_cast/tds_bordeaux_alter_cast_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8830844,
+      "vertices": 1080780,
+      "triangles": 360260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fb802f7e40b3fb3280ddf56e1a568e9cf49d1c8a4e8ceb350079aeaccf9a4099",
+      "repo_file": "assets/heritage/tds_bordeaux_alter_cast/tds_bordeaux_alter_cast_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bordeaux_alter_cast/tds_bordeaux_alter_cast_web.glb"
+    }
+  }
+}

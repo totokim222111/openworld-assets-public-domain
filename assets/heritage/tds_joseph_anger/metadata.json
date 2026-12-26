@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_joseph_anger",
+  "name": "Bust of Gutenberg (Photosculpture)",
+  "name_ko": "Bust of Gutenberg (Photosculpture) (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Albertina via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Albertina).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Albertina",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Albertina",
+  "source_url": "https://threedscans.com/albertina/joseph-anger/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Photoskulptur_Gutenberg.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Bust of Gutenberg (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/joseph-anger/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Bust of Gutenberg (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/joseph-anger/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 663707,
+    "triangles": 1327410,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -45.1528,
+        0,
+        -65.2002
+      ],
+      "max": [
+        45.1528,
+        45.7562,
+        65.2002
+      ],
+      "size": [
+        90.3055,
+        45.7562,
+        130.4005
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 28,843,747 B (1,327,410 tris) -> WEB 27,716,088 B (1,321,288 tris, meshopt) / VR 27,715,904 B (1,321,288 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0476872021b43b921297417ab4e17554a738a88712639aebe0a829fcf8d2682c",
+  "downloaded_at": "2026-12-26T08:00:34Z",
+  "verified_at": "2026-12-26T08:00:34Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_joseph_anger/preview.png",
+  "turntable_image": "assets/heritage/tds_joseph_anger/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 319836,
+      "vertices": 13278,
+      "triangles": 26548,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "68b07c124e3be597b7db33e5a58fca9b880cb09ecdb499c1194c13b378564a3b",
+      "repo_file": "assets/heritage/tds_joseph_anger/tds_joseph_anger_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_joseph_anger/tds_joseph_anger_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 109139092,
+      "vertices": 3886758,
+      "triangles": 1321288,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8bf744b364188bac5a04d4c79b4a8088d41a2d186a77368b20c2e64b62648341"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 95574792,
+      "vertices": 3982230,
+      "triangles": 1327410,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5b6108a780fe755c0f82fe0c4a38461f1c7b4ea8383a5b05117ae3d4a97b7b5e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 28843747,
+      "vertices": 663707,
+      "triangles": 1327410,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0476872021b43b921297417ab4e17554a738a88712639aebe0a829fcf8d2682c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 27715904,
+      "vertices": 3886758,
+      "triangles": 1321288,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7947551f8af98c3ea349fb3c534bc1d928ea4131590125bbb0d2e91d413abf48",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_joseph_anger_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 27716088,
+      "vertices": 3886758,
+      "triangles": 1321288,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5e38cdcffb1a06fa4f051f6c7b1b67941d511986bad95fa8a655e277db561acf",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_joseph_anger_web.glb"
+    }
+  }
+}

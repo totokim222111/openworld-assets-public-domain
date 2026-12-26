@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "04c76850e8f4099659ce144ef8d4a1497c3e11c1f217e544d75a55bc9031160d"
+      "checksum": "04c76850e8f4099659ce144ef8d4a1497c3e11c1f217e544d75a55bc9031160d",
+      "repo_file": "assets/heritage/tds_thetis/tds_thetis_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_thetis/tds_thetis_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5deeb27be5d6a0757c5834e0874b3bd062e72d97d66ed0d5855fb8830f1d0169"
+      "checksum": "5deeb27be5d6a0757c5834e0874b3bd062e72d97d66ed0d5855fb8830f1d0169",
+      "repo_file": "assets/heritage/tds_thetis/tds_thetis_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_thetis/tds_thetis_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "c5713c534034391e990be9e5d7fb1f53ad5a662383f900d883c16114c3050b56"
+      "checksum": "c5713c534034391e990be9e5d7fb1f53ad5a662383f900d883c16114c3050b56",
+      "repo_file": "assets/heritage/tds_thetis/tds_thetis_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_thetis/tds_thetis_web.glb"
     }
   }
 }

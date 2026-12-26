@@ -89,7 +89,9 @@
       "draw_calls": 181,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "e5ba245f689706ba2f0911112e3ac4284838325b071daa1cedd93c9b9f272f29"
+      "checksum": "e5ba245f689706ba2f0911112e3ac4284838325b071daa1cedd93c9b9f272f29",
+      "repo_file": "assets/vehicle/nasa_atlas_9_faith_7/nasa_atlas_9_faith_7_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atlas_9_faith_7/nasa_atlas_9_faith_7_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 181,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5edd61da89749e1a2d9235cd9dbd709686946883f9f32ac65e1f106764b7db40"
+      "checksum": "5edd61da89749e1a2d9235cd9dbd709686946883f9f32ac65e1f106764b7db40",
+      "repo_file": "assets/vehicle/nasa_atlas_9_faith_7/nasa_atlas_9_faith_7_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atlas_9_faith_7/nasa_atlas_9_faith_7_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 181,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "bdf3ac7116ef74331a470546234f0cfeae100196684fcb7806b32e51b73265d2"
+      "checksum": "bdf3ac7116ef74331a470546234f0cfeae100196684fcb7806b32e51b73265d2",
+      "repo_file": "assets/vehicle/nasa_atlas_9_faith_7/nasa_atlas_9_faith_7_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_atlas_9_faith_7/nasa_atlas_9_faith_7_web.glb"
     }
   }
 }

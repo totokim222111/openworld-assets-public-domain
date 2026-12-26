@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "c263e38ebbc3de18273c13e8d64727a8a611322c6db6f8af6712d82d70d5e0eb"
+      "checksum": "c263e38ebbc3de18273c13e8d64727a8a611322c6db6f8af6712d82d70d5e0eb",
+      "repo_file": "assets/vehicle/nasa_robonaut_2/nasa_robonaut_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_robonaut_2/nasa_robonaut_2_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 3,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "833cf5962542a8cdbfbe09c254f5e568ce1588a8222a24479c62f1dc6c78a305"
+      "checksum": "833cf5962542a8cdbfbe09c254f5e568ce1588a8222a24479c62f1dc6c78a305",
+      "repo_file": "assets/vehicle/nasa_robonaut_2/nasa_robonaut_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_robonaut_2/nasa_robonaut_2_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 53,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e3ac676dd31d282b9fdd2b9b44d49cb8a4a5df0f5d192230027e969fd72d3abb"
+      "checksum": "e3ac676dd31d282b9fdd2b9b44d49cb8a4a5df0f5d192230027e969fd72d3abb",
+      "repo_file": "assets/vehicle/nasa_robonaut_2/nasa_robonaut_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_robonaut_2/nasa_robonaut_2_web.glb"
     }
   }
 }

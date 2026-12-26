@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "4c62b11ce4cc8a272284c573819de94414f12086d9758bc46598c9789f5c16b2"
+      "checksum": "4c62b11ce4cc8a272284c573819de94414f12086d9758bc46598c9789f5c16b2",
+      "repo_file": "assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "450ad6b6442f32f6ffd8309fce341b68dbfe2fd7a7d9fdade28672ca1d7ef106"
+      "checksum": "450ad6b6442f32f6ffd8309fce341b68dbfe2fd7a7d9fdade28672ca1d7ef106",
+      "repo_file": "assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d5f5c67dde2bb0a40b51445061c6413b04aad7ad6f572b2aa7fef582b2c29b6e"
+      "checksum": "d5f5c67dde2bb0a40b51445061c6413b04aad7ad6f572b2aa7fef582b2c29b6e",
+      "repo_file": "assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_enfant_au_chien_restored/tds_enfant_au_chien_restored_web.glb"
     }
   }
 }

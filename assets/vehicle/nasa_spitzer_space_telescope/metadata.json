@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "dedc974be77e5f050cc8de868ef0374acc63325c22714c771058bf1763cdcef2"
+      "checksum": "dedc974be77e5f050cc8de868ef0374acc63325c22714c771058bf1763cdcef2",
+      "repo_file": "assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 37,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6d4a1fc2da9bfee15f2c176d91abe431bf326fba91ee3457a187a4ef236e9068"
+      "checksum": "6d4a1fc2da9bfee15f2c176d91abe431bf326fba91ee3457a187a4ef236e9068",
+      "repo_file": "assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 43,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6cf9f62ff923df46ac61a4a700771df4b4592227b01aca90a169cba62eb1798f"
+      "checksum": "6cf9f62ff923df46ac61a4a700771df4b4592227b01aca90a169cba62eb1798f",
+      "repo_file": "assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spitzer_space_telescope/nasa_spitzer_space_telescope_web.glb"
     }
   }
 }

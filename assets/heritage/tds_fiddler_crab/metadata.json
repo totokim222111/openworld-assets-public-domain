@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_fiddler_crab",
+  "name": "Fiddler Crab",
+  "name_ko": "Fiddler Crab (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Crab via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Crab).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Crab",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Crab",
+  "source_url": "https://threedscans.com/crab/fiddler-crab/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Fiddler_Crab.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Fiddler Crab' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/fiddler-crab/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Fiddler Crab' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/fiddler-crab/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 455286,
+    "triangles": 910530,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -33.7658,
+        0,
+        -9.9995
+      ],
+      "max": [
+        33.7658,
+        65.8091,
+        9.9995
+      ],
+      "size": [
+        67.5315,
+        65.8091,
+        19.9991
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,010,700 B (910,530 tris) -> WEB 22,316,932 B (910,512 tris, meshopt) / VR 22,316,744 B (910,512 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "19732fb81d4bd3607054638e19f0ae29bacfc5a835700d4bddf73161a1701fb6",
+  "downloaded_at": "2026-12-26T09:17:46Z",
+  "verified_at": "2026-12-26T09:17:46Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_fiddler_crab/preview.png",
+  "turntable_image": "assets/heritage/tds_fiddler_crab/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 219852,
+      "vertices": 9127,
+      "triangles": 18210,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7a08d00d3c1828d87f49fc81cd60f37c68f95e40dd001b91d3eb8278687c6c74",
+      "repo_file": "assets/heritage/tds_fiddler_crab/tds_fiddler_crab_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_fiddler_crab/tds_fiddler_crab_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 76484304,
+      "vertices": 2731536,
+      "triangles": 910512,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ecc6923045a93f5b226ba04b1639ef550ab8f9a1218b41643438411b7272b318"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 65559288,
+      "vertices": 2731590,
+      "triangles": 910530,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e01dfb6d14a1eda29982f6313ed93517815ce8053e7025c20bd21914f7df601"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 16010700,
+      "vertices": 455286,
+      "triangles": 910530,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "19732fb81d4bd3607054638e19f0ae29bacfc5a835700d4bddf73161a1701fb6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 22316744,
+      "vertices": 2731536,
+      "triangles": 910512,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "81e22e684212003a65a8cf761139b6f8928fca0b579425d960731c5551103ce0",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_fiddler_crab_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 22316932,
+      "vertices": 2731536,
+      "triangles": 910512,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0573b921e3f9477f1196636146492abbe41083f7dbce373b22f34d00b7472031",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_fiddler_crab_web.glb"
+    }
+  }
+}

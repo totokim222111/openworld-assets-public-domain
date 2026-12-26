@@ -90,7 +90,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "425314d6e5ef032988e0ac59a8d56c69b30ba2ac06a804682a735be0ea677ce5"
+      "checksum": "425314d6e5ef032988e0ac59a8d56c69b30ba2ac06a804682a735be0ea677ce5",
+      "repo_file": "assets/heritage/tds_four_headed_sphinx/tds_four_headed_sphinx_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_four_headed_sphinx/tds_four_headed_sphinx_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

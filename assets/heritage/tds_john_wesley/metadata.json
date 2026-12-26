@@ -1,0 +1,152 @@
+{
+  "asset_id": "tds_john_wesley",
+  "name": "John Wesley",
+  "name_ko": "John Wesley (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/john-wesley/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/johnwesley.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'John Wesley' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/john-wesley/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'John Wesley' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/john-wesley/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 175033,
+    "triangles": 350062,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.7373,
+        0,
+        -3.7389
+      ],
+      "max": [
+        2.7373,
+        3.5,
+        3.7389
+      ],
+      "size": [
+        5.4745,
+        3.5,
+        7.4777
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,243,275 B (350,062 tris) -> WEB 8,676,684 B (350,060 tris, meshopt) / VR 8,676,496 B (350,060 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a0929513f92d70d412467ef3a16f6265080ab85e3ef5d39c65a27718824214bf",
+  "downloaded_at": "2026-12-26T07:49:31Z",
+  "verified_at": "2026-12-26T07:49:31Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_john_wesley/preview.png",
+  "turntable_image": "assets/heritage/tds_john_wesley/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 85132,
+      "vertices": 3502,
+      "triangles": 7000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "492b2261f91a0f83f952f13f2faf63ecae2315dd10d0eb8c387cb1067098a6f4",
+      "repo_file": "assets/heritage/tds_john_wesley/tds_john_wesley_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_john_wesley/tds_john_wesley_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 29406024,
+      "vertices": 1050165,
+      "triangles": 350060,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d23393f5e69665d15cc97be71f0b3c390d6ffd5c8238c5a5c1511725041f1ea7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 25205644,
+      "vertices": 1050186,
+      "triangles": 350062,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "52e63b765a6fcf275445e59f008422cab8c0e468b5365b3fcfb25972f5d8568c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 13243275,
+      "vertices": 175033,
+      "triangles": 350062,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a0929513f92d70d412467ef3a16f6265080ab85e3ef5d39c65a27718824214bf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8676496,
+      "vertices": 1050165,
+      "triangles": 350060,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ca0b4c2c4b5d09c6b663e121567b3ac5844affc85cc0aef9c3dea6859d495833",
+      "repo_file": "assets/heritage/tds_john_wesley/tds_john_wesley_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_john_wesley/tds_john_wesley_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8676684,
+      "vertices": 1050165,
+      "triangles": 350060,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "53ab43addd0ca09d5a7a8b0fa4156ab9e1fa32b6e49bf8516855fc4404487e55",
+      "repo_file": "assets/heritage/tds_john_wesley/tds_john_wesley_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_john_wesley/tds_john_wesley_web.glb"
+    }
+  }
+}

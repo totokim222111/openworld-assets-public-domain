@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "0e7e1f8389b2373ce5c85ed604a82b22d4c193910bae4da141e1a571fa57b38d"
+      "checksum": "0e7e1f8389b2373ce5c85ed604a82b22d4c193910bae4da141e1a571fa57b38d",
+      "repo_file": "assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e7e1bf1b7b6eee5486f467734b941482b05fdee9951535a16eb0bbf9885088e2"
+      "checksum": "e7e1bf1b7b6eee5486f467734b941482b05fdee9951535a16eb0bbf9885088e2",
+      "repo_file": "assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "44d581c5db6f4466ba570038d6b233b4bf933c85ff5992fb2f8f788fa24611bf"
+      "checksum": "44d581c5db6f4466ba570038d6b233b4bf933c85ff5992fb2f8f788fa24611bf",
+      "repo_file": "assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_gruppe_mit_zwei_windhunden/tds_gruppe_mit_zwei_windhunden_web.glb"
     }
   }
 }

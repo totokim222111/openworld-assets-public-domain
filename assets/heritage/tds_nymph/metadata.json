@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_nymph",
+  "name": "Nymph Preparing For The Bath",
+  "name_ko": "Nymph Preparing For The Bath (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/nymph/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Nymph_Preparing_For_The_Bath.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Nymph Preparing For The Bath' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/nymph/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Nymph Preparing For The Bath' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/nymph/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 266692,
+    "triangles": 533444,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8666,
+        0,
+        -0.8919
+      ],
+      "max": [
+        0.8666,
+        3.5,
+        0.8919
+      ],
+      "size": [
+        1.7333,
+        3.5,
+        1.7837
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,270,943 B (533,444 tris) -> WEB 13,149,880 B (533,440 tris, meshopt) / VR 13,149,688 B (533,440 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "de2b001abe1574669f0988a64458b7ae303fdc4a44bba8660ab8213158638bd8",
+  "downloaded_at": "2026-12-26T09:20:28Z",
+  "verified_at": "2026-12-26T09:20:28Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_nymph/preview.png",
+  "turntable_image": "assets/heritage/tds_nymph/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 128936,
+      "vertices": 5314,
+      "triangles": 10664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cf4296674c3803bfcc05fafa8c0fc665c72ec737e9ca3032667207eb59bb9fe6",
+      "repo_file": "assets/heritage/tds_nymph/tds_nymph_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_nymph/tds_nymph_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 44806276,
+      "vertices": 1600149,
+      "triangles": 533440,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b58dbaa2b2644a09cc8d4e62b78e7a237050d8155368c5b9c7bfd42b7c5e8bde"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 38409220,
+      "vertices": 1600332,
+      "triangles": 533444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d124080c0c34867069fcecc57765f7adf36b098a3386031bdb2adc87fb29f770"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 20270943,
+      "vertices": 266692,
+      "triangles": 533444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "de2b001abe1574669f0988a64458b7ae303fdc4a44bba8660ab8213158638bd8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 13149688,
+      "vertices": 1600149,
+      "triangles": 533440,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1de5ffe567f96ce6d80f864974e57a35c821c9d6f12142b55441c0ba3d4d45fd",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_nymph_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 13149880,
+      "vertices": 1600149,
+      "triangles": 533440,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2012171c5b7496ab110b234898876fe859979ae5e91636a7b79df973e8439635",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_nymph_web.glb"
+    }
+  }
+}

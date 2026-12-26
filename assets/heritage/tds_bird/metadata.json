@@ -1,0 +1,152 @@
+{
+  "asset_id": "tds_bird",
+  "name": "Nigerian Bird Figurine",
+  "name_ko": "Nigerian Bird Figurine (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/bird/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Bird_Figurine.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Nigerian Bird Figurine' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/bird/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Nigerian Bird Figurine' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/bird/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 97953,
+    "triangles": 195916,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8704,
+        0,
+        -0.8501
+      ],
+      "max": [
+        0.8704,
+        3.5,
+        0.8501
+      ],
+      "size": [
+        1.7408,
+        3.5,
+        1.7001
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,192,521 B (195,916 tris) -> WEB 4,825,900 B (195,902 tris, meshopt) / VR 4,825,712 B (195,902 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9c249678159b353aa249957a69579c112ca207734f85d964ca31174285c8bf93",
+  "downloaded_at": "2026-12-26T09:42:25Z",
+  "verified_at": "2026-12-26T09:42:25Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_bird/preview.png",
+  "turntable_image": "assets/heritage/tds_bird/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 48116,
+      "vertices": 1958,
+      "triangles": 3916,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d2bc12c65395ece9468bd8323f13cf76f657394ede077786d9d3dd29ccc11fb8",
+      "repo_file": "assets/heritage/tds_bird/tds_bird_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bird/tds_bird_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 14107140,
+      "vertices": 587748,
+      "triangles": 195916,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "35c69af4771b6f8a807fe8a5ac664a246bc6d902bdf76ef8e2a14d6764e16931"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14107140,
+      "vertices": 587748,
+      "triangles": 195916,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "35c69af4771b6f8a807fe8a5ac664a246bc6d902bdf76ef8e2a14d6764e16931"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7192521,
+      "vertices": 97953,
+      "triangles": 195916,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9c249678159b353aa249957a69579c112ca207734f85d964ca31174285c8bf93"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4825712,
+      "vertices": 587706,
+      "triangles": 195902,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "977a6f11ac2e5cc4b0074496310be88f774decd6bf7d40b765c3ec51c43bf79e",
+      "repo_file": "assets/heritage/tds_bird/tds_bird_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bird/tds_bird_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4825900,
+      "vertices": 587706,
+      "triangles": 195902,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9560dbebdefbf1ecdabe78072579e548c6c1ca74efae873816a061aa4b00afd6",
+      "repo_file": "assets/heritage/tds_bird/tds_bird_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bird/tds_bird_web.glb"
+    }
+  }
+}

@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "deb553786cb1dfe854a94eed76cf6fce39f8567608fac50ab72ed42b9e10b5b2"
+      "checksum": "deb553786cb1dfe854a94eed76cf6fce39f8567608fac50ab72ed42b9e10b5b2",
+      "repo_file": "assets/vehicle/nasa_magnetospheric_multiscale_mms_b/nasa_magnetospheric_multiscale_mms_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_magnetospheric_multiscale_mms_b/nasa_magnetospheric_multiscale_mms_b_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 19,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "7b5c45502d898309df6a1e0a1509c3905923fd4ec17289aac579b71f1b69a750"
+      "checksum": "7b5c45502d898309df6a1e0a1509c3905923fd4ec17289aac579b71f1b69a750",
+      "repo_file": "assets/vehicle/nasa_magnetospheric_multiscale_mms_b/nasa_magnetospheric_multiscale_mms_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_magnetospheric_multiscale_mms_b/nasa_magnetospheric_multiscale_mms_b_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 20,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a990f11c6d2342433a987d89e8bc2679706aa1c63cbafc3a4974623a24c645d7"
+      "checksum": "a990f11c6d2342433a987d89e8bc2679706aa1c63cbafc3a4974623a24c645d7",
+      "repo_file": "assets/vehicle/nasa_magnetospheric_multiscale_mms_b/nasa_magnetospheric_multiscale_mms_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_magnetospheric_multiscale_mms_b/nasa_magnetospheric_multiscale_mms_b_web.glb"
     }
   }
 }

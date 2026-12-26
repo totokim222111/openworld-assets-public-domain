@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_chiragra_spider_conch",
+  "name": "Chiragra Spider Conch",
+  "name_ko": "Chiragra Spider Conch (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Shell via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Shell).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Shell",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Shell",
+  "source_url": "https://threedscans.com/shell/chiragra-spider-conch/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Harpago_Chiragra.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Chiragra Spider Conch' courtesy of Shell / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/shell/chiragra-spider-conch/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Chiragra Spider Conch' courtesy of Shell / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/shell/chiragra-spider-conch/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 826766,
+    "triangles": 1653528,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -108.1546,
+        0,
+        -38.8453
+      ],
+      "max": [
+        108.1546,
+        261.0898,
+        38.8453
+      ],
+      "size": [
+        216.3093,
+        261.0898,
+        77.6905
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 48,518,104 B (1,653,528 tris) -> WEB 39,875,796 B (1,649,650 tris, meshopt) / VR 39,875,612 B (1,649,650 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "287d109ed570b1c579bbb79389754ed3ec791aa0ffdaeabf8b8f51672e9e4426",
+  "downloaded_at": "2026-12-26T08:28:06Z",
+  "verified_at": "2026-12-26T08:28:06Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_chiragra_spider_conch/preview.png",
+  "turntable_image": "assets/heritage/tds_chiragra_spider_conch/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 398272,
+      "vertices": 16537,
+      "triangles": 33070,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6751da491648babf6f95d51d312472a208bd157c5e4ab5fb372cfcc6e356fe86",
+      "repo_file": "assets/heritage/tds_chiragra_spider_conch/tds_chiragra_spider_conch_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_chiragra_spider_conch/tds_chiragra_spider_conch_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 138414968,
+      "vertices": 4942397,
+      "triangles": 1649650,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "23d0073d89aae7a00238e2171255bd845c5daba000880d9cb9c8af066a463a81"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 119055488,
+      "vertices": 4960584,
+      "triangles": 1653528,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "914ee4e7e232767376e89e31f6aeccafb98107018cfd73bb55b04692e33760e5"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 48518104,
+      "vertices": 826766,
+      "triangles": 1653528,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "287d109ed570b1c579bbb79389754ed3ec791aa0ffdaeabf8b8f51672e9e4426"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 39875612,
+      "vertices": 4942397,
+      "triangles": 1649650,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5820ad459c2d9a0cce0fd96d1fca5a7355ff081413570a347e70a612bb599659",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_chiragra_spider_conch_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 39875796,
+      "vertices": 4942397,
+      "triangles": 1649650,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6bc04e8609df63290cd88072f3c66b3ffb761270a8479fefc841896a227af055",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_chiragra_spider_conch_web.glb"
+    }
+  }
+}

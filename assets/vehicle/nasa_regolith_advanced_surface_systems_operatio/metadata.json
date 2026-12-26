@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "01b156832209df53f5cdabd7dd0dff9f144a2653a6f68002071846072fd1ee4f"
+      "checksum": "01b156832209df53f5cdabd7dd0dff9f144a2653a6f68002071846072fd1ee4f",
+      "repo_file": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9ec30f788292715bef646a7951d62b457be38e7ed10977c878f08936b467d4e9"
+      "checksum": "9ec30f788292715bef646a7951d62b457be38e7ed10977c878f08936b467d4e9",
+      "repo_file": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "8aa503c089adf623903dd63803b4426a79a5af3a049754b72f438363e91615af"
+      "checksum": "8aa503c089adf623903dd63803b4426a79a5af3a049754b72f438363e91615af",
+      "repo_file": "assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_regolith_advanced_surface_systems_operatio/nasa_regolith_advanced_surface_systems_operatio_web.glb"
     }
   }
 }

@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "1896bf3db0ce05e38eff5b93174dca5dda9049c4c5ca66b5959c2a891fe156ae"
+      "checksum": "1896bf3db0ce05e38eff5b93174dca5dda9049c4c5ca66b5959c2a891fe156ae",
+      "repo_file": "assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 14,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "db3c89817bb19f32135abfc52a94ca2b501edec686e04a35d02a4b0bffab8687"
+      "checksum": "db3c89817bb19f32135abfc52a94ca2b501edec686e04a35d02a4b0bffab8687",
+      "repo_file": "assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 14,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a59686d1ec8449c1c5fcfeb52a537add8a5c5cb1b6d6b3cb3d754496d5fb93cd"
+      "checksum": "a59686d1ec8449c1c5fcfeb52a537add8a5c5cb1b6d6b3cb3d754496d5fb93cd",
+      "repo_file": "assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_crew_escape_suit/nasa_advanced_crew_escape_suit_web.glb"
     }
   }
 }

@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_carcinoplax_suruguensis",
+  "name": "Carcinoplax Suruguensis",
+  "name_ko": "Carcinoplax Suruguensis (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Crab via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Crab).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Crab",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Crab",
+  "source_url": "https://threedscans.com/crab/carcinoplax-suruguensis/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Carcinoplax_Suruguensis.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Carcinoplax Suruguensis' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/carcinoplax-suruguensis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Carcinoplax Suruguensis' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/carcinoplax-suruguensis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 900630,
+    "triangles": 1801260,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -91.0089,
+        0,
+        -21.2606
+      ],
+      "max": [
+        91.0089,
+        122.3593,
+        21.2606
+      ],
+      "size": [
+        182.0178,
+        122.3593,
+        42.5213
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 55,377,034 B (1,801,260 tris) -> WEB 40,200,964 B (1,801,260 tris, meshopt) / VR 40,200,784 B (1,801,260 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6facb3ea1b5383ad2c7054ccea3a746cb9ba8f7e1200acb36a5c45b7b7b626c3",
+  "downloaded_at": "2026-12-26T09:00:02Z",
+  "verified_at": "2026-12-26T09:00:02Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_carcinoplax_suruguensis/preview.png",
+  "turntable_image": "assets/heritage/tds_carcinoplax_suruguensis/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 433700,
+      "vertices": 18010,
+      "triangles": 36024,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e2ad8eb2d9c83c765840bc67226e3f66b6fab636b9469280ad6935525501ff39",
+      "repo_file": "assets/heritage/tds_carcinoplax_suruguensis/tds_carcinoplax_suruguensis_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_carcinoplax_suruguensis/tds_carcinoplax_suruguensis_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 151307412,
+      "vertices": 5403776,
+      "triangles": 1801260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7b47e0a14ab04c7924a9042fdc8658292b435144c58603a4d798ad80879d9213"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 129692216,
+      "vertices": 5403780,
+      "triangles": 1801260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2f42be327c5e97b94d1a948f889a8706cc5c72d29c62c3cee92e9f3f2627edde"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 55377034,
+      "vertices": 900630,
+      "triangles": 1801260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6facb3ea1b5383ad2c7054ccea3a746cb9ba8f7e1200acb36a5c45b7b7b626c3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 40200784,
+      "vertices": 5403776,
+      "triangles": 1801260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "54b3a24e92e7f4ac14912113d04cda6a200647164d2847234206ade09654669f",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_carcinoplax_suruguensis_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 40200964,
+      "vertices": 5403776,
+      "triangles": 1801260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "455e41c38fd473ba09150ba0d3e70ee5b9451c3828fac3975bb85dfdb4dc0bb6",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_carcinoplax_suruguensis_web.glb"
+    }
+  }
+}

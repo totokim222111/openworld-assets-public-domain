@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5e27bb01c5847c56dc6a4227776a2ab336aba1578181500edfa64dbbf222c59f"
+      "checksum": "5e27bb01c5847c56dc6a4227776a2ab336aba1578181500edfa64dbbf222c59f",
+      "repo_file": "assets/vehicle/nasa_swift/nasa_swift_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_swift/nasa_swift_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 36,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "39b91451b19cdb0b95f84e82b56b794950f48682a7074ea4b9f4cf9f4e3986d0"
+      "checksum": "39b91451b19cdb0b95f84e82b56b794950f48682a7074ea4b9f4cf9f4e3986d0",
+      "repo_file": "assets/vehicle/nasa_swift/nasa_swift_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_swift/nasa_swift_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 56,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9b9e45f3e9e554bc5530e484ac1761ef51d9da4456590049b47747a813ce2be9"
+      "checksum": "9b9e45f3e9e554bc5530e484ac1761ef51d9da4456590049b47747a813ce2be9",
+      "repo_file": "assets/vehicle/nasa_swift/nasa_swift_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_swift/nasa_swift_web.glb"
     }
   }
 }

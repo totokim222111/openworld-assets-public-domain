@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ed6714b901b35e75d94b674319d158af7370e230e6522b9f75bc73110d6aad88"
+      "checksum": "ed6714b901b35e75d94b674319d158af7370e230e6522b9f75bc73110d6aad88",
+      "repo_file": "assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 20,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1906d7d696c8356b41714fd10f7bc985e47bd59fcf5aa4c9ffa4d091c76ba64c"
+      "checksum": "1906d7d696c8356b41714fd10f7bc985e47bd59fcf5aa4c9ffa4d091c76ba64c",
+      "repo_file": "assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 25,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "58f0244441aa642672851a2babeefda066fe9211b06d9eb92052d2bf3cf835dc"
+      "checksum": "58f0244441aa642672851a2babeefda066fe9211b06d9eb92052d2bf3cf835dc",
+      "repo_file": "assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_communication_and_navigation_outage_foreca/nasa_communication_and_navigation_outage_foreca_web.glb"
     }
   }
 }

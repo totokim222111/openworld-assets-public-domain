@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_willy_selke_tondo",
+  "name": "Tondo with Portrait Profile (Photosculpture)",
+  "name_ko": "Tondo with Portrait Profile (Photosculpture) (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Albertina via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Albertina).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Albertina",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Albertina",
+  "source_url": "https://threedscans.com/albertina/willy-selke-tondo/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Willy_Selke_Tondo.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Tondo with Portrait Profile (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/willy-selke-tondo/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Tondo with Portrait Profile (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/willy-selke-tondo/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1714689,
+    "triangles": 3429386,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.0751,
+        0,
+        -0.272
+      ],
+      "max": [
+        2.0751,
+        4.1259,
+        0.272
+      ],
+      "size": [
+        4.1503,
+        4.1259,
+        0.544
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 73,980,458 B (3,429,386 tris) -> WEB 63,043,964 B (3,429,272 tris, meshopt) / VR 63,043,748 B (3,429,272 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "99e73cd68623ee086acc6a0237c637aecac0426b2dfa3a3ccd32d3a23dc6caec",
+  "downloaded_at": "2026-12-26T08:04:26Z",
+  "verified_at": "2026-12-26T08:04:26Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_willy_selke_tondo/preview.png",
+  "turntable_image": "assets/heritage/tds_willy_selke_tondo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 824476,
+      "vertices": 34294,
+      "triangles": 68584,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "66864d697345ff605cbd1928a963ff7da09076c573004ceb5ceee1502d9fa04e",
+      "repo_file": "assets/heritage/tds_willy_selke_tondo/tds_willy_selke_tondo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_willy_selke_tondo/tds_willy_selke_tondo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 288053468,
+      "vertices": 10287522,
+      "triangles": 3429272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "93c7075f394fc1f5447dbba5ec5c7db2fdb48f1e7a59ad51659b5daa12921ac3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 246917300,
+      "vertices": 10288158,
+      "triangles": 3429386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1f4f75442d33459c1c5ebb964bb367e1cfdbde5f9ef1685fd23779fe31c7cd0e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 73980458,
+      "vertices": 1714689,
+      "triangles": 3429386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "99e73cd68623ee086acc6a0237c637aecac0426b2dfa3a3ccd32d3a23dc6caec"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 63043748,
+      "vertices": 10287522,
+      "triangles": 3429272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dc34c28bea4b883f52c190c6d7b3f05fa0fdbee112b57297f49b48a12950392d",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_willy_selke_tondo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 63043964,
+      "vertices": 10287522,
+      "triangles": 3429272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a07ad62fce2ceb771cab95133c59ab9f9213ccd7dd69c89fc7507d338cc47fbf",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_willy_selke_tondo_web.glb"
+    }
+  }
+}

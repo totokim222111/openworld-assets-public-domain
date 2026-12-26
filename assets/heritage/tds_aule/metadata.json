@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_aule",
+  "name": "Portrait Statue Of Aule Meteli (Arringatore)",
+  "name_ko": "Portrait Statue Of Aule Meteli (Arringatore) (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Museo Archeologico Nazionale via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Museo Archeologico Nazionale).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Museo Archeologico Nazionale",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Museo Archeologico Nazionale",
+  "source_url": "https://threedscans.com/museo-archeologico-nazionale/aule/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2015/11/Portrait_Statue_Of_-Aule_Meteli.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Portrait Statue Of Aule Meteli (Arringatore)' courtesy of Museo Archeologico Nazionale / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/museo-archeologico-nazionale/aule/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Portrait Statue Of Aule Meteli (Arringatore)' courtesy of Museo Archeologico Nazionale / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/museo-archeologico-nazionale/aule/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1792266,
+    "triangles": 3582898,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.1107,
+        0,
+        -9.1016
+      ],
+      "max": [
+        4.1107,
+        7.1823,
+        9.1016
+      ],
+      "size": [
+        8.2214,
+        7.1823,
+        18.2031
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 69,818,865 B (3,582,898 tris) -> WEB 87,318,604 B (3,582,866 tris, meshopt) / VR 87,318,392 B (3,582,866 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "17e6b3a63d0f3acbba652504ee47d6e18c3c0f7d9bda26949f130a45cfe49c24",
+  "downloaded_at": "2026-12-26T09:49:17Z",
+  "verified_at": "2026-12-26T09:49:17Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_aule/preview.png",
+  "turntable_image": "assets/heritage/tds_aule/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 863112,
+      "vertices": 36000,
+      "triangles": 71657,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ce100588ebeef076099f07d27f4b678696ad6f8f9372b12f82a6c4d890c2e1e8",
+      "repo_file": "assets/heritage/tds_aule/tds_aule_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_aule/tds_aule_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 300962144,
+      "vertices": 10748598,
+      "triangles": 3582866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9b90cf3fb319bdcbc1d32ae62a98bc982aa1cd0874386c957c9162b1b585154a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 257969888,
+      "vertices": 10748694,
+      "triangles": 3582898,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e115f700e0564d16845109c43ddda54ac101f4c7999a83e1944b1fe8551780b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 69818865,
+      "vertices": 1792266,
+      "triangles": 3582898,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "17e6b3a63d0f3acbba652504ee47d6e18c3c0f7d9bda26949f130a45cfe49c24"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 87318392,
+      "vertices": 10748598,
+      "triangles": 3582866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "943eb188ad19f9df2726483a7a7a5ef646597bf272829ed45200ab81605211a5",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_aule_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 87318604,
+      "vertices": 10748598,
+      "triangles": 3582866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "089d2410f66bcb59948cf90e3292abf673c96e20fafd6e80d069c655d225f588",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_aule_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_blue_sea_star",
+  "name": "Blue Sea Star",
+  "name_ko": "Blue Sea Star (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Sea Star via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Sea Star).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Sea Star",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Sea Star",
+  "source_url": "https://threedscans.com/sea-star/blue-sea-star/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Blue_Sea_Star.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Blue Sea Star' courtesy of Sea Star / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/sea-star/blue-sea-star/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Blue Sea Star' courtesy of Sea Star / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/sea-star/blue-sea-star/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1190360,
+    "triangles": 2380716,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.0101,
+        0,
+        -0.245
+      ],
+      "max": [
+        2.0101,
+        3.8959,
+        0.245
+      ],
+      "size": [
+        4.0202,
+        3.8959,
+        0.4899
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 42,959,118 B (2,380,716 tris) -> WEB 60,451,492 B (2,380,716 tris, meshopt) / VR 60,451,280 B (2,380,716 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a9a74521cddfcd3fd69d05d8c62897b36a42d715319e95bc1f6e25f66ce8c51a",
+  "downloaded_at": "2026-12-26T08:30:54Z",
+  "verified_at": "2026-12-26T08:30:54Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_blue_sea_star/preview.png",
+  "turntable_image": "assets/heritage/tds_blue_sea_star/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 572496,
+      "vertices": 23809,
+      "triangles": 47614,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e10ae7e8621c3929a1856e3b8fc67de60e93b0bcabb2181511f979d53b3efa4b",
+      "repo_file": "assets/heritage/tds_blue_sea_star/tds_blue_sea_star_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_blue_sea_star/tds_blue_sea_star_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 199980808,
+      "vertices": 7142120,
+      "triangles": 2380716,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bf67708cd7af5a0329d644413a77dacdb2c8f290e154899c0489afa1eb994b1a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 171412716,
+      "vertices": 7142148,
+      "triangles": 2380716,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "86e7d1d760a2553ae6d18c2e4d5d3a6b85095560b4379c365eec775e8a51d013"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 42959118,
+      "vertices": 1190360,
+      "triangles": 2380716,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a9a74521cddfcd3fd69d05d8c62897b36a42d715319e95bc1f6e25f66ce8c51a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 60451280,
+      "vertices": 7142120,
+      "triangles": 2380716,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9ef80c8f2ae385ea48e3f0bd78ceca1ab83128d1a9b93957cfb9af9f604569f1",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_blue_sea_star_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 60451492,
+      "vertices": 7142120,
+      "triangles": 2380716,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b670e3c0053ac2ec1d008b899e5a9281aba2a11cd136e4462103ff98694f5b82",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_blue_sea_star_web.glb"
+    }
+  }
+}

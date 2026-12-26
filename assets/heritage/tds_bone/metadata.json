@@ -1,0 +1,152 @@
+{
+  "asset_id": "tds_bone",
+  "name": "Human Pelvis Bone",
+  "name_ko": "Human Pelvis Bone (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/bone/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Human_Pelvis_Bone.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Human Pelvis Bone' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/bone/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Human Pelvis Bone' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/bone/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 63335,
+    "triangles": 126670,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.4733,
+        0,
+        -1.1862
+      ],
+      "max": [
+        2.4733,
+        3.5,
+        1.1862
+      ],
+      "size": [
+        4.9467,
+        3.5,
+        2.3724
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,850,635 B (126,670 tris) -> WEB 3,176,652 B (126,670 tris, meshopt) / VR 3,176,464 B (126,670 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f8bdaae604f13c8a01e162205ebb261156d73ab93a81556f67d085b24be953d7",
+  "downloaded_at": "2026-12-26T09:36:05Z",
+  "verified_at": "2026-12-26T09:36:05Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_bone/preview.png",
+  "turntable_image": "assets/heritage/tds_bone/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31520,
+      "vertices": 1266,
+      "triangles": 2532,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8f073aea0d7c759ab7904aaa04c19b4a77f8efe610a1fbf7614d109265d11c4f",
+      "repo_file": "assets/heritage/tds_bone/tds_bone_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bone/tds_bone_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9121440,
+      "vertices": 380010,
+      "triangles": 126670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c754400ceed8625aeff6b1fb1619694382c76e03e2aeb197501d971d9c5c58e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9121440,
+      "vertices": 380010,
+      "triangles": 126670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c754400ceed8625aeff6b1fb1619694382c76e03e2aeb197501d971d9c5c58e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4850635,
+      "vertices": 63335,
+      "triangles": 126670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f8bdaae604f13c8a01e162205ebb261156d73ab93a81556f67d085b24be953d7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3176464,
+      "vertices": 380010,
+      "triangles": 126670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "119c540f0d5833d02d171752fec5329601e3791cc3e2ca9678198e3f1a710190",
+      "repo_file": "assets/heritage/tds_bone/tds_bone_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bone/tds_bone_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3176652,
+      "vertices": 380010,
+      "triangles": 126670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dd697fb614e506596c1482a74df2780222ee8a0a5e9150466f8e0ee965edc717",
+      "repo_file": "assets/heritage/tds_bone/tds_bone_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_bone/tds_bone_web.glb"
+    }
+  }
+}

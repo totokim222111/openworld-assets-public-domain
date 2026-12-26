@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "b3d766917fc6d70069a0799714c8f7e407ba1263d6be82fcb63fb79cb3f4192a"
+      "checksum": "b3d766917fc6d70069a0799714c8f7e407ba1263d6be82fcb63fb79cb3f4192a",
+      "repo_file": "assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 15,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d3227fb9a0afe885a7532b1ef0f2d582b1d342ffb66c835b3aef1cc5484270b8"
+      "checksum": "d3227fb9a0afe885a7532b1ef0f2d582b1d342ffb66c835b3aef1cc5484270b8",
+      "repo_file": "assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 17,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2f45f3a420e85b53816795af4bb2cc6a9d3b208627991013d7f456742924543b"
+      "checksum": "2f45f3a420e85b53816795af4bb2cc6a9d3b208627991013d7f456742924543b",
+      "repo_file": "assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mercury_spacesuit/nasa_mercury_spacesuit_web.glb"
     }
   }
 }

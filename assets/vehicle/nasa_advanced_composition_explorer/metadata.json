@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "adf40fbdc8aaa84a957192edb8d7c14d680afdfcb216edb42181373f26c8bb45"
+      "checksum": "adf40fbdc8aaa84a957192edb8d7c14d680afdfcb216edb42181373f26c8bb45",
+      "repo_file": "assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 27,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "50b433d2bdd64427dc371f346d4baf5b5fd4f723d7ea824602c4455f23cd55dd"
+      "checksum": "50b433d2bdd64427dc371f346d4baf5b5fd4f723d7ea824602c4455f23cd55dd",
+      "repo_file": "assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 27,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "987e5dca6f72205bd7220ef9ed052d3d4c8d5b01bbc6da9ae4e5feea6ed134b1"
+      "checksum": "987e5dca6f72205bd7220ef9ed052d3d4c8d5b01bbc6da9ae4e5feea6ed134b1",
+      "repo_file": "assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_advanced_composition_explorer/nasa_advanced_composition_explorer_web.glb"
     }
   }
 }

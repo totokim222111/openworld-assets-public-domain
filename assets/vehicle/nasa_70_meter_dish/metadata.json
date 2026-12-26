@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ecc26c82fef15c4ac209d5ecc3ee1a7d537a24bfe6d789ef0a1916a233645fae"
+      "checksum": "ecc26c82fef15c4ac209d5ecc3ee1a7d537a24bfe6d789ef0a1916a233645fae",
+      "repo_file": "assets/vehicle/nasa_70_meter_dish/nasa_70_meter_dish_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_70_meter_dish/nasa_70_meter_dish_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "de9960c59ea01322be42936d67705eff4a5c1912353feea0bc439ab857f34b70"
+      "checksum": "de9960c59ea01322be42936d67705eff4a5c1912353feea0bc439ab857f34b70",
+      "repo_file": "assets/vehicle/nasa_70_meter_dish/nasa_70_meter_dish_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_70_meter_dish/nasa_70_meter_dish_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 1600,
       "compression": "meshopt",
-      "checksum": "b01d24df0ed19a8d592d756f20165b059eb95f4acc1306c0b9a4d403a018594a"
+      "checksum": "b01d24df0ed19a8d592d756f20165b059eb95f4acc1306c0b9a4d403a018594a",
+      "repo_file": "assets/vehicle/nasa_70_meter_dish/nasa_70_meter_dish_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_70_meter_dish/nasa_70_meter_dish_web.glb"
     }
   }
 }

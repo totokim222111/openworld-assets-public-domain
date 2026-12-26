@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "e37ade59330bca610ca8c02f2e3dadcc90a9dca5640b983f7a81ca57ea021c09"
+      "checksum": "e37ade59330bca610ca8c02f2e3dadcc90a9dca5640b983f7a81ca57ea021c09",
+      "repo_file": "assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 7,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "f7310e1ff7946c37fd571f406cbc0a41be4aa09c81082d58e8c20aef8d8475cd"
+      "checksum": "f7310e1ff7946c37fd571f406cbc0a41be4aa09c81082d58e8c20aef8d8475cd",
+      "repo_file": "assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 15,
       "texture_max_res": 2048,
       "compression": "meshopt",
-      "checksum": "e625e9143d2fad852e6ccd113d561edd0f1cc3ca25531584bd9e8ff8f0e9e47c"
+      "checksum": "e625e9143d2fad852e6ccd113d561edd0f1cc3ca25531584bd9e8ff8f0e9e47c",
+      "repo_file": "assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_parker_solar_probe/nasa_parker_solar_probe_web.glb"
     }
   }
 }

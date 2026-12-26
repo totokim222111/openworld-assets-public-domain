@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_sleeping_shepherd_boy",
+  "name": "Sleeping Shepherd Boy",
+  "name_ko": "Sleeping Shepherd Boy (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Walker Art Gallery via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Walker Art Gallery).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Walker Art Gallery",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Walker Art Gallery",
+  "source_url": "https://threedscans.com/walker-art-gallery/sleeping-shepherd-boy/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/05/shepherd-boy.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Sleeping Shepherd Boy' courtesy of Walker Art Gallery / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/walker-art-gallery/sleeping-shepherd-boy/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Sleeping Shepherd Boy' courtesy of Walker Art Gallery / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/walker-art-gallery/sleeping-shepherd-boy/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1038969,
+    "triangles": 2078014,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.7589,
+        0,
+        -5.5704
+      ],
+      "max": [
+        2.7589,
+        10.1533,
+        5.5704
+      ],
+      "size": [
+        5.5179,
+        10.1533,
+        11.1408
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 66,098,456 B (2,078,014 tris) -> WEB 53,130,336 B (2,078,014 tris, meshopt) / VR 53,130,128 B (2,078,014 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ffd1793e16788872fa9798c1f91fd7109170ca3b3ba6e84e3bd609089b614d8f",
+  "downloaded_at": "2026-12-26T07:37:12Z",
+  "verified_at": "2026-12-26T07:37:12Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_sleeping_shepherd_boy/preview.png",
+  "turntable_image": "assets/heritage/tds_sleeping_shepherd_boy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 499700,
+      "vertices": 20746,
+      "triangles": 41556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1d0b75df2a5e160bdccc0029f0e5e771109672918948a0b44cf5b4d4f2311d0e",
+      "repo_file": "assets/heritage/tds_sleeping_shepherd_boy/tds_sleeping_shepherd_boy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_sleeping_shepherd_boy/tds_sleeping_shepherd_boy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 174466572,
+      "vertices": 6230365,
+      "triangles": 2078014,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd41fac4a012fe8c721743b7c550214b7b58dfdb54406aac7bfb38160da7f42f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 149618484,
+      "vertices": 6234042,
+      "triangles": 2078014,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "57938047138f4ff12292c3644e1566e3b96d4b90dcc86976820a8544109ef8f9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 66098456,
+      "vertices": 1038969,
+      "triangles": 2078014,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ffd1793e16788872fa9798c1f91fd7109170ca3b3ba6e84e3bd609089b614d8f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 53130128,
+      "vertices": 6230365,
+      "triangles": 2078014,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a5ff66a4e676ca504bcbeedd7b8bbaa6bf14a846b05b272f8926ae5e719baa0b",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_sleeping_shepherd_boy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 53130336,
+      "vertices": 6230365,
+      "triangles": 2078014,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ea4be7dc1cd83e59e8b13e6cc747f2e634c0d9f907aa786143ac7c8fd0ea6a68",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_sleeping_shepherd_boy_web.glb"
+    }
+  }
+}

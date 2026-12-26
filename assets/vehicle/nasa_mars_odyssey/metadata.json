@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "2bf18c0065be9cc5b56943080782034dce935bcb63f17262ad98b0add4d86189"
+      "checksum": "2bf18c0065be9cc5b56943080782034dce935bcb63f17262ad98b0add4d86189",
+      "repo_file": "assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 9,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "42f1eab5fc22947fd4a487c760a549b4d1e740abb99ca16d4367f5ca07a5dbbf"
+      "checksum": "42f1eab5fc22947fd4a487c760a549b4d1e740abb99ca16d4367f5ca07a5dbbf",
+      "repo_file": "assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 11,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "9f1cca088dc3a1b54eb240313eca83c3971c831ee81fb183910a2e50f7a99528"
+      "checksum": "9f1cca088dc3a1b54eb240313eca83c3971c831ee81fb183910a2e50f7a99528",
+      "repo_file": "assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_odyssey/nasa_mars_odyssey_web.glb"
     }
   }
 }

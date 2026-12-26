@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_socrates_and_seneca",
+  "name": "Double Herm with Socrates and Seneca",
+  "name_ko": "Double Herm with Socrates and Seneca (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Vienna via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Vienna).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Vienna",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Vienna",
+  "source_url": "https://threedscans.com/vienna/socrates-and-seneca/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/DH2_Socrates-and-Seneca.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Double Herm with Socrates and Seneca' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/socrates-and-seneca/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Double Herm with Socrates and Seneca' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/socrates-and-seneca/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 487517,
+    "triangles": 975030,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -117.3797,
+        0,
+        -141.6665
+      ],
+      "max": [
+        117.3797,
+        282.1521,
+        141.6665
+      ],
+      "size": [
+        234.7595,
+        282.1521,
+        283.333
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 32,392,952 B (975,030 tris) -> WEB 21,576,844 B (971,526 tris, meshopt) / VR 21,576,660 B (971,526 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "32a7a4bd97d067d0ada88e28dcff2f96b9418b5186c31fd5aef53e2a8b48cdf1",
+  "downloaded_at": "2026-12-26T09:31:33Z",
+  "verified_at": "2026-12-26T09:31:33Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_socrates_and_seneca/preview.png",
+  "turntable_image": "assets/heritage/tds_socrates_and_seneca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 235176,
+      "vertices": 9752,
+      "triangles": 19500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7a671d03739f3299d2f1c050fa05c095df9601aef5bb1552806b1d8654c7eecc",
+      "repo_file": "assets/heritage/tds_socrates_and_seneca/tds_socrates_and_seneca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_socrates_and_seneca/tds_socrates_and_seneca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 81156980,
+      "vertices": 2895720,
+      "triangles": 971526,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc9b78980070a339b960d31b9921c549fc7225a0119517715e0dbe045269ed7d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 70203376,
+      "vertices": 2925090,
+      "triangles": 975030,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a0965e7423b02684ab740d978043dbc9635a2730c91c9b9e205e92c77cf4ad44"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 32392952,
+      "vertices": 487517,
+      "triangles": 975030,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "32a7a4bd97d067d0ada88e28dcff2f96b9418b5186c31fd5aef53e2a8b48cdf1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 21576660,
+      "vertices": 2895720,
+      "triangles": 971526,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "66581e8a410b57f67736abc85e67efdeb1a336bb9a1f5014f56e239ba92d5662",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_socrates_and_seneca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 21576844,
+      "vertices": 2895720,
+      "triangles": 971526,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a0e34e6221ba40f357f7f1b508e0c3dc669979cee5ee86f4a75b91bba3a1c10a",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_socrates_and_seneca_web.glb"
+    }
+  }
+}

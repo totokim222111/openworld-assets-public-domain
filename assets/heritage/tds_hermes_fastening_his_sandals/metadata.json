@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_hermes_fastening_his_sandals",
+  "name": "Hermes Fastening his Sandal",
+  "name_ko": "Hermes Fastening his Sandal (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Vienna via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Vienna).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Vienna",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Vienna",
+  "source_url": "https://threedscans.com/vienna/hermes-fastening-his-sandals/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/hermes.OBJ.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Hermes Fastening his Sandal' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/hermes-fastening-his-sandals/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Hermes Fastening his Sandal' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/hermes-fastening-his-sandals/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 999996,
+    "triangles": 2000022,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.4161,
+        0,
+        -3.076
+      ],
+      "max": [
+        4.4161,
+        16.242,
+        3.076
+      ],
+      "size": [
+        8.8321,
+        16.242,
+        6.152
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 38,253,168 B (2,000,022 tris) -> WEB 48,569,756 B (2,000,022 tris, meshopt) / VR 48,569,544 B (2,000,022 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c81821802bd8d51b983140f37d37b5153a127e108d83329895494c6ad0c5fc1b",
+  "downloaded_at": "2026-12-26T09:10:28Z",
+  "verified_at": "2026-12-26T09:10:28Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_hermes_fastening_his_sandals/preview.png",
+  "turntable_image": "assets/heritage/tds_hermes_fastening_his_sandals/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 480816,
+      "vertices": 19979,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ef4ed4de1f0f2ae13a2ac8e033a7fb83f9422dfabe52a67c65351342960e3131",
+      "repo_file": "assets/heritage/tds_hermes_fastening_his_sandals/tds_hermes_fastening_his_sandals_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_hermes_fastening_his_sandals/tds_hermes_fastening_his_sandals_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 168002236,
+      "vertices": 6000028,
+      "triangles": 2000022,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ec3f50fd6866c0c6356bf5dbcfdbf20ffd59ed380e026bf647240fd2e9b3b13"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 144002716,
+      "vertices": 6000066,
+      "triangles": 2000022,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f422236673eebccfa4255631d0897cfff4c72e560e425420457f15ad8b593486"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 38253168,
+      "vertices": 999996,
+      "triangles": 2000022,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c81821802bd8d51b983140f37d37b5153a127e108d83329895494c6ad0c5fc1b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 48569544,
+      "vertices": 6000028,
+      "triangles": 2000022,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "be7edcff75cd237a74b2dbf971842746de383471fc93cc77364653499a17d9d1",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_hermes_fastening_his_sandals_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 48569756,
+      "vertices": 6000028,
+      "triangles": 2000022,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "033d79b69c3ab2ff2563ef9822b4e4ac26aa5a2871b6b2730de254d9bac658bb",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_hermes_fastening_his_sandals_web.glb"
+    }
+  }
+}

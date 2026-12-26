@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "652e8a41c2429304f7ff95ad845206791b52cbf39ee5b2bab57e9349f0cd30af"
+      "checksum": "652e8a41c2429304f7ff95ad845206791b52cbf39ee5b2bab57e9349f0cd30af",
+      "repo_file": "assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "1fc1a58f748fb43dcb110cbca8ff20e17f56c1c8164d152fbecc3e651492b76b"
+      "checksum": "1fc1a58f748fb43dcb110cbca8ff20e17f56c1c8164d152fbecc3e651492b76b",
+      "repo_file": "assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 2048,
       "compression": "meshopt",
-      "checksum": "86cfdff41532b9bfc7283ac956b7db9af131c69fa37181cdc5d1ddf29a82ed52"
+      "checksum": "86cfdff41532b9bfc7283ac956b7db9af131c69fa37181cdc5d1ddf29a82ed52",
+      "repo_file": "assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_1_2_and_3/nasa_landsat_1_2_and_3_web.glb"
     }
   }
 }

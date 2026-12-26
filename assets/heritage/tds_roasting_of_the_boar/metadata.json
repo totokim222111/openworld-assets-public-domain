@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "75daf38c4e01c28853b098f35396077aa3cd43c92290c44cc0944820577adfcb"
+      "checksum": "75daf38c4e01c28853b098f35396077aa3cd43c92290c44cc0944820577adfcb",
+      "repo_file": "assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "dd762603aeefb20eeea7c05b6e11019aa932223fcf61f9a78f71168019e1d847"
+      "checksum": "dd762603aeefb20eeea7c05b6e11019aa932223fcf61f9a78f71168019e1d847",
+      "repo_file": "assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a3b2f6640f787c0168bef80e8eb01f8a51544cee0f8b15d5ae90ad6e521359ce"
+      "checksum": "a3b2f6640f787c0168bef80e8eb01f8a51544cee0f8b15d5ae90ad6e521359ce",
+      "repo_file": "assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_roasting_of_the_boar/tds_roasting_of_the_boar_web.glb"
     }
   }
 }

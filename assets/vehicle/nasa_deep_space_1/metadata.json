@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "738c5657eb37849f61b1a9f4442a2fff33fc5a1050ade4d2a18c905d14bd37bf"
+      "checksum": "738c5657eb37849f61b1a9f4442a2fff33fc5a1050ade4d2a18c905d14bd37bf",
+      "repo_file": "assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "930e1a30c8b2b9c32ff74499c4e705fd0ba92779aef06bde64f6c68329806072"
+      "checksum": "930e1a30c8b2b9c32ff74499c4e705fd0ba92779aef06bde64f6c68329806072",
+      "repo_file": "assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "77b30d2bce864ac03e2eeb4740e9af3fe0b31f5ebaa26341c201ee5706a3a12f"
+      "checksum": "77b30d2bce864ac03e2eeb4740e9af3fe0b31f5ebaa26341c201ee5706a3a12f",
+      "repo_file": "assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_deep_space_1/nasa_deep_space_1_web.glb"
     }
   }
 }

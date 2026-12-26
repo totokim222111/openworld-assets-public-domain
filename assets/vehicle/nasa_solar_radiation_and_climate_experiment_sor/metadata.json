@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "26eb75a2ddd4c061b5f6396dbf825451ae27c7c78b0011db7a97194c0ca263e5"
+      "checksum": "26eb75a2ddd4c061b5f6396dbf825451ae27c7c78b0011db7a97194c0ca263e5",
+      "repo_file": "assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 9,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "45f9eb804d7d97fdef2ed705128f37db75c67c6a8ecb1b6041fb01df3f69d144"
+      "checksum": "45f9eb804d7d97fdef2ed705128f37db75c67c6a8ecb1b6041fb01df3f69d144",
+      "repo_file": "assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 32,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e45ecd89d76910c81ca481a211bf3c8b22ad042dbec84af13caea88e2ca1c4da"
+      "checksum": "e45ecd89d76910c81ca481a211bf3c8b22ad042dbec84af13caea88e2ca1c4da",
+      "repo_file": "assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_radiation_and_climate_experiment_sor/nasa_solar_radiation_and_climate_experiment_sor_web.glb"
     }
   }
 }

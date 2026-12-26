@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "1903c76133d3c67b4c60d450088374df593610415113c6ea3a79f91c38b1ef79"
+      "checksum": "1903c76133d3c67b4c60d450088374df593610415113c6ea3a79f91c38b1ef79",
+      "repo_file": "assets/vehicle/nasa_active_cavity_irradiance_monitor_satellite/nasa_active_cavity_irradiance_monitor_satellite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_active_cavity_irradiance_monitor_satellite/nasa_active_cavity_irradiance_monitor_satellite_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 3,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "753b19847b221d2073d9956548e41c1c2bd92c0aae0e14a81ef005164b4d07a0"
+      "checksum": "753b19847b221d2073d9956548e41c1c2bd92c0aae0e14a81ef005164b4d07a0",
+      "repo_file": "assets/vehicle/nasa_active_cavity_irradiance_monitor_satellite/nasa_active_cavity_irradiance_monitor_satellite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_active_cavity_irradiance_monitor_satellite/nasa_active_cavity_irradiance_monitor_satellite_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 4,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "f31af53798be04ca37e8ec0cec09df3d6ebdf7c89605b20632d1ee34f79463c2"
+      "checksum": "f31af53798be04ca37e8ec0cec09df3d6ebdf7c89605b20632d1ee34f79463c2",
+      "repo_file": "assets/vehicle/nasa_active_cavity_irradiance_monitor_satellite/nasa_active_cavity_irradiance_monitor_satellite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_active_cavity_irradiance_monitor_satellite/nasa_active_cavity_irradiance_monitor_satellite_web.glb"
     }
   }
 }

@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_eisbaer_und_seehund",
+  "name": "Eisbär und Seehund",
+  "name_ko": "Eisbär und Seehund (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Vienna via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Vienna).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Vienna",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Vienna",
+  "source_url": "https://threedscans.com/vienna/eisbaer_und_seehund/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Eisbar.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Eisbär und Seehund' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/eisbaer_und_seehund/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Eisbär und Seehund' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/eisbaer_und_seehund/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1125687,
+    "triangles": 2251386,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.8939,
+        0,
+        -6.5595
+      ],
+      "max": [
+        4.8939,
+        14.5538,
+        6.5595
+      ],
+      "size": [
+        9.7879,
+        14.5538,
+        13.1191
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 62,212,539 B (2,251,386 tris) -> WEB 51,945,732 B (2,250,558 tris, meshopt) / VR 51,945,524 B (2,250,558 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "77c413fd645e9c5c75d25642d91577cd05a5a688acc57bf3033b55305880a210",
+  "downloaded_at": "2026-12-26T09:16:53Z",
+  "verified_at": "2026-12-26T09:16:53Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_eisbaer_und_seehund/preview.png",
+  "turntable_image": "assets/heritage/tds_eisbaer_und_seehund/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 541616,
+      "vertices": 22507,
+      "triangles": 45024,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ecdef7e14305ef80cd1c5588ca666f22c9f0aae0d367113c1f8682eb4c08227c",
+      "repo_file": "assets/heritage/tds_eisbaer_und_seehund/tds_eisbaer_und_seehund_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_eisbaer_und_seehund/tds_eisbaer_und_seehund_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 188929980,
+      "vertices": 6746736,
+      "triangles": 2250558,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5d10ccac7c2883939550ef556185d807f5610953aafc6c189c0af35b5bbbf3c2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 162101240,
+      "vertices": 6754158,
+      "triangles": 2251386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "750a6150da90673b931dad55e00af37898342afc1d35cc61108f795c1c7bb7df"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 62212539,
+      "vertices": 1125687,
+      "triangles": 2251386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "77c413fd645e9c5c75d25642d91577cd05a5a688acc57bf3033b55305880a210"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 51945524,
+      "vertices": 6746736,
+      "triangles": 2250558,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "eb135e1ca1bbd4c78a0a2a9647bde3105c5365cd06d7c3ad1cbc141c9e30589b",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_eisbaer_und_seehund_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 51945732,
+      "vertices": 6746736,
+      "triangles": 2250558,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2fb2d8c2baaabc477270f7290c9f5e78f2d6e4846827d94b6fc04e9cba0cc5a9",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_eisbaer_und_seehund_web.glb"
+    }
+  }
+}

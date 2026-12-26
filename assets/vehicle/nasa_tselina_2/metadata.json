@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d4f46050c20a4dadae58c160843a74c17680325731bbcabce136022d14b1c2ce"
+      "checksum": "d4f46050c20a4dadae58c160843a74c17680325731bbcabce136022d14b1c2ce",
+      "repo_file": "assets/vehicle/nasa_tselina_2/nasa_tselina_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tselina_2/nasa_tselina_2_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 22,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "add746bb08dd67c45c82171064ee42b57b42adb1c85ec36444ef693970f34299"
+      "checksum": "add746bb08dd67c45c82171064ee42b57b42adb1c85ec36444ef693970f34299",
+      "repo_file": "assets/vehicle/nasa_tselina_2/nasa_tselina_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tselina_2/nasa_tselina_2_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 22,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ebebe65f6baa2c26fc8daf2efa4bf7c1441af9e0c36737191191b2600c5d67db"
+      "checksum": "ebebe65f6baa2c26fc8daf2efa4bf7c1441af9e0c36737191191b2600c5d67db",
+      "repo_file": "assets/vehicle/nasa_tselina_2/nasa_tselina_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tselina_2/nasa_tselina_2_web.glb"
     }
   }
 }

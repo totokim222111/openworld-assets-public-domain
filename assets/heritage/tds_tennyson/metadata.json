@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_tennyson",
+  "name": "Tennyson",
+  "name_ko": "Tennyson (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/tennyson/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Tennyson_Bust_Plaster.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Tennyson' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/tennyson/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Tennyson' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/tennyson/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 294945,
+    "triangles": 589902,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1176,
+        0,
+        -0.7535
+      ],
+      "max": [
+        1.1176,
+        3.5,
+        0.7535
+      ],
+      "size": [
+        2.2351,
+        3.5,
+        1.507
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 22,166,878 B (589,902 tris) -> WEB 14,548,560 B (589,890 tris, meshopt) / VR 14,548,364 B (589,890 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "43fba9e625f674119b10a420d780f03f036d7fa1459c1376576158f8588d1d1c",
+  "downloaded_at": "2026-12-26T09:30:27Z",
+  "verified_at": "2026-12-26T09:30:27Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_tennyson/preview.png",
+  "turntable_image": "assets/heritage/tds_tennyson/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 142756,
+      "vertices": 5901,
+      "triangles": 11798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "01fc6b943462e3106f41b5bead66ef190ead5b1eadf46edabb4284868c61e393",
+      "repo_file": "assets/heritage/tds_tennyson/tds_tennyson_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_tennyson/tds_tennyson_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 49552160,
+      "vertices": 1769670,
+      "triangles": 589890,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "653a6b8584028ca02ef1d130706d4e3def0efebac068060d154a01599b658e8e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 42474176,
+      "vertices": 1769706,
+      "triangles": 589902,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "78b8ca5415d009bb070563733edf64bdde2d635b6dfa6ae782890bec53a1d101"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 22166878,
+      "vertices": 294945,
+      "triangles": 589902,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "43fba9e625f674119b10a420d780f03f036d7fa1459c1376576158f8588d1d1c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 14548364,
+      "vertices": 1769670,
+      "triangles": 589890,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6b245f341de30d88070f24c0b2e3b140c73c0f9b1f8a4ab523de0e5aaf49a1e8",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_tennyson_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 14548560,
+      "vertices": 1769670,
+      "triangles": 589890,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b5b263e79b2f398a005acbe04dd93da4082ca9768f69f2d2d889a92762108467",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_tennyson_web.glb"
+    }
+  }
+}

@@ -89,7 +89,9 @@
       "draw_calls": 48,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "86803f4f3ae25d540cf30c49afc09e4c400e48f7fa7a02a38880e1576988d0b0"
+      "checksum": "86803f4f3ae25d540cf30c49afc09e4c400e48f7fa7a02a38880e1576988d0b0",
+      "repo_file": "assets/vehicle/nasa_saturn_v/nasa_saturn_v_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_saturn_v/nasa_saturn_v_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 52,
       "texture_max_res": 1000,
       "compression": "meshopt",
-      "checksum": "1685544350720abeaa3a3cc8575de469071c300042169e7bed56cacc4871acf8"
+      "checksum": "1685544350720abeaa3a3cc8575de469071c300042169e7bed56cacc4871acf8",
+      "repo_file": "assets/vehicle/nasa_saturn_v/nasa_saturn_v_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_saturn_v/nasa_saturn_v_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 52,
       "texture_max_res": 1000,
       "compression": "meshopt",
-      "checksum": "47e38825f1c9cdc2f1121fa0e7ac160c7b70a14d3c69b1fe6ba06ca1e50eb3d1"
+      "checksum": "47e38825f1c9cdc2f1121fa0e7ac160c7b70a14d3c69b1fe6ba06ca1e50eb3d1",
+      "repo_file": "assets/vehicle/nasa_saturn_v/nasa_saturn_v_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_saturn_v/nasa_saturn_v_web.glb"
     }
   }
 }

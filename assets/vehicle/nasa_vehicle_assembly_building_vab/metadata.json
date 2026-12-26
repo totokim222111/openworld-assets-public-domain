@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "db081b37518757a58644fa445355b2bbd692d936c566a37e5877a6f60316c20b"
+      "checksum": "db081b37518757a58644fa445355b2bbd692d936c566a37e5877a6f60316c20b",
+      "repo_file": "assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 8,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "32107e4d6133a3736c878542f81bc0a876faf002c53b26664a3a5e79f65ac190"
+      "checksum": "32107e4d6133a3736c878542f81bc0a876faf002c53b26664a3a5e79f65ac190",
+      "repo_file": "assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 9,
       "texture_max_res": 1768,
       "compression": "meshopt",
-      "checksum": "d65ae8bdb523007a1d979f39b20b19a74e0446813a3da39a0369bfdcda5bb024"
+      "checksum": "d65ae8bdb523007a1d979f39b20b19a74e0446813a3da39a0369bfdcda5bb024",
+      "repo_file": "assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vehicle_assembly_building_vab/nasa_vehicle_assembly_building_vab_web.glb"
     }
   }
 }

@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "989706820d6a7064c4278f52fce2b1dcce1597d389eadbd73bda54a96a56e9e5"
+      "checksum": "989706820d6a7064c4278f52fce2b1dcce1597d389eadbd73bda54a96a56e9e5",
+      "repo_file": "assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 18,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ea83944fec81d779f46cf3a7dd1beccab477bf4f6028edcdf58235f2dae94c84"
+      "checksum": "ea83944fec81d779f46cf3a7dd1beccab477bf4f6028edcdf58235f2dae94c84",
+      "repo_file": "assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 22,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ac0478cab636c99292e164269f21e2543f84ed63c0900090de01ab6869141fec"
+      "checksum": "ac0478cab636c99292e164269f21e2543f84ed63c0900090de01ab6869141fec",
+      "repo_file": "assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cloudsat_a/nasa_cloudsat_a_web.glb"
     }
   }
 }

@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "0bc6a15354dba99fe0974a1007c208c9f356338bc526901887713768d27ba559"
+      "checksum": "0bc6a15354dba99fe0974a1007c208c9f356338bc526901887713768d27ba559",
+      "repo_file": "assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 29,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d3b34548732f2888c4f0b104ab9d90e0d3e8711503eb263860976ce66bd0e95c"
+      "checksum": "d3b34548732f2888c4f0b104ab9d90e0d3e8711503eb263860976ce66bd0e95c",
+      "repo_file": "assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 36,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a808f5cd58badcb76e39eb89c6651777ca0f9c1589b670de871815ce9258cad6"
+      "checksum": "a808f5cd58badcb76e39eb89c6651777ca0f9c1589b670de871815ce9258cad6",
+      "repo_file": "assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_james_webb_space_telescope_b/nasa_james_webb_space_telescope_b_web.glb"
     }
   }
 }

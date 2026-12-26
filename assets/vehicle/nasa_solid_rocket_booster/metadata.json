@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5d1b6bcc8712d0f868adacdcb45309541d8b9a886d5c72292b69a68ce481471c"
+      "checksum": "5d1b6bcc8712d0f868adacdcb45309541d8b9a886d5c72292b69a68ce481471c",
+      "repo_file": "assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "d6234885711e594e622ce1bfaac8d6ab46b3b0b137bdc7a366b015231eb44f7e"
+      "checksum": "d6234885711e594e622ce1bfaac8d6ab46b3b0b137bdc7a366b015231eb44f7e",
+      "repo_file": "assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 2048,
       "compression": "meshopt",
-      "checksum": "b03ad5ed5744ccd2d0b33e2cf9f3e8d6a7c29ebb5bf5d9a2d153851363df8edc"
+      "checksum": "b03ad5ed5744ccd2d0b33e2cf9f3e8d6a7c29ebb5bf5d9a2d153851363df8edc",
+      "repo_file": "assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solid_rocket_booster/nasa_solid_rocket_booster_web.glb"
     }
   }
 }

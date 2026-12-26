@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_cupid_disguised_as_a_shepherd",
+  "name": "Cupid Disguised as a Shepherd",
+  "name_ko": "Cupid Disguised as a Shepherd (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Walker Art Gallery via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Walker Art Gallery).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Walker Art Gallery",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Walker Art Gallery",
+  "source_url": "https://threedscans.com/walker-art-gallery/cupid-disguised-as-a-shepherd/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/06/Cupid-as-Shepherd_100MB.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Cupid Disguised as a Shepherd' courtesy of Walker Art Gallery / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/walker-art-gallery/cupid-disguised-as-a-shepherd/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Cupid Disguised as a Shepherd' courtesy of Walker Art Gallery / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/walker-art-gallery/cupid-disguised-as-a-shepherd/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1026285,
+    "triangles": 2052610,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.7061,
+        0,
+        -6.7699
+      ],
+      "max": [
+        2.7061,
+        4.2088,
+        6.7699
+      ],
+      "size": [
+        5.4122,
+        4.2088,
+        13.5398
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 78,206,584 B (2,052,610 tris) -> WEB 49,608,912 B (2,052,610 tris, meshopt) / VR 49,608,696 B (2,052,610 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a372d106165d1ff4391e09aede73a5c06a9efe6a2496986d03c53c6348caf2e5",
+  "downloaded_at": "2026-12-26T07:29:51Z",
+  "verified_at": "2026-12-26T07:29:51Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_cupid_disguised_as_a_shepherd/preview.png",
+  "turntable_image": "assets/heritage/tds_cupid_disguised_as_a_shepherd/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 493532,
+      "vertices": 20506,
+      "triangles": 41048,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b13071931a405af885e57512bfe4b79cdcff4163f849905ca66c9f5a893684a7",
+      "repo_file": "assets/heritage/tds_cupid_disguised_as_a_shepherd/tds_cupid_disguised_as_a_shepherd_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_cupid_disguised_as_a_shepherd/tds_cupid_disguised_as_a_shepherd_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 172410376,
+      "vertices": 6157402,
+      "triangles": 2052610,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2dc6f3ef8e71499d69a19abbed45033930f40d447e2d3e01bffa4e589de98792"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 147789156,
+      "vertices": 6157830,
+      "triangles": 2052610,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2001897ad513d05c0b7304c6917757e294563450519c76f0d01a4a432c9b6871"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 78206584,
+      "vertices": 1026285,
+      "triangles": 2052610,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a372d106165d1ff4391e09aede73a5c06a9efe6a2496986d03c53c6348caf2e5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 49608696,
+      "vertices": 6157402,
+      "triangles": 2052610,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8359920b98e0ca060072eb1189f843c0d8e1e42c308c998fb4836d15bfa313ea",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_cupid_disguised_as_a_shepherd_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 49608912,
+      "vertices": 6157402,
+      "triangles": 2052610,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "357c8ddb82ee9df8f21bfff05aedbcae8fdb2568ea5c168d74200ff33eec43a9",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_cupid_disguised_as_a_shepherd_web.glb"
+    }
+  }
+}

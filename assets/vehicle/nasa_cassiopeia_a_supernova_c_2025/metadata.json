@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ba52bf38201c1945b08da10eab58c86abcd06fd4d32e7e059d3907e21bd34da0"
+      "checksum": "ba52bf38201c1945b08da10eab58c86abcd06fd4d32e7e059d3907e21bd34da0",
+      "repo_file": "assets/vehicle/nasa_cassiopeia_a_supernova_c_2025/nasa_cassiopeia_a_supernova_c_2025_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cassiopeia_a_supernova_c_2025/nasa_cassiopeia_a_supernova_c_2025_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

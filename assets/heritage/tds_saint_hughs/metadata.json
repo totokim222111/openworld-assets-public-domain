@@ -1,0 +1,152 @@
+{
+  "asset_id": "tds_saint_hughs",
+  "name": "Saint Hugh",
+  "name_ko": "Saint Hugh (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/saint-hughs/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/St_Hugh.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Saint Hugh' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/saint-hughs/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Saint Hugh' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/saint-hughs/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 51118,
+    "triangles": 102272,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5878,
+        0,
+        -0.2972
+      ],
+      "max": [
+        0.5878,
+        3.5,
+        0.2972
+      ],
+      "size": [
+        1.1755,
+        3.5,
+        0.5944
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,793,959 B (102,272 tris) -> WEB 2,556,744 B (102,270 tris, meshopt) / VR 2,556,544 B (102,270 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "15276baeee57c589f6ada3784a52ebe322db172a0f05d4ad71e87cfa4f0e854f",
+  "downloaded_at": "2026-12-26T09:17:56Z",
+  "verified_at": "2026-12-26T09:17:56Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_saint_hughs/preview.png",
+  "turntable_image": "assets/heritage/tds_saint_hughs/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25656,
+      "vertices": 1024,
+      "triangles": 2044,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8d6ae943fd4340dc600b1c76e0174b2ba2544f31f7db5375c674f62e371a4444",
+      "repo_file": "assets/heritage/tds_saint_hughs/tds_saint_hughs_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_saint_hughs/tds_saint_hughs_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7364756,
+      "vertices": 306816,
+      "triangles": 102272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "97afa332187ec462cc87949797c76077866bd1d2fbeb175793f01541d43d340c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7364756,
+      "vertices": 306816,
+      "triangles": 102272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "97afa332187ec462cc87949797c76077866bd1d2fbeb175793f01541d43d340c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 3793959,
+      "vertices": 51118,
+      "triangles": 102272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "15276baeee57c589f6ada3784a52ebe322db172a0f05d4ad71e87cfa4f0e854f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2556544,
+      "vertices": 306810,
+      "triangles": 102270,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "69b9a638108c0c6b414b1aae922d4534aca1882f4269bb794aaf9ea424677047",
+      "repo_file": "assets/heritage/tds_saint_hughs/tds_saint_hughs_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_saint_hughs/tds_saint_hughs_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2556744,
+      "vertices": 306810,
+      "triangles": 102270,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e5d0bbc44c271bd13f92abc2fde93ea96e4488e9a410a0d9fc34e0c3fbfd23ed",
+      "repo_file": "assets/heritage/tds_saint_hughs/tds_saint_hughs_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_saint_hughs/tds_saint_hughs_web.glb"
+    }
+  }
+}

@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "0b0841605daba7369c668af87343177d92de1c240277979f4d5b09eed012294c"
+      "checksum": "0b0841605daba7369c668af87343177d92de1c240277979f4d5b09eed012294c",
+      "repo_file": "assets/vehicle/nasa_firefly/nasa_firefly_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_firefly/nasa_firefly_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 12,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "daa6b4a684a1c43469930f493f2688253a0c1f033c76341077efcf06c3aff711"
+      "checksum": "daa6b4a684a1c43469930f493f2688253a0c1f033c76341077efcf06c3aff711",
+      "repo_file": "assets/vehicle/nasa_firefly/nasa_firefly_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_firefly/nasa_firefly_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 12,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "182c16abe7b580d793c1de39cb4d736d6a8881c340e3f19a2e4ae4846715922b"
+      "checksum": "182c16abe7b580d793c1de39cb4d736d6a8881c340e3f19a2e4ae4846715922b",
+      "repo_file": "assets/vehicle/nasa_firefly/nasa_firefly_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_firefly/nasa_firefly_web.glb"
     }
   }
 }

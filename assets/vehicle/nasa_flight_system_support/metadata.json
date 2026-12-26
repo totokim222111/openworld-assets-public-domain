@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "abd63701c106d4338a80e027ef38bff5f8ce7c998b2169cb7d48f32e099c6d84"
+      "checksum": "abd63701c106d4338a80e027ef38bff5f8ce7c998b2169cb7d48f32e099c6d84",
+      "repo_file": "assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "e9672937d0f9b6fe8b294f1af697e1d459f4948a6372bdabee3e72d5dc720c84"
+      "checksum": "e9672937d0f9b6fe8b294f1af697e1d459f4948a6372bdabee3e72d5dc720c84",
+      "repo_file": "assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "9fea027f98fe422f8a42878e14b5b37a2b9a4486c4fc420f0688fe23ad661c5c"
+      "checksum": "9fea027f98fe422f8a42878e14b5b37a2b9a4486c4fc420f0688fe23ad661c5c",
+      "repo_file": "assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_flight_system_support/nasa_flight_system_support_web.glb"
     }
   }
 }

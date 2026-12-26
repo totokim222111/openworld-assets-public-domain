@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "4738e2e7297a2416b15cc33c2ec1b7f916dafc661433a270862422513b580f4d"
+      "checksum": "4738e2e7297a2416b15cc33c2ec1b7f916dafc661433a270862422513b580f4d",
+      "repo_file": "assets/vehicle/nasa_space_shuttle_d_eng/nasa_space_shuttle_d_eng_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_shuttle_d_eng/nasa_space_shuttle_d_eng_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 2,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "cacbed7d4d5f43f5205bcec64f471658a134c6c2ead855c4a41eafb9ce30588a"
+      "checksum": "cacbed7d4d5f43f5205bcec64f471658a134c6c2ead855c4a41eafb9ce30588a",
+      "repo_file": "assets/vehicle/nasa_space_shuttle_d_eng/nasa_space_shuttle_d_eng_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_shuttle_d_eng/nasa_space_shuttle_d_eng_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 2,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1cd0bf2aba7401ca307d6427e40e277d6598f5e553e9b6a3bbc2ffdb36935ca6"
+      "checksum": "1cd0bf2aba7401ca307d6427e40e277d6598f5e553e9b6a3bbc2ffdb36935ca6",
+      "repo_file": "assets/vehicle/nasa_space_shuttle_d_eng/nasa_space_shuttle_d_eng_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_shuttle_d_eng/nasa_space_shuttle_d_eng_web.glb"
     }
   }
 }

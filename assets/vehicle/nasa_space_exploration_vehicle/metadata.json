@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "db1151b177eb5e3bb25b293cf1b371c5544971bc5d07939cfc3a2eba1620d050"
+      "checksum": "db1151b177eb5e3bb25b293cf1b371c5544971bc5d07939cfc3a2eba1620d050",
+      "repo_file": "assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "31d609ac294a352a56f437d87606d44700a17289f8b39d37762dfeb583bb010c"
+      "checksum": "31d609ac294a352a56f437d87606d44700a17289f8b39d37762dfeb583bb010c",
+      "repo_file": "assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 2048,
       "compression": "meshopt",
-      "checksum": "d6f97366c80585f9c056b4e4214df49e9e33ece78bbb892890d06386ca50f164"
+      "checksum": "d6f97366c80585f9c056b4e4214df49e9e33ece78bbb892890d06386ca50f164",
+      "repo_file": "assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_exploration_vehicle/nasa_space_exploration_vehicle_web.glb"
     }
   }
 }

@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ce73005c6712b57780a6c6e0664cb9ed050f607c70f8d9fbf922335c076bc777"
+      "checksum": "ce73005c6712b57780a6c6e0664cb9ed050f607c70f8d9fbf922335c076bc777",
+      "repo_file": "assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 9,
       "texture_max_res": 700,
       "compression": "meshopt",
-      "checksum": "9b659adeca9c193f3577975be585492646784904b92c3bfec698ddf64cc56b1b"
+      "checksum": "9b659adeca9c193f3577975be585492646784904b92c3bfec698ddf64cc56b1b",
+      "repo_file": "assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 14,
       "texture_max_res": 700,
       "compression": "meshopt",
-      "checksum": "6232f34ef87b84cafb29ca6de2e6df37f7fa54bc0c6afec54487c4de949ba4c0"
+      "checksum": "6232f34ef87b84cafb29ca6de2e6df37f7fa54bc0c6afec54487c4de949ba4c0",
+      "repo_file": "assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mark_iii_spacesuit/nasa_mark_iii_spacesuit_web.glb"
     }
   }
 }

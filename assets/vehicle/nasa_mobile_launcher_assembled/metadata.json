@@ -89,7 +89,9 @@
       "draw_calls": 2,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d9e806d2c37d375dac9199979d270aa0f13742d76162f009f4e73aa1df989b9a"
+      "checksum": "d9e806d2c37d375dac9199979d270aa0f13742d76162f009f4e73aa1df989b9a",
+      "repo_file": "assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 2,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "aeda6ed21b3d9090078c929fe22486f34edaefa125388da13b1c3eb8b75b2e1a"
+      "checksum": "aeda6ed21b3d9090078c929fe22486f34edaefa125388da13b1c3eb8b75b2e1a",
+      "repo_file": "assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 2,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "f6faee8a58d8ee4a4b94a02200f2965ac0031afa1e975cd518cbb346f7d6a74a"
+      "checksum": "f6faee8a58d8ee4a4b94a02200f2965ac0031afa1e975cd518cbb346f7d6a74a",
+      "repo_file": "assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mobile_launcher_assembled/nasa_mobile_launcher_assembled_web.glb"
     }
   }
 }

@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "b8283275884863e4abad8acfe9a96b969dc61447c75f275150de7339e9fe7d6c"
+      "checksum": "b8283275884863e4abad8acfe9a96b969dc61447c75f275150de7339e9fe7d6c",
+      "repo_file": "assets/heritage/tds_anna_retable/tds_anna_retable_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_anna_retable/tds_anna_retable_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "190624c97704253dd8d03d1a116638ae83ee3df655eec2a6f00b1cd884ccbf4e"
+      "checksum": "190624c97704253dd8d03d1a116638ae83ee3df655eec2a6f00b1cd884ccbf4e",
+      "repo_file": "assets/heritage/tds_anna_retable/tds_anna_retable_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_anna_retable/tds_anna_retable_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "77def3049e605480a77c32169b2fa13946b17d59f600f955f51ffa3cce2ed6b6"
+      "checksum": "77def3049e605480a77c32169b2fa13946b17d59f600f955f51ffa3cce2ed6b6",
+      "repo_file": "assets/heritage/tds_anna_retable/tds_anna_retable_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_anna_retable/tds_anna_retable_web.glb"
     }
   }
 }

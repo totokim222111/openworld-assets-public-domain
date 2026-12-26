@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "b003565385a141f003d851e5a1344a32232f2f45b30f9dc25bbdd5e38a68f0df"
+      "checksum": "b003565385a141f003d851e5a1344a32232f2f45b30f9dc25bbdd5e38a68f0df",
+      "repo_file": "assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 10,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "b475f31862c769b369f5bf3847c52327600bb04a03775ded5136b1bf664e6b3d"
+      "checksum": "b475f31862c769b369f5bf3847c52327600bb04a03775ded5136b1bf664e6b3d",
+      "repo_file": "assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 35,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "a00220c20a52d6cd58e72961e82ba5eaa73f19eeaac24f6a4b5c18a56214c4e8"
+      "checksum": "a00220c20a52d6cd58e72961e82ba5eaa73f19eeaac24f6a4b5c18a56214c4e8",
+      "repo_file": "assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ingenuity_mars_helicopter/nasa_ingenuity_mars_helicopter_web.glb"
     }
   }
 }

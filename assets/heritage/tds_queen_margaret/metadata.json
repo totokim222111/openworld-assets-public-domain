@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_queen_margaret",
+  "name": "Queen Margaret",
+  "name_ko": "Queen Margaret (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/queen-margaret/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/queenmargaretLCNUG1927656.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Queen Margaret' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/queen-margaret/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Queen Margaret' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/queen-margaret/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 386626,
+    "triangles": 773296,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.9892,
+        0,
+        -1.1588
+      ],
+      "max": [
+        1.9892,
+        3.5,
+        1.1588
+      ],
+      "size": [
+        3.9784,
+        3.5,
+        2.3176
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 29,214,357 B (773,296 tris) -> WEB 18,949,900 B (773,288 tris, meshopt) / VR 18,949,708 B (773,288 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fd1e28294f26039ef7f012e1c02cccf1e6d2460953fc694c9cdaec309b6e7960",
+  "downloaded_at": "2026-12-26T07:48:27Z",
+  "verified_at": "2026-12-26T07:48:27Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_queen_margaret/preview.png",
+  "turntable_image": "assets/heritage/tds_queen_margaret/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 186696,
+      "vertices": 7730,
+      "triangles": 15460,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dc719fab3f4abcaab329693581a71aaa611c49bf7f1d04c1f5022d7bdc67d470",
+      "repo_file": "assets/heritage/tds_queen_margaret/tds_queen_margaret_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_queen_margaret/tds_queen_margaret_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 64946944,
+      "vertices": 2319420,
+      "triangles": 773288,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af4d05494e05a25ecc3c2aafb46e27648225d2d5ae469702c8bf27b81599b920"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 55678552,
+      "vertices": 2319888,
+      "triangles": 773296,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "724f28591ef9afddda8d83f6e81b869451f4f51e14f89eabfe6965ae0fcf8baf"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 29214357,
+      "vertices": 386626,
+      "triangles": 773296,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fd1e28294f26039ef7f012e1c02cccf1e6d2460953fc694c9cdaec309b6e7960"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 18949708,
+      "vertices": 2319420,
+      "triangles": 773288,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "225cb6d4a11c572a49e5b2c35d98753d53acadba4fccd80541ff99b08695c57f",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_queen_margaret_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 18949900,
+      "vertices": 2319420,
+      "triangles": 773288,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "78aca11978220e65d3d2c232ee8b00fe131d5b258163889f1f5b4182a6a9a05d",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_queen_margaret_web.glb"
+    }
+  }
+}

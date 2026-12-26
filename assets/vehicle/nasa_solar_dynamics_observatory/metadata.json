@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "76a74bb8b1c11205e716bac079f81d245f48f7861b1850f769d2ab23d87045e0"
+      "checksum": "76a74bb8b1c11205e716bac079f81d245f48f7861b1850f769d2ab23d87045e0",
+      "repo_file": "assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 22,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "8a91ae8798e0fe56f0d974b57eb848e9a0e440ac4f583e21a29d7c590fe900b8"
+      "checksum": "8a91ae8798e0fe56f0d974b57eb848e9a0e440ac4f583e21a29d7c590fe900b8",
+      "repo_file": "assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 31,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a0bca5c2b2a38000700a44923400f4aea7c591177a88945b35966cb27e57dccd"
+      "checksum": "a0bca5c2b2a38000700a44923400f4aea7c591177a88945b35966cb27e57dccd",
+      "repo_file": "assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_solar_dynamics_observatory/nasa_solar_dynamics_observatory_web.glb"
     }
   }
 }

@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_napoleon",
+  "name": "Napoleon",
+  "name_ko": "Napoleon (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/napoleon/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Napoleon.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Napoleon' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/napoleon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Napoleon' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/napoleon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 220247,
+    "triangles": 440512,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9322,
+        0,
+        -0.901
+      ],
+      "max": [
+        0.9322,
+        3.5,
+        0.901
+      ],
+      "size": [
+        1.8643,
+        3.5,
+        1.802
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,631,895 B (440,512 tris) -> WEB 10,877,584 B (440,512 tris, meshopt) / VR 10,877,392 B (440,512 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "44bdead40f25f37cfde71a25c997c864ead9d92df7ca34cae403ae5bea41001d",
+  "downloaded_at": "2026-12-26T09:32:02Z",
+  "verified_at": "2026-12-26T09:32:02Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_napoleon/preview.png",
+  "turntable_image": "assets/heritage/tds_napoleon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 106728,
+      "vertices": 4398,
+      "triangles": 8808,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7f9e14dff6b3f8fb73ef0c85a4c041ca50764a6f36c3b03cb5ca56b476dabf99",
+      "repo_file": "assets/heritage/tds_napoleon/tds_napoleon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_napoleon/tds_napoleon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 37003828,
+      "vertices": 1321515,
+      "triangles": 440512,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "66dcfb5bc1569dd26e21436ea28261e764c26a1158f420afe5900fe9e77618a5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 31718020,
+      "vertices": 1321536,
+      "triangles": 440512,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c9a55b833fd4dbceede15e03bfd2e2b108d6fc63bd464f0e9e5b01c7e474b1e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 16631895,
+      "vertices": 220247,
+      "triangles": 440512,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "44bdead40f25f37cfde71a25c997c864ead9d92df7ca34cae403ae5bea41001d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 10877392,
+      "vertices": 1321515,
+      "triangles": 440512,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a6a21dcc6aac304980cd80764ad8c88c18bc018c4e230d6a9a281b3f1a9e7bff",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_napoleon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 10877584,
+      "vertices": 1321515,
+      "triangles": 440512,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dd302ddb7524612d4dd0bc0f90b7d80efc5dbcf48d1c613df19f2157a85b4e0a",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_napoleon_web.glb"
+    }
+  }
+}

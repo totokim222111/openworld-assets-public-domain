@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "b8577f16270b1014b355d7b4d72e0257dab60336692ed6edefe8d4ac841993f7"
+      "checksum": "b8577f16270b1014b355d7b4d72e0257dab60336692ed6edefe8d4ac841993f7",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 12,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b683012a321e71162b13c849a5133a6b296f0bcdecc347572144c44aebdc6ca4"
+      "checksum": "b683012a321e71162b13c849a5133a6b296f0bcdecc347572144c44aebdc6ca4",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 16,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "fac079f5ac8540fe88980a9e1270bd2a487a5ba052dd7334927dac00c9331a48"
+      "checksum": "fac079f5ac8540fe88980a9e1270bd2a487a5ba052dd7334927dac00c9331a48",
+      "repo_file": "assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_voyager_probe_a/nasa_voyager_probe_a_web.glb"
     }
   }
 }

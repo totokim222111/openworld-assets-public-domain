@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "62a8d31da5dec57d85370ba4dddc1631c77968521cd6b3b06b4e8fa561fb9f81"
+      "checksum": "62a8d31da5dec57d85370ba4dddc1631c77968521cd6b3b06b4e8fa561fb9f81",
+      "repo_file": "assets/vehicle/nasa_aura_d/nasa_aura_d_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aura_d/nasa_aura_d_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 66,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "995ed5a6fca06c0d29e7aefdefe1184d815d3d271693eb370480680100cf5dad"
+      "checksum": "995ed5a6fca06c0d29e7aefdefe1184d815d3d271693eb370480680100cf5dad",
+      "repo_file": "assets/vehicle/nasa_aura_d/nasa_aura_d_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aura_d/nasa_aura_d_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 123,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e546aec44959e46604407d6452c57337dabeb3d5deca9446487678a375112bc9"
+      "checksum": "e546aec44959e46604407d6452c57337dabeb3d5deca9446487678a375112bc9",
+      "repo_file": "assets/vehicle/nasa_aura_d/nasa_aura_d_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_aura_d/nasa_aura_d_web.glb"
     }
   }
 }

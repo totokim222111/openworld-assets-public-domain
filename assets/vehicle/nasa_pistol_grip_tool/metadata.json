@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "8c34d54c64132f01a1dcb8c154d460b428f068d9140a5e3e6af4f905a23f4ff2"
+      "checksum": "8c34d54c64132f01a1dcb8c154d460b428f068d9140a5e3e6af4f905a23f4ff2",
+      "repo_file": "assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "59c2029c2ebec72e8ae2c62ce836a014692d4d450053f75eb687ef06b61e5320"
+      "checksum": "59c2029c2ebec72e8ae2c62ce836a014692d4d450053f75eb687ef06b61e5320",
+      "repo_file": "assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "713d01bf96b7189efe66730ba9daabaeef68a7b73c7dfc0710bbebda3bc88018"
+      "checksum": "713d01bf96b7189efe66730ba9daabaeef68a7b73c7dfc0710bbebda3bc88018",
+      "repo_file": "assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pistol_grip_tool/nasa_pistol_grip_tool_web.glb"
     }
   }
 }

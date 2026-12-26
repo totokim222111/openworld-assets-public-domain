@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "77f68082c33a3cb1f69855913cb9f4b980af4d23328213d8c541e4161dc0b9ea"
+      "checksum": "77f68082c33a3cb1f69855913cb9f4b980af4d23328213d8c541e4161dc0b9ea",
+      "repo_file": "assets/heritage/tds_oceanus/tds_oceanus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_oceanus/tds_oceanus_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "216115b6d806a6c52cf3674ff8a894c467a87959367fbd96fdc0b8d57a6ff8eb"
+      "checksum": "216115b6d806a6c52cf3674ff8a894c467a87959367fbd96fdc0b8d57a6ff8eb",
+      "repo_file": "assets/heritage/tds_oceanus/tds_oceanus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_oceanus/tds_oceanus_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "382c4605a5dab796d04d17abb8df022fabd63cb2391e0b6aaf68fcd06ab8054a"
+      "checksum": "382c4605a5dab796d04d17abb8df022fabd63cb2391e0b6aaf68fcd06ab8054a",
+      "repo_file": "assets/heritage/tds_oceanus/tds_oceanus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_oceanus/tds_oceanus_web.glb"
     }
   }
 }

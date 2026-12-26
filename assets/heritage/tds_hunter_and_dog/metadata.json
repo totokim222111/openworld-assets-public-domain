@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_hunter_and_dog",
+  "name": "Hunter and Dog",
+  "name_ko": "Hunter and Dog (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/hunter-and-dog/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/The_Hunter_And_His_Dog.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Hunter and Dog' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/hunter-and-dog/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Hunter and Dog' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/hunter-and-dog/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 497172,
+    "triangles": 994380,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8455,
+        0,
+        -0.475
+      ],
+      "max": [
+        0.8455,
+        2.3068,
+        0.475
+      ],
+      "size": [
+        1.691,
+        2.3068,
+        0.95
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 37,540,470 B (994,380 tris) -> WEB 24,162,784 B (994,380 tris, meshopt) / VR 24,162,596 B (994,380 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7032590091484d7ce8875f8b031d41425df843beb5e03088fb0493077824e4e9",
+  "downloaded_at": "2026-12-26T09:19:04Z",
+  "verified_at": "2026-12-26T09:19:04Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_hunter_and_dog/preview.png",
+  "turntable_image": "assets/heritage/tds_hunter_and_dog/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 239572,
+      "vertices": 9925,
+      "triangles": 19886,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e44c0c195fbf052671fc0df4636c63804f37f2898d8152643af9c46b2fc14273",
+      "repo_file": "assets/heritage/tds_hunter_and_dog/tds_hunter_and_dog_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_hunter_and_dog/tds_hunter_and_dog_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 83518244,
+      "vertices": 2982679,
+      "triangles": 994380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1cf608ba428237647911c7b6ccad97b5952531547363fc208dd11575c8aac5aa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 71596576,
+      "vertices": 2983140,
+      "triangles": 994380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e82f1ee10100df1335e06d7ca2dc8c1f128f09fffc7e6c88f92a0ff1c6d1876"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 37540470,
+      "vertices": 497172,
+      "triangles": 994380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7032590091484d7ce8875f8b031d41425df843beb5e03088fb0493077824e4e9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 24162596,
+      "vertices": 2982679,
+      "triangles": 994380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "08c7ea0c03faf58a3a22f84770e079d439cf4507d17aea83da077c84cd2ef001",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_hunter_and_dog_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 24162784,
+      "vertices": 2982679,
+      "triangles": 994380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9a631ba5f31045e8e5894b688207f42622f8d255167af46ed61cb16d70342f33",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_hunter_and_dog_web.glb"
+    }
+  }
+}

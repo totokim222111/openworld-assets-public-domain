@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "31ad50bfde6fd4c065a4c5eff1e30c40567f4d76eed684f202c48e8aee730b9f"
+      "checksum": "31ad50bfde6fd4c065a4c5eff1e30c40567f4d76eed684f202c48e8aee730b9f",
+      "repo_file": "assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 2,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6c3e1d16691dc09156738210a12d65dc2830f0165aa5de7056837233a5f914ce"
+      "checksum": "6c3e1d16691dc09156738210a12d65dc2830f0165aa5de7056837233a5f914ce",
+      "repo_file": "assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 45,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2980c9a4e4a44cd2c788a7a4f2d63bba7584f05b3f2ec1672c8b78278722bca3"
+      "checksum": "2980c9a4e4a44cd2c788a7a4f2d63bba7584f05b3f2ec1672c8b78278722bca3",
+      "repo_file": "assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jsc_mission_control_room/nasa_jsc_mission_control_room_web.glb"
     }
   }
 }

@@ -90,7 +90,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "e72b1c426c3d97184d35f17a83342f69397869a1d8f3f2d140339f4778bd17a9"
+      "checksum": "e72b1c426c3d97184d35f17a83342f69397869a1d8f3f2d140339f4778bd17a9",
+      "repo_file": "assets/heritage/tds_pan/tds_pan_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_pan/tds_pan_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

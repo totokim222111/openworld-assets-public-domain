@@ -90,7 +90,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "25998764bb5cd66b68f3e7240f63dce488bc1d8a0383cde003f9c79ff72c5233"
+      "checksum": "25998764bb5cd66b68f3e7240f63dce488bc1d8a0383cde003f9c79ff72c5233",
+      "repo_file": "assets/heritage/tds_aion/tds_aion_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_aion/tds_aion_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

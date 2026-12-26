@@ -1,0 +1,152 @@
+{
+  "asset_id": "tds_homo_heidelbergensis_model",
+  "name": "Homo Heidelbergensis Model",
+  "name_ko": "Homo Heidelbergensis Model (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Lincoln via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Lincoln).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Lincoln",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Lincoln",
+  "source_url": "https://threedscans.com/lincoln/homo_heidelbergensis_model/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/Homo_Heidelbergensis_Model.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Homo Heidelbergensis Model' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/homo_heidelbergensis_model/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Homo Heidelbergensis Model' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/homo_heidelbergensis_model/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 207389,
+    "triangles": 415942,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5479,
+        0,
+        -0.7328
+      ],
+      "max": [
+        0.5479,
+        3.2904,
+        0.7328
+      ],
+      "size": [
+        1.0958,
+        3.2904,
+        1.4655
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 15,604,289 B (415,942 tris) -> WEB 10,241,392 B (415,936 tris, meshopt) / VR 10,241,200 B (415,936 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3e15c1638f969b12c86fe598a18f5951914b4fec9c0b1ea6547be4c37d980f4e",
+  "downloaded_at": "2026-12-26T09:42:12Z",
+  "verified_at": "2026-12-26T09:42:12Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_homo_heidelbergensis_model/preview.png",
+  "turntable_image": "assets/heritage/tds_homo_heidelbergensis_model/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 100648,
+      "vertices": 4138,
+      "triangles": 8302,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "405700e23ced6a74ee4860134a7d94649324d55d49caf10fce99c0410f0d82c4",
+      "repo_file": "assets/heritage/tds_homo_heidelbergensis_model/tds_homo_heidelbergensis_model_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_homo_heidelbergensis_model/tds_homo_heidelbergensis_model_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 34892572,
+      "vertices": 1245830,
+      "triangles": 415936,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b4135868ef570e8fc520ca0fefd063b89bc00ef62e3f4f8b5c29a895b67b0cc3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 29949076,
+      "vertices": 1247826,
+      "triangles": 415942,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f7c061cd885381d3511e535161fc2831e6b9ef243fe3deee116236ded0bb3ceb"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 15604289,
+      "vertices": 207389,
+      "triangles": 415942,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3e15c1638f969b12c86fe598a18f5951914b4fec9c0b1ea6547be4c37d980f4e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 10241200,
+      "vertices": 1245830,
+      "triangles": 415936,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2534e1a11e9b710f57fd97247701ec8280e3574fa893f7710ab639b5cb66e558",
+      "repo_file": "assets/heritage/tds_homo_heidelbergensis_model/tds_homo_heidelbergensis_model_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_homo_heidelbergensis_model/tds_homo_heidelbergensis_model_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 10241392,
+      "vertices": 1245830,
+      "triangles": 415936,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a499f1ca2bce90e3e303cbc3cd29c9e7d7a44aa44206ece855e7a50c0b025418",
+      "repo_file": "assets/heritage/tds_homo_heidelbergensis_model/tds_homo_heidelbergensis_model_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_homo_heidelbergensis_model/tds_homo_heidelbergensis_model_web.glb"
+    }
+  }
+}

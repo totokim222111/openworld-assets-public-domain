@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_boy_with_thorn",
+  "name": "Boy With Thorn",
+  "name_ko": "Boy With Thorn (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Institut Fur Klassische Archaologie via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Institut Fur Klassische Archaologie).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Institut Fur Klassische Archaologie",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Institut Fur Klassische Archaologie",
+  "source_url": "https://threedscans.com/institut-fur-klassische-archaologie/boy-with-thorn/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Thorne.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Boy With Thorn' courtesy of Institut Fur Klassische Archaologie / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/institut-fur-klassische-archaologie/boy-with-thorn/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Boy With Thorn' courtesy of Institut Fur Klassische Archaologie / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/institut-fur-klassische-archaologie/boy-with-thorn/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1478365,
+    "triangles": 2956742,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.64,
+        0,
+        -2.9996
+      ],
+      "max": [
+        2.64,
+        8.0622,
+        2.9996
+      ],
+      "size": [
+        5.2801,
+        8.0622,
+        5.9993
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 56,771,182 B (2,956,742 tris) -> WEB 71,100,916 B (2,956,740 tris, meshopt) / VR 71,100,700 B (2,956,740 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eef94df45be22811baf710b0c4bf7d685a2306a67be8c42dcbd7f5b75dde4293",
+  "downloaded_at": "2026-12-26T07:45:54Z",
+  "verified_at": "2026-12-26T07:45:54Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_boy_with_thorn/preview.png",
+  "turntable_image": "assets/heritage/tds_boy_with_thorn/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 710612,
+      "vertices": 29561,
+      "triangles": 59134,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af9afb332eaa8b87e8d47048e05ca61e2a8322d05f6d7395c668ad5ae09fb119",
+      "repo_file": "assets/heritage/tds_boy_with_thorn/tds_boy_with_thorn_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_boy_with_thorn/tds_boy_with_thorn_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 248367156,
+      "vertices": 8870207,
+      "triangles": 2956740,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5f29404a6d9a1d3781afc1b0c7fbc1e7d231df4aa1de76372240684be9b6d89d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 212886560,
+      "vertices": 8870226,
+      "triangles": 2956742,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1b536ece89d6db2290e1eaca38b7a23609040a35f3cb7402080dc64117871921"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 56771182,
+      "vertices": 1478365,
+      "triangles": 2956742,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "eef94df45be22811baf710b0c4bf7d685a2306a67be8c42dcbd7f5b75dde4293"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 71100700,
+      "vertices": 8870207,
+      "triangles": 2956740,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "618af713cca21b18f23fc46b89ebc838a705829fa6dedda054079dd1c50f6f26",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_boy_with_thorn_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 71100916,
+      "vertices": 8870207,
+      "triangles": 2956740,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8fbec73914f3afc10019e7b546256eb87678fde29268a18e6152b54999573054",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_boy_with_thorn_web.glb"
+    }
+  }
+}

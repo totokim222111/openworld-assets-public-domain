@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_francois_willeme_1",
+  "name": "Selfportrait (Photosculpture)",
+  "name_ko": "Selfportrait (Photosculpture) (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Albertina via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Albertina).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Albertina",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Albertina",
+  "source_url": "https://threedscans.com/albertina/francois-willeme-1/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Francois_Willeme_Selbsbildnis_LOW_170mb.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Selfportrait (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/francois-willeme-1/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Selfportrait (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/francois-willeme-1/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1749963,
+    "triangles": 3499926,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -72.7027,
+        0,
+        -181.5568
+      ],
+      "max": [
+        72.7027,
+        146.2463,
+        181.5568
+      ],
+      "size": [
+        145.4055,
+        146.2463,
+        363.1135
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 77,061,934 B (3,499,926 tris) -> WEB 71,677,416 B (3,499,682 tris, meshopt) / VR 71,677,232 B (3,499,682 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3848100de8f1e7044e4bd73606f965a5b5cda9a3158ec206bd65d947b17d3e88",
+  "downloaded_at": "2026-12-26T08:10:45Z",
+  "verified_at": "2026-12-26T08:10:45Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_francois_willeme_1/preview.png",
+  "turntable_image": "assets/heritage/tds_francois_willeme_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 841492,
+      "vertices": 35001,
+      "triangles": 69998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "08bb055f9578150789130b321fb1d447b96a4dbab54acc9a1bc95cf28ac72209",
+      "repo_file": "assets/heritage/tds_francois_willeme_1/tds_francois_willeme_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_francois_willeme_1/tds_francois_willeme_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 293813208,
+      "vertices": 10492304,
+      "triangles": 3499682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7e065d14201dca284508e128b0554c4b3f354fb278ec6a2270c3a90915fa36c7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 251996232,
+      "vertices": 10499778,
+      "triangles": 3499926,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "91920ea63ba8874cfa6e0748a2f8db4090b1ea3e7a48641e0cded30ac406842a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 77061934,
+      "vertices": 1749963,
+      "triangles": 3499926,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3848100de8f1e7044e4bd73606f965a5b5cda9a3158ec206bd65d947b17d3e88"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 71677232,
+      "vertices": 10492304,
+      "triangles": 3499682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "31780d57a3a39c658258e91bb35276714788d1fbb2c38e4ed93484841257a6f1",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_francois_willeme_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 71677416,
+      "vertices": 10492304,
+      "triangles": 3499682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "98c984e7288cef022fb338541afcb76decbff1aad7eefc82ebbb73cc851b3fda",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_francois_willeme_1_web.glb"
+    }
+  }
+}

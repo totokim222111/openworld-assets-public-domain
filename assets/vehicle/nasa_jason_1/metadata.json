@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "83da88d0976db8c10e622e3ab2f38836c31845d417820d08724cdf45a8629a3d"
+      "checksum": "83da88d0976db8c10e622e3ab2f38836c31845d417820d08724cdf45a8629a3d",
+      "repo_file": "assets/vehicle/nasa_jason_1/nasa_jason_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jason_1/nasa_jason_1_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 10,
       "texture_max_res": 500,
       "compression": "meshopt",
-      "checksum": "458249750e30ce3d17b6f2c5eeef8baba6cd9a0e965389bfc3f789953659fbc8"
+      "checksum": "458249750e30ce3d17b6f2c5eeef8baba6cd9a0e965389bfc3f789953659fbc8",
+      "repo_file": "assets/vehicle/nasa_jason_1/nasa_jason_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jason_1/nasa_jason_1_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 39,
       "texture_max_res": 500,
       "compression": "meshopt",
-      "checksum": "22bd9e2ce7c856bba3a5af7cfb92acca2c4178dbdd8b6399e42869513ed79b70"
+      "checksum": "22bd9e2ce7c856bba3a5af7cfb92acca2c4178dbdd8b6399e42869513ed79b70",
+      "repo_file": "assets/vehicle/nasa_jason_1/nasa_jason_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_jason_1/nasa_jason_1_web.glb"
     }
   }
 }

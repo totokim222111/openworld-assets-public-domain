@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ef2c4b5c879a0f4da9dd16f1e348a2991cd1057fa2756e700bed17a9f54bdbb0"
+      "checksum": "ef2c4b5c879a0f4da9dd16f1e348a2991cd1057fa2756e700bed17a9f54bdbb0",
+      "repo_file": "assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "03aef7f59f2f0e5146f52b130c5b5a7efa08775949d031ada2c57f9ec3e40157"
+      "checksum": "03aef7f59f2f0e5146f52b130c5b5a7efa08775949d031ada2c57f9ec3e40157",
+      "repo_file": "assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 9,
       "texture_max_res": 1600,
       "compression": "meshopt",
-      "checksum": "0474d4b100c656ba8f5107936b0c592c34998ca40e4a548793b1f62fe53384ad"
+      "checksum": "0474d4b100c656ba8f5107936b0c592c34998ca40e4a548793b1f62fe53384ad",
+      "repo_file": "assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ice_clouds_and_land_elevation_satellite_ic/nasa_ice_clouds_and_land_elevation_satellite_ic_web.glb"
     }
   }
 }

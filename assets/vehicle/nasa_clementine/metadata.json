@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d766ca22a6ee1bbaf2ced1f469d0d3b008516fc76639117d799def40e8bafe81"
+      "checksum": "d766ca22a6ee1bbaf2ced1f469d0d3b008516fc76639117d799def40e8bafe81",
+      "repo_file": "assets/vehicle/nasa_clementine/nasa_clementine_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_clementine/nasa_clementine_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 7,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "1a30f9bb3f13494336f7734c8c1874bf08d84cd14f5c53bf4b08656fdf615211"
+      "checksum": "1a30f9bb3f13494336f7734c8c1874bf08d84cd14f5c53bf4b08656fdf615211",
+      "repo_file": "assets/vehicle/nasa_clementine/nasa_clementine_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_clementine/nasa_clementine_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 7,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "14ee9d6bf7c47aaafa77db8ec82c4ac25610fbd7f4a9194a5d636422ced7adb8"
+      "checksum": "14ee9d6bf7c47aaafa77db8ec82c4ac25610fbd7f4a9194a5d636422ced7adb8",
+      "repo_file": "assets/vehicle/nasa_clementine/nasa_clementine_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_clementine/nasa_clementine_web.glb"
     }
   }
 }

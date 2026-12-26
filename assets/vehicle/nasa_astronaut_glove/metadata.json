@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "0232471f4dcc0c442921eb86ff9b7f3748fffc254ad1ec9bd2d01506e738f473"
+      "checksum": "0232471f4dcc0c442921eb86ff9b7f3748fffc254ad1ec9bd2d01506e738f473",
+      "repo_file": "assets/vehicle/nasa_astronaut_glove/nasa_astronaut_glove_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_astronaut_glove/nasa_astronaut_glove_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 2,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "3fa239eddbcb8ed8958a8d7b80810236b1d6c3e142334b8a5d5ec3fc21279662"
+      "checksum": "3fa239eddbcb8ed8958a8d7b80810236b1d6c3e142334b8a5d5ec3fc21279662",
+      "repo_file": "assets/vehicle/nasa_astronaut_glove/nasa_astronaut_glove_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_astronaut_glove/nasa_astronaut_glove_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 2,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "7f4da728b9570a4b8dc10dae90344d2c8baab0cc0b4b8282736a2a247d45da9d"
+      "checksum": "7f4da728b9570a4b8dc10dae90344d2c8baab0cc0b4b8282736a2a247d45da9d",
+      "repo_file": "assets/vehicle/nasa_astronaut_glove/nasa_astronaut_glove_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_astronaut_glove/nasa_astronaut_glove_web.glb"
     }
   }
 }

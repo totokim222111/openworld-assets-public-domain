@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_jungling",
+  "name": "Jüngling vom Magdalensberg",
+  "name_ko": "Jüngling vom Magdalensberg (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Kunsthistorisches Museum Wien via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Kunsthistorisches Museum Wien).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Kunsthistorisches Museum Wien",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Kunsthistorisches Museum Wien",
+  "source_url": "https://threedscans.com/kunsthistorisches-museum-wien/jungling/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Jüngling_Vom_Magdalensberg.obj.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Jüngling vom Magdalensberg' courtesy of Kunsthistorisches Museum Wien / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/kunsthistorisches-museum-wien/jungling/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Jüngling vom Magdalensberg' courtesy of Kunsthistorisches Museum Wien / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/kunsthistorisches-museum-wien/jungling/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1000241,
+    "triangles": 2000057,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.917,
+        0,
+        -4.682
+      ],
+      "max": [
+        2.917,
+        19.6853,
+        4.682
+      ],
+      "size": [
+        5.834,
+        19.6853,
+        9.3639
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 38,164,112 B (2,000,057 tris) -> WEB 47,857,644 B (2,000,057 tris, meshopt) / VR 47,857,432 B (2,000,057 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0443c7689df0681be8bd85dc164006b8b53e6052f7e8b918a2df4554c65fb0c8",
+  "downloaded_at": "2026-12-26T08:51:44Z",
+  "verified_at": "2026-12-26T08:51:44Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_jungling/preview.png",
+  "turntable_image": "assets/heritage/tds_jungling/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 481492,
+      "vertices": 20028,
+      "triangles": 39997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c72c2fd483354c3acb35526fc62af994a9259485e6079ac2c1ed90430626dedd",
+      "repo_file": "assets/heritage/tds_jungling/tds_jungling_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_jungling/tds_jungling_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 168005040,
+      "vertices": 6000123,
+      "triangles": 2000057,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "86c2ff9d3424247dc971a0966ff0fdba4c8177b8f91deca07561809fc20a3785"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 144005336,
+      "vertices": 6000171,
+      "triangles": 2000057,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7721803204af80948e68ab817555ad788bfbb88ca6c894cccda3e6f6cc5cfa37"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 38164112,
+      "vertices": 1000241,
+      "triangles": 2000057,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0443c7689df0681be8bd85dc164006b8b53e6052f7e8b918a2df4554c65fb0c8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 47857432,
+      "vertices": 6000123,
+      "triangles": 2000057,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a0d5c9583aa68831af2853fa665d7e7d45c4cd1c1b93a28038c2466a66e93bd7",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_jungling_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 47857644,
+      "vertices": 6000123,
+      "triangles": 2000057,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e2a1b3d2d01db781ba5e9fa4d2d1a81c7c3ae094c9d5a560427af1b322b0230c",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_jungling_web.glb"
+    }
+  }
+}

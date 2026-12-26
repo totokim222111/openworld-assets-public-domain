@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "8abeb9c31614a8776184cc31383b2728906fd5f48f02347c58de18d924e0628b"
+      "checksum": "8abeb9c31614a8776184cc31383b2728906fd5f48f02347c58de18d924e0628b",
+      "repo_file": "assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "bf19a15a3495f4db6112ccfe4aeefee86bc7ea23eeaa29d16115be207884efc6"
+      "checksum": "bf19a15a3495f4db6112ccfe4aeefee86bc7ea23eeaa29d16115be207884efc6",
+      "repo_file": "assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "22f91afce81bba81cb413543d6ee67915be0906b1e004fa28cd6f9445673ba83"
+      "checksum": "22f91afce81bba81cb413543d6ee67915be0906b1e004fa28cd6f9445673ba83",
+      "repo_file": "assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_la_nymphe_salmacis/tds_la_nymphe_salmacis_web.glb"
     }
   }
 }

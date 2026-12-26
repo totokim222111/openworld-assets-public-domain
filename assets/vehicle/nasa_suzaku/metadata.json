@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "8af01db9f45ccb081d527fb8ca6309951765da04257b5d29572d5c80d5a47dec"
+      "checksum": "8af01db9f45ccb081d527fb8ca6309951765da04257b5d29572d5c80d5a47dec",
+      "repo_file": "assets/vehicle/nasa_suzaku/nasa_suzaku_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suzaku/nasa_suzaku_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 33,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "c36d2ecdd8a09af2504866e927f050fc15285c825da2301afa38b6d8f49128e1"
+      "checksum": "c36d2ecdd8a09af2504866e927f050fc15285c825da2301afa38b6d8f49128e1",
+      "repo_file": "assets/vehicle/nasa_suzaku/nasa_suzaku_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suzaku/nasa_suzaku_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 50,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "647c99f6aefcc11e7228a28db1fb196aae6d1b9f3ba08e2bf0d8ab8f39d77dd1"
+      "checksum": "647c99f6aefcc11e7228a28db1fb196aae6d1b9f3ba08e2bf0d8ab8f39d77dd1",
+      "repo_file": "assets/vehicle/nasa_suzaku/nasa_suzaku_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_suzaku/nasa_suzaku_web.glb"
     }
   }
 }

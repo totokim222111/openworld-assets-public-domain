@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "10d9dcfc722c4004db3f4ee1c2c9cc6e39a26f0e635fd1d5ef84a8257a767c3f"
+      "checksum": "10d9dcfc722c4004db3f4ee1c2c9cc6e39a26f0e635fd1d5ef84a8257a767c3f",
+      "repo_file": "assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 6,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "b873fc8784499c2aff905bd33c980811e16bd53b1b4cb4b5bc49d56064904192"
+      "checksum": "b873fc8784499c2aff905bd33c980811e16bd53b1b4cb4b5bc49d56064904192",
+      "repo_file": "assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 28,
       "texture_max_res": 2048,
       "compression": "meshopt",
-      "checksum": "0213a4078917856c2879d04120261c1c67990ad9af86c4d020fc8a040fbef3eb"
+      "checksum": "0213a4078917856c2879d04120261c1c67990ad9af86c4d020fc8a040fbef3eb",
+      "repo_file": "assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cyclone_global_navigation_satellite_system/nasa_cyclone_global_navigation_satellite_system_web.glb"
     }
   }
 }

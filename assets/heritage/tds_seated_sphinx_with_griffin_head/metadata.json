@@ -90,7 +90,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "c68d2f63f657958267f9bd5bd361f33a0faf5b4ff6bf648ba98644180befba07"
+      "checksum": "c68d2f63f657958267f9bd5bd361f33a0faf5b4ff6bf648ba98644180befba07",
+      "repo_file": "assets/heritage/tds_seated_sphinx_with_griffin_head/tds_seated_sphinx_with_griffin_head_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_seated_sphinx_with_griffin_head/tds_seated_sphinx_with_griffin_head_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

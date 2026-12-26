@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_ghost_crab",
+  "name": "Ghost Crab",
+  "name_ko": "Ghost Crab (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Crab via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Crab).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Crab",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Crab",
+  "source_url": "https://threedscans.com/crab/ghost-crab/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/04/Ghost_Crab.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Ghost Crab' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/ghost-crab/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Ghost Crab' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/ghost-crab/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 635038,
+    "triangles": 1270114,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -58.0106,
+        0,
+        -35.5585
+      ],
+      "max": [
+        58.0106,
+        39.4721,
+        35.5585
+      ],
+      "size": [
+        116.0212,
+        39.4721,
+        71.117
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 41,309,703 B (1,270,114 tris) -> WEB 28,698,964 B (1,269,962 tris, meshopt) / VR 28,698,776 B (1,269,962 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e9244eecd87fe8e5fc43343f8b112b50d27d92d09cdc1878f3fe9151dcfab7f8",
+  "downloaded_at": "2026-12-26T07:54:56Z",
+  "verified_at": "2026-12-26T07:54:56Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_ghost_crab/preview.png",
+  "turntable_image": "assets/heritage/tds_ghost_crab/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 306172,
+      "vertices": 12698,
+      "triangles": 25402,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "92bf7abe5666c17f11686eb136eb755483a3f388047bc557fe20658cb3c99e29",
+      "repo_file": "assets/heritage/tds_ghost_crab/tds_ghost_crab_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_ghost_crab/tds_ghost_crab_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 106673792,
+      "vertices": 3809693,
+      "triangles": 1269962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a6fb98df5446f8a50386a086864d26fb0540faf22b35d205467f6567565aca24"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 91449652,
+      "vertices": 3810342,
+      "triangles": 1270114,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "545b607a3c460456394b076325753c4adbc1c64b77b48f9387786d88356bfb38"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 41309703,
+      "vertices": 635038,
+      "triangles": 1270114,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e9244eecd87fe8e5fc43343f8b112b50d27d92d09cdc1878f3fe9151dcfab7f8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 28698776,
+      "vertices": 3809693,
+      "triangles": 1269962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fedc0f58eadb68a1d767eac76fdcadec09ec6aab10063e373e9e6a206d2192bc",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_ghost_crab_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 28698964,
+      "vertices": 3809693,
+      "triangles": 1269962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8f6cd9c54f3a646d9b8e3a9c2638ddea810bafe985ed936d135c610e42533bfa",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_ghost_crab_web.glb"
+    }
+  }
+}

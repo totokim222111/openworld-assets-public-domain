@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "43d4b049056965d4f5ac0ce39b620e68ac50e3cef33ff9488ee20dbdf43b92a0"
+      "checksum": "43d4b049056965d4f5ac0ce39b620e68ac50e3cef33ff9488ee20dbdf43b92a0",
+      "repo_file": "assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "119057a944da6e9ee3880ade629c5aed18b0d00ab9c70291c0e0c0b9792a49f7"
+      "checksum": "119057a944da6e9ee3880ade629c5aed18b0d00ab9c70291c0e0c0b9792a49f7",
+      "repo_file": "assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "8bff1215c7f7ce61abc634832bfaa4477d68b9a25db808d000d7f1228f3fc292"
+      "checksum": "8bff1215c7f7ce61abc634832bfaa4477d68b9a25db808d000d7f1228f3fc292",
+      "repo_file": "assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_grotesque_helmet/tds_grotesque_helmet_web.glb"
     }
   }
 }

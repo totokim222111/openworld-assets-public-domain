@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — Public Domain
-# Generated: 2026-12-26T04:39:14Z
+# Generated: 2026-12-26T10:03:40Z
 # License Policy: Public Domain / PDM 1.0 / US Federal Public Domain (NASA Media Guidelines). Credit original institution and do not imply institutional endorsement.
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
@@ -1192,6 +1192,24 @@
   Source   : https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Wind/Wind.glb
   Credit   : 'NASA Wind' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Wind/Wind.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
 
+[tds_2218] Plaster Cast of False Pediment of Room for Dancers of Ta Prohm (Plaster Cast of False Pediment of Room for Dancers of Ta Prohm (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/2218/
+  Credit   : 'Plaster Cast of False Pediment of Room for Dancers of Ta Prohm' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/2218/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_2222] Plaster Cast of a section of the bas-relief of Bayon depicting a Naval Battle (Plaster Cast of a section of the bas-relief of Bayon depicting a Naval Battle (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/2222/
+  Credit   : 'Plaster Cast of a section of the bas-relief of Bayon depicting a Naval Battle' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/2222/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_2226] Plaster Cast of a Gatekeeper of The Temple of Lolei (Plaster Cast of a Gatekeeper of The Temple of Lolei (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/2226/
+  Credit   : 'Plaster Cast of a Gatekeeper of The Temple of Lolei' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/2226/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_actaeon] Actaeon (Actaeon (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
@@ -1210,11 +1228,83 @@
   Source   : https://threedscans.com/utrecht/anna-retable/
   Credit   : 'Anna Retable' courtesy of Utrecht / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/utrecht/anna-retable/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_aphrodite] Aphrodite (Aphrodite (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/aphrodite/
+  Credit   : 'Aphrodite' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/aphrodite/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_athena] Athena (Minerva Of Arezzo) (Athena (Minerva Of Arezzo) (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Museo Archeologico Nazionale
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/museo-archeologico-nazionale/athena/
+  Credit   : 'Athena (Minerva Of Arezzo)' courtesy of Museo Archeologico Nazionale / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/museo-archeologico-nazionale/athena/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_aule] Portrait Statue Of Aule Meteli (Arringatore) (Portrait Statue Of Aule Meteli (Arringatore) (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Museo Archeologico Nazionale
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/museo-archeologico-nazionale/aule/
+  Credit   : 'Portrait Statue Of Aule Meteli (Arringatore)' courtesy of Museo Archeologico Nazionale / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/museo-archeologico-nazionale/aule/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_bird] Nigerian Bird Figurine (Nigerian Bird Figurine (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/bird/
+  Credit   : 'Nigerian Bird Figurine' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/bird/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_blue_sea_star] Blue Sea Star (Blue Sea Star (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Sea Star
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/sea-star/blue-sea-star/
+  Credit   : 'Blue Sea Star' courtesy of Sea Star / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/sea-star/blue-sea-star/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_bone] Human Pelvis Bone (Human Pelvis Bone (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/bone/
+  Credit   : 'Human Pelvis Bone' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/bone/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_bootleg_eve] Bootleg Eve (Bootleg Eve (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/bootleg-eve/
+  Credit   : 'Bootleg Eve' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/bootleg-eve/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_bordeaux_alter_cast] Bordeaux Alter Cast (Bordeaux Alter Cast (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/bordeaux-alter-cast/
+  Credit   : 'Bordeaux Alter Cast' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/bordeaux-alter-cast/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_boy_with_thorn] Boy With Thorn (Boy With Thorn (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Institut Fur Klassische Archaologie
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/institut-fur-klassische-archaologie/boy-with-thorn/
+  Credit   : 'Boy With Thorn' courtesy of Institut Fur Klassische Archaologie / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/institut-fur-klassische-archaologie/boy-with-thorn/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_bressant] Bressant (Bressant (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Musee Carnavalet
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/musee-carnavalet/bressant/
+  Credit   : 'Bressant' courtesy of Musee Carnavalet / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-carnavalet/bressant/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_bust] Bust (Bust (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/uncategorized/bust/
   Credit   : 'Bust' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/bust/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_carcinoplax_suruguensis] Carcinoplax Suruguensis (Carcinoplax Suruguensis (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Crab
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/crab/carcinoplax-suruguensis/
+  Credit   : 'Carcinoplax Suruguensis' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/carcinoplax-suruguensis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_carrier_shell] Xenophora (Xenophora (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Shell
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/shell/carrier-shell/
+  Credit   : 'Xenophora' courtesy of Shell / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/shell/carrier-shell/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_centaur] Centaur (Centaur (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
@@ -1222,11 +1312,41 @@
   Source   : https://threedscans.com/uncategorized/centaur/
   Credit   : 'Centaur' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/centaur/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_child_with_goose] Child With Goose (Child With Goose (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Institut Fur Klassische Archaologie
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/institut-fur-klassische-archaologie/child-with-goose/
+  Credit   : 'Child With Goose' courtesy of Institut Fur Klassische Archaologie / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/institut-fur-klassische-archaologie/child-with-goose/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_chiragra_spider_conch] Chiragra Spider Conch (Chiragra Spider Conch (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Shell
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/shell/chiragra-spider-conch/
+  Credit   : 'Chiragra Spider Conch' courtesy of Shell / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/shell/chiragra-spider-conch/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_colchester_sphinx] Colchester Sphinx (Colchester Sphinx (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/uncategorized/colchester-sphinx/
   Credit   : 'Colchester Sphinx' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/colchester-sphinx/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_cupid_disguised_as_a_shepherd] Cupid Disguised as a Shepherd (Cupid Disguised as a Shepherd (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Walker Art Gallery
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/walker-art-gallery/cupid-disguised-as-a-shepherd/
+  Credit   : 'Cupid Disguised as a Shepherd' courtesy of Walker Art Gallery / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/walker-art-gallery/cupid-disguised-as-a-shepherd/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_dark_finger_reef_crab] Dark Finger Reef Crab (Dark Finger Reef Crab (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Crab
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/crab/dark-finger-reef-crab/
+  Credit   : 'Dark Finger Reef Crab' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/dark-finger-reef-crab/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_delaunay_photosculpture] Delaunay Photosculpture (Delaunay Photosculpture (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Musee Carnavalet
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/musee-carnavalet/delaunay-photosculpture/
+  Credit   : 'Delaunay Photosculpture' courtesy of Musee Carnavalet / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-carnavalet/delaunay-photosculpture/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_deuxchiensdemeutealattache] Deuxchiensdemeutealattache (Deuxchiensdemeutealattache (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Depot Des Sculptures De La Ville De Paris
@@ -1234,11 +1354,47 @@
   Source   : https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/deuxchiensdemeutealattache/
   Credit   : 'Deuxchiensdemeutealattache' courtesy of Depot Des Sculptures De La Ville De Paris / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/deuxchiensdemeutealattache/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_dragon_1] Plastic Dragon (Plastic Dragon (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/dragon_1/
+  Credit   : 'Plastic Dragon' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/dragon_1/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_dragon_2] Plastic Dragon (Plastic Dragon (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/dragon_2/
+  Credit   : 'Plastic Dragon' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/dragon_2/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_drameaudesert] Drameaudesert (Drameaudesert (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Depot Des Sculptures De La Ville De Paris
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/drameaudesert/
   Credit   : 'Drameaudesert' courtesy of Depot Des Sculptures De La Ville De Paris / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/drameaudesert/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_efebo] Efebo (Idolino From Pesaro) (Efebo (Idolino From Pesaro) (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Museo Archeologico Nazionale
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/museo-archeologico-nazionale/efebo/
+  Credit   : 'Efebo (Idolino From Pesaro)' courtesy of Museo Archeologico Nazionale / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/museo-archeologico-nazionale/efebo/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_einstein] Einstein (Einstein (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/einstein/
+  Credit   : 'Einstein' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/einstein/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_eisbaer_und_seehund] Eisbär und Seehund (Eisbär und Seehund (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Vienna
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/vienna/eisbaer_und_seehund/
+  Credit   : 'Eisbär und Seehund' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/eisbaer_und_seehund/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_elbow_crab] Elbow Crab (Elbow Crab (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Crab
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/crab/elbow-crab/
+  Credit   : 'Elbow Crab' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/elbow-crab/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_enfant_au_chien] Enfant Au Chien (Enfant Au Chien (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Musee De La Romanite
@@ -1252,17 +1408,65 @@
   Source   : https://threedscans.com/uncategorized/enfant-au-chien-restored/
   Credit   : 'Enfant Au Chien Restored' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/enfant-au-chien-restored/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_epicurus_and_metrodorus] Double Herm with Epicurus and Metrodorus (Double Herm with Epicurus and Metrodorus (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Vienna
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/vienna/epicurus-and-metrodorus/
+  Credit   : 'Double Herm with Epicurus and Metrodorus' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/epicurus-and-metrodorus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_fanny_elssler] Right Foot of the Dancer Fanny Elssler (Right Foot of the Dancer Fanny Elssler (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Theater Museum
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/theater-museum/fanny-elssler/
+  Credit   : 'Right Foot of the Dancer Fanny Elssler' courtesy of Theater Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/theater-museum/fanny-elssler/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_fiddler_crab] Fiddler Crab (Fiddler Crab (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Crab
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/crab/fiddler-crab/
+  Credit   : 'Fiddler Crab' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/fiddler-crab/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_four_headed_sphinx] Four Headed Sphinx (Four Headed Sphinx (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Kunsthistorisches Museum Wien
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/kunsthistorisches-museum-wien/four-headed-sphinx/
   Credit   : 'Four Headed Sphinx' courtesy of Kunsthistorisches Museum Wien / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/kunsthistorisches-museum-wien/four-headed-sphinx/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_francois_willeme_1] Selfportrait (Photosculpture) (Selfportrait (Photosculpture) (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Albertina
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/albertina/francois-willeme-1/
+  Credit   : 'Selfportrait (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/francois-willeme-1/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_francois_willeme_2] Bursche im Sakko mit der linken Hand in der Hosentasche (Photosculpture) (Bursche im Sakko mit der linken Hand in der Hosentasche (Photosculpture) (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Albertina
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/albertina/francois-willeme-2/
+  Credit   : 'Bursche im Sakko mit der linken Hand in der Hosentasche (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/francois-willeme-2/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_ghost_crab] Ghost Crab (Ghost Crab (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Crab
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/crab/ghost-crab/
+  Credit   : 'Ghost Crab' courtesy of Crab / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/crab/ghost-crab/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_glycon] Glycon (Glycon (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/uncategorized/glycon/
   Credit   : 'Glycon' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/glycon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_goethe_lifemask] Lifemask of Johann Wolfgang von Goethe (Lifemask of Johann Wolfgang von Goethe (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lifemask
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lifemask/goethe-lifemask/
+  Credit   : 'Lifemask of Johann Wolfgang von Goethe' courtesy of Lifemask / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lifemask/goethe-lifemask/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_grantham_tomb] Grantham Tomb (Grantham Tomb (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/grantham-tomb/
+  Credit   : 'Grantham Tomb' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/grantham-tomb/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_grotesque_helmet] Grotesque Helmet (Grotesque Helmet (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Museums Im Goldenen Dachl
@@ -1282,11 +1486,23 @@
   Source   : https://threedscans.com/bode-museum/haupt-johannes-des-taufers-in-einer-schussel/
   Credit   : 'Haupt Johannes Des Taufers In Einer Schussel' courtesy of Bode Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/bode-museum/haupt-johannes-des-taufers-in-einer-schussel/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_helmet] Saxilby Memorial Helmet (Saxilby Memorial Helmet (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/helmet/
+  Credit   : 'Saxilby Memorial Helmet' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/helmet/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_henri_iv_enfant] Henri Iv Enfant (Henri Iv Enfant (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/uncategorized/henri-iv-enfant/
   Credit   : 'Henri Iv Enfant' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/henri-iv-enfant/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_herm_of_plato] Herm of Plato (Herm of Plato (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/herm-of-plato/
+  Credit   : 'Herm of Plato' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/herm-of-plato/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_hermanubis] Hermanubis (Hermanubis (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Vatican Museums
@@ -1294,11 +1510,35 @@
   Source   : https://threedscans.com/vatican-museums/hermanubis/
   Credit   : 'Hermanubis' courtesy of Vatican Museums / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vatican-museums/hermanubis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_hermes_fastening_his_sandals] Hermes Fastening his Sandal (Hermes Fastening his Sandal (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Vienna
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/vienna/hermes-fastening-his-sandals/
+  Credit   : 'Hermes Fastening his Sandal' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/hermes-fastening-his-sandals/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_homo_heidelbergensis_model] Homo Heidelbergensis Model (Homo Heidelbergensis Model (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/homo_heidelbergensis_model/
+  Credit   : 'Homo Heidelbergensis Model' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/homo_heidelbergensis_model/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_horned_helmet] Horned Helmet (Horned Helmet (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Royal Armouries Museum
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/royal-armouries-museum/horned-helmet/
   Credit   : 'Horned Helmet' courtesy of Royal Armouries Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/royal-armouries-museum/horned-helmet/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_horse] Horse Head (“Medici Riccardi” horse) (Horse Head (“Medici Riccardi” horse) (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Museo Archeologico Nazionale
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/museo-archeologico-nazionale/horse/
+  Credit   : 'Horse Head (“Medici Riccardi” horse)' courtesy of Museo Archeologico Nazionale / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/museo-archeologico-nazionale/horse/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_hunter_and_dog] Hunter and Dog (Hunter and Dog (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/hunter-and-dog/
+  Credit   : 'Hunter and Dog' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/hunter-and-dog/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_jenner_vaccinating_his_own_son_against_s] Jenner Vaccinating His Own Son Against Smallpox (Jenner Vaccinating His Own Son Against Smallpox (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
@@ -1306,17 +1546,89 @@
   Source   : https://threedscans.com/uncategorized/jenner-vaccinating-his-own-son-against-smallpox/
   Credit   : 'Jenner Vaccinating His Own Son Against Smallpox' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/jenner-vaccinating-his-own-son-against-smallpox/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_john_wesley] John Wesley (John Wesley (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/john-wesley/
+  Credit   : 'John Wesley' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/john-wesley/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_joseph_anger] Bust of Gutenberg (Photosculpture) (Bust of Gutenberg (Photosculpture) (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Albertina
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/albertina/joseph-anger/
+  Credit   : 'Bust of Gutenberg (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/joseph-anger/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_jungling] Jüngling vom Magdalensberg (Jüngling vom Magdalensberg (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Kunsthistorisches Museum Wien
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/kunsthistorisches-museum-wien/jungling/
+  Credit   : 'Jüngling vom Magdalensberg' courtesy of Kunsthistorisches Museum Wien / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/kunsthistorisches-museum-wien/jungling/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_la_nymphe_salmacis] La Nymphe Salmacis (La Nymphe Salmacis (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Nouveau Musee National De Monaco
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/nouveau-musee-national-de-monaco/la-nymphe-salmacis/
   Credit   : 'La Nymphe Salmacis' courtesy of Nouveau Musee National De Monaco / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/nouveau-musee-national-de-monaco/la-nymphe-salmacis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_le_transi_de_rene_de_chalon] Le Transi de Rene de Chalon (Le Transi de Rene de Chalon (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Musee Des Monuments Francais
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/musee-des-monuments-francais/le-transi-de-rene-de-chalon/
+  Credit   : 'Le Transi de Rene de Chalon' courtesy of Musee Des Monuments Francais / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-des-monuments-francais/le-transi-de-rene-de-chalon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_leon] Seated Lion (Seated Lion (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/leon/
+  Credit   : 'Seated Lion' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/leon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_lion] Lion (Lion (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/uncategorized/lion/
   Credit   : 'Lion' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/lion/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_loewental] Beethoven (Beethoven (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/loewental/
+  Credit   : 'Beethoven' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/loewental/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_marble_player] Marble Player (Marble Player (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/marble-player/
+  Credit   : 'Marble Player' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/marble-player/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_mars] Mars (Mars (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/mars/
+  Credit   : 'Mars' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/mars/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_mercury] Mercury (Mercury (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/mercury/
+  Credit   : 'Mercury' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/mercury/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_molding_of_a_section_of_the_bas_relief_o] Plaster Cast of a section of the bas-relief of Angkor Wat depicting  Samudra Manthan (Churning of the Ocean of Milk) (Plaster Cast of a section of the bas-relief of Angkor Wat depicting  Samudra Manthan (Churning of the Ocean of Milk) (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/molding-of-a-section-of-the-bas-relief-of-angkor-wat-depicting-samudra-manthan-churning-of-the-ocean-of-milk/
+  Credit   : 'Plaster Cast of a section of the bas-relief of Angkor Wat depicting  Samudra Manthan (Churning of the Ocean of Milk)' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/molding-of-a-section-of-the-bas-relief-of-angkor-wat-depicting-samudra-manthan-churning-of-the-ocean-of-milk/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_molding_of_the_central_part_of_east_lint] Plaster Cast of the central part of East lintel of Prasat Krahom depicting Vishnu Narasimha (Plaster Cast of the central part of East lintel of Prasat Krahom depicting Vishnu Narasimha (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/uncategorized/molding-of-the-central-part-of-east-lintel-of-prasat-krahom-depicting-vishnu-narasimha/
+  Credit   : 'Plaster Cast of the central part of East lintel of Prasat Krahom depicting Vishnu Narasimha' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/molding-of-the-central-part-of-east-lintel-of-prasat-krahom-depicting-vishnu-narasimha/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_napoleon] Napoleon (Napoleon (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/napoleon/
+  Credit   : 'Napoleon' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/napoleon/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_napoleon_ler] Napoleon Ler (Napoleon Ler (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Nouveau Musee National De Monaco
@@ -1335,6 +1647,12 @@
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/uncategorized/neptune-restored-by-iustinian-funie/
   Credit   : 'Neptune Restored By Iustinian Funie' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/neptune-restored-by-iustinian-funie/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_nymph] Nymph Preparing For The Bath (Nymph Preparing For The Bath (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/nymph/
+  Credit   : 'Nymph Preparing For The Bath' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/nymph/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_oceanus] Oceanus (Oceanus (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Ferdinandeum Innsbruck
@@ -1372,11 +1690,41 @@
   Source   : https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/panther/
   Credit   : 'Panther' courtesy of Depot Des Sculptures De La Ville De Paris / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/depot-des-sculptures-de-la-ville-de-paris/panther/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_penelope] Penelope (Penelope (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Vienna
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/vienna/penelope/
+  Credit   : 'Penelope' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/penelope/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_poetschke] Bust of Johann Wolfgang von Goethe (Photosculpture) (Bust of Johann Wolfgang von Goethe (Photosculpture) (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Albertina
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/albertina/poetschke/
+  Credit   : 'Bust of Johann Wolfgang von Goethe (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/poetschke/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_portrait_of_a_man] Portrait Of A Man (Portrait Of A Man (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/uncategorized/portrait-of-a-man/
   Credit   : 'Portrait Of A Man' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/portrait-of-a-man/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_provost] Provost (Provost (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Musee Carnavalet
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/musee-carnavalet/provost/
+  Credit   : 'Provost' courtesy of Musee Carnavalet / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/musee-carnavalet/provost/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_puck] Puck (Puck (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Walker Art Gallery
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/walker-art-gallery/puck/
+  Credit   : 'Puck' courtesy of Walker Art Gallery / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/walker-art-gallery/puck/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_queen_margaret] Queen Margaret (Queen Margaret (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/queen-margaret/
+  Credit   : 'Queen Margaret' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/queen-margaret/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_reclining_pan] Reclining Pan (Reclining Pan (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Saint Louis Art Museum
@@ -1402,6 +1750,18 @@
   Source   : https://threedscans.com/uncategorized/roasting-of-the-boar/
   Credit   : 'Roasting Of The Boar' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/roasting-of-the-boar/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_saint_hughs] Saint Hugh (Saint Hugh (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/saint-hughs/
+  Credit   : 'Saint Hugh' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/saint-hughs/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_scallop] Scallop (Scallop (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Shell
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/shell/scallop/
+  Credit   : 'Scallop' courtesy of Shell / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/shell/scallop/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_seated_sphinx_with_griffin_head] Seated Sphinx With Griffin Head (Seated Sphinx With Griffin Head (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
@@ -1420,11 +1780,35 @@
   Source   : https://threedscans.com/uncategorized/sleeping-hermaphroditus/
   Credit   : 'Sleeping Hermaphroditus' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/sleeping-hermaphroditus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_sleeping_shepherd_boy] Sleeping Shepherd Boy (Sleeping Shepherd Boy (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Walker Art Gallery
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/walker-art-gallery/sleeping-shepherd-boy/
+  Credit   : 'Sleeping Shepherd Boy' courtesy of Walker Art Gallery / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/walker-art-gallery/sleeping-shepherd-boy/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_sleeping_venus] Sleeping Venus (Sleeping Venus (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/uncategorized/sleeping-venus/
   Credit   : 'Sleeping Venus' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/sleeping-venus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_socrates_and_seneca] Double Herm with Socrates and Seneca (Double Herm with Socrates and Seneca (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Vienna
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/vienna/socrates-and-seneca/
+  Credit   : 'Double Herm with Socrates and Seneca' courtesy of Vienna / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/vienna/socrates-and-seneca/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_sphinx_1] Sphinx (Sphinx (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Belvedere
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/belvedere/sphinx_1/
+  Credit   : 'Sphinx' courtesy of Belvedere / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/belvedere/sphinx_1/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_sphinx_2] Sphinx (Sphinx (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Belvedere
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/belvedere/sphinx_2/
+  Credit   : 'Sphinx' courtesy of Belvedere / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/belvedere/sphinx_2/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_statue_of_resting_goat] Statue Of Resting Goat (Statue Of Resting Goat (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Fondazione Torlonia
@@ -1437,6 +1821,18 @@
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/saint-louis-art-museum/striding-eagle/
   Credit   : 'Striding Eagle' courtesy of Saint Louis Art Museum / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/saint-louis-art-museum/striding-eagle/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_tennyson] Tennyson (Tennyson (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/tennyson/
+  Credit   : 'Tennyson' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/tennyson/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_tennyson_in_marble] Tennyson in marble (Tennyson in marble (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/tennyson-in-marble/
+  Credit   : 'Tennyson in marble' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/tennyson-in-marble/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_the_townley_greyhounds] The Townley Greyhounds (The Townley Greyhounds (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Uncategorized
@@ -1456,6 +1852,12 @@
   Source   : https://threedscans.com/ferdinandeum-innsbruck/thetis/
   Credit   : 'Thetis' courtesy of Ferdinandeum Innsbruck / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/ferdinandeum-innsbruck/thetis/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
+[tds_thucydides_and_herodotus] Double Herm with Thucydides and Herodotus (Double Herm with Thucydides and Herodotus (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Institut Fur Klassische Archaologie
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/institut-fur-klassische-archaologie/thucydides-and-herodotus/
+  Credit   : 'Double Herm with Thucydides and Herodotus' courtesy of Institut Fur Klassische Archaologie / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/institut-fur-klassische-archaologie/thucydides-and-herodotus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
 [tds_triton] Triton (Triton (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Ferdinandeum Innsbruck
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
@@ -1467,6 +1869,24 @@
   License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
   Source   : https://threedscans.com/fondazione-torlonia/ulysses-under-the-ram/
   Credit   : 'Ulysses Under The Ram' courtesy of Fondazione Torlonia / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/fondazione-torlonia/ulysses-under-the-ram/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_venus_and_cupid] Venus Kissing Cupid (Venus Kissing Cupid (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/venus-and-cupid/
+  Credit   : 'Venus Kissing Cupid' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/venus-and-cupid/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_willy_selke_tondo] Tondo with Portrait Profile (Photosculpture) (Tondo with Portrait Profile (Photosculpture) (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Albertina
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/albertina/willy-selke-tondo/
+  Credit   : 'Tondo with Portrait Profile (Photosculpture)' courtesy of Albertina / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/albertina/willy-selke-tondo/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
+
+[tds_womans_head] Woman’s Head (Woman’s Head (유럽 박물관 3D 조각 스캔))
+  Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Lincoln
+  License  : Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+  Source   : https://threedscans.com/lincoln/womans-head/
+  Credit   : 'Woman’s Head' courtesy of Lincoln / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/lincoln/womans-head/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.
 
 [tds_zenobia_in_chains] Zenobia In Chains (Zenobia In Chains (유럽 박물관 3D 조각 스캔))
   Provider : Three D Scans (Oliver Laric / Public Museums) | Author: Saint Louis Art Museum

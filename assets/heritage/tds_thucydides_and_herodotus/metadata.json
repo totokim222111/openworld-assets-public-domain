@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_thucydides_and_herodotus",
+  "name": "Double Herm with Thucydides and Herodotus",
+  "name_ko": "Double Herm with Thucydides and Herodotus (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Institut Fur Klassische Archaologie via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Institut Fur Klassische Archaologie).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Institut Fur Klassische Archaologie",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Institut Fur Klassische Archaologie",
+  "source_url": "https://threedscans.com/institut-fur-klassische-archaologie/thucydides-and-herodotus/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/02/DH3_Thucydides-and-Herodotus.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Double Herm with Thucydides and Herodotus' courtesy of Institut Fur Klassische Archaologie / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/institut-fur-klassische-archaologie/thucydides-and-herodotus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Double Herm with Thucydides and Herodotus' courtesy of Institut Fur Klassische Archaologie / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/institut-fur-klassische-archaologie/thucydides-and-herodotus/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1137932,
+    "triangles": 2275856,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.1191,
+        0,
+        -2.9702
+      ],
+      "max": [
+        2.1191,
+        3.3567,
+        2.9702
+      ],
+      "size": [
+        4.2383,
+        3.3567,
+        5.9404
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 78,396,560 B (2,275,856 tris) -> WEB 48,352,000 B (2,273,230 tris, meshopt) / VR 48,351,796 B (2,273,230 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8994d9bce8b3c876ff311a1ceccc269b1b863394cab178de9291f6b7ee7ed514",
+  "downloaded_at": "2026-12-26T09:29:29Z",
+  "verified_at": "2026-12-26T09:29:29Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_thucydides_and_herodotus/preview.png",
+  "turntable_image": "assets/heritage/tds_thucydides_and_herodotus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 547740,
+      "vertices": 22763,
+      "triangles": 45516,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4be5c2cb6f824714ff468417e4e01ab5f208cac7268afe2689c5e6105deeffd1",
+      "repo_file": "assets/heritage/tds_thucydides_and_herodotus/tds_thucydides_and_herodotus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_thucydides_and_herodotus/tds_thucydides_and_herodotus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 190759380,
+      "vertices": 6811621,
+      "triangles": 2273230,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eb53a9c547743331d20a677a8f5444fd44f186c95506cd2eaf64dd9cb8120fb4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 163863180,
+      "vertices": 6827568,
+      "triangles": 2275856,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4f34e1f3b771e19e5811b0675d2c96b806fbfa1eb7af3945ecef750076289031"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 78396560,
+      "vertices": 1137932,
+      "triangles": 2275856,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8994d9bce8b3c876ff311a1ceccc269b1b863394cab178de9291f6b7ee7ed514"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 48351796,
+      "vertices": 6811621,
+      "triangles": 2273230,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cf72254a453ae4a85d7db989ddd69a80152aa013fd7a683da3d14f6596a88ae3",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_thucydides_and_herodotus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 48352000,
+      "vertices": 6811621,
+      "triangles": 2273230,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ff8fb538fd870a32dca2389abe7d98211573249c8f62e967dea7aa3b6179cf8a",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_thucydides_and_herodotus_web.glb"
+    }
+  }
+}

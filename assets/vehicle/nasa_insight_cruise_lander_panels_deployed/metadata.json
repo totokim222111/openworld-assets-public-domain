@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "668439a27b075374baf3d0bac05f32bb6831e65afcbc76144c023bc088f763d3"
+      "checksum": "668439a27b075374baf3d0bac05f32bb6831e65afcbc76144c023bc088f763d3",
+      "repo_file": "assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 16,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "800d37713ef697f8d59b6cf162700c24b28b18f7cda9e78f6d653c669544a8f4"
+      "checksum": "800d37713ef697f8d59b6cf162700c24b28b18f7cda9e78f6d653c669544a8f4",
+      "repo_file": "assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 141,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "79f8b8bfaf0abdf3bc00ee8d1b53c895512d4dbfc390316d488d3e525e5c9b50"
+      "checksum": "79f8b8bfaf0abdf3bc00ee8d1b53c895512d4dbfc390316d488d3e525e5c9b50",
+      "repo_file": "assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_insight_cruise_lander_panels_deployed/nasa_insight_cruise_lander_panels_deployed_web.glb"
     }
   }
 }

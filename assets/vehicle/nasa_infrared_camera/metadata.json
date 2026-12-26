@@ -89,7 +89,9 @@
       "draw_calls": 6,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d9e6bd4746f6614aea6f07de22068a4b678d034b2c69c2649fb5748ccf0614c3"
+      "checksum": "d9e6bd4746f6614aea6f07de22068a4b678d034b2c69c2649fb5748ccf0614c3",
+      "repo_file": "assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 6,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5b1249d9c48b0606bd90ad4f203adcb713d7f37c3b8f9b91f41809a181deaf3b"
+      "checksum": "5b1249d9c48b0606bd90ad4f203adcb713d7f37c3b8f9b91f41809a181deaf3b",
+      "repo_file": "assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 6,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "8558020e76ae63c71a6e16eba3d3773bcc7035cbc9263184d94f1c93cfb84fb1"
+      "checksum": "8558020e76ae63c71a6e16eba3d3773bcc7035cbc9263184d94f1c93cfb84fb1",
+      "repo_file": "assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_infrared_camera/nasa_infrared_camera_web.glb"
     }
   }
 }

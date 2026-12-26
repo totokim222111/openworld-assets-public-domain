@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "cf1b722bd947c9fa526fa99bf93c3d4c3d3d1785fef521e368033529f1d96f0b"
+      "checksum": "cf1b722bd947c9fa526fa99bf93c3d4c3d3d1785fef521e368033529f1d96f0b",
+      "repo_file": "assets/heritage/tds_zenobia_in_chains/tds_zenobia_in_chains_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_zenobia_in_chains/tds_zenobia_in_chains_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1c4a1173a01579f32a8c45b21061fb7c43c53bc4869c74860f7b2740c5f43974"
+      "checksum": "1c4a1173a01579f32a8c45b21061fb7c43c53bc4869c74860f7b2740c5f43974",
+      "repo_file": "assets/heritage/tds_zenobia_in_chains/tds_zenobia_in_chains_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_zenobia_in_chains/tds_zenobia_in_chains_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "782b73ab443e859c8dc4c5c43067fc4cbe1493617e9d05fda01ece8f7c807319"
+      "checksum": "782b73ab443e859c8dc4c5c43067fc4cbe1493617e9d05fda01ece8f7c807319",
+      "repo_file": "assets/heritage/tds_zenobia_in_chains/tds_zenobia_in_chains_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_zenobia_in_chains/tds_zenobia_in_chains_web.glb"
     }
   }
 }

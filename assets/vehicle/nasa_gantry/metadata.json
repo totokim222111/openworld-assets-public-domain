@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "4cf64af147476e289780f26c518420676086b02f4e35b4a84e20fc7ed653169d"
+      "checksum": "4cf64af147476e289780f26c518420676086b02f4e35b4a84e20fc7ed653169d",
+      "repo_file": "assets/vehicle/nasa_gantry/nasa_gantry_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gantry/nasa_gantry_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "4cac4dd5ef95be4828930abf4fd335540efb911be3e01e5e0caca1a5842953ad"
+      "checksum": "4cac4dd5ef95be4828930abf4fd335540efb911be3e01e5e0caca1a5842953ad",
+      "repo_file": "assets/vehicle/nasa_gantry/nasa_gantry_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gantry/nasa_gantry_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 714,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "70d6c0a5e56edc537b0499b114b1cf4ce108645672b33a04d79820e2d61c59d9"
+      "checksum": "70d6c0a5e56edc537b0499b114b1cf4ce108645672b33a04d79820e2d61c59d9",
+      "repo_file": "assets/vehicle/nasa_gantry/nasa_gantry_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gantry/nasa_gantry_web.glb"
     }
   }
 }

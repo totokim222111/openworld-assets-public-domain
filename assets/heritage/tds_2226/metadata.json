@@ -1,0 +1,150 @@
+{
+  "asset_id": "tds_2226",
+  "name": "Plaster Cast of a Gatekeeper of The Temple of Lolei",
+  "name_ko": "Plaster Cast of a Gatekeeper of The Temple of Lolei (유럽 박물관 3D 조각 스캔)",
+  "description": "High-resolution museum 3D sculpture scan from Uncategorized via Three D Scans (no copyright restrictions / Public Domain).",
+  "description_ko": "Three D Scans 공개 퍼블릭 도메인 박물관 조각상 3D 실측 스캔 (Uncategorized).",
+  "category": "heritage",
+  "subcategory": "sculpture",
+  "asset_tier": "A",
+  "country": "EU",
+  "region": "Europe",
+  "location": "Uncategorized",
+  "provider": "Three D Scans (Oliver Laric / Public Museums)",
+  "author": "Uncategorized",
+  "source_url": "https://threedscans.com/uncategorized/2226/",
+  "original_download_url": "https://threedscans.com/wp-content/uploads/2016/10/Lolei.stl.zip",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Plaster Cast of a Gatekeeper of The Temple of Lolei' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/2226/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Plaster Cast of a Gatekeeper of The Temple of Lolei' courtesy of Uncategorized / Three D Scans (Oliver Laric / Public Museums) (https://threedscans.com/uncategorized/2226/) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 990000,
+    "triangles": 1979996,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.4275,
+        0,
+        -7.14
+      ],
+      "max": [
+        3.4275,
+        1.1933,
+        7.14
+      ],
+      "size": [
+        6.8551,
+        1.1933,
+        14.28
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 74,313,203 B (1,979,996 tris) -> WEB 48,090,692 B (1,979,992 tris, meshopt) / VR 48,090,528 B (1,979,992 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a164df340863125b6713d61a5afdb406c9315b966d066b87c4bd163c9ac009e9",
+  "downloaded_at": "2026-12-26T07:05:10Z",
+  "verified_at": "2026-12-26T07:05:10Z",
+  "tags": [
+    "threedscans",
+    "sculpture",
+    "statue",
+    "museum",
+    "europe",
+    "public-domain",
+    "조각상",
+    "유물",
+    "유럽"
+  ],
+  "preview_image": "assets/heritage/tds_2226/preview.png",
+  "turntable_image": "assets/heritage/tds_2226/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 476240,
+      "vertices": 19799,
+      "triangles": 39594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c3399b67ebf511c9406f3586c7a50069f4de48fc677c189ecf1da5254cd20fb1",
+      "repo_file": "assets/heritage/tds_2226/tds_2226_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/tds_2226/tds_2226_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 166135536,
+      "vertices": 5932263,
+      "triangles": 1979992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e4e96924c6b5d99cad4999a3bca24cdb28f45c185db4902bb3b44e3ea1d0367e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 142560860,
+      "vertices": 5939988,
+      "triangles": 1979996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ebbacd0995d4fb989982f6fc0ebc466a4bdc8afff8d0121f3bd9fc29fc9c23eb"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 74313203,
+      "vertices": 990000,
+      "triangles": 1979996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a164df340863125b6713d61a5afdb406c9315b966d066b87c4bd163c9ac009e9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 48090528,
+      "vertices": 5932263,
+      "triangles": 1979992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "658f690fc6d0daa71841a2cf022f823644cd4a9d9a45c0a9279264615f4459e9",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_2226_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 48090692,
+      "vertices": 5932263,
+      "triangles": 1979992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c8e06d405b4409f9bd0da147e18ab815b750ba3847830a492c283cd6c993dae7",
+      "download_url": "https://github.com/totokim222111/openworld-assets-public-domain/releases/download/assets-public_domain-v1/tds_2226_web.glb"
+    }
+  }
+}
