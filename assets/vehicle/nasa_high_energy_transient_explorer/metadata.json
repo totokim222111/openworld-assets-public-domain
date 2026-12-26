@@ -129,9 +129,7 @@
       "draw_calls": 11,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "7f27d4113e01f5319a204a1e6e454b62ab64290b9bd5dc0ab34d0d16d1dcd220",
-      "repo_file": "assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_vr.glb"
+      "checksum": "7f27d4113e01f5319a204a1e6e454b62ab64290b9bd5dc0ab34d0d16d1dcd220"
     },
     "WEB": {
       "format": "GLB",
@@ -141,9 +139,7 @@
       "draw_calls": 23,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "7e9ffca0bc7d3dbca02cb04bb04a0b4dfef20b8dc68f2d9e0c4d1d58a388ed14",
-      "repo_file": "assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_web.glb"
+      "checksum": "7e9ffca0bc7d3dbca02cb04bb04a0b4dfef20b8dc68f2d9e0c4d1d58a388ed14"
     }
   }
 }

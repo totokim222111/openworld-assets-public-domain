@@ -129,9 +129,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b752b64fa372f71314450df138ee0f56f74bf88fb21bf2d65b4184c1984c92c7",
-      "repo_file": "assets/vehicle/nasa_tall_dish_turntable/nasa_tall_dish_turntable_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_turntable/nasa_tall_dish_turntable_vr.glb"
+      "checksum": "b752b64fa372f71314450df138ee0f56f74bf88fb21bf2d65b4184c1984c92c7"
     },
     "WEB": {
       "format": "GLB",
@@ -141,9 +139,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "71a8f5761e148ebdf71a4286a544c7d08049817679a8843167468817b708d62f",
-      "repo_file": "assets/vehicle/nasa_tall_dish_turntable/nasa_tall_dish_turntable_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_turntable/nasa_tall_dish_turntable_web.glb"
+      "checksum": "71a8f5761e148ebdf71a4286a544c7d08049817679a8843167468817b708d62f"
     }
   }
 }

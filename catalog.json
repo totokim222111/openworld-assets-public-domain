@@ -3,7 +3,7 @@
   "license_bucket": "public_domain",
   "license_summary": "Public Domain / PDM 1.0 / US Federal Public Domain (NASA Media Guidelines). Credit original institution and do not imply institutional endorsement.",
   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "generated_at": "2026-12-25T23:31:02Z",
+  "generated_at": "2026-12-26T04:40:03Z",
   "total_assets": 266,
   "assets": [
     {
@@ -5361,9 +5361,7 @@
           "draw_calls": 13,
           "texture_max_res": 1024,
           "compression": "meshopt",
-          "checksum": "f910ac7b30b424de7a03b52a3c7ecf4244c76a8f1ffb5808bc44ba8f80217c3c",
-          "repo_file": "assets/vehicle/nasa_gateway_core/nasa_gateway_core_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gateway_core/nasa_gateway_core_vr.glb"
+          "checksum": "f910ac7b30b424de7a03b52a3c7ecf4244c76a8f1ffb5808bc44ba8f80217c3c"
         },
         "WEB": {
           "format": "GLB",
@@ -5373,9 +5371,7 @@
           "draw_calls": 44,
           "texture_max_res": 1024,
           "compression": "meshopt",
-          "checksum": "f2fdf1898734a263fff70d330395c4463c8caf3abfbdf839bce507ceb2cc39ad",
-          "repo_file": "assets/vehicle/nasa_gateway_core/nasa_gateway_core_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gateway_core/nasa_gateway_core_web.glb"
+          "checksum": "f2fdf1898734a263fff70d330395c4463c8caf3abfbdf839bce507ceb2cc39ad"
         }
       }
     },
@@ -18417,9 +18413,7 @@
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "b752b64fa372f71314450df138ee0f56f74bf88fb21bf2d65b4184c1984c92c7",
-          "repo_file": "assets/vehicle/nasa_tall_dish_turntable/nasa_tall_dish_turntable_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_turntable/nasa_tall_dish_turntable_vr.glb"
+          "checksum": "b752b64fa372f71314450df138ee0f56f74bf88fb21bf2d65b4184c1984c92c7"
         },
         "WEB": {
           "format": "GLB",
@@ -18429,9 +18423,7 @@
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "71a8f5761e148ebdf71a4286a544c7d08049817679a8843167468817b708d62f",
-          "repo_file": "assets/vehicle/nasa_tall_dish_turntable/nasa_tall_dish_turntable_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_turntable/nasa_tall_dish_turntable_web.glb"
+          "checksum": "71a8f5761e148ebdf71a4286a544c7d08049817679a8843167468817b708d62f"
         }
       }
     },
@@ -23206,9 +23198,7 @@
           "draw_calls": 11,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "be760dad055fe8f238e7df87d79cf15207084074775ab1f3a3a997a40c857c14",
-          "repo_file": "assets/vehicle/nasa_gamma_ray_observatory/nasa_gamma_ray_observatory_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gamma_ray_observatory/nasa_gamma_ray_observatory_vr.glb"
+          "checksum": "be760dad055fe8f238e7df87d79cf15207084074775ab1f3a3a997a40c857c14"
         },
         "WEB": {
           "format": "GLB",
@@ -23218,9 +23208,7 @@
           "draw_calls": 18,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "30fb8dbe8084cfa2e17350236418bb3109a47a92f0838ef1fd99bb6bed77efd7",
-          "repo_file": "assets/vehicle/nasa_gamma_ray_observatory/nasa_gamma_ray_observatory_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gamma_ray_observatory/nasa_gamma_ray_observatory_web.glb"
+          "checksum": "30fb8dbe8084cfa2e17350236418bb3109a47a92f0838ef1fd99bb6bed77efd7"
         }
       }
     },
@@ -23935,9 +23923,7 @@
           "draw_calls": 11,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "7f27d4113e01f5319a204a1e6e454b62ab64290b9bd5dc0ab34d0d16d1dcd220",
-          "repo_file": "assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_vr.glb"
+          "checksum": "7f27d4113e01f5319a204a1e6e454b62ab64290b9bd5dc0ab34d0d16d1dcd220"
         },
         "WEB": {
           "format": "GLB",
@@ -23947,9 +23933,7 @@
           "draw_calls": 23,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "7e9ffca0bc7d3dbca02cb04bb04a0b4dfef20b8dc68f2d9e0c4d1d58a388ed14",
-          "repo_file": "assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_high_energy_transient_explorer/nasa_high_energy_transient_explorer_web.glb"
+          "checksum": "7e9ffca0bc7d3dbca02cb04bb04a0b4dfef20b8dc68f2d9e0c4d1d58a388ed14"
         }
       }
     },
@@ -25244,9 +25228,7 @@
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "e75dd61469c2e946dd3039b157018e2f745c88d9f7c6ac4aa4d7fb2181b94d31",
-          "repo_file": "assets/vehicle/nasa_mars_global_surveyor_launch/nasa_mars_global_surveyor_launch_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor_launch/nasa_mars_global_surveyor_launch_vr.glb"
+          "checksum": "e75dd61469c2e946dd3039b157018e2f745c88d9f7c6ac4aa4d7fb2181b94d31"
         },
         "WEB": {
           "format": "GLB",
@@ -25256,9 +25238,7 @@
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "0e970f62914878dd492397a423746e517d14f1fc4cc73fa049c12a45e870359d",
-          "repo_file": "assets/vehicle/nasa_mars_global_surveyor_launch/nasa_mars_global_surveyor_launch_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor_launch/nasa_mars_global_surveyor_launch_web.glb"
+          "checksum": "0e970f62914878dd492397a423746e517d14f1fc4cc73fa049c12a45e870359d"
         }
       }
     },
@@ -25393,9 +25373,7 @@
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "f48ffa133e7741bbb7e4fa842c1e305488815f3dd3f8b2a04266c5d67c9635a4",
-          "repo_file": "assets/vehicle/nasa_mars_global_surveyor_mapping/nasa_mars_global_surveyor_mapping_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor_mapping/nasa_mars_global_surveyor_mapping_vr.glb"
+          "checksum": "f48ffa133e7741bbb7e4fa842c1e305488815f3dd3f8b2a04266c5d67c9635a4"
         },
         "WEB": {
           "format": "GLB",
@@ -25405,9 +25383,7 @@
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "2575a2c2d89df60c3963e013b7203e7c386605391f10ce142c85bbbc45fa9f4b",
-          "repo_file": "assets/vehicle/nasa_mars_global_surveyor_mapping/nasa_mars_global_surveyor_mapping_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor_mapping/nasa_mars_global_surveyor_mapping_web.glb"
+          "checksum": "2575a2c2d89df60c3963e013b7203e7c386605391f10ce142c85bbbc45fa9f4b"
         }
       }
     },
@@ -25542,9 +25518,7 @@
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "3840cf5accb4049b87a53e67272d329d9dd70b47a2a17e422390664e9f07d7d8",
-          "repo_file": "assets/vehicle/nasa_mars_global_surveyor_moi/nasa_mars_global_surveyor_moi_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor_moi/nasa_mars_global_surveyor_moi_vr.glb"
+          "checksum": "3840cf5accb4049b87a53e67272d329d9dd70b47a2a17e422390664e9f07d7d8"
         },
         "WEB": {
           "format": "GLB",
@@ -25554,9 +25528,7 @@
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "efb42dbd5fb5cd68ce31e83f4570891b15b0a3eac981b667757e7e3b52ebfa0b",
-          "repo_file": "assets/vehicle/nasa_mars_global_surveyor_moi/nasa_mars_global_surveyor_moi_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_global_surveyor_moi/nasa_mars_global_surveyor_moi_web.glb"
+          "checksum": "efb42dbd5fb5cd68ce31e83f4570891b15b0a3eac981b667757e7e3b52ebfa0b"
         }
       }
     },
@@ -26126,9 +26098,7 @@
           "draw_calls": 12,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "20a6a4305dc08995dfd85828b7f9539f36eea2d0d14d5ea29c892d88ff5b4727",
-          "repo_file": "assets/vehicle/nasa_radar_satellite_1_radarsat_1/nasa_radar_satellite_1_radarsat_1_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radar_satellite_1_radarsat_1/nasa_radar_satellite_1_radarsat_1_vr.glb"
+          "checksum": "20a6a4305dc08995dfd85828b7f9539f36eea2d0d14d5ea29c892d88ff5b4727"
         },
         "WEB": {
           "format": "GLB",
@@ -26138,9 +26108,7 @@
           "draw_calls": 16,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "86e9a86d4d584a21182eb0de5397bf53c1fd0b1cec97ddc34dd7e05d64a92b59",
-          "repo_file": "assets/vehicle/nasa_radar_satellite_1_radarsat_1/nasa_radar_satellite_1_radarsat_1_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_radar_satellite_1_radarsat_1/nasa_radar_satellite_1_radarsat_1_web.glb"
+          "checksum": "86e9a86d4d584a21182eb0de5397bf53c1fd0b1cec97ddc34dd7e05d64a92b59"
         }
       }
     },
@@ -27435,9 +27403,7 @@
           "draw_calls": 9,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "45637c7288ae430a446b25430df576d19631aeb5f60ad45fa01b94e4e482893e",
-          "repo_file": "assets/vehicle/nasa_terra/nasa_terra_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_terra/nasa_terra_vr.glb"
+          "checksum": "45637c7288ae430a446b25430df576d19631aeb5f60ad45fa01b94e4e482893e"
         },
         "WEB": {
           "format": "GLB",
@@ -27447,9 +27413,7 @@
           "draw_calls": 24,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "5cbb377875876d15854e5c4b016392295dfde0a63f39b6c193dd7748584b27be",
-          "repo_file": "assets/vehicle/nasa_terra/nasa_terra_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_terra/nasa_terra_web.glb"
+          "checksum": "5cbb377875876d15854e5c4b016392295dfde0a63f39b6c193dd7748584b27be"
         }
       }
     },
@@ -36017,9 +35981,7 @@
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "067b9172db0d9fda082e52f4b1e054b9617585c25c703709c0456b4191c5edec",
-          "repo_file": "assets/vehicle/nasa_tall_dish_dish/nasa_tall_dish_dish_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_dish/nasa_tall_dish_dish_vr.glb"
+          "checksum": "067b9172db0d9fda082e52f4b1e054b9617585c25c703709c0456b4191c5edec"
         },
         "WEB": {
           "format": "GLB",
@@ -36029,9 +35991,7 @@
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "1af2d19a32a4391048f0d18523430d907a031a885fc2b1de352dfbc735d38e6e",
-          "repo_file": "assets/vehicle/nasa_tall_dish_dish/nasa_tall_dish_dish_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tall_dish_dish/nasa_tall_dish_dish_web.glb"
+          "checksum": "1af2d19a32a4391048f0d18523430d907a031a885fc2b1de352dfbc735d38e6e"
         }
       }
     },
@@ -37473,9 +37433,7 @@
           "draw_calls": 15,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "b54d043d4d15288dfa96886bdb2cdea691bc01b972e719d05818ed04cbb1b7c4",
-          "repo_file": "assets/vehicle/nasa_satellite_for_scientific_applications_sac_/nasa_satellite_for_scientific_applications_sac__vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_for_scientific_applications_sac_/nasa_satellite_for_scientific_applications_sac__vr.glb"
+          "checksum": "b54d043d4d15288dfa96886bdb2cdea691bc01b972e719d05818ed04cbb1b7c4"
         },
         "WEB": {
           "format": "GLB",
@@ -37485,9 +37443,7 @@
           "draw_calls": 18,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "7fd23933464469329939046490e06f19827bab4617b11e19cc26040feb5665fb",
-          "repo_file": "assets/vehicle/nasa_satellite_for_scientific_applications_sac_/nasa_satellite_for_scientific_applications_sac__web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_for_scientific_applications_sac_/nasa_satellite_for_scientific_applications_sac__web.glb"
+          "checksum": "7fd23933464469329939046490e06f19827bab4617b11e19cc26040feb5665fb"
         }
       }
     },

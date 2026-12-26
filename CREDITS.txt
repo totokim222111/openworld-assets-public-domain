@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — Public Domain
-# Generated: 2026-12-25T23:30:16Z
+# Generated: 2026-12-26T04:39:14Z
 # License Policy: Public Domain / PDM 1.0 / US Federal Public Domain (NASA Media Guidelines). Credit original institution and do not imply institutional endorsement.
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================

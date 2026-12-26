@@ -129,9 +129,7 @@
       "draw_calls": 9,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "45637c7288ae430a446b25430df576d19631aeb5f60ad45fa01b94e4e482893e",
-      "repo_file": "assets/vehicle/nasa_terra/nasa_terra_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_terra/nasa_terra_vr.glb"
+      "checksum": "45637c7288ae430a446b25430df576d19631aeb5f60ad45fa01b94e4e482893e"
     },
     "WEB": {
       "format": "GLB",
@@ -141,9 +139,7 @@
       "draw_calls": 24,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5cbb377875876d15854e5c4b016392295dfde0a63f39b6c193dd7748584b27be",
-      "repo_file": "assets/vehicle/nasa_terra/nasa_terra_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_terra/nasa_terra_web.glb"
+      "checksum": "5cbb377875876d15854e5c4b016392295dfde0a63f39b6c193dd7748584b27be"
     }
   }
 }

@@ -129,9 +129,7 @@
       "draw_calls": 13,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "f910ac7b30b424de7a03b52a3c7ecf4244c76a8f1ffb5808bc44ba8f80217c3c",
-      "repo_file": "assets/vehicle/nasa_gateway_core/nasa_gateway_core_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gateway_core/nasa_gateway_core_vr.glb"
+      "checksum": "f910ac7b30b424de7a03b52a3c7ecf4244c76a8f1ffb5808bc44ba8f80217c3c"
     },
     "WEB": {
       "format": "GLB",
@@ -141,9 +139,7 @@
       "draw_calls": 44,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "f2fdf1898734a263fff70d330395c4463c8caf3abfbdf839bce507ceb2cc39ad",
-      "repo_file": "assets/vehicle/nasa_gateway_core/nasa_gateway_core_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gateway_core/nasa_gateway_core_web.glb"
+      "checksum": "f2fdf1898734a263fff70d330395c4463c8caf3abfbdf839bce507ceb2cc39ad"
     }
   }
 }
