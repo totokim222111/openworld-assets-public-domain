@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_hurricane_julio_small",
+  "name": "NASA Hurricane Julio (small)",
+  "name_ko": "NASA Hurricane Julio (small) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Hurricane Julio/Hurricane Julio (small).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Hurricane Julio/Hurricane Julio (small).stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Hurricane%20Julio/Hurricane%20Julio%20%28small%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Hurricane%20Julio/Hurricane%20Julio%20%28small%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Hurricane Julio (small)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Hurricane%20Julio/Hurricane%20Julio%20%28small%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Hurricane Julio (small)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Hurricane%20Julio/Hurricane%20Julio%20%28small%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40001,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.096
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.096
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.192
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,250,084 B (80,000 tris) -> WEB 1,956,932 B (79,988 tris, meshopt) / VR 1,956,756 B (79,988 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "932eb76b1544b51b6dff49fc95d2c930e94f4e6826cfe045e8f420d6228a4b70",
+  "downloaded_at": "2026-12-27T05:55:52Z",
+  "verified_at": "2026-12-27T05:55:52Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "hurricane_julio_small"
+  ],
+  "preview_image": "assets/vehicle/nasa_hurricane_julio_small/preview.png",
+  "turntable_image": "assets/vehicle/nasa_hurricane_julio_small/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20168,
+      "vertices": 800,
+      "triangles": 1596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9f20307250df1200f5c7e2bfa255a8be3bfea86d4fd7ea74d0fb5a0f7b88d0c7",
+      "repo_file": "assets/vehicle/nasa_hurricane_julio_small/nasa_hurricane_julio_small_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hurricane_julio_small/nasa_hurricane_julio_small_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b0312902c2d8b87fd406d29a7962c46f6023424b46b662c619cbaa672493d24f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b0312902c2d8b87fd406d29a7962c46f6023424b46b662c619cbaa672493d24f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 11250084,
+      "vertices": 40001,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "932eb76b1544b51b6dff49fc95d2c930e94f4e6826cfe045e8f420d6228a4b70"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1956756,
+      "vertices": 239722,
+      "triangles": 79988,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f477b4054be5b99113d2685a056c13b2f6de8b1d91c8da6086fd6786801aec4c",
+      "repo_file": "assets/vehicle/nasa_hurricane_julio_small/nasa_hurricane_julio_small_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hurricane_julio_small/nasa_hurricane_julio_small_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1956932,
+      "vertices": 239722,
+      "triangles": 79988,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f4c97874b42c0b0a924b908507dd715d37eafb971c7b116a008079c0b90b3ea4",
+      "repo_file": "assets/vehicle/nasa_hurricane_julio_small/nasa_hurricane_julio_small_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hurricane_julio_small/nasa_hurricane_julio_small_web.glb"
+    }
+  }
+}

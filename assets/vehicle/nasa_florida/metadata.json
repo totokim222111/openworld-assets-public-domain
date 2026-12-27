@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_florida",
+  "name": "NASA Florida",
+  "name_ko": "NASA Florida 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Florida.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Florida.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Florida.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Florida.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Florida' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Florida.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Florida' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Florida.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 95718,
+    "triangles": 191442,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.02
+      ],
+      "max": [
+        1.1,
+        1.9738,
+        0.02
+      ],
+      "size": [
+        2.2,
+        1.9738,
+        0.04
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,448,884 B (191,442 tris) -> WEB 1,339,628 B (191,394 tris, meshopt) / VR 1,339,452 B (191,394 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9430b435f5cf1bcf32865c4dee33391bb0b7596fbfe924873ec756e887377769",
+  "downloaded_at": "2026-12-27T06:01:50Z",
+  "verified_at": "2026-12-27T06:01:50Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "florida"
+  ],
+  "preview_image": "assets/vehicle/nasa_florida/preview.png",
+  "turntable_image": "assets/vehicle/nasa_florida/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 46876,
+      "vertices": 1911,
+      "triangles": 3828,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b06ee993794799ff864762d98d69bf0382bbc43f9c4f01a90aab676dc85a0c00",
+      "repo_file": "assets/vehicle/nasa_florida/nasa_florida_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_florida/nasa_florida_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10674700,
+      "vertices": 349032,
+      "triangles": 191394,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0ec44c40e8dc380bbbca073306c654fe8b64ac5e935738f3ac8fba75e3d4c98e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13784860,
+      "vertices": 574326,
+      "triangles": 191442,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c21a7e365df0fee94deb0f9b5204c4609935ed7769c159ff6b5ae1db1efa4a6f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10448884,
+      "vertices": 95718,
+      "triangles": 191442,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9430b435f5cf1bcf32865c4dee33391bb0b7596fbfe924873ec756e887377769"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1339452,
+      "vertices": 349032,
+      "triangles": 191394,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0d29594d04350c82fec34f6c30a125bcf1295f0ce3f51515f44f70fece0ecff2",
+      "repo_file": "assets/vehicle/nasa_florida/nasa_florida_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_florida/nasa_florida_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1339628,
+      "vertices": 349032,
+      "triangles": 191394,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "397a83867cb5516f068ee93d1b5632ed07c6394be5ddd43db4a5ce04f28b02d8",
+      "repo_file": "assets/vehicle/nasa_florida/nasa_florida_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_florida/nasa_florida_web.glb"
+    }
+  }
+}

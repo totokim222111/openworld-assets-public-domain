@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_bus",
+  "name": "NASA bus",
+  "name_ko": "NASA bus 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Voyager/bus.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Voyager/bus.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Voyager/bus.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Voyager/bus.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA bus' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Voyager/bus.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA bus' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Voyager/bus.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 3029,
+    "triangles": 6068,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0849,
+        0,
+        -0.5242
+      ],
+      "max": [
+        1.0849,
+        2.2,
+        0.5242
+      ],
+      "size": [
+        2.1698,
+        2.2,
+        1.0485
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 303,484 B (6,068 tris) -> WEB 114,516 B (6,068 tris, meshopt) / VR 120,748 B (6,068 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "991992ee9197102a0ffd8341a60c3a90b1a1d8a20605c9ce0dd7fa087cd8f916",
+  "downloaded_at": "2026-12-27T06:20:58Z",
+  "verified_at": "2026-12-27T06:20:58Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "bus"
+  ],
+  "preview_image": "assets/vehicle/nasa_bus/preview.png",
+  "turntable_image": "assets/vehicle/nasa_bus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11096,
+      "vertices": 400,
+      "triangles": 798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "adaa0e1590cbd8f0bef1ed8b8c1ddea304c2e30724fd36d153c4698bb0d62d92",
+      "repo_file": "assets/vehicle/nasa_bus/nasa_bus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bus/nasa_bus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 438468,
+      "vertices": 18204,
+      "triangles": 6068,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "29818c861cfe672c3c8d628c863036ef3c6496eed69c066d2d6dad743403760c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 438468,
+      "vertices": 18204,
+      "triangles": 6068,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "29818c861cfe672c3c8d628c863036ef3c6496eed69c066d2d6dad743403760c"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 303484,
+      "vertices": 3029,
+      "triangles": 6068,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "991992ee9197102a0ffd8341a60c3a90b1a1d8a20605c9ce0dd7fa087cd8f916"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 120748,
+      "vertices": 18204,
+      "triangles": 6068,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1080a8c0db3916ad9c8abdc19ed098fa20823d6374a62c5189f6954b9264177c",
+      "repo_file": "assets/vehicle/nasa_bus/nasa_bus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bus/nasa_bus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 114516,
+      "vertices": 18204,
+      "triangles": 6068,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2e5cc3fa066d137fb4fefe4d2380d8d20ffb3c2dd2aa8063fc720bc7ed445102",
+      "repo_file": "assets/vehicle/nasa_bus/nasa_bus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_bus/nasa_bus_web.glb"
+    }
+  }
+}

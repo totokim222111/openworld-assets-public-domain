@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_man_holding_a_child_mahg_p_0296_hi",
+  "name": "Man holding a child-MAHG P 0296-High poly-001",
+  "name_ko": "Man holding a child-MAHG P 0296-High poly-001 (Wikimedia Public Domain 박물관 문화유산)",
+  "description": "Wikimedia Commons open-license 3D museum scan (Man holding a child-MAHG P 0296-High poly-001)",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 박물관 문화유산 3D 스캔 (Man holding a child-MAHG P 0296-High poly-001).",
+  "category": "heritage",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Rama",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Man_holding_a_child-MAHG_P_0296-High_poly-001.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Man_holding_a_child-MAHG_P_0296-High_poly-001.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Man holding a child-MAHG P 0296-High poly-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Man_holding_a_child-MAHG_P_0296-High_poly-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Man holding a child-MAHG P 0296-High poly-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Man_holding_a_child-MAHG_P_0296-High_poly-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 42585,
+    "triangles": 84999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3289,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3289,
+        0.881,
+        0.825
+      ],
+      "size": [
+        0.6578,
+        0.881,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,196,984 B (84,999 tris) -> WEB 1,920,888 B (84,999 tris, meshopt) / VR 2,005,772 B (84,980 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4bc2bf83b6600a7c0639591b44e2ba33928c7fc8888af63d07d072e0924a8e9f",
+  "downloaded_at": "2026-12-27T05:46:48Z",
+  "verified_at": "2026-12-27T05:46:48Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "heritage",
+    "박물관 문화유산"
+  ],
+  "preview_image": "assets/heritage/wiki_open_man_holding_a_child_mahg_p_0296_hi/preview.png",
+  "turntable_image": "assets/heritage/wiki_open_man_holding_a_child_mahg_p_0296_hi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21848,
+      "vertices": 890,
+      "triangles": 1696,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0d7ae80fc16c780eb65c02a82d2951237d8515a40023b3e6f88645ea3c5d20a4",
+      "repo_file": "assets/heritage/wiki_open_man_holding_a_child_mahg_p_0296_hi/wiki_open_man_holding_a_child_mahg_p_0296_hi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_man_holding_a_child_mahg_p_0296_hi/wiki_open_man_holding_a_child_mahg_p_0296_hi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6120960,
+      "vertices": 254997,
+      "triangles": 84999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b038d07d649fab6a3935e0f5c7f7affac709d7ad2bab4092acc35671d696de94"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6120960,
+      "vertices": 254997,
+      "triangles": 84999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b038d07d649fab6a3935e0f5c7f7affac709d7ad2bab4092acc35671d696de94"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7196984,
+      "vertices": 42585,
+      "triangles": 84999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4bc2bf83b6600a7c0639591b44e2ba33928c7fc8888af63d07d072e0924a8e9f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2005772,
+      "vertices": 254938,
+      "triangles": 84980,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ec77fb19c716c81358feaedd5fe305f03979ce9e7308ef6900d164ed9919a5de",
+      "repo_file": "assets/heritage/wiki_open_man_holding_a_child_mahg_p_0296_hi/wiki_open_man_holding_a_child_mahg_p_0296_hi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_man_holding_a_child_mahg_p_0296_hi/wiki_open_man_holding_a_child_mahg_p_0296_hi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1920888,
+      "vertices": 254997,
+      "triangles": 84999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "125c569add469acae4f575392c78ed3e4179bebc5edc40217b442a37afa87333",
+      "repo_file": "assets/heritage/wiki_open_man_holding_a_child_mahg_p_0296_hi/wiki_open_man_holding_a_child_mahg_p_0296_hi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_man_holding_a_child_mahg_p_0296_hi/wiki_open_man_holding_a_child_mahg_p_0296_hi_web.glb"
+    }
+  }
+}

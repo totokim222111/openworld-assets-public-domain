@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_telescope",
+  "name": "NASA Telescope",
+  "name_ko": "NASA Telescope 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Laser Interferometer Space Antenna (LISA)/Telescope.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Laser Interferometer Space Antenna (LISA)/Telescope.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/Telescope.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/Telescope.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Telescope' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/Telescope.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Telescope' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/Telescope.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 4809,
+    "triangles": 9626,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9432,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.9432,
+        2.0244,
+        1.1
+      ],
+      "size": [
+        1.8865,
+        2.0244,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 481,384 B (9,626 tris) -> WEB 166,288 B (9,626 tris, meshopt) / VR 176,068 B (9,626 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "97051bfd703b5240f3f92a7bd65e325fca7a9caebf8505466a74a628470b307a",
+  "downloaded_at": "2026-12-27T06:20:35Z",
+  "verified_at": "2026-12-27T06:20:35Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "telescope"
+  ],
+  "preview_image": "assets/vehicle/nasa_telescope/preview.png",
+  "turntable_image": "assets/vehicle/nasa_telescope/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10636,
+      "vertices": 396,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6b7a93345d241b546e7c092f34355d6294186567ba10ef3fbeb904c5a5409d0f",
+      "repo_file": "assets/vehicle/nasa_telescope/nasa_telescope_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_telescope/nasa_telescope_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 694220,
+      "vertices": 28878,
+      "triangles": 9626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a580bd99c686285b15b7f79b974c47e413043f51c4b878acdfba5db88feb27f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 694220,
+      "vertices": 28878,
+      "triangles": 9626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a580bd99c686285b15b7f79b974c47e413043f51c4b878acdfba5db88feb27f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 481384,
+      "vertices": 4809,
+      "triangles": 9626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "97051bfd703b5240f3f92a7bd65e325fca7a9caebf8505466a74a628470b307a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 176068,
+      "vertices": 28878,
+      "triangles": 9626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "afbe0880c2baef724abcdae995003fa1549ac5a3b49594848a3e2c8fb57728b8",
+      "repo_file": "assets/vehicle/nasa_telescope/nasa_telescope_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_telescope/nasa_telescope_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 166288,
+      "vertices": 28878,
+      "triangles": 9626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "46bae490e6ea29a7b800a9c60e6b8f9fa790f3c8bf97060035b9c84dbc9923f2",
+      "repo_file": "assets/vehicle/nasa_telescope/nasa_telescope_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_telescope/nasa_telescope_web.glb"
+    }
+  }
+}

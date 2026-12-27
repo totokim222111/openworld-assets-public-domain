@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_pillars_of_creation_pillar_1a",
+  "name": "NASA Pillars of Creation (pillar 1A)",
+  "name_ko": "NASA Pillars of Creation (pillar 1A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Pillars of Creation/Pillars of Creation (pillar 1A).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Pillars of Creation/Pillars of Creation (pillar 1A).stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Pillars%20of%20Creation/Pillars%20of%20Creation%20%28pillar%201A%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Pillars%20of%20Creation/Pillars%20of%20Creation%20%28pillar%201A%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Pillars of Creation (pillar 1A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Pillars%20of%20Creation/Pillars%20of%20Creation%20%28pillar%201A%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Pillars of Creation (pillar 1A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Pillars%20of%20Creation/Pillars%20of%20Creation%20%28pillar%201A%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40002,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3315,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.3315,
+        0.5498,
+        1.1
+      ],
+      "size": [
+        0.663,
+        0.5498,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 18,243,784 B (80,000 tris) -> WEB 2,109,776 B (79,986 tris, meshopt) / VR 2,109,600 B (79,986 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "308f2aeb8f2b8b4ee0fcabf7cccc352bd8c63bda95897346ccf7d16d2814bcc9",
+  "downloaded_at": "2026-12-27T05:51:33Z",
+  "verified_at": "2026-12-27T05:51:33Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "pillars_of_creation_pillar_1a"
+  ],
+  "preview_image": "assets/vehicle/nasa_pillars_of_creation_pillar_1a/preview.png",
+  "turntable_image": "assets/vehicle/nasa_pillars_of_creation_pillar_1a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20212,
+      "vertices": 802,
+      "triangles": 1600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bdec29fec3c19bf58c3e326f25653ff8ce5212bd8367b3a9865e4ae560c88853",
+      "repo_file": "assets/vehicle/nasa_pillars_of_creation_pillar_1a/nasa_pillars_of_creation_pillar_1a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pillars_of_creation_pillar_1a/nasa_pillars_of_creation_pillar_1a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df5d0252376be20cdabbb0e20d698a44a6238e2dedc86c5df3e730a531029a93"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df5d0252376be20cdabbb0e20d698a44a6238e2dedc86c5df3e730a531029a93"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 18243784,
+      "vertices": 40002,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "308f2aeb8f2b8b4ee0fcabf7cccc352bd8c63bda95897346ccf7d16d2814bcc9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2109600,
+      "vertices": 239958,
+      "triangles": 79986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "56c4bc29971582c12ea0eaa46e48ed156b7f157e6063ec931fe1f43ce31f6485",
+      "repo_file": "assets/vehicle/nasa_pillars_of_creation_pillar_1a/nasa_pillars_of_creation_pillar_1a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pillars_of_creation_pillar_1a/nasa_pillars_of_creation_pillar_1a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2109776,
+      "vertices": 239958,
+      "triangles": 79986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fc73d8f4766b2d471ed70d2fb76b82d39dd2ccbe7ded2e9830094cd7a148dba0",
+      "repo_file": "assets/vehicle/nasa_pillars_of_creation_pillar_1a/nasa_pillars_of_creation_pillar_1a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_pillars_of_creation_pillar_1a/nasa_pillars_of_creation_pillar_1a_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_3_pins_and_hubs",
+  "name": "NASA 3 pins and hubs",
+  "name_ko": "NASA 3 pins and hubs 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Curiosity Rover (Detailed)/3-pins-and-hubs.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Curiosity Rover (Detailed)/3-pins-and-hubs.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Curiosity%20Rover%20%28Detailed%29/3-pins-and-hubs.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Curiosity%20Rover%20%28Detailed%29/3-pins-and-hubs.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA 3 pins and hubs' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Curiosity%20Rover%20%28Detailed%29/3-pins-and-hubs.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA 3 pins and hubs' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Curiosity%20Rover%20%28Detailed%29/3-pins-and-hubs.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 39902,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0998
+      ],
+      "max": [
+        1.1,
+        1.6454,
+        0.0998
+      ],
+      "size": [
+        2.2,
+        1.6454,
+        0.1996
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,986,284 B (80,000 tris) -> WEB 1,301,548 B (79,988 tris, meshopt) / VR 1,301,376 B (79,988 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3a0f5a043270c2bb0b85650143b0580f13d1cda4b19a68824affd537f5791174",
+  "downloaded_at": "2026-12-27T06:11:16Z",
+  "verified_at": "2026-12-27T06:11:16Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "3_pins_and_hubs"
+  ],
+  "preview_image": "assets/vehicle/nasa_3_pins_and_hubs/preview.png",
+  "turntable_image": "assets/vehicle/nasa_3_pins_and_hubs/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19792,
+      "vertices": 789,
+      "triangles": 1556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "938c5434b26971e8bac7c02b10f9978829c195e46289cf91aedfc03a93a60082",
+      "repo_file": "assets/vehicle/nasa_3_pins_and_hubs/nasa_3_pins_and_hubs_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_3_pins_and_hubs/nasa_3_pins_and_hubs_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9ef0718aa08de17552aa39859d433f2c16aab961cfcac06bbdf668584f6f2c33"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9ef0718aa08de17552aa39859d433f2c16aab961cfcac06bbdf668584f6f2c33"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 6986284,
+      "vertices": 39902,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3a0f5a043270c2bb0b85650143b0580f13d1cda4b19a68824affd537f5791174"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1301376,
+      "vertices": 207376,
+      "triangles": 79988,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "743879cffbef54cfcb6eb1e1c936fbaf6e498a66c3b4588beb037350331ac7ee",
+      "repo_file": "assets/vehicle/nasa_3_pins_and_hubs/nasa_3_pins_and_hubs_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_3_pins_and_hubs/nasa_3_pins_and_hubs_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1301548,
+      "vertices": 207376,
+      "triangles": 79988,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "559f47333304b26db5d3966d448808460f5c48f418af8f1e61286b0e24d1d9eb",
+      "repo_file": "assets/vehicle/nasa_3_pins_and_hubs/nasa_3_pins_and_hubs_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_3_pins_and_hubs/nasa_3_pins_and_hubs_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_hubble_25th_medallion",
+  "name": "NASA Hubble 25th medallion",
+  "name_ko": "NASA Hubble 25th medallion 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Hubble 25th Anniversary Medallion/Hubble 25th medallion.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Hubble 25th Anniversary Medallion/Hubble 25th medallion.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Hubble%2025th%20Anniversary%20Medallion/Hubble%2025th%20medallion.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Hubble%2025th%20Anniversary%20Medallion/Hubble%2025th%20medallion.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Hubble 25th medallion' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Hubble%2025th%20Anniversary%20Medallion/Hubble%2025th%20medallion.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Hubble 25th medallion' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Hubble%2025th%20Anniversary%20Medallion/Hubble%2025th%20medallion.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 27153,
+    "triangles": 54302,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.065
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.065
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.1299
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,715,184 B (54,302 tris) -> WEB 699,596 B (53,652 tris, meshopt) / VR 699,420 B (53,652 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "872cf01afd70789c390512dc9bc0b6755f6d0ed6591259d0ae1eb7800816d2b6",
+  "downloaded_at": "2026-12-27T06:12:44Z",
+  "verified_at": "2026-12-27T06:12:44Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "hubble_25th_medallion"
+  ],
+  "preview_image": "assets/vehicle/nasa_hubble_25th_medallion/preview.png",
+  "turntable_image": "assets/vehicle/nasa_hubble_25th_medallion/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14656,
+      "vertices": 545,
+      "triangles": 1086,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "27909131fd108d8a730328b7c53154c61d134205015a3d70a8dcb676dec3d4d1",
+      "repo_file": "assets/vehicle/nasa_hubble_25th_medallion/nasa_hubble_25th_medallion_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hubble_25th_medallion/nasa_hubble_25th_medallion_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3911392,
+      "vertices": 162906,
+      "triangles": 54302,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2607598b4cac9b11ab8f9989deb1a51a0c7b7eb3820b9141ba303ea195344a75"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3911392,
+      "vertices": 162906,
+      "triangles": 54302,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2607598b4cac9b11ab8f9989deb1a51a0c7b7eb3820b9141ba303ea195344a75"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2715184,
+      "vertices": 27153,
+      "triangles": 54302,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "872cf01afd70789c390512dc9bc0b6755f6d0ed6591259d0ae1eb7800816d2b6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 699420,
+      "vertices": 121575,
+      "triangles": 53652,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1d94c1aa9ee06a3fa5cf368e918e8df1df1156e292d145dc0507af7e4ba0e5b0",
+      "repo_file": "assets/vehicle/nasa_hubble_25th_medallion/nasa_hubble_25th_medallion_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hubble_25th_medallion/nasa_hubble_25th_medallion_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 699596,
+      "vertices": 121575,
+      "triangles": 53652,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dea3713a0acca86e14fb915d488e417192f319780f716e13e303436f10a92ece",
+      "repo_file": "assets/vehicle/nasa_hubble_25th_medallion/nasa_hubble_25th_medallion_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hubble_25th_medallion/nasa_hubble_25th_medallion_web.glb"
+    }
+  }
+}

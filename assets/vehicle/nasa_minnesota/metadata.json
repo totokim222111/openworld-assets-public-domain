@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_minnesota",
+  "name": "NASA Minnesota",
+  "name_ko": "NASA Minnesota 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Minnesota.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Minnesota.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Minnesota.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Minnesota.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Minnesota' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Minnesota.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Minnesota' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Minnesota.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 90829,
+    "triangles": 181660,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9561,
+        0,
+        -0.0184
+      ],
+      "max": [
+        0.9561,
+        2.2,
+        0.0184
+      ],
+      "size": [
+        1.9122,
+        2.2,
+        0.0369
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,560,384 B (181,660 tris) -> WEB 1,317,364 B (181,584 tris, meshopt) / VR 1,317,184 B (181,584 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "51a3cfd3e606d00ec85590ad3cd8f909be21e2078b57befd3c42fdaf33066a49",
+  "downloaded_at": "2026-12-27T06:00:11Z",
+  "verified_at": "2026-12-27T06:00:11Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "minnesota"
+  ],
+  "preview_image": "assets/vehicle/nasa_minnesota/preview.png",
+  "turntable_image": "assets/vehicle/nasa_minnesota/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44548,
+      "vertices": 1815,
+      "triangles": 3632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a5268b6179e552ee02155749c5b96ebee42427f3b8fe6dfdaabed5095e9ec7dc",
+      "repo_file": "assets/vehicle/nasa_minnesota/nasa_minnesota_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_minnesota/nasa_minnesota_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10210616,
+      "vertices": 334600,
+      "triangles": 181584,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "58ecf3a75e325a3968fd86081980e3a8ff08b182e54552485845430363907072"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13080560,
+      "vertices": 544980,
+      "triangles": 181660,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f1c1242f41da1ea5f0d5f10f7038986e6645a9416cd7b5ecb2188cb8895107f0"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10560384,
+      "vertices": 90829,
+      "triangles": 181660,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "51a3cfd3e606d00ec85590ad3cd8f909be21e2078b57befd3c42fdaf33066a49"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1317184,
+      "vertices": 334600,
+      "triangles": 181584,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "072f08eadabc088968f9f2c3ac98a654266409f93bbb61df0971310986870f21",
+      "repo_file": "assets/vehicle/nasa_minnesota/nasa_minnesota_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_minnesota/nasa_minnesota_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1317364,
+      "vertices": 334600,
+      "triangles": 181584,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0550433f815adda744355f4ac7bb82f89751c61b0cbaf398be44d2d15f991e10",
+      "repo_file": "assets/vehicle/nasa_minnesota/nasa_minnesota_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_minnesota/nasa_minnesota_web.glb"
+    }
+  }
+}

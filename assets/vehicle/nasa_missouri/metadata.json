@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_missouri",
+  "name": "NASA Missouri",
+  "name_ko": "NASA Missouri 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Missouri.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Missouri.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Missouri.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Missouri.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Missouri' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Missouri.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Missouri' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Missouri.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 66607,
+    "triangles": 133228,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0185
+      ],
+      "max": [
+        1.1,
+        1.8339,
+        0.0185
+      ],
+      "size": [
+        2.2,
+        1.8339,
+        0.0371
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,818,184 B (133,228 tris) -> WEB 1,002,052 B (133,070 tris, meshopt) / VR 1,001,872 B (133,070 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "20836d4bf9ad436cfd60a0d4f585e56e9781ab8652274494ce9d524ad4cd3079",
+  "downloaded_at": "2026-12-27T06:07:19Z",
+  "verified_at": "2026-12-27T06:07:19Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "missouri"
+  ],
+  "preview_image": "assets/vehicle/nasa_missouri/preview.png",
+  "turntable_image": "assets/vehicle/nasa_missouri/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 32896,
+      "vertices": 1328,
+      "triangles": 2664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "298906defc3445c869a74026523561768347c8fa91e5c75a74b04379ccdd2b65",
+      "repo_file": "assets/vehicle/nasa_missouri/nasa_missouri_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_missouri/nasa_missouri_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7466164,
+      "vertices": 244505,
+      "triangles": 133070,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a1cbd5701466295972b543d63756dd2aa9b9e93d53ce08ce63a3ba0a1eeadf85"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9593456,
+      "vertices": 399684,
+      "triangles": 133228,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7631c4356b344038c9d2d6093a349048a37ab78f500017a8889bdbccfae1dcc0"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7818184,
+      "vertices": 66607,
+      "triangles": 133228,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "20836d4bf9ad436cfd60a0d4f585e56e9781ab8652274494ce9d524ad4cd3079"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1001872,
+      "vertices": 244505,
+      "triangles": 133070,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d27552e16632f2e96ecb6e9171d5560581c7f65a5b8fe30d9d3984995e19b608",
+      "repo_file": "assets/vehicle/nasa_missouri/nasa_missouri_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_missouri/nasa_missouri_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1002052,
+      "vertices": 244505,
+      "triangles": 133070,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "49232be45e56177e9f209ee4e027fbdb4c8bee69c85dd4fdf461a837a11ac3a5",
+      "repo_file": "assets/vehicle/nasa_missouri/nasa_missouri_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_missouri/nasa_missouri_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_ejecta_full_globe",
+  "name": "NASA Ejecta full globe",
+  "name_ko": "NASA Ejecta full globe 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/SN 1006/Ejecta full globe.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/SN 1006/Ejecta full globe.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SN%201006/Ejecta%20full%20globe.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/SN%201006/Ejecta%20full%20globe.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Ejecta full globe' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SN%201006/Ejecta%20full%20globe.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Ejecta full globe' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SN%201006/Ejecta%20full%20globe.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 36235,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0999,
+        0,
+        -1.0812
+      ],
+      "max": [
+        1.0999,
+        2.2,
+        1.0812
+      ],
+      "size": [
+        2.1999,
+        2.2,
+        2.1623
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,985,484 B (80,000 tris) -> WEB 2,200,336 B (79,860 tris, meshopt) / VR 2,200,156 B (79,860 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3da3d28ed3253350a548395ea2d8a6ae10ef84a3ae513d8ed0a82deef9d28d04",
+  "downloaded_at": "2026-12-27T05:54:45Z",
+  "verified_at": "2026-12-27T05:54:45Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "ejecta_full_globe"
+  ],
+  "preview_image": "assets/vehicle/nasa_ejecta_full_globe/preview.png",
+  "turntable_image": "assets/vehicle/nasa_ejecta_full_globe/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17308,
+      "vertices": 605,
+      "triangles": 1510,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e424747c6dcfb966b5dec99ee6bf2a1bb2318eed1d7e3e51920723becaee7b07",
+      "repo_file": "assets/vehicle/nasa_ejecta_full_globe/nasa_ejecta_full_globe_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ejecta_full_globe/nasa_ejecta_full_globe_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3dc63ea674269623c0f8d58141981538b5c9dcccf4c208ba9a246879a015c198"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3dc63ea674269623c0f8d58141981538b5c9dcccf4c208ba9a246879a015c198"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 13985484,
+      "vertices": 36235,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3da3d28ed3253350a548395ea2d8a6ae10ef84a3ae513d8ed0a82deef9d28d04"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2200156,
+      "vertices": 239343,
+      "triangles": 79860,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5236c65552ab10e20ee100316ea4950715f9d0fe2986be9d8c8d4718b31758e9",
+      "repo_file": "assets/vehicle/nasa_ejecta_full_globe/nasa_ejecta_full_globe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ejecta_full_globe/nasa_ejecta_full_globe_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2200336,
+      "vertices": 239343,
+      "triangles": 79860,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0c7cab1fbbbaa3b52a65df4c5cf53a23d973bfe55dcde0fd8d8aa79f41a97271",
+      "repo_file": "assets/vehicle/nasa_ejecta_full_globe/nasa_ejecta_full_globe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ejecta_full_globe/nasa_ejecta_full_globe_web.glb"
+    }
+  }
+}

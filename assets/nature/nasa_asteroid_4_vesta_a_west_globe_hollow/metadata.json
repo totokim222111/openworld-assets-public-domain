@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_asteroid_4_vesta_a_west_globe_hollow",
+  "name": "NASA Asteroid 4 Vesta (A) (West Globe Hollow)",
+  "name_ko": "NASA Asteroid 4 Vesta (A) (West Globe Hollow) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Asteroid 4 Vesta (A)/Asteroid 4 Vesta (A) (West Globe Hollow).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Asteroid 4 Vesta (A)/Asteroid 4 Vesta (A) (West Globe Hollow).stl).",
+  "category": "nature",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%204%20Vesta%20%28A%29/Asteroid%204%20Vesta%20%28A%29%20%28West%20Globe%20Hollow%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Asteroid%204%20Vesta%20%28A%29/Asteroid%204%20Vesta%20%28A%29%20%28West%20Globe%20Hollow%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Asteroid 4 Vesta (A) (West Globe Hollow)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%204%20Vesta%20%28A%29/Asteroid%204%20Vesta%20%28A%29%20%28West%20Globe%20Hollow%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Asteroid 4 Vesta (A) (West Globe Hollow)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%204%20Vesta%20%28A%29/Asteroid%204%20Vesta%20%28A%29%20%28West%20Globe%20Hollow%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40003,
+    "triangles": 79998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5586,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.5586,
+        2.0035,
+        1.1
+      ],
+      "size": [
+        1.1172,
+        2.0035,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,000,084 B (79,998 tris) -> WEB 1,993,752 B (79,940 tris, meshopt) / VR 1,993,580 B (79,940 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8c620110490336049b150735cae699d88d90ff8cfa0bd75805475b98c03466fd",
+  "downloaded_at": "2026-12-27T05:50:45Z",
+  "verified_at": "2026-12-27T05:50:45Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "asteroid_4_vesta_a_west_globe_hollow"
+  ],
+  "preview_image": "assets/nature/nasa_asteroid_4_vesta_a_west_globe_hollow/preview.png",
+  "turntable_image": "assets/nature/nasa_asteroid_4_vesta_a_west_globe_hollow/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20212,
+      "vertices": 803,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c78a57d90482dd487e23acaa4b9d7c647ac6c176cef4ee89d5481d42b298858b",
+      "repo_file": "assets/nature/nasa_asteroid_4_vesta_a_west_globe_hollow/nasa_asteroid_4_vesta_a_west_globe_hollow_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_4_vesta_a_west_globe_hollow/nasa_asteroid_4_vesta_a_west_globe_hollow_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760888,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "42eebac180ed70a744c137cfad61cf20c7ebd2ca9b450f9e148ba4e219513156"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760888,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "42eebac180ed70a744c137cfad61cf20c7ebd2ca9b450f9e148ba4e219513156"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 20000084,
+      "vertices": 40003,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8c620110490336049b150735cae699d88d90ff8cfa0bd75805475b98c03466fd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1993580,
+      "vertices": 239287,
+      "triangles": 79940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6acff0969d0ee24f14dea196c6e0fb146511592eff8c541e401f67dd0b357597",
+      "repo_file": "assets/nature/nasa_asteroid_4_vesta_a_west_globe_hollow/nasa_asteroid_4_vesta_a_west_globe_hollow_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_4_vesta_a_west_globe_hollow/nasa_asteroid_4_vesta_a_west_globe_hollow_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1993752,
+      "vertices": 239287,
+      "triangles": 79940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9ea0eae05163915ee16761b9367e6aabb0c85865045125cbeb4ba03d0cfa7696",
+      "repo_file": "assets/nature/nasa_asteroid_4_vesta_a_west_globe_hollow/nasa_asteroid_4_vesta_a_west_globe_hollow_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_4_vesta_a_west_globe_hollow/nasa_asteroid_4_vesta_a_west_globe_hollow_web.glb"
+    }
+  }
+}

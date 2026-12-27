@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_maine",
+  "name": "NASA Maine",
+  "name_ko": "NASA Maine 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Maine.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Maine.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Maine.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Maine.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Maine' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Maine.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Maine' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Maine.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 94896,
+    "triangles": 189794,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7389,
+        0,
+        -0.0189
+      ],
+      "max": [
+        0.7389,
+        2.2,
+        0.0189
+      ],
+      "size": [
+        1.4778,
+        2.2,
+        0.0378
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,624,984 B (189,794 tris) -> WEB 1,355,724 B (189,636 tris, meshopt) / VR 1,355,544 B (189,636 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9608e72132949a6ff03de1faf11138bd17b882af8be24b6daf0fdcedfbcf889f",
+  "downloaded_at": "2026-12-27T05:58:31Z",
+  "verified_at": "2026-12-27T05:58:31Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "maine"
+  ],
+  "preview_image": "assets/vehicle/nasa_maine/preview.png",
+  "turntable_image": "assets/vehicle/nasa_maine/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 46492,
+      "vertices": 1896,
+      "triangles": 3794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "23d4c5e5cb5564ec1bd319d868f038417e29a7740fa854b62db18a395293b8a8",
+      "repo_file": "assets/vehicle/nasa_maine/nasa_maine_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_maine/nasa_maine_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10632724,
+      "vertices": 348162,
+      "triangles": 189636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb71da3288a6a2cc23f723d3c528dbf12b7c85f38cbf97517701ca439b1d436c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13666208,
+      "vertices": 569382,
+      "triangles": 189794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4087c4d5d014ad2c5c156941c6ed37391970c7befa323bf0fa165714a00da8f4"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10624984,
+      "vertices": 94896,
+      "triangles": 189794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9608e72132949a6ff03de1faf11138bd17b882af8be24b6daf0fdcedfbcf889f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1355544,
+      "vertices": 348162,
+      "triangles": 189636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7145042b6e5748ad9688e8fcfc966e1052a294e2ed8c625ad54cfd8a2eb185c8",
+      "repo_file": "assets/vehicle/nasa_maine/nasa_maine_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_maine/nasa_maine_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1355724,
+      "vertices": 348162,
+      "triangles": 189636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a08e4d292dd885d9fd72deaf6c25176a5b41c1ba375f50c4ad490aa8d804855d",
+      "repo_file": "assets/vehicle/nasa_maine/nasa_maine_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_maine/nasa_maine_web.glb"
+    }
+  }
+}

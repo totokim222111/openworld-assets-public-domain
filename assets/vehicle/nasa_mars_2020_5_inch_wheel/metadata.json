@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mars_2020_5_inch_wheel",
+  "name": "NASA Mars 2020 5 inch wheel",
+  "name_ko": "NASA Mars 2020 5 inch wheel 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Mars 2020 5 inch wheel/Mars 2020 5 inch wheel.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Mars 2020 5 inch wheel/Mars 2020 5 inch wheel.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%202020%205%20inch%20wheel/Mars%202020%205%20inch%20wheel.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Mars%202020%205%20inch%20wheel/Mars%202020%205%20inch%20wheel.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars 2020 5 inch wheel' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%202020%205%20inch%20wheel/Mars%202020%205%20inch%20wheel.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars 2020 5 inch wheel' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%202020%205%20inch%20wheel/Mars%202020%205%20inch%20wheel.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 22654,
+    "triangles": 45328,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.6457
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.6457
+      ],
+      "size": [
+        2.2,
+        2.2,
+        1.2914
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,266,484 B (45,328 tris) -> WEB 836,680 B (44,538 tris, meshopt) / VR 836,500 B (44,538 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6318740c1ce44b5d4deb85866dd2a2cef9195197019553c78f0c439ab737c4ad",
+  "downloaded_at": "2026-12-27T05:53:28Z",
+  "verified_at": "2026-12-27T05:53:28Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_2020_5_inch_wheel"
+  ],
+  "preview_image": "assets/vehicle/nasa_mars_2020_5_inch_wheel/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mars_2020_5_inch_wheel/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11940,
+      "vertices": 443,
+      "triangles": 906,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "713d3052fb85ce883dbcda6d50c7129a597389887c75c2c4dce9f112a1bf6d61",
+      "repo_file": "assets/vehicle/nasa_mars_2020_5_inch_wheel/nasa_mars_2020_5_inch_wheel_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_5_inch_wheel/nasa_mars_2020_5_inch_wheel_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3264852,
+      "vertices": 135984,
+      "triangles": 45328,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7830c35a6f017109ba05b84440419b77a96eedb46ba8aa8b0299404df255ad3f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3264852,
+      "vertices": 135984,
+      "triangles": 45328,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7830c35a6f017109ba05b84440419b77a96eedb46ba8aa8b0299404df255ad3f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2266484,
+      "vertices": 22654,
+      "triangles": 45328,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6318740c1ce44b5d4deb85866dd2a2cef9195197019553c78f0c439ab737c4ad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 836500,
+      "vertices": 127135,
+      "triangles": 44538,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a087c53de358aa681727505f3ae56c5a366c949803f74b2e9b4efabc04d48bbb",
+      "repo_file": "assets/vehicle/nasa_mars_2020_5_inch_wheel/nasa_mars_2020_5_inch_wheel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_5_inch_wheel/nasa_mars_2020_5_inch_wheel_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 836680,
+      "vertices": 127135,
+      "triangles": 44538,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "575fbf4d48bd13c66bec8f127bbb53c598b159643d513870b009553744b8a03d",
+      "repo_file": "assets/vehicle/nasa_mars_2020_5_inch_wheel/nasa_mars_2020_5_inch_wheel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_5_inch_wheel/nasa_mars_2020_5_inch_wheel_web.glb"
+    }
+  }
+}

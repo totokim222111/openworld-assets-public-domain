@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_niac_titan_sub_main_body_upright",
+  "name": "NASA NIAC Titan Sub (main body upright)",
+  "name_ko": "NASA NIAC Titan Sub (main body upright) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/NIAC Titan Sub/NIAC Titan Sub (main body upright).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/NIAC Titan Sub/NIAC Titan Sub (main body upright).stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/NIAC%20Titan%20Sub/NIAC%20Titan%20Sub%20%28main%20body%20upright%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/NIAC%20Titan%20Sub/NIAC%20Titan%20Sub%20%28main%20body%20upright%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA NIAC Titan Sub (main body upright)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/NIAC%20Titan%20Sub/NIAC%20Titan%20Sub%20%28main%20body%20upright%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA NIAC Titan Sub (main body upright)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/NIAC%20Titan%20Sub/NIAC%20Titan%20Sub%20%28main%20body%20upright%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 23148,
+    "triangles": 46260,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.2254
+      ],
+      "max": [
+        1.1,
+        0.7962,
+        0.2254
+      ],
+      "size": [
+        2.2,
+        0.7962,
+        0.4509
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,313,084 B (46,260 tris) -> WEB 822,768 B (46,224 tris, meshopt) / VR 822,592 B (46,224 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3aada92993288b67d6ed80dcd4c71132b8a60756d6af4fac5131b8d56bfee2d7",
+  "downloaded_at": "2026-12-27T06:13:09Z",
+  "verified_at": "2026-12-27T06:13:09Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "niac_titan_sub_main_body_upright"
+  ],
+  "preview_image": "assets/vehicle/nasa_niac_titan_sub_main_body_upright/preview.png",
+  "turntable_image": "assets/vehicle/nasa_niac_titan_sub_main_body_upright/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12456,
+      "vertices": 476,
+      "triangles": 924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "966ab119794f8456442f0346c057e3fde230e7f894faa5fbc8d19be865ef52fd",
+      "repo_file": "assets/vehicle/nasa_niac_titan_sub_main_body_upright/nasa_niac_titan_sub_main_body_upright_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_niac_titan_sub_main_body_upright/nasa_niac_titan_sub_main_body_upright_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3331964,
+      "vertices": 138780,
+      "triangles": 46260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ae398b83b3ab239eabd0b8d2aadd2d3b37c5a4cb82e264580c9c946cf87be9ba"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3331964,
+      "vertices": 138780,
+      "triangles": 46260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ae398b83b3ab239eabd0b8d2aadd2d3b37c5a4cb82e264580c9c946cf87be9ba"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2313084,
+      "vertices": 23148,
+      "triangles": 46260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3aada92993288b67d6ed80dcd4c71132b8a60756d6af4fac5131b8d56bfee2d7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 822592,
+      "vertices": 132617,
+      "triangles": 46224,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "adf35e0d4a5c66a455f555b606fd9e2348b7abb829be42a675031cf852debe65",
+      "repo_file": "assets/vehicle/nasa_niac_titan_sub_main_body_upright/nasa_niac_titan_sub_main_body_upright_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_niac_titan_sub_main_body_upright/nasa_niac_titan_sub_main_body_upright_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 822768,
+      "vertices": 132617,
+      "triangles": 46224,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ed3c2885bf695a1d9db31cbe2fbffd18af094fa50c1fd147a6cf09b632ffefff",
+      "repo_file": "assets/vehicle/nasa_niac_titan_sub_main_body_upright/nasa_niac_titan_sub_main_body_upright_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_niac_titan_sub_main_body_upright/nasa_niac_titan_sub_main_body_upright_web.glb"
+    }
+  }
+}

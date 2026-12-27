@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_crab_nebula_jet_2",
+  "name": "NASA Crab Nebula (jet 2)",
+  "name_ko": "NASA Crab Nebula (jet 2) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Crab Nebula/Crab Nebula (jet 2).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Crab Nebula/Crab Nebula (jet 2).stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Crab%20Nebula/Crab%20Nebula%20%28jet%202%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Crab%20Nebula/Crab%20Nebula%20%28jet%202%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Crab Nebula (jet 2)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Crab%20Nebula/Crab%20Nebula%20%28jet%202%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Crab Nebula (jet 2)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Crab%20Nebula/Crab%20Nebula%20%28jet%202%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 32254,
+    "triangles": 64178,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7392,
+        0,
+        -1.0598
+      ],
+      "max": [
+        0.7392,
+        2.2,
+        1.0598
+      ],
+      "size": [
+        1.4783,
+        2.2,
+        2.1197
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,208,984 B (64,178 tris) -> WEB 1,592,012 B (64,178 tris, meshopt) / VR 1,591,836 B (64,178 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b56ac947fd9dfbfb5e7d1b0ee35857574aa716145c738128c0f1fae59cbb33ab",
+  "downloaded_at": "2026-12-27T06:12:21Z",
+  "verified_at": "2026-12-27T06:12:21Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "crab_nebula_jet_2"
+  ],
+  "preview_image": "assets/vehicle/nasa_crab_nebula_jet_2/preview.png",
+  "turntable_image": "assets/vehicle/nasa_crab_nebula_jet_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16648,
+      "vertices": 615,
+      "triangles": 1281,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df8dfe2c1846c6c900aa2a945988495cd88e894ffc33e37fe8d27efaf928c931",
+      "repo_file": "assets/vehicle/nasa_crab_nebula_jet_2/nasa_crab_nebula_jet_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crab_nebula_jet_2/nasa_crab_nebula_jet_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4622444,
+      "vertices": 192534,
+      "triangles": 64178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "db4798ef42b639b59398d04b40c005d72b6d1eaa536da61f390187d07e05901a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4622444,
+      "vertices": 192534,
+      "triangles": 64178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "db4798ef42b639b59398d04b40c005d72b6d1eaa536da61f390187d07e05901a"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 3208984,
+      "vertices": 32254,
+      "triangles": 64178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b56ac947fd9dfbfb5e7d1b0ee35857574aa716145c738128c0f1fae59cbb33ab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1591836,
+      "vertices": 192534,
+      "triangles": 64178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c1ac817f42dc8895ec15ce234dcd866fe2cfb60621c62cec88a717e522140676",
+      "repo_file": "assets/vehicle/nasa_crab_nebula_jet_2/nasa_crab_nebula_jet_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crab_nebula_jet_2/nasa_crab_nebula_jet_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1592012,
+      "vertices": 192534,
+      "triangles": 64178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "297f841f80cb4ace02280db7485485b42fd288e8d770f152ce9ff785e65e9868",
+      "repo_file": "assets/vehicle/nasa_crab_nebula_jet_2/nasa_crab_nebula_jet_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crab_nebula_jet_2/nasa_crab_nebula_jet_2_web.glb"
+    }
+  }
+}

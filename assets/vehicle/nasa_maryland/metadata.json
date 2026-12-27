@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_maryland",
+  "name": "NASA Maryland",
+  "name_ko": "NASA Maryland 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Maryland.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Maryland.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Maryland.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Maryland.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Maryland' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Maryland.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Maryland' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Maryland.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 98648,
+    "triangles": 197302,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0218
+      ],
+      "max": [
+        1.1,
+        1.1838,
+        0.0218
+      ],
+      "size": [
+        2.2,
+        1.1838,
+        0.0436
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,662,584 B (197,302 tris) -> WEB 1,337,852 B (197,254 tris, meshopt) / VR 1,337,672 B (197,254 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bda68678c1a6c11dc959976c859fd2ede33e45b93195a3fa729fe47e46c122e2",
+  "downloaded_at": "2026-12-27T05:57:51Z",
+  "verified_at": "2026-12-27T05:57:51Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "maryland"
+  ],
+  "preview_image": "assets/vehicle/nasa_maryland/preview.png",
+  "turntable_image": "assets/vehicle/nasa_maryland/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 48292,
+      "vertices": 1970,
+      "triangles": 3946,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e6313fc0e03ab3eae830829c8326a9497a32517b259e4c98ac31e18d118b5a0d",
+      "repo_file": "assets/vehicle/nasa_maryland/nasa_maryland_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_maryland/nasa_maryland_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10982452,
+      "vertices": 358925,
+      "triangles": 197254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fd6cc266eb742c6007265baeb9468309d225c958b079cc3fa651db0fec7ef3cb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14206784,
+      "vertices": 591906,
+      "triangles": 197302,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "97230dadb7e4ac2985e6321a042a34b021610c068b37cbf7e93ad0f4e81078c1"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10662584,
+      "vertices": 98648,
+      "triangles": 197302,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "bda68678c1a6c11dc959976c859fd2ede33e45b93195a3fa729fe47e46c122e2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1337672,
+      "vertices": 358925,
+      "triangles": 197254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ffe8c20490ac23424633c9a140f9773b77225f65414ba651169e4d3acb2324c1",
+      "repo_file": "assets/vehicle/nasa_maryland/nasa_maryland_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_maryland/nasa_maryland_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1337852,
+      "vertices": 358925,
+      "triangles": 197254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d646ea43bda57c827d575b79ca7115dc9c0a94380bc7e1f34ea7a8093e6f53ee",
+      "repo_file": "assets/vehicle/nasa_maryland/nasa_maryland_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_maryland/nasa_maryland_web.glb"
+    }
+  }
+}

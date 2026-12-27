@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_venus_and_adonis_by_antonio_canova",
+  "name": "Venus and Adonis by Antonio Canova - Musées d’art et d’histoire de Genève-High poly-001",
+  "name_ko": "Venus and Adonis by Antonio Canova - Musées d’art et d’histoire de Genève-High poly-001 (Wikimedia Public Domain 유럽 국립박물관 스캔)",
+  "description": "Wikimedia Commons open-license 3D museum scan (Venus and Adonis by Antonio Canova - Musées d’art et d’histoire de Genève-High poly-001)",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 유럽 국립박물관 스캔 3D 스캔 (Venus and Adonis by Antonio Canova - Musées d’art et d’histoire de Genève-High poly-001).",
+  "category": "heritage",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Rama",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Venus_and_Adonis_by_Antonio_Canova_-_Musées_d’art_et_d’histoire_de_Genève-High_poly-001.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Venus_and_Adonis_by_Antonio_Canova_-_Mus%C3%A9es_d%E2%80%99art_et_d%E2%80%99histoire_de_Gen%C3%A8ve-High_poly-001.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Venus and Adonis by Antonio Canova - Musées d’art et d’histoire de Genève-High poly-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Venus_and_Adonis_by_Antonio_Canova_-_Musées_d’art_et_d’histoire_de_Genève-High_poly-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Venus and Adonis by Antonio Canova - Musées d’art et d’histoire de Genève-High poly-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Venus_and_Adonis_by_Antonio_Canova_-_Musées_d’art_et_d’histoire_de_Genève-High_poly-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 42545,
+    "triangles": 85000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3597,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3597,
+        0.6654,
+        0.825
+      ],
+      "size": [
+        0.7193,
+        0.6654,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,743,234 B (85,000 tris) -> WEB 1,958,668 B (85,000 tris, meshopt) / VR 2,041,788 B (84,912 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "54f5af45e2bc953b2c8aab3776b8bbb366ad0d30e29464cc60c1961f118eb225",
+  "downloaded_at": "2026-12-27T05:48:39Z",
+  "verified_at": "2026-12-27T05:48:39Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "heritage",
+    "유럽 국립박물관 스캔"
+  ],
+  "preview_image": "assets/heritage/wiki_open_venus_and_adonis_by_antonio_canova/preview.png",
+  "turntable_image": "assets/heritage/wiki_open_venus_and_adonis_by_antonio_canova/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21436,
+      "vertices": 854,
+      "triangles": 1699,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fd149806c6e62483b70a76a611d4b3313412b0b4d15ace657c908af4fc51cafd",
+      "repo_file": "assets/heritage/wiki_open_venus_and_adonis_by_antonio_canova/wiki_open_venus_and_adonis_by_antonio_canova_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_venus_and_adonis_by_antonio_canova/wiki_open_venus_and_adonis_by_antonio_canova_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6121036,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3183c4ecc33a177e88842b64ff6de0bf6ecc504a288e076c9d0835de64f20b0b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6121036,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3183c4ecc33a177e88842b64ff6de0bf6ecc504a288e076c9d0835de64f20b0b"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 19743234,
+      "vertices": 42545,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "54f5af45e2bc953b2c8aab3776b8bbb366ad0d30e29464cc60c1961f118eb225"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2041788,
+      "vertices": 254736,
+      "triangles": 84912,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0bd521071a57b43e8efa6272f48fc9ffdc068ceca59051c8290cbca4ed606e0c",
+      "repo_file": "assets/heritage/wiki_open_venus_and_adonis_by_antonio_canova/wiki_open_venus_and_adonis_by_antonio_canova_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_venus_and_adonis_by_antonio_canova/wiki_open_venus_and_adonis_by_antonio_canova_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1958668,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "80a2f545bdfc930f374b7d51195c89d78e7152e09b7adca3613bead829f544e3",
+      "repo_file": "assets/heritage/wiki_open_venus_and_adonis_by_antonio_canova/wiki_open_venus_and_adonis_by_antonio_canova_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_venus_and_adonis_by_antonio_canova/wiki_open_venus_and_adonis_by_antonio_canova_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_puerto_rico",
+  "name": "NASA Puerto Rico",
+  "name_ko": "NASA Puerto Rico 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Puerto Rico.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Puerto Rico.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Puerto%20Rico.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Puerto%20Rico.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Puerto Rico' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Puerto%20Rico.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Puerto Rico' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Puerto%20Rico.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 96899,
+    "triangles": 193820,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0275
+      ],
+      "max": [
+        1.1,
+        1.5278,
+        0.0275
+      ],
+      "size": [
+        2.2,
+        1.5278,
+        0.055
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,598,884 B (193,820 tris) -> WEB 1,367,872 B (193,724 tris, meshopt) / VR 1,367,692 B (193,724 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c023d1dc7258d5bce91b965c50f6b3f583f7cbc489d14c1d7d0d5a1754e811e4",
+  "downloaded_at": "2026-12-27T05:58:44Z",
+  "verified_at": "2026-12-27T05:58:44Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "puerto_rico"
+  ],
+  "preview_image": "assets/vehicle/nasa_puerto_rico/preview.png",
+  "turntable_image": "assets/vehicle/nasa_puerto_rico/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 47344,
+      "vertices": 1926,
+      "triangles": 3876,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5c47836553e288e161f8d5f7f091a8d1b0b09705200898fbee3a21479efa77b3",
+      "repo_file": "assets/vehicle/nasa_puerto_rico/nasa_puerto_rico_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_puerto_rico/nasa_puerto_rico_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10841428,
+      "vertices": 354814,
+      "triangles": 193724,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "36a36073ab34ce1f91c8c90ca7df065ba03768e75b6d24e1270616e023ac286f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13956080,
+      "vertices": 581460,
+      "triangles": 193820,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5a3e0b6f52f641dceaf86081b0fd2d479a3afb2599078fe5b415042f148dee58"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10598884,
+      "vertices": 96899,
+      "triangles": 193820,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c023d1dc7258d5bce91b965c50f6b3f583f7cbc489d14c1d7d0d5a1754e811e4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1367692,
+      "vertices": 354814,
+      "triangles": 193724,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e7966322bbceed5547f3711e1d164d4f42421c77408ad5932d8d2a3877a52c89",
+      "repo_file": "assets/vehicle/nasa_puerto_rico/nasa_puerto_rico_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_puerto_rico/nasa_puerto_rico_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1367872,
+      "vertices": 354814,
+      "triangles": 193724,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5671c741f1c9929cfd3840d75d66df6e1a9a5758082498fb185b258b6acb0f01",
+      "repo_file": "assets/vehicle/nasa_puerto_rico/nasa_puerto_rico_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_puerto_rico/nasa_puerto_rico_web.glb"
+    }
+  }
+}

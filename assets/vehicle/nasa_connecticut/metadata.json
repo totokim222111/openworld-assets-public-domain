@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_connecticut",
+  "name": "NASA Connecticut",
+  "name_ko": "NASA Connecticut 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Connecticut.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Connecticut.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Connecticut.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Connecticut.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Connecticut' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Connecticut.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Connecticut' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Connecticut.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 87394,
+    "triangles": 174794,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0184
+      ],
+      "max": [
+        1.1,
+        1.6323,
+        0.0184
+      ],
+      "size": [
+        2.2,
+        1.6323,
+        0.0368
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,939,684 B (174,794 tris) -> WEB 1,259,308 B (174,622 tris, meshopt) / VR 1,259,128 B (174,622 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "75255635a432089205d7aee1dcb6617e08f33b50ef2fb625de956b900324778e",
+  "downloaded_at": "2026-12-27T06:05:42Z",
+  "verified_at": "2026-12-27T06:05:42Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "connecticut"
+  ],
+  "preview_image": "assets/vehicle/nasa_connecticut/preview.png",
+  "turntable_image": "assets/vehicle/nasa_connecticut/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 42868,
+      "vertices": 1744,
+      "triangles": 3494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ee54bff9f32df7f5d2c06c2d2bc837d6466ad1b651328fda9086fb3e9a7eb248",
+      "repo_file": "assets/vehicle/nasa_connecticut/nasa_connecticut_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_connecticut/nasa_connecticut_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9792892,
+      "vertices": 320676,
+      "triangles": 174622,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e8c244a894a4fbda69350832fd6cec26ce3c81f326407f67c3acc39a1bcaa7ff"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12586208,
+      "vertices": 524382,
+      "triangles": 174794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7a4e09b0e629e4cc995dc5b8c1098adeec6083f52eca0762a3c7521351b2b65f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 9939684,
+      "vertices": 87394,
+      "triangles": 174794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "75255635a432089205d7aee1dcb6617e08f33b50ef2fb625de956b900324778e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1259128,
+      "vertices": 320676,
+      "triangles": 174622,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7555251211c748699ef0d0f21062f23e578de6ffd3d20aadb18b87ccc89ab711",
+      "repo_file": "assets/vehicle/nasa_connecticut/nasa_connecticut_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_connecticut/nasa_connecticut_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1259308,
+      "vertices": 320676,
+      "triangles": 174622,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fd35cce6e67fdd553dd3154440dc49cdfaf5bedec6a3889260a6214aebf1cd94",
+      "repo_file": "assets/vehicle/nasa_connecticut/nasa_connecticut_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_connecticut/nasa_connecticut_web.glb"
+    }
+  }
+}

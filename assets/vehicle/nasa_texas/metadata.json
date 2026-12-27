@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_texas",
+  "name": "NASA Texas",
+  "name_ko": "NASA Texas 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Texas.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Texas.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Texas.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Texas.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Texas' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Texas.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Texas' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Texas.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 92978,
+    "triangles": 185962,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0184
+      ],
+      "max": [
+        1.1,
+        2.0916,
+        0.0184
+      ],
+      "size": [
+        2.2,
+        2.0916,
+        0.0368
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,588,984 B (185,962 tris) -> WEB 1,331,464 B (185,868 tris, meshopt) / VR 1,331,288 B (185,868 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed8b0d3d5dc66c6d41415bfc5e94b07ce30bf8791dd083c2b8a4076f1612b7df",
+  "downloaded_at": "2026-12-27T05:59:12Z",
+  "verified_at": "2026-12-27T05:59:12Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "texas"
+  ],
+  "preview_image": "assets/vehicle/nasa_texas/preview.png",
+  "turntable_image": "assets/vehicle/nasa_texas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 45556,
+      "vertices": 1856,
+      "triangles": 3718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fd280f5f4d17ac3429ad15f1f6d003d85d77b82057f02d434f913378df248644",
+      "repo_file": "assets/vehicle/nasa_texas/nasa_texas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_texas/nasa_texas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10447636,
+      "vertices": 342334,
+      "triangles": 185868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "31eb007e809188a6fe3a897cca3c232b4453f085894728f78b70b50ea92f76ef"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13390300,
+      "vertices": 557886,
+      "triangles": 185962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f41ece8b90fd96d777f2f6c1bb4c82fec5b997b0bb387e68f62750cfa732ba69"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10588984,
+      "vertices": 92978,
+      "triangles": 185962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ed8b0d3d5dc66c6d41415bfc5e94b07ce30bf8791dd083c2b8a4076f1612b7df"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1331288,
+      "vertices": 342334,
+      "triangles": 185868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5205fe09dd76342ccfaa8265b3ed0bbc299ea0e96f612d7acbe3a87d667e1b56",
+      "repo_file": "assets/vehicle/nasa_texas/nasa_texas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_texas/nasa_texas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1331464,
+      "vertices": 342334,
+      "triangles": 185868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e6ad6c27f024f75d5698023381ac318ae598c077723fa5a353b19de51ab3944a",
+      "repo_file": "assets/vehicle/nasa_texas/nasa_texas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_texas/nasa_texas_web.glb"
+    }
+  }
+}

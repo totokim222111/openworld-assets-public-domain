@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mars_gale_crater",
+  "name": "NASA Mars   Gale Crater",
+  "name_ko": "NASA Mars   Gale Crater 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Mars - Gale Crater/Mars - Gale Crater.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Mars - Gale Crater/Mars - Gale Crater.stl).",
+  "category": "nature",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%20-%20Gale%20Crater/Mars%20-%20Gale%20Crater.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Mars%20-%20Gale%20Crater/Mars%20-%20Gale%20Crater.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars   Gale Crater' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%20-%20Gale%20Crater/Mars%20-%20Gale%20Crater.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars   Gale Crater' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%20-%20Gale%20Crater/Mars%20-%20Gale%20Crater.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40001,
+    "triangles": 79998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.1923
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.1923
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.3846
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,999,984 B (79,998 tris) -> WEB 1,667,576 B (77,806 tris, meshopt) / VR 1,667,400 B (77,806 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dfe02253951312bf719a8baab255026aa1221c36bac2ca5773a4aa37b299ba01",
+  "downloaded_at": "2026-12-27T05:51:11Z",
+  "verified_at": "2026-12-27T05:51:11Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_gale_crater"
+  ],
+  "preview_image": "assets/nature/nasa_mars_gale_crater/preview.png",
+  "turntable_image": "assets/nature/nasa_mars_gale_crater/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20172,
+      "vertices": 801,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5025e4e9b5ffd2bf0f05283f7e84d25d7238eb303bd53d9fb596c8e8523a1906",
+      "repo_file": "assets/nature/nasa_mars_gale_crater/nasa_mars_gale_crater_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_mars_gale_crater/nasa_mars_gale_crater_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760896,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bcedaef485e09512818af4a711853ffcaa45be88b9ed99428032bdd4e35b2154"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760896,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bcedaef485e09512818af4a711853ffcaa45be88b9ed99428032bdd4e35b2154"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 19999984,
+      "vertices": 40001,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "dfe02253951312bf719a8baab255026aa1221c36bac2ca5773a4aa37b299ba01"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1667400,
+      "vertices": 221245,
+      "triangles": 77806,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6bc44e8268a8f8e08a3cf715e63e06589cb5c5463589ff312c2e4ec1972c7cc0",
+      "repo_file": "assets/nature/nasa_mars_gale_crater/nasa_mars_gale_crater_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_mars_gale_crater/nasa_mars_gale_crater_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1667576,
+      "vertices": 221245,
+      "triangles": 77806,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3d2fabccea6392f8baf23e174df47789b84372b63d7013cb2fde67301209cbce",
+      "repo_file": "assets/nature/nasa_mars_gale_crater/nasa_mars_gale_crater_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_mars_gale_crater/nasa_mars_gale_crater_web.glb"
+    }
+  }
+}

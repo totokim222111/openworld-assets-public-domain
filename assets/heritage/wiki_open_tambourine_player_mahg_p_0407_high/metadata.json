@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_tambourine_player_mahg_p_0407_high",
+  "name": "Tambourine player-MAHG P 0407-High poly-001",
+  "name_ko": "Tambourine player-MAHG P 0407-High poly-001 (Wikimedia Public Domain 박물관 문화유산)",
+  "description": "Wikimedia Commons open-license 3D museum scan (Tambourine player-MAHG P 0407-High poly-001)",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 박물관 문화유산 3D 스캔 (Tambourine player-MAHG P 0407-High poly-001).",
+  "category": "heritage",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Rama",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tambourine_player-MAHG_P_0407-High_poly-001.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Tambourine_player-MAHG_P_0407-High_poly-001.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Tambourine player-MAHG P 0407-High poly-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Tambourine_player-MAHG_P_0407-High_poly-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Tambourine player-MAHG P 0407-High poly-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Tambourine_player-MAHG_P_0407-High_poly-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 38925,
+    "triangles": 77646,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3701,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3701,
+        1.0025,
+        0.825
+      ],
+      "size": [
+        0.7401,
+        1.0025,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,882,384 B (77,646 tris) -> WEB 1,737,684 B (77,646 tris, meshopt) / VR 1,815,176 B (77,634 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "30d52b36627fd46dd39e638ffb96c85820f0ceac4f90f9389038244a5b01ed28",
+  "downloaded_at": "2026-12-27T05:47:11Z",
+  "verified_at": "2026-12-27T05:47:11Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "heritage",
+    "박물관 문화유산"
+  ],
+  "preview_image": "assets/heritage/wiki_open_tambourine_player_mahg_p_0407_high/preview.png",
+  "turntable_image": "assets/heritage/wiki_open_tambourine_player_mahg_p_0407_high/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20600,
+      "vertices": 813,
+      "triangles": 1551,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a05b6455083500c634b06120eb87e6a5c4bfb9ff150736ac19a94b9ab30d56da",
+      "repo_file": "assets/heritage/wiki_open_tambourine_player_mahg_p_0407_high/wiki_open_tambourine_player_mahg_p_0407_high_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_tambourine_player_mahg_p_0407_high/wiki_open_tambourine_player_mahg_p_0407_high_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5592096,
+      "vertices": 232938,
+      "triangles": 77646,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "054ee6502bb8243341bb98931797e79228ad341ac119931da2ce534ca2eddb44"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5592096,
+      "vertices": 232938,
+      "triangles": 77646,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "054ee6502bb8243341bb98931797e79228ad341ac119931da2ce534ca2eddb44"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 3882384,
+      "vertices": 38925,
+      "triangles": 77646,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "30d52b36627fd46dd39e638ffb96c85820f0ceac4f90f9389038244a5b01ed28"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1815176,
+      "vertices": 232902,
+      "triangles": 77634,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8d20a00f7e32e46596a8ea849a322457c99a5cdcbf29b314f9c479f6c8173978",
+      "repo_file": "assets/heritage/wiki_open_tambourine_player_mahg_p_0407_high/wiki_open_tambourine_player_mahg_p_0407_high_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_tambourine_player_mahg_p_0407_high/wiki_open_tambourine_player_mahg_p_0407_high_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1737684,
+      "vertices": 232938,
+      "triangles": 77646,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "420a8c54eae77dac07097e6024fdccebcf2311ca8bc80593cfd387229e64e149",
+      "repo_file": "assets/heritage/wiki_open_tambourine_player_mahg_p_0407_high/wiki_open_tambourine_player_mahg_p_0407_high_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_tambourine_player_mahg_p_0407_high/wiki_open_tambourine_player_mahg_p_0407_high_web.glb"
+    }
+  }
+}

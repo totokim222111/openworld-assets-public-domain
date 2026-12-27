@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_ubekendt_siddende_kvinde_penelope_",
+  "name": "Ubekendt, Siddende kvinde, Penelope, , KAS202, Statens Museum for Kunst, 3D model",
+  "name_ko": "Ubekendt, Siddende kvinde, Penelope, , KAS202, Statens Museum for Kunst, 3D model (Wikimedia Public Domain 박물관 문화유산)",
+  "description": "Anden kopi efter samme original: KAS1054. Hovedet: KAS487",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 박물관 문화유산 3D 스캔 (Ubekendt, Siddende kvinde, Penelope, , KAS202, Statens Museum for Kunst, 3D model).",
+  "category": "heritage",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Unknown artistUnknown artist",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ubekendt,_Siddende_kvinde,_Penelope,_,_KAS202,_Statens_Museum_for_Kunst,_3D_model.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ubekendt%2C_Siddende_kvinde%2C_Penelope%2C_%2C_KAS202%2C_Statens_Museum_for_Kunst%2C_3D_model.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Ubekendt, Siddende kvinde, Penelope, , KAS202, Statens Museum for Kunst, 3D model' courtesy of Unknown artistUnknown artist / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Ubekendt,_Siddende_kvinde,_Penelope,_,_KAS202,_Statens_Museum_for_Kunst,_3D_model.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Ubekendt, Siddende kvinde, Penelope, , KAS202, Statens Museum for Kunst, 3D model' courtesy of Unknown artistUnknown artist / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Ubekendt,_Siddende_kvinde,_Penelope,_,_KAS202,_Statens_Museum_for_Kunst,_3D_model.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 42498,
+    "triangles": 85000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5016,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.5016,
+        0.6271,
+        0.825
+      ],
+      "size": [
+        1.0032,
+        0.6271,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 29,999,884 B (85,000 tris) -> WEB 2,243,304 B (85,000 tris, meshopt) / VR 2,328,480 B (85,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "efaa8ba5bb6013417104b03376c6962fcd3b16dea8d1bcaf8b89f17a7b5c9ebe",
+  "downloaded_at": "2026-12-27T05:47:36Z",
+  "verified_at": "2026-12-27T05:47:36Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "heritage",
+    "박물관 문화유산"
+  ],
+  "preview_image": "assets/heritage/wiki_open_ubekendt_siddende_kvinde_penelope_/preview.png",
+  "turntable_image": "assets/heritage/wiki_open_ubekendt_siddende_kvinde_penelope_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21364,
+      "vertices": 848,
+      "triangles": 1700,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f1917c386c029ee29b5876ac1f6ff14b83317ce04f3f30318a69d04c809d9fe0",
+      "repo_file": "assets/heritage/wiki_open_ubekendt_siddende_kvinde_penelope_/wiki_open_ubekendt_siddende_kvinde_penelope__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_ubekendt_siddende_kvinde_penelope_/wiki_open_ubekendt_siddende_kvinde_penelope__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6121032,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "adf704978a0bf8e62c3d66f6c7eec4f04ddf9fbb6450dddd964a02fc00b71cb7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6121032,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "adf704978a0bf8e62c3d66f6c7eec4f04ddf9fbb6450dddd964a02fc00b71cb7"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 29999884,
+      "vertices": 42498,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "efaa8ba5bb6013417104b03376c6962fcd3b16dea8d1bcaf8b89f17a7b5c9ebe"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2328480,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1f37c9ad7ed285a548f0d69614fa41dabebd6e5df19a8aa21a88bc3e2179961a",
+      "repo_file": "assets/heritage/wiki_open_ubekendt_siddende_kvinde_penelope_/wiki_open_ubekendt_siddende_kvinde_penelope__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_ubekendt_siddende_kvinde_penelope_/wiki_open_ubekendt_siddende_kvinde_penelope__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2243304,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "81ceedd3a785c4cb84ffd0303473cf5cf775ea2ae9cba27a9b7f8201b942942c",
+      "repo_file": "assets/heritage/wiki_open_ubekendt_siddende_kvinde_penelope_/wiki_open_ubekendt_siddende_kvinde_penelope__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_ubekendt_siddende_kvinde_penelope_/wiki_open_ubekendt_siddende_kvinde_penelope__web.glb"
+    }
+  }
+}

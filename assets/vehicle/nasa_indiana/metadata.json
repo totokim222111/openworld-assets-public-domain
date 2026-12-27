@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_indiana",
+  "name": "NASA Indiana",
+  "name_ko": "NASA Indiana 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Indiana.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Indiana.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Indiana.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Indiana.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Indiana' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Indiana.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Indiana' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Indiana.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 96696,
+    "triangles": 193394,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6828,
+        0,
+        -0.0191
+      ],
+      "max": [
+        0.6828,
+        2.2,
+        0.0191
+      ],
+      "size": [
+        1.3655,
+        2.2,
+        0.0381
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,917,684 B (193,394 tris) -> WEB 1,383,044 B (193,290 tris, meshopt) / VR 1,382,864 B (193,290 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4ef4267c893e40bd64a400ab402357065f4a1b78dc427d742946fb7799d547bb",
+  "downloaded_at": "2026-12-27T05:56:57Z",
+  "verified_at": "2026-12-27T05:56:57Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "indiana"
+  ],
+  "preview_image": "assets/vehicle/nasa_indiana/preview.png",
+  "turntable_image": "assets/vehicle/nasa_indiana/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 47356,
+      "vertices": 1932,
+      "triangles": 3866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9f4844807bed7dad84985b5a4afd78532144ace7adcde3109e72e209a328bacf",
+      "repo_file": "assets/vehicle/nasa_indiana/nasa_indiana_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_indiana/nasa_indiana_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10809988,
+      "vertices": 353721,
+      "triangles": 193290,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7679c3fc0ff8d78e68acc65baebc9c5a38be1a859d5a93f89f1f2b93fc385f9f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13925408,
+      "vertices": 580182,
+      "triangles": 193394,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e24aeada21a6501e856d0dfbaaaeee2c2df67473a862b744df02901fcae7c095"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10917684,
+      "vertices": 96696,
+      "triangles": 193394,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4ef4267c893e40bd64a400ab402357065f4a1b78dc427d742946fb7799d547bb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1382864,
+      "vertices": 353721,
+      "triangles": 193290,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "35c33324d48b674ce47e52815dc8c3efda4f24dc3f93f3682b3a76afd5b9f92d",
+      "repo_file": "assets/vehicle/nasa_indiana/nasa_indiana_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_indiana/nasa_indiana_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1383044,
+      "vertices": 353721,
+      "triangles": 193290,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "62235560115528b2039d72c1b2354386cbc3a07ad1bed61e0b45d8f682f669f0",
+      "repo_file": "assets/vehicle/nasa_indiana/nasa_indiana_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_indiana/nasa_indiana_web.glb"
+    }
+  }
+}

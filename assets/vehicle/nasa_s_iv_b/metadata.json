@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_s_iv_b",
+  "name": "NASA S IV b",
+  "name_ko": "NASA S IV b 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Saturn V Rocket/S-IV b.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Saturn V Rocket/S-IV b.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Saturn%20V%20Rocket/S-IV%20b.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Saturn%20V%20Rocket/S-IV%20b.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA S IV b' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Saturn%20V%20Rocket/S-IV%20b.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA S IV b' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Saturn%20V%20Rocket/S-IV%20b.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 8331,
+    "triangles": 16731,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3843,
+        0,
+        -0.3999
+      ],
+      "max": [
+        0.3843,
+        2.2,
+        0.3999
+      ],
+      "size": [
+        0.7687,
+        2.2,
+        0.7997
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 836,634 B (16,731 tris) -> WEB 370,744 B (16,731 tris, meshopt) / VR 387,636 B (16,731 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "65bca1d8aa5865d1d3ec456ff31a7da68d52bffb040c4fcb866947998b2ea3d8",
+  "downloaded_at": "2026-12-27T06:20:09Z",
+  "verified_at": "2026-12-27T06:20:09Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "s_iv_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_s_iv_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_s_iv_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10864,
+      "vertices": 395,
+      "triangles": 795,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e5dcbbaa11892b86243385bf362a03974ffa0fe9890f57241f2f6c27e5922154",
+      "repo_file": "assets/vehicle/nasa_s_iv_b/nasa_s_iv_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_s_iv_b/nasa_s_iv_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1206048,
+      "vertices": 50193,
+      "triangles": 16731,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7f7ac2e7e652cd164fcea367592ba5e499417b607e546e83defbcc5558d07937"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1206048,
+      "vertices": 50193,
+      "triangles": 16731,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7f7ac2e7e652cd164fcea367592ba5e499417b607e546e83defbcc5558d07937"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 836634,
+      "vertices": 8331,
+      "triangles": 16731,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "65bca1d8aa5865d1d3ec456ff31a7da68d52bffb040c4fcb866947998b2ea3d8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 387636,
+      "vertices": 50193,
+      "triangles": 16731,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bc3f34158f74e8429e92fb40a5553d00ba487c0103baf74b29d3af09d1462070",
+      "repo_file": "assets/vehicle/nasa_s_iv_b/nasa_s_iv_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_s_iv_b/nasa_s_iv_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 370744,
+      "vertices": 50193,
+      "triangles": 16731,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "95ef9e732fac6573ab69c31edb8a2deb30b17c324f6f3e0860a6e577747192f9",
+      "repo_file": "assets/vehicle/nasa_s_iv_b/nasa_s_iv_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_s_iv_b/nasa_s_iv_b_web.glb"
+    }
+  }
+}

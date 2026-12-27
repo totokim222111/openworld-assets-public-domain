@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_apastronlowmdotwwcr",
+  "name": "NASA ApastronLowMdotWWCR",
+  "name_ko": "NASA ApastronLowMdotWWCR 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/ApastronLowMdotWWCR.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/ApastronLowMdotWWCR.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/ApastronLowMdotWWCR.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/ApastronLowMdotWWCR.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA ApastronLowMdotWWCR' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/ApastronLowMdotWWCR.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA ApastronLowMdotWWCR' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/ApastronLowMdotWWCR.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 21736,
+    "triangles": 43979,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.5519
+      ],
+      "max": [
+        1.1,
+        0.447,
+        0.5519
+      ],
+      "size": [
+        2.2,
+        0.447,
+        1.1037
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,199,034 B (43,979 tris) -> WEB 931,588 B (43,979 tris, meshopt) / VR 927,920 B (41,592 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "85896eaab0d9a6d0ecd1923d4a04beace215ba8761a1058cdbfb2873e2577f27",
+  "downloaded_at": "2026-12-27T06:13:12Z",
+  "verified_at": "2026-12-27T06:13:12Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "apastronlowmdotwwcr"
+  ],
+  "preview_image": "assets/vehicle/nasa_apastronlowmdotwwcr/preview.png",
+  "turntable_image": "assets/vehicle/nasa_apastronlowmdotwwcr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11660,
+      "vertices": 409,
+      "triangles": 872,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2bfbaf272f42aa2f61ef7b6dc101698dbd1f4e1f6be5846ffd084bf9a6117616",
+      "repo_file": "assets/vehicle/nasa_apastronlowmdotwwcr/nasa_apastronlowmdotwwcr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apastronlowmdotwwcr/nasa_apastronlowmdotwwcr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3168052,
+      "vertices": 131937,
+      "triangles": 43979,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aae8f62c0665413dc1593ecae0d93453414e2f8b8a843f38f9be5843e023d046"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3168052,
+      "vertices": 131937,
+      "triangles": 43979,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aae8f62c0665413dc1593ecae0d93453414e2f8b8a843f38f9be5843e023d046"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2199034,
+      "vertices": 21736,
+      "triangles": 43979,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "85896eaab0d9a6d0ecd1923d4a04beace215ba8761a1058cdbfb2873e2577f27"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 927920,
+      "vertices": 117858,
+      "triangles": 41592,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ab11b85f19f349850b8ac686660e38b39cb5b6e426982b99795a714082381580",
+      "repo_file": "assets/vehicle/nasa_apastronlowmdotwwcr/nasa_apastronlowmdotwwcr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apastronlowmdotwwcr/nasa_apastronlowmdotwwcr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 931588,
+      "vertices": 131937,
+      "triangles": 43979,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2a2c6fc10c3eff5273deb8f3bb21897d8918e2baa706c691e4fa38c2f58d800b",
+      "repo_file": "assets/vehicle/nasa_apastronlowmdotwwcr/nasa_apastronlowmdotwwcr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apastronlowmdotwwcr/nasa_apastronlowmdotwwcr_web.glb"
+    }
+  }
+}

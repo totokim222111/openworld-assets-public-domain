@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_massachusetts",
+  "name": "NASA Massachusetts",
+  "name_ko": "NASA Massachusetts 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Massachusetts.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Massachusetts.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Massachusetts.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Massachusetts.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Massachusetts' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Massachusetts.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Massachusetts' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Massachusetts.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 89897,
+    "triangles": 179794,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0226
+      ],
+      "max": [
+        1.1,
+        1.3047,
+        0.0226
+      ],
+      "size": [
+        2.2,
+        1.3047,
+        0.0453
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,719,984 B (179,794 tris) -> WEB 1,259,116 B (179,766 tris, meshopt) / VR 1,258,936 B (179,766 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b256654ba5f7c8d1846b48e4659603fd529db145c6f3702a650ec666aba755d1",
+  "downloaded_at": "2026-12-27T06:06:41Z",
+  "verified_at": "2026-12-27T06:06:41Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "massachusetts"
+  ],
+  "preview_image": "assets/vehicle/nasa_massachusetts/preview.png",
+  "turntable_image": "assets/vehicle/nasa_massachusetts/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44124,
+      "vertices": 1797,
+      "triangles": 3594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eeb5a36375b7c8b20c11f3cfa49de1ac1ea19edb5a5428f943ad6483cdfc4522",
+      "repo_file": "assets/vehicle/nasa_massachusetts/nasa_massachusetts_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_massachusetts/nasa_massachusetts_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10049984,
+      "vertices": 328816,
+      "triangles": 179766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f6f298f09e428c6e5910c401bc5d93eea4e405141c4ae844977bcefc09ade0f4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12946208,
+      "vertices": 539382,
+      "triangles": 179794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eaa30e38d6ef75d55dae46cc05ba2b18a5cdad8babe9d1b7aed5b5ad8f8c25e3"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 9719984,
+      "vertices": 89897,
+      "triangles": 179794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b256654ba5f7c8d1846b48e4659603fd529db145c6f3702a650ec666aba755d1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1258936,
+      "vertices": 328816,
+      "triangles": 179766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7ca641df4d587f30f0de68bca9a2d67b23feb23341a86ad18cf9e9ed843f2f0f",
+      "repo_file": "assets/vehicle/nasa_massachusetts/nasa_massachusetts_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_massachusetts/nasa_massachusetts_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1259116,
+      "vertices": 328816,
+      "triangles": 179766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "df54f99e1f5d6f971c31da44feefd001ba3385b0c9d316772d5f00549c548756",
+      "repo_file": "assets/vehicle/nasa_massachusetts/nasa_massachusetts_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_massachusetts/nasa_massachusetts_web.glb"
+    }
+  }
+}

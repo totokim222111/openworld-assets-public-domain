@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_020_container",
+  "name": "NASA 020  Container",
+  "name_ko": "NASA 020  Container 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/International Space Station Tools/020 -Container.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/International Space Station Tools/020 -Container.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/International%20Space%20Station%20Tools/020%20-Container.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/International%20Space%20Station%20Tools/020%20-Container.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA 020  Container' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/International%20Space%20Station%20Tools/020%20-Container.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA 020  Container' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/International%20Space%20Station%20Tools/020%20-Container.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 10993,
+    "triangles": 21978,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5623,
+        0,
+        -0.3972
+      ],
+      "max": [
+        0.5623,
+        2.2,
+        0.3972
+      ],
+      "size": [
+        1.1245,
+        2.2,
+        0.7945
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,098,984 B (21,978 tris) -> WEB 485,776 B (21,978 tris, meshopt) / VR 501,928 B (21,978 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4f4de4a293c34e3b74ff06c06c65df7b740d429e554202a24d067d57dcfc5da9",
+  "downloaded_at": "2026-12-27T06:19:52Z",
+  "verified_at": "2026-12-27T06:19:52Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "020_container"
+  ],
+  "preview_image": "assets/vehicle/nasa_020_container/preview.png",
+  "turntable_image": "assets/vehicle/nasa_020_container/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11216,
+      "vertices": 404,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3936fef83709124f11842c39a6ee86052c1877a66115d57f01c58a21f06a0015",
+      "repo_file": "assets/vehicle/nasa_020_container/nasa_020_container_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_020_container/nasa_020_container_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1584028,
+      "vertices": 65934,
+      "triangles": 21978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7c9e66ceac293fa260db4c088dffaabaee30dd5d7cbf3d6a4e140a08e30324b6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1584028,
+      "vertices": 65934,
+      "triangles": 21978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7c9e66ceac293fa260db4c088dffaabaee30dd5d7cbf3d6a4e140a08e30324b6"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1098984,
+      "vertices": 10993,
+      "triangles": 21978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4f4de4a293c34e3b74ff06c06c65df7b740d429e554202a24d067d57dcfc5da9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 501928,
+      "vertices": 64372,
+      "triangles": 21978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f490a8208d79f73ec2772551f3d72ffcff9124994e3c7f0b85572c1e33f91366",
+      "repo_file": "assets/vehicle/nasa_020_container/nasa_020_container_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_020_container/nasa_020_container_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 485776,
+      "vertices": 65934,
+      "triangles": 21978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bd8c410efd6571c92bb25676ff13c78b5a134d38643fa2d3e1916eaf5fa07937",
+      "repo_file": "assets/vehicle/nasa_020_container/nasa_020_container_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_020_container/nasa_020_container_web.glb"
+    }
+  }
+}

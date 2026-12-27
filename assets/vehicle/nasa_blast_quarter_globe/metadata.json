@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_blast_quarter_globe",
+  "name": "NASA Blast quarter globe",
+  "name_ko": "NASA Blast quarter globe 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/SN 1006/Blast quarter globe.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/SN 1006/Blast quarter globe.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SN%201006/Blast%20quarter%20globe.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/SN%201006/Blast%20quarter%20globe.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Blast quarter globe' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SN%201006/Blast%20quarter%20globe.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Blast quarter globe' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SN%201006/Blast%20quarter%20globe.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 39882,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5683,
+        0,
+        -0.5379
+      ],
+      "max": [
+        0.5683,
+        2.2,
+        0.5379
+      ],
+      "size": [
+        1.1366,
+        2.2,
+        1.0758
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,224,184 B (80,000 tris) -> WEB 2,202,196 B (79,924 tris, meshopt) / VR 2,202,024 B (79,924 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "549779009095e479931eef25de3557468a5f4f1e47178dffd37632150b786a6c",
+  "downloaded_at": "2026-12-27T05:54:32Z",
+  "verified_at": "2026-12-27T05:54:32Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "blast_quarter_globe"
+  ],
+  "preview_image": "assets/vehicle/nasa_blast_quarter_globe/preview.png",
+  "turntable_image": "assets/vehicle/nasa_blast_quarter_globe/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19900,
+      "vertices": 781,
+      "triangles": 1594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f65735d8ce114869868e9d6a7d139bbeec36f16c83deff21b3273786ec5162a1",
+      "repo_file": "assets/vehicle/nasa_blast_quarter_globe/nasa_blast_quarter_globe_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_blast_quarter_globe/nasa_blast_quarter_globe_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761032,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ffda2e28278985b6297653f87a04fbc802526ad27eb74715bea512b055a1b66"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761032,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ffda2e28278985b6297653f87a04fbc802526ad27eb74715bea512b055a1b66"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 19224184,
+      "vertices": 39882,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "549779009095e479931eef25de3557468a5f4f1e47178dffd37632150b786a6c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2202024,
+      "vertices": 239539,
+      "triangles": 79924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7d642c05fce4921272d230f4e98a76d5c16e1d2ac55e1b48c3943021186323c1",
+      "repo_file": "assets/vehicle/nasa_blast_quarter_globe/nasa_blast_quarter_globe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_blast_quarter_globe/nasa_blast_quarter_globe_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2202196,
+      "vertices": 239539,
+      "triangles": 79924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3fe49859e40a407ae2873c8488119a120687acc9375fd043449cbc2dffd03d3e",
+      "repo_file": "assets/vehicle/nasa_blast_quarter_globe/nasa_blast_quarter_globe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_blast_quarter_globe/nasa_blast_quarter_globe_web.glb"
+    }
+  }
+}

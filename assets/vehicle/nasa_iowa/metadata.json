@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_iowa",
+  "name": "NASA Iowa",
+  "name_ko": "NASA Iowa 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Iowa.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Iowa.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Iowa.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Iowa.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Iowa' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Iowa.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Iowa' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Iowa.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 65862,
+    "triangles": 131732,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0191
+      ],
+      "max": [
+        1.1,
+        1.3567,
+        0.0191
+      ],
+      "size": [
+        2.2,
+        1.3567,
+        0.0381
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,683,184 B (131,732 tris) -> WEB 982,668 B (131,696 tris, meshopt) / VR 982,488 B (131,696 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6b9bae3e8284dcbfbed79956bc1e059ac055fc8cce38a1862f0b65da014f2ea6",
+  "downloaded_at": "2026-12-27T06:09:26Z",
+  "verified_at": "2026-12-27T06:09:26Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "iowa"
+  ],
+  "preview_image": "assets/vehicle/nasa_iowa/preview.png",
+  "turntable_image": "assets/vehicle/nasa_iowa/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 32536,
+      "vertices": 1313,
+      "triangles": 2634,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3d608f5e09034d8c3d1433541323cff09e7821f8257d088ac0808a3c13888a20",
+      "repo_file": "assets/vehicle/nasa_iowa/nasa_iowa_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_iowa/nasa_iowa_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7427980,
+      "vertices": 243601,
+      "triangles": 131696,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "62a5abbb74a8448483b053a396bd60abc9906659cac2af5aeba7aa8cad9fe255"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9485744,
+      "vertices": 395196,
+      "triangles": 131732,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f76ccefaa5914f2ae0f85284880b7e25d27ac7dfa06221e96fa2f616599e2b3e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7683184,
+      "vertices": 65862,
+      "triangles": 131732,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6b9bae3e8284dcbfbed79956bc1e059ac055fc8cce38a1862f0b65da014f2ea6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 982488,
+      "vertices": 243601,
+      "triangles": 131696,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "79dfa401522a3af2f29402ce8e3920cf3744e9c4f4e4c73e107bcf4c77cc55b5",
+      "repo_file": "assets/vehicle/nasa_iowa/nasa_iowa_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_iowa/nasa_iowa_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 982668,
+      "vertices": 243601,
+      "triangles": 131696,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f836f651f2583fc9d290a0cb77a0b867496267b38a25342bcd8ffc6e7f3fffcc",
+      "repo_file": "assets/vehicle/nasa_iowa/nasa_iowa_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_iowa/nasa_iowa_web.glb"
+    }
+  }
+}

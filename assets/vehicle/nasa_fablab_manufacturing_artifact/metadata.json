@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_fablab_manufacturing_artifact",
+  "name": "NASA FabLab manufacturing artifact",
+  "name_ko": "NASA FabLab manufacturing artifact 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Fablab/FabLab manufacturing artifact.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Fablab/FabLab manufacturing artifact.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Fablab/FabLab%20manufacturing%20artifact.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Fablab/FabLab%20manufacturing%20artifact.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA FabLab manufacturing artifact' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Fablab/FabLab%20manufacturing%20artifact.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA FabLab manufacturing artifact' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Fablab/FabLab%20manufacturing%20artifact.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 2947,
+    "triangles": 5890,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.2257
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.2257
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.4514
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 294,584 B (5,890 tris) -> WEB 114,784 B (5,890 tris, meshopt) / VR 120,836 B (5,890 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7a6c90686a272e103fd0d7fee257bd644b7058e8f2be66dcd9b385bf1e3a974e",
+  "downloaded_at": "2026-12-27T06:21:02Z",
+  "verified_at": "2026-12-27T06:21:02Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "fablab_manufacturing_artifact"
+  ],
+  "preview_image": "assets/vehicle/nasa_fablab_manufacturing_artifact/preview.png",
+  "turntable_image": "assets/vehicle/nasa_fablab_manufacturing_artifact/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10640,
+      "vertices": 397,
+      "triangles": 786,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c57839f4dd1598d8b3f6126938277198e36107c30f3656df958f6ae9580bfe86",
+      "repo_file": "assets/vehicle/nasa_fablab_manufacturing_artifact/nasa_fablab_manufacturing_artifact_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_fablab_manufacturing_artifact/nasa_fablab_manufacturing_artifact_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 425300,
+      "vertices": 17670,
+      "triangles": 5890,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "09868b6440d610ff076cd6aa04b1da78d97075fdfe2290427f63f5494f3a2ec9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 425300,
+      "vertices": 17670,
+      "triangles": 5890,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "09868b6440d610ff076cd6aa04b1da78d97075fdfe2290427f63f5494f3a2ec9"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 294584,
+      "vertices": 2947,
+      "triangles": 5890,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7a6c90686a272e103fd0d7fee257bd644b7058e8f2be66dcd9b385bf1e3a974e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 120836,
+      "vertices": 17670,
+      "triangles": 5890,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9853bc109cd45c6a0fa7a372ed79bae9278bbb916d90d4309c901427ca049264",
+      "repo_file": "assets/vehicle/nasa_fablab_manufacturing_artifact/nasa_fablab_manufacturing_artifact_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_fablab_manufacturing_artifact/nasa_fablab_manufacturing_artifact_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 114784,
+      "vertices": 17670,
+      "triangles": 5890,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1a31f7652c90cb7a3777a6a5f3724386a695e52d62178da7be9402e3a82127b4",
+      "repo_file": "assets/vehicle/nasa_fablab_manufacturing_artifact/nasa_fablab_manufacturing_artifact_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_fablab_manufacturing_artifact/nasa_fablab_manufacturing_artifact_web.glb"
+    }
+  }
+}

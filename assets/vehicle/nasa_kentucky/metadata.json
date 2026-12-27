@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_kentucky",
+  "name": "NASA Kentucky",
+  "name_ko": "NASA Kentucky 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Kentucky.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Kentucky.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Kentucky.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Kentucky.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Kentucky' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Kentucky.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Kentucky' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Kentucky.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 66951,
+    "triangles": 133904,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0189
+      ],
+      "max": [
+        1.1,
+        1.0112,
+        0.0189
+      ],
+      "size": [
+        2.2,
+        1.0112,
+        0.0377
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,626,284 B (133,904 tris) -> WEB 987,788 B (133,754 tris, meshopt) / VR 987,612 B (133,754 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "02694688a6d3a0c99f15845053cabdf951128f5c682ffc9974415ca52bdcc62b",
+  "downloaded_at": "2026-12-27T06:10:22Z",
+  "verified_at": "2026-12-27T06:10:22Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "kentucky"
+  ],
+  "preview_image": "assets/vehicle/nasa_kentucky/preview.png",
+  "turntable_image": "assets/vehicle/nasa_kentucky/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 33100,
+      "vertices": 1338,
+      "triangles": 2678,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f9eeacf1a0981cfeab1e942e9af9d4fea9932bc07276b134f7aceafe31d3a387",
+      "repo_file": "assets/vehicle/nasa_kentucky/nasa_kentucky_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kentucky/nasa_kentucky_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7478140,
+      "vertices": 244662,
+      "triangles": 133754,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7a81b32924c618c06aba05d124e64e38b20d11e62baf78010a8d28eaf84571b0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9642128,
+      "vertices": 401712,
+      "triangles": 133904,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d90611b406a9d44cdb9652515258af353e10883c17ac3dc7d0923c7fee36ec08"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7626284,
+      "vertices": 66951,
+      "triangles": 133904,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "02694688a6d3a0c99f15845053cabdf951128f5c682ffc9974415ca52bdcc62b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 987612,
+      "vertices": 244662,
+      "triangles": 133754,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b9e5d7fae07a8e249120188cf5c65566781ce3d343c8fbf7cb7abdc18da36b71",
+      "repo_file": "assets/vehicle/nasa_kentucky/nasa_kentucky_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kentucky/nasa_kentucky_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 987788,
+      "vertices": 244662,
+      "triangles": 133754,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d2b9e1a192df615ff0a32908b30320520565357ca56d272310d88821513c34aa",
+      "repo_file": "assets/vehicle/nasa_kentucky/nasa_kentucky_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kentucky/nasa_kentucky_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_orion_capsule_stand",
+  "name": "NASA Orion Capsule (stand)",
+  "name_ko": "NASA Orion Capsule (stand) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Orion Capsule/Orion Capsule (stand).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Orion Capsule/Orion Capsule (stand).stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Orion%20Capsule/Orion%20Capsule%20%28stand%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Orion%20Capsule/Orion%20Capsule%20%28stand%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Orion Capsule (stand)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Orion%20Capsule/Orion%20Capsule%20%28stand%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Orion Capsule (stand)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Orion%20Capsule/Orion%20Capsule%20%28stand%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 14820,
+    "triangles": 29636,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -1.0065
+      ],
+      "max": [
+        1.1,
+        1.2228,
+        1.0065
+      ],
+      "size": [
+        2.2,
+        1.2228,
+        2.0129
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,481,884 B (29,636 tris) -> WEB 604,552 B (29,636 tris, meshopt) / VR 630,628 B (29,636 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a3bd63a522dc97c4fa9467b0d978758c217b57e8125805e3027554bff1797ae4",
+  "downloaded_at": "2026-12-27T06:19:35Z",
+  "verified_at": "2026-12-27T06:19:35Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "orion_capsule_stand"
+  ],
+  "preview_image": "assets/vehicle/nasa_orion_capsule_stand/preview.png",
+  "turntable_image": "assets/vehicle/nasa_orion_capsule_stand/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10764,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3de4c1cc2d475aad8b7f4a96154449bec971b93f163f8777e2bf779bd1ffa031",
+      "repo_file": "assets/vehicle/nasa_orion_capsule_stand/nasa_orion_capsule_stand_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orion_capsule_stand/nasa_orion_capsule_stand_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2134980,
+      "vertices": 88908,
+      "triangles": 29636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "94d343fd25bba1d4a52c2518bc665ad6f0fafe5f02b7de5b4d07eddd68ffda0a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2134980,
+      "vertices": 88908,
+      "triangles": 29636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "94d343fd25bba1d4a52c2518bc665ad6f0fafe5f02b7de5b4d07eddd68ffda0a"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1481884,
+      "vertices": 14820,
+      "triangles": 29636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a3bd63a522dc97c4fa9467b0d978758c217b57e8125805e3027554bff1797ae4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 630628,
+      "vertices": 88404,
+      "triangles": 29636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1612e350918cd0f00939fdc68e77cd669450650f4c56804fab2164a6d045ba61",
+      "repo_file": "assets/vehicle/nasa_orion_capsule_stand/nasa_orion_capsule_stand_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orion_capsule_stand/nasa_orion_capsule_stand_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 604552,
+      "vertices": 88908,
+      "triangles": 29636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "206290f975a8016eb7fb523546e2ba12cd6b8bb8ae9a49cff50bd7f3d865056a",
+      "repo_file": "assets/vehicle/nasa_orion_capsule_stand/nasa_orion_capsule_stand_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_orion_capsule_stand/nasa_orion_capsule_stand_web.glb"
+    }
+  }
+}

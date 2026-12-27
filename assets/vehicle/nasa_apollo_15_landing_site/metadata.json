@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_apollo_15_landing_site",
+  "name": "NASA Apollo 15   Landing Site",
+  "name_ko": "NASA Apollo 15   Landing Site 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Apollo 15 - Landing Site/Apollo 15 - Landing Site.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Apollo 15 - Landing Site/Apollo 15 - Landing Site.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Apollo%2015%20-%20Landing%20Site/Apollo%2015%20-%20Landing%20Site.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Apollo%2015%20-%20Landing%20Site/Apollo%2015%20-%20Landing%20Site.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Apollo 15   Landing Site' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Apollo%2015%20-%20Landing%20Site/Apollo%2015%20-%20Landing%20Site.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Apollo 15   Landing Site' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Apollo%2015%20-%20Landing%20Site/Apollo%2015%20-%20Landing%20Site.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40002,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.1164
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.1164
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.2329
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,064,884 B (80,000 tris) -> WEB 1,437,640 B (74,886 tris, meshopt) / VR 1,437,468 B (74,886 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "371d79c3799a36647da7899557df296c201ed5b42d07ad45beb9852c77917f10",
+  "downloaded_at": "2026-12-27T05:53:00Z",
+  "verified_at": "2026-12-27T05:53:00Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "apollo_15_landing_site"
+  ],
+  "preview_image": "assets/vehicle/nasa_apollo_15_landing_site/preview.png",
+  "turntable_image": "assets/vehicle/nasa_apollo_15_landing_site/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20216,
+      "vertices": 802,
+      "triangles": 1600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b4ffc131b2c60bd4767de245217ff5668aeef5dcf71a46a3bb5f7987cc4c674c",
+      "repo_file": "assets/vehicle/nasa_apollo_15_landing_site/nasa_apollo_15_landing_site_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_15_landing_site/nasa_apollo_15_landing_site_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761032,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "348aeb7410844ef5c24730ab5aed5f54e3439e27b5e76923c4f7c2d234fc5cdc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761032,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "348aeb7410844ef5c24730ab5aed5f54e3439e27b5e76923c4f7c2d234fc5cdc"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7064884,
+      "vertices": 40002,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "371d79c3799a36647da7899557df296c201ed5b42d07ad45beb9852c77917f10"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1437468,
+      "vertices": 209974,
+      "triangles": 74886,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b40ffc6184406528fa1190e926ec27abcf6f3c02f8a8ee17c4930febcd9fd97f",
+      "repo_file": "assets/vehicle/nasa_apollo_15_landing_site/nasa_apollo_15_landing_site_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_15_landing_site/nasa_apollo_15_landing_site_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1437640,
+      "vertices": 209974,
+      "triangles": 74886,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "85046bbc659245b17f58fb8d82a9c85b44af06b76fbb07ca56ae5059fdfb9623",
+      "repo_file": "assets/vehicle/nasa_apollo_15_landing_site/nasa_apollo_15_landing_site_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apollo_15_landing_site/nasa_apollo_15_landing_site_web.glb"
+    }
+  }
+}

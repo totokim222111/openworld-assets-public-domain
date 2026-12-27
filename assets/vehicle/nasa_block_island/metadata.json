@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_block_island",
+  "name": "NASA Block Island",
+  "name_ko": "NASA Block Island 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Block Island/Block Island.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Block Island/Block Island.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Block%20Island/Block%20Island.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Block%20Island/Block%20Island.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Block Island' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Block%20Island/Block%20Island.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Block Island' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Block%20Island/Block%20Island.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40000,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8519,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.8519,
+        0.8154,
+        1.1
+      ],
+      "size": [
+        1.7037,
+        0.8154,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,186,984 B (80,000 tris) -> WEB 1,945,544 B (79,998 tris, meshopt) / VR 1,945,372 B (79,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "40719cf906a522506e9b2118a6193e8cb7b6284f6cbbf0f9a68db1ba1228f0fb",
+  "downloaded_at": "2026-12-27T06:11:11Z",
+  "verified_at": "2026-12-27T06:11:11Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "block_island"
+  ],
+  "preview_image": "assets/vehicle/nasa_block_island/preview.png",
+  "turntable_image": "assets/vehicle/nasa_block_island/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20188,
+      "vertices": 800,
+      "triangles": 1600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a9f8e50e0122747734c0f67baa280ab4b622299ca4e7ed7c2feb6dec88c2e20a",
+      "repo_file": "assets/vehicle/nasa_block_island/nasa_block_island_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_block_island/nasa_block_island_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761032,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "29b9949cce956eac57ed0c98dd14d58b41fe8853ef9cf6bb2b580e01b084bcb2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761032,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "29b9949cce956eac57ed0c98dd14d58b41fe8853ef9cf6bb2b580e01b084bcb2"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7186984,
+      "vertices": 40000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "40719cf906a522506e9b2118a6193e8cb7b6284f6cbbf0f9a68db1ba1228f0fb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1945372,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "57a5e1fd9e8b34a49c86ccc765d36c354c65ded242b3695ce269b59b6419b44a",
+      "repo_file": "assets/vehicle/nasa_block_island/nasa_block_island_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_block_island/nasa_block_island_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1945544,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b8abef94bc33552f0902f6e0df9ea5efa0c7fc363b7147521498f87c6189eb1a",
+      "repo_file": "assets/vehicle/nasa_block_island/nasa_block_island_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_block_island/nasa_block_island_web.glb"
+    }
+  }
+}

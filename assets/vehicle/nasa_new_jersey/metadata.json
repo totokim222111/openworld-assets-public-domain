@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_new_jersey",
+  "name": "NASA New Jersey",
+  "name_ko": "NASA New Jersey 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/New Jersey.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/New Jersey.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/New%20Jersey.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/New%20Jersey.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA New Jersey' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/New%20Jersey.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA New Jersey' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/New%20Jersey.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 89469,
+    "triangles": 178940,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.563,
+        0,
+        -0.0185
+      ],
+      "max": [
+        0.563,
+        2.2,
+        0.0185
+      ],
+      "size": [
+        1.1259,
+        2.2,
+        0.037
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,007,284 B (178,940 tris) -> WEB 1,261,048 B (178,910 tris, meshopt) / VR 1,260,868 B (178,910 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fa8ae9d0778d6e80738f73ea162975bed9a9300d878b42c43d383282f5dd2dee",
+  "downloaded_at": "2026-12-27T06:04:22Z",
+  "verified_at": "2026-12-27T06:04:22Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "new_jersey"
+  ],
+  "preview_image": "assets/vehicle/nasa_new_jersey/preview.png",
+  "turntable_image": "assets/vehicle/nasa_new_jersey/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 43900,
+      "vertices": 1788,
+      "triangles": 3578,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "73cf7c2efb48e6046310f8e2931b458b03ec92ac08b2b1df1bc12dc00c4ad98e",
+      "repo_file": "assets/vehicle/nasa_new_jersey/nasa_new_jersey_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_new_jersey/nasa_new_jersey_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9996676,
+      "vertices": 327023,
+      "triangles": 178910,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c84ffc90c5f3073febd609c33a32491719ade4513463769aefa842805c50247b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12884720,
+      "vertices": 536820,
+      "triangles": 178940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3455d9c58d06f30c31a40aae4688d436ae167c9de51276449a1171706173d395"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10007284,
+      "vertices": 89469,
+      "triangles": 178940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fa8ae9d0778d6e80738f73ea162975bed9a9300d878b42c43d383282f5dd2dee"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1260868,
+      "vertices": 327023,
+      "triangles": 178910,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6fc0c417ed9b81d9ca2ec03e9ba23255d09afabf695748dc1776757bc94e9d79",
+      "repo_file": "assets/vehicle/nasa_new_jersey/nasa_new_jersey_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_new_jersey/nasa_new_jersey_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1261048,
+      "vertices": 327023,
+      "triangles": 178910,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8e97acf8b894dfd94e522fe4d41195f11902b5d04a708e6036724e71d612af29",
+      "repo_file": "assets/vehicle/nasa_new_jersey/nasa_new_jersey_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_new_jersey/nasa_new_jersey_web.glb"
+    }
+  }
+}

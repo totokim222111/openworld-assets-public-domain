@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_double_asteroid_redirection_test_dart",
+  "name": "NASA Double Asteroid Redirection Test (DART)",
+  "name_ko": "NASA Double Asteroid Redirection Test (DART) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Double Asteroid Redirection Test (DART)/Double Asteroid Redirection Test (DART).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Double Asteroid Redirection Test (DART)/Double Asteroid Redirection Test (DART).stl).",
+  "category": "nature",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Double%20Asteroid%20Redirection%20Test%20%28DART%29/Double%20Asteroid%20Redirection%20Test%20%28DART%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Double%20Asteroid%20Redirection%20Test%20%28DART%29/Double%20Asteroid%20Redirection%20Test%20%28DART%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Double Asteroid Redirection Test (DART)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Double%20Asteroid%20Redirection%20Test%20%28DART%29/Double%20Asteroid%20Redirection%20Test%20%28DART%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Double Asteroid Redirection Test (DART)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Double%20Asteroid%20Redirection%20Test%20%28DART%29/Double%20Asteroid%20Redirection%20Test%20%28DART%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 44451,
+    "triangles": 79999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.1485
+      ],
+      "max": [
+        1.1,
+        0.2435,
+        0.1485
+      ],
+      "size": [
+        2.2,
+        0.2435,
+        0.2969
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 22,319,934 B (79,999 tris) -> WEB 1,336,572 B (79,366 tris, meshopt) / VR 1,336,392 B (79,366 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "324725ab0595f0d69b4921e2d9521c42cceb0655b157a77b53813b9830d3eaf3",
+  "downloaded_at": "2026-12-27T05:50:14Z",
+  "verified_at": "2026-12-27T05:50:14Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "double_asteroid_redirection_test_dart"
+  ],
+  "preview_image": "assets/nature/nasa_double_asteroid_redirection_test_dart/preview.png",
+  "turntable_image": "assets/nature/nasa_double_asteroid_redirection_test_dart/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26300,
+      "vertices": 1320,
+      "triangles": 1578,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "975cf07fcc0551d5ab1b353a5ffa863bd3cc9fe0cb2a17f6d47727f7250a0576",
+      "repo_file": "assets/nature/nasa_double_asteroid_redirection_test_dart/nasa_double_asteroid_redirection_test_dart_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_double_asteroid_redirection_test_dart/nasa_double_asteroid_redirection_test_dart_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760968,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "abe8e47189cbe0ff9fda54f2f38c7fe599184a521e658f487983ea45c2994b2e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760968,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "abe8e47189cbe0ff9fda54f2f38c7fe599184a521e658f487983ea45c2994b2e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 22319934,
+      "vertices": 44451,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "324725ab0595f0d69b4921e2d9521c42cceb0655b157a77b53813b9830d3eaf3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1336392,
+      "vertices": 233234,
+      "triangles": 79366,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b2083e2f95478f2a7488156a4d0fb6cd96a2e150c2d0dabb86da082c4aa1f51f",
+      "repo_file": "assets/nature/nasa_double_asteroid_redirection_test_dart/nasa_double_asteroid_redirection_test_dart_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_double_asteroid_redirection_test_dart/nasa_double_asteroid_redirection_test_dart_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1336572,
+      "vertices": 233234,
+      "triangles": 79366,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "57b06438be02c70b0bea5f89af6b9c7f9448e849f7c0e381fd39bdf4fdd47b7b",
+      "repo_file": "assets/nature/nasa_double_asteroid_redirection_test_dart/nasa_double_asteroid_redirection_test_dart_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_double_asteroid_redirection_test_dart/nasa_double_asteroid_redirection_test_dart_web.glb"
+    }
+  }
+}

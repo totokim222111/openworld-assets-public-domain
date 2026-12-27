@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_new_mexico",
+  "name": "NASA New Mexico",
+  "name_ko": "NASA New Mexico 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/New Mexico.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/New Mexico.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/New%20Mexico.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/New%20Mexico.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA New Mexico' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/New%20Mexico.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA New Mexico' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/New%20Mexico.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 86661,
+    "triangles": 173328,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9597,
+        0,
+        -0.0183
+      ],
+      "max": [
+        0.9597,
+        2.2,
+        0.0183
+      ],
+      "size": [
+        1.9194,
+        2.2,
+        0.0367
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,170,884 B (173,328 tris) -> WEB 1,268,948 B (173,198 tris, meshopt) / VR 1,268,772 B (173,198 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "499e9852e6c43ad16286ff8b621fcfb5c3c8bf1cf35e72dcc2dec38bb9e9bdae",
+  "downloaded_at": "2026-12-27T06:03:36Z",
+  "verified_at": "2026-12-27T06:03:36Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "new_mexico"
+  ],
+  "preview_image": "assets/vehicle/nasa_new_mexico/preview.png",
+  "turntable_image": "assets/vehicle/nasa_new_mexico/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 42532,
+      "vertices": 1730,
+      "triangles": 3466,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b82cb3d19fb6579eb0462a7c0033c7cef7259e84d33ddf6ee04ae99f28bfdfb8",
+      "repo_file": "assets/vehicle/nasa_new_mexico/nasa_new_mexico_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_new_mexico/nasa_new_mexico_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9758764,
+      "vertices": 319966,
+      "triangles": 173198,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be99322525f5530dc309213ee35b3b4f13c92cff96ff4cd82ad00dea224b1224"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12480656,
+      "vertices": 519984,
+      "triangles": 173328,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "780311b029cb909023a3cc11b01fd87482378a97a5ffdcf8640a4e8936242d93"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10170884,
+      "vertices": 86661,
+      "triangles": 173328,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "499e9852e6c43ad16286ff8b621fcfb5c3c8bf1cf35e72dcc2dec38bb9e9bdae"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1268772,
+      "vertices": 319966,
+      "triangles": 173198,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ca0caf3676c05cc777eafbcc4406236360858d331f2fbc133b2db173fb9a84bb",
+      "repo_file": "assets/vehicle/nasa_new_mexico/nasa_new_mexico_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_new_mexico/nasa_new_mexico_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1268948,
+      "vertices": 319966,
+      "triangles": 173198,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "eb9985cd6204c3ba144e23636a350a88f2ebe0a0d9af101f1348bf6ecb6c6718",
+      "repo_file": "assets/vehicle/nasa_new_mexico/nasa_new_mexico_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_new_mexico/nasa_new_mexico_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_all_parts",
+  "name": "NASA All parts",
+  "name_ko": "NASA All parts 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Solar and Heliospheric Observatory (SOHO)/All parts.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Solar and Heliospheric Observatory (SOHO)/All parts.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Solar%20and%20Heliospheric%20Observatory%20%28SOHO%29/All%20parts.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Solar%20and%20Heliospheric%20Observatory%20%28SOHO%29/All%20parts.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA All parts' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Solar%20and%20Heliospheric%20Observatory%20%28SOHO%29/All%20parts.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA All parts' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Solar%20and%20Heliospheric%20Observatory%20%28SOHO%29/All%20parts.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 27332,
+    "triangles": 54770,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.1812
+      ],
+      "max": [
+        1.1,
+        1.4168,
+        0.1812
+      ],
+      "size": [
+        2.2,
+        1.4168,
+        0.3625
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,738,584 B (54,770 tris) -> WEB 557,900 B (45,000 tris, meshopt) / VR 542,432 B (41,864 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8446230ff865cb7637fdf5a43b91d059876f44cffc5a967851a9769771a43642",
+  "downloaded_at": "2026-12-27T06:12:40Z",
+  "verified_at": "2026-12-27T06:12:40Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "all_parts"
+  ],
+  "preview_image": "assets/vehicle/nasa_all_parts/preview.png",
+  "turntable_image": "assets/vehicle/nasa_all_parts/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14468,
+      "vertices": 534,
+      "triangles": 1088,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "28cb89aa0ca1d5d5e630b71671b13b6a5cea1cb3b3d9b930cf93fec6b902a2f4",
+      "repo_file": "assets/vehicle/nasa_all_parts/nasa_all_parts_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_all_parts/nasa_all_parts_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3945040,
+      "vertices": 164310,
+      "triangles": 54770,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e288882a3715cf0e62f4d3c34b4dade4e301b73757e6120009e78d8408e8e827"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3945040,
+      "vertices": 164310,
+      "triangles": 54770,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e288882a3715cf0e62f4d3c34b4dade4e301b73757e6120009e78d8408e8e827"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2738584,
+      "vertices": 27332,
+      "triangles": 54770,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8446230ff865cb7637fdf5a43b91d059876f44cffc5a967851a9769771a43642"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 542432,
+      "vertices": 90176,
+      "triangles": 41864,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "00385f7ca7b2476961e88359b8e2b29d1ce97d41af2f1ee9c50c60a92c07851e",
+      "repo_file": "assets/vehicle/nasa_all_parts/nasa_all_parts_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_all_parts/nasa_all_parts_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 557900,
+      "vertices": 93648,
+      "triangles": 45000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9b01ff73f14ca9adc5778eccabe5dd3f3877928e0ffe22f25d602dc98b24bb26",
+      "repo_file": "assets/vehicle/nasa_all_parts/nasa_all_parts_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_all_parts/nasa_all_parts_web.glb"
+    }
+  }
+}

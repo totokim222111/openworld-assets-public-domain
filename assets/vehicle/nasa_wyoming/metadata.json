@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_wyoming",
+  "name": "NASA Wyoming",
+  "name_ko": "NASA Wyoming 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Wyoming.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Wyoming.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Wyoming.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Wyoming.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Wyoming' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Wyoming.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Wyoming' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Wyoming.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 64034,
+    "triangles": 128074,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0183
+      ],
+      "max": [
+        1.1,
+        1.715,
+        0.0183
+      ],
+      "size": [
+        2.2,
+        1.715,
+        0.0367
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,823,184 B (128,074 tris) -> WEB 988,320 B (127,938 tris, meshopt) / VR 988,140 B (127,938 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f6ac3fa8178d9d8272d818131809ef535ba11c3d344ec2e3ee3b345c8f79d9e8",
+  "downloaded_at": "2026-12-27T06:07:00Z",
+  "verified_at": "2026-12-27T06:07:00Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "wyoming"
+  ],
+  "preview_image": "assets/vehicle/nasa_wyoming/preview.png",
+  "turntable_image": "assets/vehicle/nasa_wyoming/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31660,
+      "vertices": 1277,
+      "triangles": 2560,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ebfa352fa87ad1938b064504979e0f63b67261c350c7a7736a36bf5aec62daa9",
+      "repo_file": "assets/vehicle/nasa_wyoming/nasa_wyoming_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wyoming/nasa_wyoming_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7232644,
+      "vertices": 237341,
+      "triangles": 127938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9bbd6b4837448d4a345ca8f0f5cc93e8b83096b0f4729a3530ebfb9da65b2155"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9222368,
+      "vertices": 384222,
+      "triangles": 128074,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e71b389670f49f00826d2f5fd3896e780c5fb6d28b70542f79eadee438b7d24e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7823184,
+      "vertices": 64034,
+      "triangles": 128074,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f6ac3fa8178d9d8272d818131809ef535ba11c3d344ec2e3ee3b345c8f79d9e8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 988140,
+      "vertices": 237341,
+      "triangles": 127938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9d4c7de3d29317ccdef9027618ca23fe26967aeda59d8ce0bce61751d58d3447",
+      "repo_file": "assets/vehicle/nasa_wyoming/nasa_wyoming_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wyoming/nasa_wyoming_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 988320,
+      "vertices": 237341,
+      "triangles": 127938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "926c95eb04b68f9693a224954cb70b9d0381dc84818d9525bcecf3759f5cf733",
+      "repo_file": "assets/vehicle/nasa_wyoming/nasa_wyoming_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_wyoming/nasa_wyoming_web.glb"
+    }
+  }
+}

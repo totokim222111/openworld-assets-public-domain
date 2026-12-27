@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_south_carolina",
+  "name": "NASA South Carolina",
+  "name_ko": "NASA South Carolina 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/South Carolina.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/South Carolina.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/South%20Carolina.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/South%20Carolina.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA South Carolina' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/South%20Carolina.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA South Carolina' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/South%20Carolina.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 69126,
+    "triangles": 138254,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0184
+      ],
+      "max": [
+        1.1,
+        1.7608,
+        0.0184
+      ],
+      "size": [
+        2.2,
+        1.7608,
+        0.0368
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,715,084 B (138,254 tris) -> WEB 1,009,152 B (138,004 tris, meshopt) / VR 1,008,976 B (138,004 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b96fa7a9b8a5a32d02890e08d0a31ae1eba4041ebdae865800e806ef0074f1da",
+  "downloaded_at": "2026-12-27T06:09:06Z",
+  "verified_at": "2026-12-27T06:09:06Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "south_carolina"
+  ],
+  "preview_image": "assets/vehicle/nasa_south_carolina/preview.png",
+  "turntable_image": "assets/vehicle/nasa_south_carolina/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 34132,
+      "vertices": 1381,
+      "triangles": 2764,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "554e4cd3904ccb91a4a3e66590ca8fb70c56bb098f835db7a67229d5e6c45a0c",
+      "repo_file": "assets/vehicle/nasa_south_carolina/nasa_south_carolina_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_south_carolina/nasa_south_carolina_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7714396,
+      "vertices": 252381,
+      "triangles": 138004,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be4283a2c55eba70fa55a7d7c2bddc8ef50deb37c9d826b33875e778988e2721"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9955324,
+      "vertices": 414762,
+      "triangles": 138254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6e3bd3f2588996d87bc42beb51e92e8737955b50a33e14223e2b626dbe13f3a7"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7715084,
+      "vertices": 69126,
+      "triangles": 138254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b96fa7a9b8a5a32d02890e08d0a31ae1eba4041ebdae865800e806ef0074f1da"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1008976,
+      "vertices": 252381,
+      "triangles": 138004,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bc50719165f4b9ff36a99b81f3220e205226dbe10a1b36f3dbe6930d9d188c8a",
+      "repo_file": "assets/vehicle/nasa_south_carolina/nasa_south_carolina_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_south_carolina/nasa_south_carolina_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1009152,
+      "vertices": 252381,
+      "triangles": 138004,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0dcfc538f2f63cc22004171c5bcd7f049a527e4edfdf32ffe14dc97d54b8b33f",
+      "repo_file": "assets/vehicle/nasa_south_carolina/nasa_south_carolina_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_south_carolina/nasa_south_carolina_web.glb"
+    }
+  }
+}

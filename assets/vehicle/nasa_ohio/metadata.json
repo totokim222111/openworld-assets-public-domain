@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_ohio",
+  "name": "NASA Ohio",
+  "name_ko": "NASA Ohio 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Ohio.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Ohio.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Ohio.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Ohio.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Ohio' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Ohio.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Ohio' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Ohio.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 90127,
+    "triangles": 180262,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0351,
+        0,
+        -0.0188
+      ],
+      "max": [
+        1.0351,
+        2.2,
+        0.0188
+      ],
+      "size": [
+        2.0701,
+        2.2,
+        0.0375
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,596,284 B (180,262 tris) -> WEB 1,314,412 B (180,222 tris, meshopt) / VR 1,314,236 B (180,222 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d5b1fa8548411e91b294a88e7c318d38ec4d5d970099d36933d7c7cd3c97630e",
+  "downloaded_at": "2026-12-27T05:58:58Z",
+  "verified_at": "2026-12-27T05:58:58Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "ohio"
+  ],
+  "preview_image": "assets/vehicle/nasa_ohio/preview.png",
+  "turntable_image": "assets/vehicle/nasa_ohio/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44188,
+      "vertices": 1799,
+      "triangles": 3604,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c632bceb53ccaa8ef793bc3d0f5781883952d752051da8b639c27f668136f8a7",
+      "repo_file": "assets/vehicle/nasa_ohio/nasa_ohio_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ohio/nasa_ohio_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10144972,
+      "vertices": 332546,
+      "triangles": 180222,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bfee0bb7263ff4a41253e1c7de7c8c73820db0d044e881c22241bb5a0509274d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12979904,
+      "vertices": 540786,
+      "triangles": 180262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0f03d09c5b6c76cd1379b0f696f13c7f9f48a3ad87d40675ba78f638b60f84c2"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10596284,
+      "vertices": 90127,
+      "triangles": 180262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d5b1fa8548411e91b294a88e7c318d38ec4d5d970099d36933d7c7cd3c97630e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1314236,
+      "vertices": 332546,
+      "triangles": 180222,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a4c5e56186b714131a5c9064c112ed9622d1add65d4fb964718950c1b7c07e4a",
+      "repo_file": "assets/vehicle/nasa_ohio/nasa_ohio_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ohio/nasa_ohio_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1314412,
+      "vertices": 332546,
+      "triangles": 180222,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b9efebf22f59f710d8570bab43523b453512bfe9d29d4a4827f96b2e61df9b58",
+      "repo_file": "assets/vehicle/nasa_ohio/nasa_ohio_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ohio/nasa_ohio_web.glb"
+    }
+  }
+}

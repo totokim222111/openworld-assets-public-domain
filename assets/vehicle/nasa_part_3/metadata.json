@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_part_3",
+  "name": "NASA Part 3",
+  "name_ko": "NASA Part 3 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Solar and Heliospheric Observatory (SOHO)/Part 3.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Solar and Heliospheric Observatory (SOHO)/Part 3.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Solar%20and%20Heliospheric%20Observatory%20%28SOHO%29/Part%203.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Solar%20and%20Heliospheric%20Observatory%20%28SOHO%29/Part%203.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Part 3' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Solar%20and%20Heliospheric%20Observatory%20%28SOHO%29/Part%203.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Part 3' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Solar%20and%20Heliospheric%20Observatory%20%28SOHO%29/Part%203.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 7947,
+    "triangles": 15970,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9962,
+        0,
+        -0.7732
+      ],
+      "max": [
+        0.9962,
+        2.2,
+        0.7732
+      ],
+      "size": [
+        1.9924,
+        2.2,
+        1.5463
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 798,584 B (15,970 tris) -> WEB 250,392 B (15,970 tris, meshopt) / VR 266,528 B (15,970 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0362f47a6212719060c7401cb224836c637861335b9fee522d5506cc34c2d42c",
+  "downloaded_at": "2026-12-27T06:20:20Z",
+  "verified_at": "2026-12-27T06:20:20Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "part_3"
+  ],
+  "preview_image": "assets/vehicle/nasa_part_3/preview.png",
+  "turntable_image": "assets/vehicle/nasa_part_3/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10472,
+      "vertices": 373,
+      "triangles": 798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b00485ed3ba840c2b2867b75d740080d76ef77bf98f90d04faef5dfdec69ba96",
+      "repo_file": "assets/vehicle/nasa_part_3/nasa_part_3_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_part_3/nasa_part_3_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1151116,
+      "vertices": 47910,
+      "triangles": 15970,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "568b5b46390958672ab8bba82bb36bd92b266f8f7f143543e5cd33a84490b355"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1151116,
+      "vertices": 47910,
+      "triangles": 15970,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "568b5b46390958672ab8bba82bb36bd92b266f8f7f143543e5cd33a84490b355"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 798584,
+      "vertices": 7947,
+      "triangles": 15970,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0362f47a6212719060c7401cb224836c637861335b9fee522d5506cc34c2d42c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 266528,
+      "vertices": 47910,
+      "triangles": 15970,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8acc3321a2e64ed454857326c0abdbab414f4821d9ce76321eae33abb85dda71",
+      "repo_file": "assets/vehicle/nasa_part_3/nasa_part_3_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_part_3/nasa_part_3_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 250392,
+      "vertices": 47910,
+      "triangles": 15970,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5ca831a86dce21911ec256e8881d92a87541fcce5c2d7f4fc66e56b696b8a146",
+      "repo_file": "assets/vehicle/nasa_part_3/nasa_part_3_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_part_3/nasa_part_3_web.glb"
+    }
+  }
+}

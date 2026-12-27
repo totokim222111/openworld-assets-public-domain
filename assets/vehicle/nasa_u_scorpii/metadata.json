@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_u_scorpii",
+  "name": "NASA U Scorpii",
+  "name_ko": "NASA U Scorpii 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/U Scorpii/U Scorpii.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/U Scorpii/U Scorpii.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/U%20Scorpii/U%20Scorpii.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/U%20Scorpii/U%20Scorpii.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA U Scorpii' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/U%20Scorpii/U%20Scorpii.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA U Scorpii' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/U%20Scorpii/U%20Scorpii.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 39908,
+    "triangles": 79999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0364,
+        0,
+        -0.785
+      ],
+      "max": [
+        1.0364,
+        2.2,
+        0.785
+      ],
+      "size": [
+        2.0729,
+        2.2,
+        1.5701
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,293,484 B (79,999 tris) -> WEB 1,836,836 B (77,940 tris, meshopt) / VR 1,836,664 B (77,940 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3b568cf38bff7179250e2bb3c7f3724e0374e1ab4452f4099b2cec3e54b1e2a5",
+  "downloaded_at": "2026-12-27T05:55:09Z",
+  "verified_at": "2026-12-27T05:55:09Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "u_scorpii"
+  ],
+  "preview_image": "assets/vehicle/nasa_u_scorpii/preview.png",
+  "turntable_image": "assets/vehicle/nasa_u_scorpii/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20124,
+      "vertices": 797,
+      "triangles": 1596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4af2fd429381a365c74181808c484c3ecc8a615ed768a91ad76ccd196a1bed9f",
+      "repo_file": "assets/vehicle/nasa_u_scorpii/nasa_u_scorpii_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_u_scorpii/nasa_u_scorpii_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760960,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cff84d9c334a800ad10ef2f4bae01a74fce3af6423dbd29a9f31cf9f8fd4a6d1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760960,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cff84d9c334a800ad10ef2f4bae01a74fce3af6423dbd29a9f31cf9f8fd4a6d1"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 12293484,
+      "vertices": 39908,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3b568cf38bff7179250e2bb3c7f3724e0374e1ab4452f4099b2cec3e54b1e2a5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1836664,
+      "vertices": 221867,
+      "triangles": 77940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c7fa6cff24055eefb3e47ef5ed9a94b9589329392ae47922ebd8fea02433d865",
+      "repo_file": "assets/vehicle/nasa_u_scorpii/nasa_u_scorpii_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_u_scorpii/nasa_u_scorpii_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1836836,
+      "vertices": 221867,
+      "triangles": 77940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6b576dd6c591c7f0af4e3959088ab548320aac9cd9ab6b6e570d89871069f5d5",
+      "repo_file": "assets/vehicle/nasa_u_scorpii/nasa_u_scorpii_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_u_scorpii/nasa_u_scorpii_web.glb"
+    }
+  }
+}

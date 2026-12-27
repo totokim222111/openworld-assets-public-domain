@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_idaho",
+  "name": "NASA Idaho",
+  "name_ko": "NASA Idaho 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Idaho.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Idaho.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Idaho.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Idaho.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Idaho' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Idaho.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Idaho' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Idaho.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 68060,
+    "triangles": 136124,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6946,
+        0,
+        -0.0189
+      ],
+      "max": [
+        0.6946,
+        2.2,
+        0.0189
+      ],
+      "size": [
+        1.3892,
+        2.2,
+        0.0377
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,788,884 B (136,124 tris) -> WEB 1,005,640 B (136,004 tris, meshopt) / VR 1,005,464 B (136,004 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a14f7de84e15e4a74b03a78bb498a361f8b7725fb6075f30ef1336e820b511ba",
+  "downloaded_at": "2026-12-27T06:08:09Z",
+  "verified_at": "2026-12-27T06:08:09Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "idaho"
+  ],
+  "preview_image": "assets/vehicle/nasa_idaho/preview.png",
+  "turntable_image": "assets/vehicle/nasa_idaho/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 33628,
+      "vertices": 1360,
+      "triangles": 2722,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bc1e467422b1e7ecfdfe3f000707874cb7202eba16837a5b68115c9997000abf",
+      "repo_file": "assets/vehicle/nasa_idaho/nasa_idaho_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_idaho/nasa_idaho_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7631308,
+      "vertices": 249919,
+      "triangles": 136004,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b07ffa6b4de5f45b7bab2c21ab2b6ce23422ad59c44953556acb4def61ae7db0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9801968,
+      "vertices": 408372,
+      "triangles": 136124,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7f96592f6b6601ae374bebee9fc88ddb9cfa6685336eec53769347baff2c77b2"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7788884,
+      "vertices": 68060,
+      "triangles": 136124,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a14f7de84e15e4a74b03a78bb498a361f8b7725fb6075f30ef1336e820b511ba"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1005464,
+      "vertices": 249919,
+      "triangles": 136004,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "80ee75bf59b14ece2c7117d9e1ff349a24286e36db09cd4ae3002bf09b4b70d6",
+      "repo_file": "assets/vehicle/nasa_idaho/nasa_idaho_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_idaho/nasa_idaho_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1005640,
+      "vertices": 249919,
+      "triangles": 136004,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "630724075d0ce8ea7bb765971074c3374ce8df24d9fbb03a07f2453b2674ad5c",
+      "repo_file": "assets/vehicle/nasa_idaho/nasa_idaho_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_idaho/nasa_idaho_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_dg_tau",
+  "name": "NASA DG Tau",
+  "name_ko": "NASA DG Tau 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/DG Tau/DG Tau.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/DG Tau/DG Tau.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/DG%20Tau/DG%20Tau.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/DG%20Tau/DG%20Tau.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA DG Tau' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/DG%20Tau/DG%20Tau.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA DG Tau' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/DG%20Tau/DG%20Tau.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40011,
+    "triangles": 79999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3442,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.3442,
+        0.6884,
+        1.1
+      ],
+      "size": [
+        0.6885,
+        0.6884,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,072,684 B (79,999 tris) -> WEB 1,824,700 B (79,921 tris, meshopt) / VR 1,824,516 B (79,921 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fb7ad8b82d59830cf0b15c1a67f569fcaa29d1949a54de86dfc723c7e0aac47c",
+  "downloaded_at": "2026-12-27T05:56:23Z",
+  "verified_at": "2026-12-27T05:56:23Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "dg_tau"
+  ],
+  "preview_image": "assets/vehicle/nasa_dg_tau/preview.png",
+  "turntable_image": "assets/vehicle/nasa_dg_tau/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20200,
+      "vertices": 803,
+      "triangles": 1595,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "819c3b9320fc852988e1b936db7c81857f1d09e2f0de82758e9bc2f230082e6d",
+      "repo_file": "assets/vehicle/nasa_dg_tau/nasa_dg_tau_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dg_tau/nasa_dg_tau_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760964,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0dcc2eee16bc6f7007ea412d4f7ed337a2f396382a68815306cad524d25e9cc5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760964,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0dcc2eee16bc6f7007ea412d4f7ed337a2f396382a68815306cad524d25e9cc5"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 11072684,
+      "vertices": 40011,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fb7ad8b82d59830cf0b15c1a67f569fcaa29d1949a54de86dfc723c7e0aac47c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1824516,
+      "vertices": 239393,
+      "triangles": 79921,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e45e061b68268c52ef38ad40639d55528bfc8012debc291382f5fd85de96e8ec",
+      "repo_file": "assets/vehicle/nasa_dg_tau/nasa_dg_tau_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dg_tau/nasa_dg_tau_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1824700,
+      "vertices": 239393,
+      "triangles": 79921,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1cec79975e162aa14178b487edbf22fdd80c40ddaf4331a9bd563c000cb2f8f3",
+      "repo_file": "assets/vehicle/nasa_dg_tau/nasa_dg_tau_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dg_tau/nasa_dg_tau_web.glb"
+    }
+  }
+}

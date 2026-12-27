@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_galileo_without_probe",
+  "name": "NASA Galileo without probe",
+  "name_ko": "NASA Galileo without probe 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Galileo/Galileo without probe.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Galileo/Galileo without probe.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Galileo/Galileo%20without%20probe.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Galileo/Galileo%20without%20probe.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Galileo without probe' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Galileo/Galileo%20without%20probe.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Galileo without probe' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Galileo/Galileo%20without%20probe.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 10824,
+    "triangles": 16717,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6409,
+        0,
+        -0.5823
+      ],
+      "max": [
+        0.6409,
+        2.2,
+        0.5823
+      ],
+      "size": [
+        1.2817,
+        2.2,
+        1.1646
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 835,934 B (16,717 tris) -> WEB 329,916 B (16,717 tris, meshopt) / VR 346,796 B (16,717 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e18568c0d229f96d54d6caa250998eba6922410a87f62bbf7f4b147609365d40",
+  "downloaded_at": "2026-12-27T06:20:10Z",
+  "verified_at": "2026-12-27T06:20:10Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "galileo_without_probe"
+  ],
+  "preview_image": "assets/vehicle/nasa_galileo_without_probe/preview.png",
+  "turntable_image": "assets/vehicle/nasa_galileo_without_probe/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15484,
+      "vertices": 764,
+      "triangles": 789,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc293ee92532a714a99ca12d019e4ae31dba4c5ec5a6c69693545f0eb3114845",
+      "repo_file": "assets/vehicle/nasa_galileo_without_probe/nasa_galileo_without_probe_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_galileo_without_probe/nasa_galileo_without_probe_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1205268,
+      "vertices": 50151,
+      "triangles": 16717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "03fcb7e484247b604deb998f49a3134f8ea892e047c099c5bc4df35c2f7e75c9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1205268,
+      "vertices": 50151,
+      "triangles": 16717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "03fcb7e484247b604deb998f49a3134f8ea892e047c099c5bc4df35c2f7e75c9"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 835934,
+      "vertices": 10824,
+      "triangles": 16717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e18568c0d229f96d54d6caa250998eba6922410a87f62bbf7f4b147609365d40"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 346796,
+      "vertices": 50151,
+      "triangles": 16717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0f44da34843c81709b611f9fb353d4719f8c37ac7a411d9866be08268e18653d",
+      "repo_file": "assets/vehicle/nasa_galileo_without_probe/nasa_galileo_without_probe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_galileo_without_probe/nasa_galileo_without_probe_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 329916,
+      "vertices": 50151,
+      "triangles": 16717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "25d3fc1c6b48ad747adf7056c55609d610a628f8a9a6fb8ef8adb0e7c01d8029",
+      "repo_file": "assets/vehicle/nasa_galileo_without_probe/nasa_galileo_without_probe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_galileo_without_probe/nasa_galileo_without_probe_web.glb"
+    }
+  }
+}

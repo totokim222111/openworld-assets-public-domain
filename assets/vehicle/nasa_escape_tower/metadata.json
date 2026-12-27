@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_escape_tower",
+  "name": "NASA escape tower",
+  "name_ko": "NASA escape tower 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Saturn V Rocket/escape tower.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Saturn V Rocket/escape tower.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Saturn%20V%20Rocket/escape%20tower.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Saturn%20V%20Rocket/escape%20tower.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA escape tower' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Saturn%20V%20Rocket/escape%20tower.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA escape tower' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Saturn%20V%20Rocket/escape%20tower.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 7925,
+    "triangles": 16030,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.38,
+        0,
+        -0.3805
+      ],
+      "max": [
+        0.38,
+        2.2,
+        0.3805
+      ],
+      "size": [
+        0.7599,
+        2.2,
+        0.7611
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 801,584 B (16,030 tris) -> WEB 343,696 B (16,030 tris, meshopt) / VR 359,888 B (16,030 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "42ff337d2c2f246cd731700fcd68d03236ee9246bc9da3e26b7391b31db0cb2d",
+  "downloaded_at": "2026-12-27T06:20:19Z",
+  "verified_at": "2026-12-27T06:20:19Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "escape_tower"
+  ],
+  "preview_image": "assets/vehicle/nasa_escape_tower/preview.png",
+  "turntable_image": "assets/vehicle/nasa_escape_tower/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10088,
+      "vertices": 341,
+      "triangles": 790,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7fcce165b33401e3503afaafe421dedc99570f01d822d1aae354a3b5a017122e",
+      "repo_file": "assets/vehicle/nasa_escape_tower/nasa_escape_tower_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_escape_tower/nasa_escape_tower_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1155464,
+      "vertices": 48090,
+      "triangles": 16030,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6875280d69bb89dae3d5372fc5518711b92c85a72f298335eda71b6a2cc318c5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1155464,
+      "vertices": 48090,
+      "triangles": 16030,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6875280d69bb89dae3d5372fc5518711b92c85a72f298335eda71b6a2cc318c5"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 801584,
+      "vertices": 7925,
+      "triangles": 16030,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "42ff337d2c2f246cd731700fcd68d03236ee9246bc9da3e26b7391b31db0cb2d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 359888,
+      "vertices": 48090,
+      "triangles": 16030,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "04330b0e3608a44c3cf00af0fc263479117fc5351be57b3a7d01b5583771f154",
+      "repo_file": "assets/vehicle/nasa_escape_tower/nasa_escape_tower_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_escape_tower/nasa_escape_tower_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 343696,
+      "vertices": 48090,
+      "triangles": 16030,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "28b8151c0dd6f1622b7ef05807dd332978bf6bd6f2964084d4e3b450149b972b",
+      "repo_file": "assets/vehicle/nasa_escape_tower/nasa_escape_tower_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_escape_tower/nasa_escape_tower_web.glb"
+    }
+  }
+}

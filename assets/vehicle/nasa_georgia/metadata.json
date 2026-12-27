@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_georgia",
+  "name": "NASA Georgia",
+  "name_ko": "NASA Georgia 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Georgia.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Georgia.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Georgia.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Georgia.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Georgia' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Georgia.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Georgia' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Georgia.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 64168,
+    "triangles": 128338,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9615,
+        0,
+        -0.0186
+      ],
+      "max": [
+        0.9615,
+        2.2,
+        0.0186
+      ],
+      "size": [
+        1.9231,
+        2.2,
+        0.0372
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,632,884 B (128,338 tris) -> WEB 980,556 B (128,192 tris, meshopt) / VR 980,380 B (128,192 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a1e32685996363465685ec337a26e32ee45de0f5fe79aa3107b240fecb7d5db5",
+  "downloaded_at": "2026-12-27T06:10:05Z",
+  "verified_at": "2026-12-27T06:10:05Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "georgia"
+  ],
+  "preview_image": "assets/vehicle/nasa_georgia/preview.png",
+  "turntable_image": "assets/vehicle/nasa_georgia/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31756,
+      "vertices": 1282,
+      "triangles": 2566,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b4c0040629c8da895694849d40a629eeb058207587d92a338bf29b6f5ca1f077",
+      "repo_file": "assets/vehicle/nasa_georgia/nasa_georgia_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_georgia/nasa_georgia_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7230652,
+      "vertices": 237131,
+      "triangles": 128192,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "79362cfcdc86a8e7ec629a3c3fac1329d65961388fd8f944f932a39eebd9acb3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9241372,
+      "vertices": 385014,
+      "triangles": 128338,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4d1b5738e118dee38098f667800797723dd0c63f73801cfcad2ab986aae2c1d7"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7632884,
+      "vertices": 64168,
+      "triangles": 128338,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a1e32685996363465685ec337a26e32ee45de0f5fe79aa3107b240fecb7d5db5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 980380,
+      "vertices": 237131,
+      "triangles": 128192,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d5c7b34a359d553ad863ea06a59d4e39c1c24d18abaf8eb1e5b57eb55f4b7819",
+      "repo_file": "assets/vehicle/nasa_georgia/nasa_georgia_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_georgia/nasa_georgia_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 980556,
+      "vertices": 237131,
+      "triangles": 128192,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "48cfb924f355374d90c46fbf5baef94e8c7214e67c28dc21437382ab3029403d",
+      "repo_file": "assets/vehicle/nasa_georgia/nasa_georgia_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_georgia/nasa_georgia_web.glb"
+    }
+  }
+}

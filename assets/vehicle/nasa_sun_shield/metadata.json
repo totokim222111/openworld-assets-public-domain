@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_sun_shield",
+  "name": "NASA sun shield",
+  "name_ko": "NASA sun shield 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Kepler 1-33 scale/sun shield.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Kepler 1-33 scale/sun shield.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Kepler%201-33%20scale/sun%20shield.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Kepler%201-33%20scale/sun%20shield.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA sun shield' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Kepler%201-33%20scale/sun%20shield.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA sun shield' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Kepler%201-33%20scale/sun%20shield.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 16614,
+    "triangles": 35806,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.012,
+        0,
+        -1.1
+      ],
+      "max": [
+        1.012,
+        2.0179,
+        1.1
+      ],
+      "size": [
+        2.024,
+        2.0179,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,790,384 B (35,806 tris) -> WEB 750,308 B (35,806 tris, meshopt) / VR 519,052 B (30,562 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b8bd6af7a65190d5e00ec387fa473fac7ae266778efd9af3ecaf0cbc69a4f43b",
+  "downloaded_at": "2026-12-27T06:19:27Z",
+  "verified_at": "2026-12-27T06:19:27Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "sun_shield"
+  ],
+  "preview_image": "assets/vehicle/nasa_sun_shield/preview.png",
+  "turntable_image": "assets/vehicle/nasa_sun_shield/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10368,
+      "vertices": 352,
+      "triangles": 794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "18ee9010d83bbaea1df134088570ef58be1f5e73052bcfedbc0896fec41eee6a",
+      "repo_file": "assets/vehicle/nasa_sun_shield/nasa_sun_shield_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_sun_shield/nasa_sun_shield_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2579460,
+      "vertices": 107418,
+      "triangles": 35806,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "de981445182b4902f7351dca49eee8de4143d6ffb5e70200cd4aa03a4b0547a3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2579460,
+      "vertices": 107418,
+      "triangles": 35806,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "de981445182b4902f7351dca49eee8de4143d6ffb5e70200cd4aa03a4b0547a3"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1790384,
+      "vertices": 16614,
+      "triangles": 35806,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b8bd6af7a65190d5e00ec387fa473fac7ae266778efd9af3ecaf0cbc69a4f43b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 519052,
+      "vertices": 68066,
+      "triangles": 30562,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "23c6b4992bf3b9546a46ab9847a595b985b2933f28cd4e159c02ba3e6848b890",
+      "repo_file": "assets/vehicle/nasa_sun_shield/nasa_sun_shield_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_sun_shield/nasa_sun_shield_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 750308,
+      "vertices": 107418,
+      "triangles": 35806,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9d008561ffb131cf0514222979169905e876c550cd2c84b193be7e4358c7590e",
+      "repo_file": "assets/vehicle/nasa_sun_shield/nasa_sun_shield_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_sun_shield/nasa_sun_shield_web.glb"
+    }
+  }
+}

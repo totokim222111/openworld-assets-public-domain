@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_asteroid_433_eros",
+  "name": "NASA Asteroid 433 Eros",
+  "name_ko": "NASA Asteroid 433 Eros 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Asteroid 433 Eros/Asteroid 433 Eros.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Asteroid 433 Eros/Asteroid 433 Eros.stl).",
+  "category": "nature",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%20433%20Eros/Asteroid%20433%20Eros.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Asteroid%20433%20Eros/Asteroid%20433%20Eros.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Asteroid 433 Eros' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%20433%20Eros/Asteroid%20433%20Eros.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Asteroid 433 Eros' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%20433%20Eros/Asteroid%20433%20Eros.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40004,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.1937
+      ],
+      "max": [
+        1.1,
+        2.0337,
+        0.1937
+      ],
+      "size": [
+        2.2,
+        2.0337,
+        0.3875
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,042,884 B (80,000 tris) -> WEB 1,875,096 B (79,996 tris, meshopt) / VR 1,874,920 B (79,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "deeff6a7a82b920ed907483339c4ee32bc8f18e5854dbf71d194039640336be9",
+  "downloaded_at": "2026-12-27T06:03:57Z",
+  "verified_at": "2026-12-27T06:03:57Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "asteroid_433_eros"
+  ],
+  "preview_image": "assets/nature/nasa_asteroid_433_eros/preview.png",
+  "turntable_image": "assets/nature/nasa_asteroid_433_eros/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20240,
+      "vertices": 804,
+      "triangles": 1600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "29ff71f8e380f0507699491d95daac2908e8e0b602e549ec1dc50e08a6585964",
+      "repo_file": "assets/nature/nasa_asteroid_433_eros/nasa_asteroid_433_eros_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_433_eros/nasa_asteroid_433_eros_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e3eaa5d98abb9f50947e2a6282da7a4ed129c75c895e7eebe23f9a6e9864f9d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e3eaa5d98abb9f50947e2a6282da7a4ed129c75c895e7eebe23f9a6e9864f9d"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10042884,
+      "vertices": 40004,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "deeff6a7a82b920ed907483339c4ee32bc8f18e5854dbf71d194039640336be9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1874920,
+      "vertices": 239394,
+      "triangles": 79996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e2431bf8f6fffd6ffd4199431857503e86bfc5435852647a2f6235d168f94992",
+      "repo_file": "assets/nature/nasa_asteroid_433_eros/nasa_asteroid_433_eros_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_433_eros/nasa_asteroid_433_eros_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1875096,
+      "vertices": 239394,
+      "triangles": 79996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a9c0caf52161cf40e5f1e7cf8a4ee1ce3731e7f8dbf209cf1ca135e519def0c2",
+      "repo_file": "assets/nature/nasa_asteroid_433_eros/nasa_asteroid_433_eros_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_433_eros/nasa_asteroid_433_eros_web.glb"
+    }
+  }
+}

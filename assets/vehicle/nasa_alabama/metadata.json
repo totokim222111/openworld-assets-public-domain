@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_alabama",
+  "name": "NASA Alabama",
+  "name_ko": "NASA Alabama 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Alabama.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Alabama.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Alabama.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Alabama.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Alabama' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Alabama.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Alabama' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Alabama.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 93672,
+    "triangles": 187346,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7041,
+        0,
+        -0.0188
+      ],
+      "max": [
+        0.7041,
+        2.2,
+        0.0188
+      ],
+      "size": [
+        1.4081,
+        2.2,
+        0.0375
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,719,784 B (187,346 tris) -> WEB 1,349,872 B (187,296 tris, meshopt) / VR 1,349,692 B (187,296 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fd60524d76d0ead967b1197c1120664369c61276dc13e64be4a9d0a2fe2db3d1",
+  "downloaded_at": "2026-12-27T05:57:23Z",
+  "verified_at": "2026-12-27T05:57:23Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "alabama"
+  ],
+  "preview_image": "assets/vehicle/nasa_alabama/preview.png",
+  "turntable_image": "assets/vehicle/nasa_alabama/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 45936,
+      "vertices": 1872,
+      "triangles": 3746,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b4cb124dad4487c7ce290b9baab86efbc72bece721433aaa307c681c1cad48d7",
+      "repo_file": "assets/vehicle/nasa_alabama/nasa_alabama_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_alabama/nasa_alabama_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10516228,
+      "vertices": 344478,
+      "triangles": 187296,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "25504913c438f8c51bce4ca58eba81f9798189e43e011a08ce551bd164c92f15"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13489952,
+      "vertices": 562038,
+      "triangles": 187346,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "98760d33d3b6608c962f53a400085fb26a1083f1eeeddfaf2a98f1879c17584f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10719784,
+      "vertices": 93672,
+      "triangles": 187346,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fd60524d76d0ead967b1197c1120664369c61276dc13e64be4a9d0a2fe2db3d1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1349692,
+      "vertices": 344478,
+      "triangles": 187296,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f3a04593a12059fa263ccf7939fc9b9ad8317427b1ff0f324445101cba3c86e3",
+      "repo_file": "assets/vehicle/nasa_alabama/nasa_alabama_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_alabama/nasa_alabama_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1349872,
+      "vertices": 344478,
+      "triangles": 187296,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "330793e70998afaa6e43a7537205e8d8dae8d9d9d3c338661efd220b24c32f8f",
+      "repo_file": "assets/vehicle/nasa_alabama/nasa_alabama_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_alabama/nasa_alabama_web.glb"
+    }
+  }
+}

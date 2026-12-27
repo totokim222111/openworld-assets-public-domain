@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_landsat_9",
+  "name": "NASA Landsat 9",
+  "name_ko": "NASA Landsat 9 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Landsat 9/Landsat 9.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Landsat 9/Landsat 9.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Landsat%209/Landsat%209.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Landsat%209/Landsat%209.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Landsat 9' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Landsat%209/Landsat%209.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Landsat 9' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Landsat%209/Landsat%209.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 12643,
+    "triangles": 26930,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.2157
+      ],
+      "max": [
+        1.1,
+        1.4457,
+        0.2157
+      ],
+      "size": [
+        2.2,
+        1.4457,
+        0.4314
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,346,584 B (26,930 tris) -> WEB 600,540 B (26,930 tris, meshopt) / VR 542,256 B (26,870 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "134c87053e4ee875732652efa432924bcff1aec310c5b408a059cbbcc28760ad",
+  "downloaded_at": "2026-12-27T06:19:46Z",
+  "verified_at": "2026-12-27T06:19:46Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "landsat_9"
+  ],
+  "preview_image": "assets/vehicle/nasa_landsat_9/preview.png",
+  "turntable_image": "assets/vehicle/nasa_landsat_9/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10508,
+      "vertices": 361,
+      "triangles": 774,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "75f19683cabd603b4fc26d91a0e0a31ab2c5eb6f36e46aab6a309c05747b6f5f",
+      "repo_file": "assets/vehicle/nasa_landsat_9/nasa_landsat_9_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_9/nasa_landsat_9_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1940556,
+      "vertices": 80790,
+      "triangles": 26930,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "def99c07de316c12dc865344ac1791242db94c083a233497aac882b8922592c6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1940556,
+      "vertices": 80790,
+      "triangles": 26930,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "def99c07de316c12dc865344ac1791242db94c083a233497aac882b8922592c6"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1346584,
+      "vertices": 12643,
+      "triangles": 26930,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "134c87053e4ee875732652efa432924bcff1aec310c5b408a059cbbcc28760ad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 542256,
+      "vertices": 69509,
+      "triangles": 26870,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f9232ee2a8d5a261c3968569058c97a2882cbe87de72ff14bd2054bdc225ac0a",
+      "repo_file": "assets/vehicle/nasa_landsat_9/nasa_landsat_9_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_9/nasa_landsat_9_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 600540,
+      "vertices": 80790,
+      "triangles": 26930,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8c824be25e3de9977c4b4fb0b1941ae9e19c0376f4d3f874df48fafcc255cd17",
+      "repo_file": "assets/vehicle/nasa_landsat_9/nasa_landsat_9_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_landsat_9/nasa_landsat_9_web.glb"
+    }
+  }
+}

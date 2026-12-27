@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_hawaii",
+  "name": "NASA Hawaii",
+  "name_ko": "NASA Hawaii 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Hawaii.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Hawaii.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Hawaii.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Hawaii.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Hawaii' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Hawaii.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Hawaii' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Hawaii.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 90285,
+    "triangles": 180600,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0275
+      ],
+      "max": [
+        1.1,
+        1.4847,
+        0.0275
+      ],
+      "size": [
+        2.2,
+        1.4847,
+        0.055
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,160,384 B (180,600 tris) -> WEB 1,323,208 B (180,568 tris, meshopt) / VR 1,323,024 B (180,568 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6d85016a3faa482059e766e2c26c6df2b9b81115629ee421f3e86863eb934246",
+  "downloaded_at": "2026-12-27T06:03:52Z",
+  "verified_at": "2026-12-27T06:03:52Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "hawaii"
+  ],
+  "preview_image": "assets/vehicle/nasa_hawaii/preview.png",
+  "turntable_image": "assets/vehicle/nasa_hawaii/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44156,
+      "vertices": 1792,
+      "triangles": 3612,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b08ece211df0144896381fc4420f46d1a84445001c6bf14947ba917b805eb403",
+      "repo_file": "assets/vehicle/nasa_hawaii/nasa_hawaii_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hawaii/nasa_hawaii_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10107704,
+      "vertices": 330820,
+      "triangles": 180568,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a18441b51987abd3aec4f6adbb45da49ba664e044c5589c128fdbc4143f40e58"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13004244,
+      "vertices": 541800,
+      "triangles": 180600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "169b2e0774f37aeb27003ab54b0d8a2c84bd0148067a7e79379ed3f215ec144e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10160384,
+      "vertices": 90285,
+      "triangles": 180600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6d85016a3faa482059e766e2c26c6df2b9b81115629ee421f3e86863eb934246"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1323024,
+      "vertices": 330820,
+      "triangles": 180568,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "be6a9411d87528d4c4b3f6b0aed280387c67068d27dce73656b62dd63b4aee2a",
+      "repo_file": "assets/vehicle/nasa_hawaii/nasa_hawaii_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hawaii/nasa_hawaii_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1323208,
+      "vertices": 330820,
+      "triangles": 180568,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "37457e53c7e763b3a5b55bd348c982f0a333952c28e6728e8a496c37ccbd8926",
+      "repo_file": "assets/vehicle/nasa_hawaii/nasa_hawaii_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_hawaii/nasa_hawaii_web.glb"
+    }
+  }
+}

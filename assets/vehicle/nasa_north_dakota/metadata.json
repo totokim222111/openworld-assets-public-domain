@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_north_dakota",
+  "name": "NASA North Dakota",
+  "name_ko": "NASA North Dakota 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/North Dakota.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/North Dakota.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/North%20Dakota.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/North%20Dakota.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA North Dakota' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/North%20Dakota.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA North Dakota' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/North%20Dakota.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 90500,
+    "triangles": 181008,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0183
+      ],
+      "max": [
+        1.1,
+        1.3343,
+        0.0183
+      ],
+      "size": [
+        2.2,
+        1.3343,
+        0.0367
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,569,584 B (181,008 tris) -> WEB 1,318,572 B (180,960 tris, meshopt) / VR 1,318,392 B (180,960 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b6d6a5c951e1d76249c2740ec0c93788d20737dc94d8082d843bdb6f963e83b4",
+  "downloaded_at": "2026-12-27T05:59:56Z",
+  "verified_at": "2026-12-27T05:59:56Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "north_dakota"
+  ],
+  "preview_image": "assets/vehicle/nasa_north_dakota/preview.png",
+  "turntable_image": "assets/vehicle/nasa_north_dakota/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44380,
+      "vertices": 1807,
+      "triangles": 3620,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd8f4a59181eba825a113b0f0a0d7bc5a5356151a8e2a6e8e33c6581d2f11fe9",
+      "repo_file": "assets/vehicle/nasa_north_dakota/nasa_north_dakota_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_north_dakota/nasa_north_dakota_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10202596,
+      "vertices": 334578,
+      "triangles": 180960,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e5f3a913ac87e9523df46082b44c39ec16975ab1f663a58d839e215c3c8ca37"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13033616,
+      "vertices": 543024,
+      "triangles": 181008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "539ae1f5e0911b1589c72aeac55a483187c3ccb7714777c67a28b03fa872aa17"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10569584,
+      "vertices": 90500,
+      "triangles": 181008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b6d6a5c951e1d76249c2740ec0c93788d20737dc94d8082d843bdb6f963e83b4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1318392,
+      "vertices": 334578,
+      "triangles": 180960,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c00328af5e5c919728d92ec2de2541455f5c36c04386a243934c585558c6727d",
+      "repo_file": "assets/vehicle/nasa_north_dakota/nasa_north_dakota_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_north_dakota/nasa_north_dakota_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1318572,
+      "vertices": 334578,
+      "triangles": 180960,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b004e9b8bdc58eb74dfaf2a2b07b9bd3d179f61b9b34a1a41e1a69f91aec3d1b",
+      "repo_file": "assets/vehicle/nasa_north_dakota/nasa_north_dakota_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_north_dakota/nasa_north_dakota_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_oklahoma",
+  "name": "NASA Oklahoma",
+  "name_ko": "NASA Oklahoma 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Oklahoma.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Oklahoma.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Oklahoma.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Oklahoma.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Oklahoma' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Oklahoma.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Oklahoma' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Oklahoma.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 90534,
+    "triangles": 181072,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0183
+      ],
+      "max": [
+        1.1,
+        1.0474,
+        0.0183
+      ],
+      "size": [
+        2.2,
+        1.0474,
+        0.0367
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,363,084 B (181,072 tris) -> WEB 1,281,768 B (181,030 tris, meshopt) / VR 1,281,588 B (181,030 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "06305c987885b2ccba62ecd319dfc763f05838aa09ad28ad7dc1f4b8f5c25a4b",
+  "downloaded_at": "2026-12-27T06:02:21Z",
+  "verified_at": "2026-12-27T06:02:21Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "oklahoma"
+  ],
+  "preview_image": "assets/vehicle/nasa_oklahoma/preview.png",
+  "turntable_image": "assets/vehicle/nasa_oklahoma/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44392,
+      "vertices": 1808,
+      "triangles": 3620,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "34d7be2aa2a101335d42ac0804d577258d42af5da673eccbd640cb8030b62621",
+      "repo_file": "assets/vehicle/nasa_oklahoma/nasa_oklahoma_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_oklahoma/nasa_oklahoma_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10151812,
+      "vertices": 332427,
+      "triangles": 181030,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "778ee326507358cce3169a8b6892d0e16babb2db66c4f1a157dfd8ac8afc586e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13038224,
+      "vertices": 543216,
+      "triangles": 181072,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4d0b8ad0a4de58d5ed3f1382ee3dfe2b7925ab7eb78d81b0bb29af719968ddbb"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10363084,
+      "vertices": 90534,
+      "triangles": 181072,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "06305c987885b2ccba62ecd319dfc763f05838aa09ad28ad7dc1f4b8f5c25a4b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1281588,
+      "vertices": 332427,
+      "triangles": 181030,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fb90e56fb174789b99cf7f106a89176dfee8365b926e9765f7c34ab3fd065974",
+      "repo_file": "assets/vehicle/nasa_oklahoma/nasa_oklahoma_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_oklahoma/nasa_oklahoma_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1281768,
+      "vertices": 332427,
+      "triangles": 181030,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "753e831e26a8e01beb3ac6bdd90e3f2eca9ddf64112cb7f9bf999e83815f9ec0",
+      "repo_file": "assets/vehicle/nasa_oklahoma/nasa_oklahoma_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_oklahoma/nasa_oklahoma_web.glb"
+    }
+  }
+}

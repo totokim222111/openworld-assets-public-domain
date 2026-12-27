@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mars_valles_marineris_b",
+  "name": "NASA Mars   Valles Marineris (B)",
+  "name_ko": "NASA Mars   Valles Marineris (B) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Mars - Valles Marineris (B)/Mars - Valles Marineris (B).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Mars - Valles Marineris (B)/Mars - Valles Marineris (B).stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%20-%20Valles%20Marineris%20%28B%29/Mars%20-%20Valles%20Marineris%20%28B%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Mars%20-%20Valles%20Marineris%20%28B%29/Mars%20-%20Valles%20Marineris%20%28B%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars   Valles Marineris (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%20-%20Valles%20Marineris%20%28B%29/Mars%20-%20Valles%20Marineris%20%28B%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars   Valles Marineris (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%20-%20Valles%20Marineris%20%28B%29/Mars%20-%20Valles%20Marineris%20%28B%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40002,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0515
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.0515
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.1031
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,020,384 B (80,000 tris) -> WEB 1,582,936 B (77,422 tris, meshopt) / VR 1,582,764 B (77,422 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e398c77128a0e1741c2aeace479f6626472ce756f9efde8d25061b103d67fd83",
+  "downloaded_at": "2026-12-27T05:50:29Z",
+  "verified_at": "2026-12-27T05:50:29Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_valles_marineris_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_mars_valles_marineris_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mars_valles_marineris_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20192,
+      "vertices": 802,
+      "triangles": 1600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c33917cbbb37923b4a66facb2aa0507392ee65f428b16446d9f3c0f965f348d9",
+      "repo_file": "assets/vehicle/nasa_mars_valles_marineris_b/nasa_mars_valles_marineris_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_valles_marineris_b/nasa_mars_valles_marineris_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "987a641c9350b5e8d6614cf037361d6eff02f2736aa5d995b6300755841a0272"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "987a641c9350b5e8d6614cf037361d6eff02f2736aa5d995b6300755841a0272"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 20020384,
+      "vertices": 40002,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e398c77128a0e1741c2aeace479f6626472ce756f9efde8d25061b103d67fd83"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1582764,
+      "vertices": 223280,
+      "triangles": 77422,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f91ab5b0e3e53713aaa1a5664f4f2b96954a74be2df4b1975519df33f6a1fd97",
+      "repo_file": "assets/vehicle/nasa_mars_valles_marineris_b/nasa_mars_valles_marineris_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_valles_marineris_b/nasa_mars_valles_marineris_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1582936,
+      "vertices": 223280,
+      "triangles": 77422,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "35ebf9518ec645b43660f1772eb1d00534a407422466043e8c9ae034c5bf9c4d",
+      "repo_file": "assets/vehicle/nasa_mars_valles_marineris_b/nasa_mars_valles_marineris_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_valles_marineris_b/nasa_mars_valles_marineris_b_web.glb"
+    }
+  }
+}

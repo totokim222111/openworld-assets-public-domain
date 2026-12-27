@@ -1,0 +1,38 @@
+# License & Provenance Record
+
+- **Asset ID**: `nasa_fuselage_top`
+- **Asset Name**: NASA Fuselage top (NASA Fuselage top 우주선/탐사선)
+- **Original Author / Creator**: NASA / JPL / Goddard Space Flight Center
+- **Provider / Institution**: NASA 3D Resources
+- **Original Source URL**: https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SOFIA/Fuselage%20top.stl
+- **Original Download URL**: https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/SOFIA/Fuselage%20top.stl
+- **License**: NASA Public Domain (Media Usage Guidelines) (`GREEN` / `public_domain`)
+- **License URL**: https://www.nasa.gov/nasa-brand-center/images-and-media/
+- **Copyright Notice**: 'NASA Fuselage top' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SOFIA/Fuselage%20top.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+- **Verified Date**: 2026-12-27T06:20:23Z
+- **Downloaded Date**: 2026-12-27T06:20:23Z
+- **Original SHA-256 Checksum**: `b9c764db333eef645f8500c0bdea432a7990ebf34c38d505635d6f562c7cec70`
+
+## Usage Rights Matrix
+
+| Right / Obligation | Status |
+| :--- | :--- |
+| Free Download | `allowed` |
+| Commercial Use | `allowed` |
+| Modification & Optimization | `allowed` |
+| YouTube Monetized Video | `allowed` |
+| Commercial Game | `allowed` |
+| Web / WebXR Client Distribution | `allowed` |
+| Original Asset Redistribution | `allowed` |
+| Derived / Optimized Redistribution | `allowed` |
+| AI Training | `allowed` |
+| Attribution Required | `allowed` |
+| ShareAlike Required | `denied` |
+
+## Required Attribution / Credits
+
+> 'NASA Fuselage top' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SOFIA/Fuselage%20top.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.
+
+## Modifications & Optimization History
+
+Normalized (meter-scale preserved); SOURCE 675,084 B (13,500 tris) -> WEB 281,784 B (13,500 tris, meshopt) / VR 295,448 B (13,500 tris, 1 drawcalls) + COLLISION mesh.

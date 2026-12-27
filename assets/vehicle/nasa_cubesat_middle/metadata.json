@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_cubesat_middle",
+  "name": "NASA CubeSat middle",
+  "name_ko": "NASA CubeSat middle 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/CubeSat/CubeSat middle.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/CubeSat/CubeSat middle.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/CubeSat/CubeSat%20middle.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/CubeSat/CubeSat%20middle.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA CubeSat middle' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/CubeSat/CubeSat%20middle.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA CubeSat middle' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/CubeSat/CubeSat%20middle.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 14433,
+    "triangles": 28866,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -1.0196
+      ],
+      "max": [
+        1.1,
+        2.2,
+        1.0196
+      ],
+      "size": [
+        2.2,
+        2.2,
+        2.0392
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,443,384 B (28,866 tris) -> WEB 405,924 B (28,866 tris, meshopt) / VR 363,756 B (28,748 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "49cc4b36935d158efe495194edf67046ef3fec1504b550952334b3e1beeac355",
+  "downloaded_at": "2026-12-27T06:19:39Z",
+  "verified_at": "2026-12-27T06:19:39Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "cubesat_middle"
+  ],
+  "preview_image": "assets/vehicle/nasa_cubesat_middle/preview.png",
+  "turntable_image": "assets/vehicle/nasa_cubesat_middle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10708,
+      "vertices": 400,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eceb1afd39e1438f674ed48d9cb77b96793d5ef0c64857b6325af01cc8ffd347",
+      "repo_file": "assets/vehicle/nasa_cubesat_middle/nasa_cubesat_middle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_middle/nasa_cubesat_middle_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2079524,
+      "vertices": 86598,
+      "triangles": 28866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "87182343a39d50e7a259dad9f8d627f7cc63c3a9853fb4378d1d93aba25de313"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2079524,
+      "vertices": 86598,
+      "triangles": 28866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "87182343a39d50e7a259dad9f8d627f7cc63c3a9853fb4378d1d93aba25de313"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1443384,
+      "vertices": 14433,
+      "triangles": 28866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "49cc4b36935d158efe495194edf67046ef3fec1504b550952334b3e1beeac355"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 363756,
+      "vertices": 66798,
+      "triangles": 28748,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "430255f928ba5eb1e83e1286707c936c04ff41d22f27f6d71413d0571620631d",
+      "repo_file": "assets/vehicle/nasa_cubesat_middle/nasa_cubesat_middle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_middle/nasa_cubesat_middle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 405924,
+      "vertices": 86598,
+      "triangles": 28866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6db4a49c3097314cc63a30913fdb9e5dc62a5663cdb240d4572f266145f740cf",
+      "repo_file": "assets/vehicle/nasa_cubesat_middle/nasa_cubesat_middle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_cubesat_middle/nasa_cubesat_middle_web.glb"
+    }
+  }
+}

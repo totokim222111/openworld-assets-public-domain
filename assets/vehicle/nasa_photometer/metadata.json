@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_photometer",
+  "name": "NASA photometer",
+  "name_ko": "NASA photometer 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Kepler 1-33 scale/photometer.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Kepler 1-33 scale/photometer.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Kepler%201-33%20scale/photometer.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Kepler%201-33%20scale/photometer.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA photometer' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Kepler%201-33%20scale/photometer.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA photometer' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Kepler%201-33%20scale/photometer.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 39304,
+    "triangles": 79999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6384,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.6384,
+        1.2013,
+        1.1
+      ],
+      "size": [
+        1.2768,
+        1.2013,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,095,284 B (79,999 tris) -> WEB 1,475,424 B (76,285 tris, meshopt) / VR 1,475,248 B (76,285 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d1e8f35c098e49b415173accae177e522daec9dadbd374cfbaa1f9fcc8626f9e",
+  "downloaded_at": "2026-12-27T06:11:58Z",
+  "verified_at": "2026-12-27T06:11:58Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "photometer"
+  ],
+  "preview_image": "assets/vehicle/nasa_photometer/preview.png",
+  "turntable_image": "assets/vehicle/nasa_photometer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19764,
+      "vertices": 770,
+      "triangles": 1589,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2ce4130849b827cb3b048f0bf8542c6ce6e2f5af221b5291d2a2ee2b78450b4f",
+      "repo_file": "assets/vehicle/nasa_photometer/nasa_photometer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_photometer/nasa_photometer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760960,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ab29cc284c3cfd3637f0ffd3432876e07eb53fd4808680b17c3fb642e078b548"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760960,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ab29cc284c3cfd3637f0ffd3432876e07eb53fd4808680b17c3fb642e078b548"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 5095284,
+      "vertices": 39304,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d1e8f35c098e49b415173accae177e522daec9dadbd374cfbaa1f9fcc8626f9e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1475248,
+      "vertices": 203120,
+      "triangles": 76285,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1585143a1fd12fb78817851d2e3d70270c2f7413cb31767cac875f92f7d2a989",
+      "repo_file": "assets/vehicle/nasa_photometer/nasa_photometer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_photometer/nasa_photometer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1475424,
+      "vertices": 203120,
+      "triangles": 76285,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a1a5c0f10cd50245c6f5c4520f06ea7172fd4f106d0ad92802daaf09647d3e67",
+      "repo_file": "assets/vehicle/nasa_photometer/nasa_photometer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_photometer/nasa_photometer_web.glb"
+    }
+  }
+}

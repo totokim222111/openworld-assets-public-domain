@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_body",
+  "name": "NASA Body",
+  "name_ko": "NASA Body 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/James Webb Space Telescope/Body.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/James Webb Space Telescope/Body.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/James%20Webb%20Space%20Telescope/Body.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/James%20Webb%20Space%20Telescope/Body.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Body' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/James%20Webb%20Space%20Telescope/Body.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Body' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/James%20Webb%20Space%20Telescope/Body.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 10598,
+    "triangles": 21580,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.234
+      ],
+      "max": [
+        1.1,
+        1.2553,
+        0.234
+      ],
+      "size": [
+        2.2,
+        1.2553,
+        0.468
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,079,084 B (21,580 tris) -> WEB 496,176 B (21,580 tris, meshopt) / VR 505,648 B (21,308 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f7da221920f99aa1ddda860d4764dc7379b9568e5b74dcb6e3eef22e86c29602",
+  "downloaded_at": "2026-12-27T06:19:57Z",
+  "verified_at": "2026-12-27T06:19:57Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "body"
+  ],
+  "preview_image": "assets/vehicle/nasa_body/preview.png",
+  "turntable_image": "assets/vehicle/nasa_body/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10404,
+      "vertices": 342,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1d4c18f6bcbf61e13e7f10ec67214dcf10181a804c0e445d8318e01d26af0844",
+      "repo_file": "assets/vehicle/nasa_body/nasa_body_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_body/nasa_body_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1555304,
+      "vertices": 64740,
+      "triangles": 21580,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c4c5c09c4f5a72c11f4b3a65ce609e83985f503345621b060a90d57854c2c4eb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1555304,
+      "vertices": 64740,
+      "triangles": 21580,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c4c5c09c4f5a72c11f4b3a65ce609e83985f503345621b060a90d57854c2c4eb"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1079084,
+      "vertices": 10598,
+      "triangles": 21580,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f7da221920f99aa1ddda860d4764dc7379b9568e5b74dcb6e3eef22e86c29602"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 505648,
+      "vertices": 63114,
+      "triangles": 21308,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7c646420468cdc554a4f34fbe0621131b0c9f965e1b044426c180f3a95430523",
+      "repo_file": "assets/vehicle/nasa_body/nasa_body_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_body/nasa_body_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 496176,
+      "vertices": 64740,
+      "triangles": 21580,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "54eb7a1821f1da41cbde9a3a563cb42a019ac60f3e257b7a3955e672a106f845",
+      "repo_file": "assets/vehicle/nasa_body/nasa_body_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_body/nasa_body_web.glb"
+    }
+  }
+}

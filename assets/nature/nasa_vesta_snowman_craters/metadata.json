@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_vesta_snowman_craters",
+  "name": "NASA Vesta   Snowman Craters",
+  "name_ko": "NASA Vesta   Snowman Craters 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Vesta - Snowman Craters/Vesta - Snowman Craters.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Vesta - Snowman Craters/Vesta - Snowman Craters.stl).",
+  "category": "nature",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Vesta%20-%20Snowman%20Craters/Vesta%20-%20Snowman%20Craters.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Vesta%20-%20Snowman%20Craters/Vesta%20-%20Snowman%20Craters.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Vesta   Snowman Craters' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Vesta%20-%20Snowman%20Craters/Vesta%20-%20Snowman%20Craters.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Vesta   Snowman Craters' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Vesta%20-%20Snowman%20Craters/Vesta%20-%20Snowman%20Craters.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40001,
+    "triangles": 79998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.2085
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.2085
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.4171
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,000,084 B (79,998 tris) -> WEB 1,617,860 B (77,322 tris, meshopt) / VR 1,617,688 B (77,322 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a8b2a57ce7a813311edc7fd6158e9f11d536fcf6790805cd4d979738451f1561",
+  "downloaded_at": "2026-12-27T05:51:04Z",
+  "verified_at": "2026-12-27T05:51:04Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "vesta_snowman_craters"
+  ],
+  "preview_image": "assets/nature/nasa_vesta_snowman_craters/preview.png",
+  "turntable_image": "assets/nature/nasa_vesta_snowman_craters/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20168,
+      "vertices": 801,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4cc041c9d6bb4be25904833d23dc8aabbcdfc1174b610042f4c839c25d8f99ae",
+      "repo_file": "assets/nature/nasa_vesta_snowman_craters/nasa_vesta_snowman_craters_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_vesta_snowman_craters/nasa_vesta_snowman_craters_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760888,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f46aa23c6c983baae77ce26e52b39e0a7da5649d2df255ce4ee271ac0501b912"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760888,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f46aa23c6c983baae77ce26e52b39e0a7da5649d2df255ce4ee271ac0501b912"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 20000084,
+      "vertices": 40001,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a8b2a57ce7a813311edc7fd6158e9f11d536fcf6790805cd4d979738451f1561"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1617688,
+      "vertices": 216945,
+      "triangles": 77322,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "83ef1cc2c887e4e2b580f5c066e5ab3c2cbf58eb905614e84138877a901d798b",
+      "repo_file": "assets/nature/nasa_vesta_snowman_craters/nasa_vesta_snowman_craters_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_vesta_snowman_craters/nasa_vesta_snowman_craters_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1617860,
+      "vertices": 216945,
+      "triangles": 77322,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "617b5cb5e938db808d548cd660ecc7959c20a1efa4fff8a3943e642d35abe632",
+      "repo_file": "assets/nature/nasa_vesta_snowman_craters/nasa_vesta_snowman_craters_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_vesta_snowman_craters/nasa_vesta_snowman_craters_web.glb"
+    }
+  }
+}

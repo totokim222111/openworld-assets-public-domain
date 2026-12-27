@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_space_launch_system_sls_block_1",
+  "name": "NASA Space Launch System (SLS) Block 1",
+  "name_ko": "NASA Space Launch System (SLS) Block 1 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Space Launch System (SLS) Block 1/Space Launch System (SLS) Block 1.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Space Launch System (SLS) Block 1/Space Launch System (SLS) Block 1.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Space%20Launch%20System%20%28SLS%29%20Block%201/Space%20Launch%20System%20%28SLS%29%20Block%201.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Space%20Launch%20System%20%28SLS%29%20Block%201/Space%20Launch%20System%20%28SLS%29%20Block%201.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Space Launch System (SLS) Block 1' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Space%20Launch%20System%20%28SLS%29%20Block%201/Space%20Launch%20System%20%28SLS%29%20Block%201.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Space Launch System (SLS) Block 1' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Space%20Launch%20System%20%28SLS%29%20Block%201/Space%20Launch%20System%20%28SLS%29%20Block%201.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40115,
+    "triangles": 79999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2507,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.2507,
+        0.2543,
+        1.1
+      ],
+      "size": [
+        0.5014,
+        0.2543,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,721,684 B (79,999 tris) -> WEB 1,652,900 B (79,659 tris, meshopt) / VR 1,652,728 B (79,659 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d3af75412a54f1d15d644cce56e895fe6813452b49dc0558b4b2ddfb484844ac",
+  "downloaded_at": "2026-12-27T05:52:10Z",
+  "verified_at": "2026-12-27T05:52:10Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "space_launch_system_sls_block_1"
+  ],
+  "preview_image": "assets/vehicle/nasa_space_launch_system_sls_block_1/preview.png",
+  "turntable_image": "assets/vehicle/nasa_space_launch_system_sls_block_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21108,
+      "vertices": 879,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1cfb586a3c2b2053acf2ed1014fa1d5ddf0fb4c1ae1a80c9c3deb88cf2922907",
+      "repo_file": "assets/vehicle/nasa_space_launch_system_sls_block_1/nasa_space_launch_system_sls_block_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_launch_system_sls_block_1/nasa_space_launch_system_sls_block_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760964,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bc0adeed3baba2ab7adf88e5b810c2dc7ba3dc86e1104e99c1246e55314ca9d5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760964,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bc0adeed3baba2ab7adf88e5b810c2dc7ba3dc86e1104e99c1246e55314ca9d5"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 13721684,
+      "vertices": 40115,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d3af75412a54f1d15d644cce56e895fe6813452b49dc0558b4b2ddfb484844ac"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1652728,
+      "vertices": 237056,
+      "triangles": 79659,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4bc2e35a7067433bb4e088bed43946d48be5fd448ff702ed0c8e2d1c93d4a886",
+      "repo_file": "assets/vehicle/nasa_space_launch_system_sls_block_1/nasa_space_launch_system_sls_block_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_launch_system_sls_block_1/nasa_space_launch_system_sls_block_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1652900,
+      "vertices": 237056,
+      "triangles": 79659,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cd80569c98e3436dcbc81adbf7b1eaeb14be3a6a7e398031aeb1f1da37ce5a1a",
+      "repo_file": "assets/vehicle/nasa_space_launch_system_sls_block_1/nasa_space_launch_system_sls_block_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_space_launch_system_sls_block_1/nasa_space_launch_system_sls_block_1_web.glb"
+    }
+  }
+}

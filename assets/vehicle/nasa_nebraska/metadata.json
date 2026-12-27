@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_nebraska",
+  "name": "NASA Nebraska",
+  "name_ko": "NASA Nebraska 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Nebraska.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Nebraska.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Nebraska.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Nebraska.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Nebraska' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Nebraska.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Nebraska' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Nebraska.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 67841,
+    "triangles": 135684,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0195
+      ],
+      "max": [
+        1.1,
+        1.0673,
+        0.0195
+      ],
+      "size": [
+        2.2,
+        1.0673,
+        0.039
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,815,784 B (135,684 tris) -> WEB 1,012,920 B (135,382 tris, meshopt) / VR 1,012,736 B (135,382 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f5d6199930eb0e9bdd9edb574b13dd13d5581d1c531e3f391ed0d3f20674684c",
+  "downloaded_at": "2026-12-27T06:07:48Z",
+  "verified_at": "2026-12-27T06:07:48Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "nebraska"
+  ],
+  "preview_image": "assets/vehicle/nasa_nebraska/preview.png",
+  "turntable_image": "assets/vehicle/nasa_nebraska/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 33512,
+      "vertices": 1355,
+      "triangles": 2712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "35873d78c905d594098f41b754518a25d93e0a17c2bdf6e36b4b208b1607f765",
+      "repo_file": "assets/vehicle/nasa_nebraska/nasa_nebraska_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nebraska/nasa_nebraska_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7582256,
+      "vertices": 248186,
+      "triangles": 135382,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aa420be21b80e9250a29e54628c859d88d2b12c2bc7d1c9ddbc8777729a71439"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9770288,
+      "vertices": 407052,
+      "triangles": 135684,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f992ea7313c406d103ba45e8308076d141819c3665d52c2cd6b2828badd00396"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7815784,
+      "vertices": 67841,
+      "triangles": 135684,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f5d6199930eb0e9bdd9edb574b13dd13d5581d1c531e3f391ed0d3f20674684c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1012736,
+      "vertices": 248186,
+      "triangles": 135382,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "59f440c72239c0800b787eb2edb73cc3dff4717b2cd695a8fd08ff9974a8edf7",
+      "repo_file": "assets/vehicle/nasa_nebraska/nasa_nebraska_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nebraska/nasa_nebraska_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1012920,
+      "vertices": 248186,
+      "triangles": 135382,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "953ddf672b73386eb49c055cc88407eda06cea4b5274305172d34f461085c83f",
+      "repo_file": "assets/vehicle/nasa_nebraska/nasa_nebraska_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nebraska/nasa_nebraska_web.glb"
+    }
+  }
+}

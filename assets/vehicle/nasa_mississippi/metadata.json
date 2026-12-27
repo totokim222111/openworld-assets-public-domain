@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mississippi",
+  "name": "NASA Mississippi",
+  "name_ko": "NASA Mississippi 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Mississippi.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Mississippi.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Mississippi.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Mississippi.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mississippi' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Mississippi.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mississippi' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Mississippi.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 87631,
+    "triangles": 175262,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6323,
+        0,
+        -0.0188
+      ],
+      "max": [
+        0.6323,
+        2.2,
+        0.0188
+      ],
+      "size": [
+        1.2646,
+        2.2,
+        0.0376
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,281,584 B (175,262 tris) -> WEB 1,266,020 B (175,198 tris, meshopt) / VR 1,265,840 B (175,198 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ad1c12cc5a83362dd773fb8c9223fd9593cfef979c501806fe74ab85a185735e",
+  "downloaded_at": "2026-12-27T06:02:50Z",
+  "verified_at": "2026-12-27T06:02:50Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mississippi"
+  ],
+  "preview_image": "assets/vehicle/nasa_mississippi/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mississippi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 43024,
+      "vertices": 1752,
+      "triangles": 3504,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1f4e4452ed658cdc4fa377e7a0d99a184606f18d0067758d76202f88ffb68128",
+      "repo_file": "assets/vehicle/nasa_mississippi/nasa_mississippi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mississippi/nasa_mississippi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9836428,
+      "vertices": 322202,
+      "triangles": 175198,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "24d6a88879817b00d8bedd06d51ab1d099fe291d65eca1a9a1e5616cbf56f863"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12619904,
+      "vertices": 525786,
+      "triangles": 175262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0d5ec63a5755c00f21232cfe5f41729ccc4a3a2de64bd6b456ed097a9ce62027"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10281584,
+      "vertices": 87631,
+      "triangles": 175262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ad1c12cc5a83362dd773fb8c9223fd9593cfef979c501806fe74ab85a185735e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1265840,
+      "vertices": 322202,
+      "triangles": 175198,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d43ca0ebd01e6f7c13cf8fe657b5e4a72e03ab5251f6da3c59150b750dfccd9d",
+      "repo_file": "assets/vehicle/nasa_mississippi/nasa_mississippi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mississippi/nasa_mississippi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1266020,
+      "vertices": 322202,
+      "triangles": 175198,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3725124b05df00cdd1e0dd8ba6ce9d89ebcf3442a868bc62e2d27ced6f510019",
+      "repo_file": "assets/vehicle/nasa_mississippi/nasa_mississippi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mississippi/nasa_mississippi_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_nose_section",
+  "name": "NASA Nose section",
+  "name_ko": "NASA Nose section 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/SOFIA/Nose section.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/SOFIA/Nose section.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SOFIA/Nose%20section.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/SOFIA/Nose%20section.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Nose section' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SOFIA/Nose%20section.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Nose section' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SOFIA/Nose%20section.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 19524,
+    "triangles": 39494,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.341
+      ],
+      "max": [
+        1.1,
+        0.9251,
+        0.341
+      ],
+      "size": [
+        2.2,
+        0.9251,
+        0.682
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,974,784 B (39,494 tris) -> WEB 608,468 B (39,494 tris, meshopt) / VR 431,096 B (34,652 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6acea9041dd3065ebfd4542f2beb11359e256a885ca6ac74e72fe91f65ba3bfa",
+  "downloaded_at": "2026-12-27T06:19:16Z",
+  "verified_at": "2026-12-27T06:19:16Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "nose_section"
+  ],
+  "preview_image": "assets/vehicle/nasa_nose_section/preview.png",
+  "turntable_image": "assets/vehicle/nasa_nose_section/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10840,
+      "vertices": 400,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "81844df2f942592bfd8bc04af185d9a09010c0773144b30d96a04e6083e75dfe",
+      "repo_file": "assets/vehicle/nasa_nose_section/nasa_nose_section_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nose_section/nasa_nose_section_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2844876,
+      "vertices": 118482,
+      "triangles": 39494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad123a11a5a4470964a809442c28f6d63dd0e70554d6bb79b4dcc2cbd9c5339f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2844876,
+      "vertices": 118482,
+      "triangles": 39494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad123a11a5a4470964a809442c28f6d63dd0e70554d6bb79b4dcc2cbd9c5339f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1974784,
+      "vertices": 19524,
+      "triangles": 39494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6acea9041dd3065ebfd4542f2beb11359e256a885ca6ac74e72fe91f65ba3bfa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 431096,
+      "vertices": 72591,
+      "triangles": 34652,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bce86140c5e7137a05c99fa2611e6fedac7f7b3be191f22a242e5a28a88f32e0",
+      "repo_file": "assets/vehicle/nasa_nose_section/nasa_nose_section_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nose_section/nasa_nose_section_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 608468,
+      "vertices": 118482,
+      "triangles": 39494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6af501567480389fb7fd94e4384eee420c711503303d2e918c941f26aaaeeb71",
+      "repo_file": "assets/vehicle/nasa_nose_section/nasa_nose_section_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nose_section/nasa_nose_section_web.glb"
+    }
+  }
+}

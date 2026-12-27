@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_telescope_cavity_open",
+  "name": "NASA Telescope cavity open",
+  "name_ko": "NASA Telescope cavity open 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/SOFIA/Telescope cavity open.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/SOFIA/Telescope cavity open.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SOFIA/Telescope%20cavity%20open.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/SOFIA/Telescope%20cavity%20open.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Telescope cavity open' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SOFIA/Telescope%20cavity%20open.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Telescope cavity open' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SOFIA/Telescope%20cavity%20open.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 14236,
+    "triangles": 29286,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.96
+      ],
+      "max": [
+        1.1,
+        1.3733,
+        0.96
+      ],
+      "size": [
+        2.2,
+        1.3733,
+        1.9199
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,464,384 B (29,286 tris) -> WEB 591,228 B (29,286 tris, meshopt) / VR 580,572 B (28,728 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "866952249a8e73c402f986b66135079a8ae90d13fc05372a1a83df6facd1885e",
+  "downloaded_at": "2026-12-27T06:19:37Z",
+  "verified_at": "2026-12-27T06:19:37Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "telescope_cavity_open"
+  ],
+  "preview_image": "assets/vehicle/nasa_telescope_cavity_open/preview.png",
+  "turntable_image": "assets/vehicle/nasa_telescope_cavity_open/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10332,
+      "vertices": 346,
+      "triangles": 792,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ae7040f7e2a0ee75ddc5a8f2047bd4447c6b296acbcf6392e7d9b9d3d6b5d47b",
+      "repo_file": "assets/vehicle/nasa_telescope_cavity_open/nasa_telescope_cavity_open_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_telescope_cavity_open/nasa_telescope_cavity_open_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2110064,
+      "vertices": 87858,
+      "triangles": 29286,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9ed7184124d599836521a265e757187a4e8b1b5c76232e778eac40452eb4363b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2110064,
+      "vertices": 87858,
+      "triangles": 29286,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9ed7184124d599836521a265e757187a4e8b1b5c76232e778eac40452eb4363b"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1464384,
+      "vertices": 14236,
+      "triangles": 29286,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "866952249a8e73c402f986b66135079a8ae90d13fc05372a1a83df6facd1885e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 580572,
+      "vertices": 80013,
+      "triangles": 28728,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "65b1c8c1955be35e2aa320466d1a4834fec6692e028c7e09aca9cd0cbae4a648",
+      "repo_file": "assets/vehicle/nasa_telescope_cavity_open/nasa_telescope_cavity_open_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_telescope_cavity_open/nasa_telescope_cavity_open_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 591228,
+      "vertices": 87858,
+      "triangles": 29286,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "26000ba29b6779d6d51d5f13559b0b1bf8248cd2b07f9661a5ac1f3f61b3b3de",
+      "repo_file": "assets/vehicle/nasa_telescope_cavity_open/nasa_telescope_cavity_open_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_telescope_cavity_open/nasa_telescope_cavity_open_web.glb"
+    }
+  }
+}

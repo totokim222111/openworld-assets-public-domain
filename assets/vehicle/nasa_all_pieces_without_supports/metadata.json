@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_all_pieces_without_supports",
+  "name": "NASA All pieces (without supports)",
+  "name_ko": "NASA All pieces (without supports) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/James Webb Space Telescope/All pieces (without supports).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/James Webb Space Telescope/All pieces (without supports).stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/James%20Webb%20Space%20Telescope/All%20pieces%20%28without%20supports%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/James%20Webb%20Space%20Telescope/All%20pieces%20%28without%20supports%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA All pieces (without supports)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/James%20Webb%20Space%20Telescope/All%20pieces%20%28without%20supports%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA All pieces (without supports)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/James%20Webb%20Space%20Telescope/All%20pieces%20%28without%20supports%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 13708,
+    "triangles": 28096,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.6288
+      ],
+      "max": [
+        1.1,
+        1.3377,
+        0.6288
+      ],
+      "size": [
+        2.2,
+        1.3377,
+        1.2576
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,404,884 B (28,096 tris) -> WEB 640,316 B (28,096 tris, meshopt) / VR 630,444 B (27,732 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6326c7db217d750f3a33395797fa9c16b6e090f589e56cf3928b32852859e1c4",
+  "downloaded_at": "2026-12-27T06:19:41Z",
+  "verified_at": "2026-12-27T06:19:41Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "all_pieces_without_supports"
+  ],
+  "preview_image": "assets/vehicle/nasa_all_pieces_without_supports/preview.png",
+  "turntable_image": "assets/vehicle/nasa_all_pieces_without_supports/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10312,
+      "vertices": 335,
+      "triangles": 784,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "528bb597f1fe73a19f0326238ad7d316d8992dde849945bed65296724efa4885",
+      "repo_file": "assets/vehicle/nasa_all_pieces_without_supports/nasa_all_pieces_without_supports_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_all_pieces_without_supports/nasa_all_pieces_without_supports_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2024548,
+      "vertices": 84288,
+      "triangles": 28096,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a9dcf6e91671a104dbca916d6f156a93ff338e8cdc20d8387f25139d0ac7e963"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2024548,
+      "vertices": 84288,
+      "triangles": 28096,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a9dcf6e91671a104dbca916d6f156a93ff338e8cdc20d8387f25139d0ac7e963"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1404884,
+      "vertices": 13708,
+      "triangles": 28096,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6326c7db217d750f3a33395797fa9c16b6e090f589e56cf3928b32852859e1c4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 630444,
+      "vertices": 79121,
+      "triangles": 27732,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "390d9d00ad7951f8e4e747306ba0b64d38de55830be7e358d3165c0f730d0a77",
+      "repo_file": "assets/vehicle/nasa_all_pieces_without_supports/nasa_all_pieces_without_supports_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_all_pieces_without_supports/nasa_all_pieces_without_supports_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 640316,
+      "vertices": 84288,
+      "triangles": 28096,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dff2c32a63b1aad25a18bbb8213bd9c57108ea85898a688b40e7591c7adab4a4",
+      "repo_file": "assets/vehicle/nasa_all_pieces_without_supports/nasa_all_pieces_without_supports_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_all_pieces_without_supports/nasa_all_pieces_without_supports_web.glb"
+    }
+  }
+}

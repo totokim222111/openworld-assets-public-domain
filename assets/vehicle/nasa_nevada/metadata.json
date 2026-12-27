@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_nevada",
+  "name": "NASA Nevada",
+  "name_ko": "NASA Nevada 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Nevada.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Nevada.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Nevada.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Nevada.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Nevada' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Nevada.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Nevada' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Nevada.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 91971,
+    "triangles": 183948,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7368,
+        0,
+        -0.0183
+      ],
+      "max": [
+        0.7368,
+        2.2,
+        0.0183
+      ],
+      "size": [
+        1.4736,
+        2.2,
+        0.0367
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,528,684 B (183,948 tris) -> WEB 1,313,752 B (183,836 tris, meshopt) / VR 1,313,572 B (183,836 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1095b2f6a9f3ea0445b2e6051ecb89aaebfe0acada3c32c7465c4bc16c931fac",
+  "downloaded_at": "2026-12-27T06:00:44Z",
+  "verified_at": "2026-12-27T06:00:44Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "nevada"
+  ],
+  "preview_image": "assets/vehicle/nasa_nevada/preview.png",
+  "turntable_image": "assets/vehicle/nasa_nevada/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 45076,
+      "vertices": 1836,
+      "triangles": 3678,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4a6dc8a1889cb8ad729df0677836911a6665387ae473a46af5b8828dbf3aefad",
+      "repo_file": "assets/vehicle/nasa_nevada/nasa_nevada_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nevada/nasa_nevada_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10299148,
+      "vertices": 337163,
+      "triangles": 183836,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2de22a7f7c8e52a31bcf836956fdfb3cd4155dd900a8607db0a86dd01e35b53b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13245296,
+      "vertices": 551844,
+      "triangles": 183948,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "92109539114043211ec6533a51222e3b41816b5c0ad1c5a661cd9b142f7f121b"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10528684,
+      "vertices": 91971,
+      "triangles": 183948,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1095b2f6a9f3ea0445b2e6051ecb89aaebfe0acada3c32c7465c4bc16c931fac"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1313572,
+      "vertices": 337163,
+      "triangles": 183836,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "af92e2121bd4f9638b19a7486a7b26e3125bc8a76154f0781f463364e3367c80",
+      "repo_file": "assets/vehicle/nasa_nevada/nasa_nevada_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nevada/nasa_nevada_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1313752,
+      "vertices": 337163,
+      "triangles": 183836,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2d2cbe9146f6fdbcec7e1dcf71aded646bea023f2673d23233445c65a81602a0",
+      "repo_file": "assets/vehicle/nasa_nevada/nasa_nevada_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nevada/nasa_nevada_web.glb"
+    }
+  }
+}

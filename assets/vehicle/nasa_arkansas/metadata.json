@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_arkansas",
+  "name": "NASA Arkansas",
+  "name_ko": "NASA Arkansas 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Arkansas.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Arkansas.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Arkansas.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Arkansas.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Arkansas' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Arkansas.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Arkansas' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Arkansas.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 93059,
+    "triangles": 186124,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0187
+      ],
+      "max": [
+        1.1,
+        1.9304,
+        0.0187
+      ],
+      "size": [
+        2.2,
+        1.9304,
+        0.0375
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,777,284 B (186,124 tris) -> WEB 1,361,556 B (186,076 tris, meshopt) / VR 1,361,380 B (186,076 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7393be6d0c61838748570b209f30f4dbbb474a38b556b87b376db302576243f4",
+  "downloaded_at": "2026-12-27T05:57:10Z",
+  "verified_at": "2026-12-27T05:57:10Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "arkansas"
+  ],
+  "preview_image": "assets/vehicle/nasa_arkansas/preview.png",
+  "turntable_image": "assets/vehicle/nasa_arkansas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 45608,
+      "vertices": 1858,
+      "triangles": 3722,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a3f1bd3d212f49a0f9efc81249ce3534a614f88646a72f857e04b62a8584e70",
+      "repo_file": "assets/vehicle/nasa_arkansas/nasa_arkansas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_arkansas/nasa_arkansas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10505884,
+      "vertices": 344657,
+      "triangles": 186076,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "429fac34dd123740340f514989bff701da15cba438712ec68c64d40cdb7255fc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13401968,
+      "vertices": 558372,
+      "triangles": 186124,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a1f1be022f3c176f520bdabf7658f92d0afa1561633bea6736f9709965ccff59"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10777284,
+      "vertices": 93059,
+      "triangles": 186124,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7393be6d0c61838748570b209f30f4dbbb474a38b556b87b376db302576243f4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1361380,
+      "vertices": 344657,
+      "triangles": 186076,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "427d4c46efce0ec31ceeebb50d1ac797487ae35134d72f0a691d3e4c528a04e0",
+      "repo_file": "assets/vehicle/nasa_arkansas/nasa_arkansas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_arkansas/nasa_arkansas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1361556,
+      "vertices": 344657,
+      "triangles": 186076,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "99fffe702d5e833685edd315516ea4262fae0c29d794a355fe8a830adcf4ae61",
+      "repo_file": "assets/vehicle/nasa_arkansas/nasa_arkansas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_arkansas/nasa_arkansas_web.glb"
+    }
+  }
+}

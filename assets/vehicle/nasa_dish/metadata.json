@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_dish",
+  "name": "NASA Dish",
+  "name_ko": "NASA Dish 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/James Webb Space Telescope/Dish.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/James Webb Space Telescope/Dish.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/James%20Webb%20Space%20Telescope/Dish.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/James%20Webb%20Space%20Telescope/Dish.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Dish' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/James%20Webb%20Space%20Telescope/Dish.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Dish' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/James%20Webb%20Space%20Telescope/Dish.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 2819,
+    "triangles": 5866,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9684,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.9684,
+        1.4293,
+        1.1
+      ],
+      "size": [
+        1.9368,
+        1.4293,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 293,384 B (5,866 tris) -> WEB 131,080 B (5,866 tris, meshopt) / VR 137,112 B (5,866 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3c04140b14c1deb3342af7d1e32d2cdb39d875421a4fc43dc641c46287dc2f40",
+  "downloaded_at": "2026-12-27T06:21:04Z",
+  "verified_at": "2026-12-27T06:21:04Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "dish"
+  ],
+  "preview_image": "assets/vehicle/nasa_dish/preview.png",
+  "turntable_image": "assets/vehicle/nasa_dish/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10792,
+      "vertices": 376,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f56e296fe315153e5c985d72c526a65648183bdbf27647df1c951358e05801a1",
+      "repo_file": "assets/vehicle/nasa_dish/nasa_dish_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dish/nasa_dish_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 423892,
+      "vertices": 17598,
+      "triangles": 5866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0434b4d8e59c60b19ad9704ca9927f2baa2b576c1f2f89a2b5ff7215bb8d4fe5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 423892,
+      "vertices": 17598,
+      "triangles": 5866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0434b4d8e59c60b19ad9704ca9927f2baa2b576c1f2f89a2b5ff7215bb8d4fe5"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 293384,
+      "vertices": 2819,
+      "triangles": 5866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3c04140b14c1deb3342af7d1e32d2cdb39d875421a4fc43dc641c46287dc2f40"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 137112,
+      "vertices": 17598,
+      "triangles": 5866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a6fb19d906400f259c81f66fbc4945e8ceca7e9e222d51d21466d7b305cdc0f2",
+      "repo_file": "assets/vehicle/nasa_dish/nasa_dish_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dish/nasa_dish_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 131080,
+      "vertices": 17598,
+      "triangles": 5866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e462d745c7e21b96c7307d0200586f4921f319262429540e433de916e47e070f",
+      "repo_file": "assets/vehicle/nasa_dish/nasa_dish_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_dish/nasa_dish_web.glb"
+    }
+  }
+}

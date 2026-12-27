@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mars_2020_sample_tube",
+  "name": "NASA Mars 2020 sample tube",
+  "name_ko": "NASA Mars 2020 sample tube 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Mars 2020 sample tube/Mars 2020 sample tube.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Mars 2020 sample tube/Mars 2020 sample tube.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%202020%20sample%20tube/Mars%202020%20sample%20tube.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Mars%202020%20sample%20tube/Mars%202020%20sample%20tube.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars 2020 sample tube' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%202020%20sample%20tube/Mars%202020%20sample%20tube.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars 2020 sample tube' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%202020%20sample%20tube/Mars%202020%20sample%20tube.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 21210,
+    "triangles": 42416,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1779,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.1779,
+        0.3803,
+        1.1
+      ],
+      "size": [
+        0.3557,
+        0.3803,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,120,884 B (42,416 tris) -> WEB 748,536 B (42,416 tris, meshopt) / VR 763,900 B (41,590 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9f0f9dabbad8a8baf8d8ed2919c505d7b878bdd31b57424d0c93f07c53928aa8",
+  "downloaded_at": "2026-12-27T05:53:30Z",
+  "verified_at": "2026-12-27T05:53:30Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_2020_sample_tube"
+  ],
+  "preview_image": "assets/vehicle/nasa_mars_2020_sample_tube/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mars_2020_sample_tube/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11388,
+      "vertices": 426,
+      "triangles": 848,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb1e1bb44b0fca4198d35f08861c45014dd0646fff7c6ea562892e20b8853584",
+      "repo_file": "assets/vehicle/nasa_mars_2020_sample_tube/nasa_mars_2020_sample_tube_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_sample_tube/nasa_mars_2020_sample_tube_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3055188,
+      "vertices": 127248,
+      "triangles": 42416,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4dd58278ce42765cdcf0d1eee787350f857cee9011180e4e9f1fa1f770c006e0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3055188,
+      "vertices": 127248,
+      "triangles": 42416,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4dd58278ce42765cdcf0d1eee787350f857cee9011180e4e9f1fa1f770c006e0"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2120884,
+      "vertices": 21210,
+      "triangles": 42416,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9f0f9dabbad8a8baf8d8ed2919c505d7b878bdd31b57424d0c93f07c53928aa8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 763900,
+      "vertices": 118498,
+      "triangles": 41590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7b691eb2aecc94375dd85f18dd9d63e6c676c95516b6beb929845e22d0d80fce",
+      "repo_file": "assets/vehicle/nasa_mars_2020_sample_tube/nasa_mars_2020_sample_tube_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_sample_tube/nasa_mars_2020_sample_tube_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 748536,
+      "vertices": 127248,
+      "triangles": 42416,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5e55b5460e34f56703951b8d7df33d6d9bbb48a464ccaa7d58da0d0e325b18f1",
+      "repo_file": "assets/vehicle/nasa_mars_2020_sample_tube/nasa_mars_2020_sample_tube_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_2020_sample_tube/nasa_mars_2020_sample_tube_web.glb"
+    }
+  }
+}

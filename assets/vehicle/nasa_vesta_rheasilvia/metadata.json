@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_vesta_rheasilvia",
+  "name": "NASA Vesta   Rheasilvia",
+  "name_ko": "NASA Vesta   Rheasilvia 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Vesta - Rheasilvia/Vesta - Rheasilvia.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Vesta - Rheasilvia/Vesta - Rheasilvia.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Vesta%20-%20Rheasilvia/Vesta%20-%20Rheasilvia.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Vesta%20-%20Rheasilvia/Vesta%20-%20Rheasilvia.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Vesta   Rheasilvia' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Vesta%20-%20Rheasilvia/Vesta%20-%20Rheasilvia.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Vesta   Rheasilvia' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Vesta%20-%20Rheasilvia/Vesta%20-%20Rheasilvia.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40001,
+    "triangles": 79998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.2464
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.2464
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.4927
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,999,984 B (79,998 tris) -> WEB 1,751,624 B (77,498 tris, meshopt) / VR 1,751,456 B (77,498 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "79e38ab4a9a587174d24448227760e9ec76dc72c24c3d21d421c461a1033575f",
+  "downloaded_at": "2026-12-27T05:51:19Z",
+  "verified_at": "2026-12-27T05:51:19Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "vesta_rheasilvia"
+  ],
+  "preview_image": "assets/vehicle/nasa_vesta_rheasilvia/preview.png",
+  "turntable_image": "assets/vehicle/nasa_vesta_rheasilvia/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20168,
+      "vertices": 801,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0e54f990aaa43d85e8c7f8b385eaedff6a80ca7348fee3840c52dad122446b15",
+      "repo_file": "assets/vehicle/nasa_vesta_rheasilvia/nasa_vesta_rheasilvia_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vesta_rheasilvia/nasa_vesta_rheasilvia_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760888,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7b4c7d32952ff0db458828f4c2c085f5c2bd596ef4e7533b7fd8b1f9243f1cc2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760888,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7b4c7d32952ff0db458828f4c2c085f5c2bd596ef4e7533b7fd8b1f9243f1cc2"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 19999984,
+      "vertices": 40001,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "79e38ab4a9a587174d24448227760e9ec76dc72c24c3d21d421c461a1033575f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1751456,
+      "vertices": 222101,
+      "triangles": 77498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "baead1c9f7535a34604269fd2229f624ccaea6e8a440a8b6f8faadf925b0ece6",
+      "repo_file": "assets/vehicle/nasa_vesta_rheasilvia/nasa_vesta_rheasilvia_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vesta_rheasilvia/nasa_vesta_rheasilvia_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1751624,
+      "vertices": 222101,
+      "triangles": 77498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "eecef17677e8a1ad3dab1ffba6465be1d51e635ae65b1937dfe8e29a7f80007d",
+      "repo_file": "assets/vehicle/nasa_vesta_rheasilvia/nasa_vesta_rheasilvia_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vesta_rheasilvia/nasa_vesta_rheasilvia_web.glb"
+    }
+  }
+}

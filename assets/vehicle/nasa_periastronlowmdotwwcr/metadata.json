@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_periastronlowmdotwwcr",
+  "name": "NASA PeriastronLowMdotWWCR",
+  "name_ko": "NASA PeriastronLowMdotWWCR 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/PeriastronLowMdotWWCR.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/PeriastronLowMdotWWCR.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/PeriastronLowMdotWWCR.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/PeriastronLowMdotWWCR.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA PeriastronLowMdotWWCR' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/PeriastronLowMdotWWCR.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA PeriastronLowMdotWWCR' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/PeriastronLowMdotWWCR.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 28013,
+    "triangles": 58668,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.5471
+      ],
+      "max": [
+        1.1,
+        0.4566,
+        0.5471
+      ],
+      "size": [
+        2.2,
+        0.4566,
+        1.0942
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,933,484 B (58,668 tris) -> WEB 1,245,944 B (55,075 tris, meshopt) / VR 1,245,772 B (55,075 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "010a011b9d03b391916109e7e345a8a7b558043742888bcc609a35bc5b9bb476",
+  "downloaded_at": "2026-12-27T06:12:24Z",
+  "verified_at": "2026-12-27T06:12:24Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "periastronlowmdotwwcr"
+  ],
+  "preview_image": "assets/vehicle/nasa_periastronlowmdotwwcr/preview.png",
+  "turntable_image": "assets/vehicle/nasa_periastronlowmdotwwcr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13640,
+      "vertices": 424,
+      "triangles": 1171,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "59d8684226fde27183b898351269c7ce85c3bf356bae8ca20fc04a2ea652c597",
+      "repo_file": "assets/vehicle/nasa_periastronlowmdotwwcr/nasa_periastronlowmdotwwcr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_periastronlowmdotwwcr/nasa_periastronlowmdotwwcr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4225664,
+      "vertices": 176004,
+      "triangles": 58668,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88aaf9f7cd626cdd2ba3b83bdfae2ff368d12ca71b7f9eceb02fceb9e32a5283"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4225664,
+      "vertices": 176004,
+      "triangles": 58668,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88aaf9f7cd626cdd2ba3b83bdfae2ff368d12ca71b7f9eceb02fceb9e32a5283"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2933484,
+      "vertices": 28013,
+      "triangles": 58668,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "010a011b9d03b391916109e7e345a8a7b558043742888bcc609a35bc5b9bb476"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1245772,
+      "vertices": 155167,
+      "triangles": 55075,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "18b797e68b14a864d13bc249024c8528e5f8d26f333d2c6f792591241ae334ae",
+      "repo_file": "assets/vehicle/nasa_periastronlowmdotwwcr/nasa_periastronlowmdotwwcr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_periastronlowmdotwwcr/nasa_periastronlowmdotwwcr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1245944,
+      "vertices": 155167,
+      "triangles": 55075,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c2af8a20fdcfed57c4fab0e11dffee63661cf0cd1b8e0040b0a80946d29d2598",
+      "repo_file": "assets/vehicle/nasa_periastronlowmdotwwcr/nasa_periastronlowmdotwwcr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_periastronlowmdotwwcr/nasa_periastronlowmdotwwcr_web.glb"
+    }
+  }
+}

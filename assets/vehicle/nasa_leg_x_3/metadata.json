@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_leg_x_3",
+  "name": "NASA Leg x 3",
+  "name_ko": "NASA Leg x 3 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Viking Lander/Leg x 3.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Viking Lander/Leg x 3.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Viking%20Lander/Leg%20x%203.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Viking%20Lander/Leg%20x%203.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Leg x 3' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Viking%20Lander/Leg%20x%203.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Leg x 3' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Viking%20Lander/Leg%20x%203.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 2611,
+    "triangles": 5214,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5245,
+        0,
+        -0.5705
+      ],
+      "max": [
+        0.5245,
+        2.2,
+        0.5705
+      ],
+      "size": [
+        1.0489,
+        2.2,
+        1.141
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 260,784 B (5,214 tris) -> WEB 102,804 B (5,214 tris, meshopt) / VR 108,180 B (5,214 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "16a25c37736604edbbb1b090bdfb01b536478647cc6f88b9acee858586dfe470",
+  "downloaded_at": "2026-12-27T06:21:08Z",
+  "verified_at": "2026-12-27T06:21:08Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "leg_x_3"
+  ],
+  "preview_image": "assets/vehicle/nasa_leg_x_3/preview.png",
+  "turntable_image": "assets/vehicle/nasa_leg_x_3/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10692,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0f9251cadbe4a11c0efd0b5c1b1c4d2acdb8f4e6afc875904ead6d74a717fc8b",
+      "repo_file": "assets/vehicle/nasa_leg_x_3/nasa_leg_x_3_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_leg_x_3/nasa_leg_x_3_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 376540,
+      "vertices": 15642,
+      "triangles": 5214,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ee255a334344f2d472e02fd5738dc271567adb2c85514538b9f4212afe9e630e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 376540,
+      "vertices": 15642,
+      "triangles": 5214,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ee255a334344f2d472e02fd5738dc271567adb2c85514538b9f4212afe9e630e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 260784,
+      "vertices": 2611,
+      "triangles": 5214,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "16a25c37736604edbbb1b090bdfb01b536478647cc6f88b9acee858586dfe470"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 108180,
+      "vertices": 15642,
+      "triangles": 5214,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cd47ebf04ad027bca409907b0395fa22a5960fd3633e3ba51aaf51c29169bd2e",
+      "repo_file": "assets/vehicle/nasa_leg_x_3/nasa_leg_x_3_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_leg_x_3/nasa_leg_x_3_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 102804,
+      "vertices": 15642,
+      "triangles": 5214,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7297c96d80cc180cf0361f1076d4ced22d6794cd67be9b4d98315348d46d92d5",
+      "repo_file": "assets/vehicle/nasa_leg_x_3/nasa_leg_x_3_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_leg_x_3/nasa_leg_x_3_web.glb"
+    }
+  }
+}

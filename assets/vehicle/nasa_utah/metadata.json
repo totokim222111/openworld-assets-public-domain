@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_utah",
+  "name": "NASA Utah",
+  "name_ko": "NASA Utah 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Utah.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Utah.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Utah.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Utah.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Utah' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Utah.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Utah' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Utah.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 91170,
+    "triangles": 182348,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8508,
+        0,
+        -0.0183
+      ],
+      "max": [
+        0.8508,
+        2.2,
+        0.0183
+      ],
+      "size": [
+        1.7017,
+        2.2,
+        0.0367
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,527,084 B (182,348 tris) -> WEB 1,320,772 B (182,308 tris, meshopt) / VR 1,320,588 B (182,308 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "956b64ff8aa704f8894eb335b28219ae0b40d710e86ef860c00133ec9127e815",
+  "downloaded_at": "2026-12-27T06:00:59Z",
+  "verified_at": "2026-12-27T06:00:59Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "utah"
+  ],
+  "preview_image": "assets/vehicle/nasa_utah/preview.png",
+  "turntable_image": "assets/vehicle/nasa_utah/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44680,
+      "vertices": 1819,
+      "triangles": 3646,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e8a3d7e2c2bcfa43d86ac6899a880a25959af462307dcab37edb94b877e5987b",
+      "repo_file": "assets/vehicle/nasa_utah/nasa_utah_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_utah/nasa_utah_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10276088,
+      "vertices": 336966,
+      "triangles": 182308,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6385f40dafbb70b9792ab16f525d16dcbee729a0210fac811e0e2591939e069b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13130096,
+      "vertices": 547044,
+      "triangles": 182348,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4462102f1947260ee3b05ff19d091276eb458edb57b3f9eef56d8ab921b4c2e2"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10527084,
+      "vertices": 91170,
+      "triangles": 182348,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "956b64ff8aa704f8894eb335b28219ae0b40d710e86ef860c00133ec9127e815"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1320588,
+      "vertices": 336966,
+      "triangles": 182308,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9b6493f7bfc24e840533a364cfa370d38eca231f73252e4a58363a4c3abd0aac",
+      "repo_file": "assets/vehicle/nasa_utah/nasa_utah_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_utah/nasa_utah_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1320772,
+      "vertices": 336966,
+      "triangles": 182308,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "410c00f6c90ad462cbd82b8b7eb1c81c95c95e8c813aa55c9f9c92eab7218ef3",
+      "repo_file": "assets/vehicle/nasa_utah/nasa_utah_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_utah/nasa_utah_web.glb"
+    }
+  }
+}

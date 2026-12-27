@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_vesta_numisia",
+  "name": "NASA Vesta   Numisia",
+  "name_ko": "NASA Vesta   Numisia 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Vesta - Numisia/Vesta - Numisia.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Vesta - Numisia/Vesta - Numisia.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Vesta%20-%20Numisia/Vesta%20-%20Numisia.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Vesta%20-%20Numisia/Vesta%20-%20Numisia.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Vesta   Numisia' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Vesta%20-%20Numisia/Vesta%20-%20Numisia.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Vesta   Numisia' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Vesta%20-%20Numisia/Vesta%20-%20Numisia.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 51847,
+    "triangles": 105474,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.2737
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.2737
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.5474
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 24,514,584 B (105,474 tris) -> WEB 395,248 B (57,922 tris, meshopt) / VR 393,028 B (57,912 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4b57a207562f8931a934cc651c57f5f31b8e927ff0da4bdb5b4ec4e82d3ded9b",
+  "downloaded_at": "2026-12-27T05:49:35Z",
+  "verified_at": "2026-12-27T05:49:35Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "vesta_numisia"
+  ],
+  "preview_image": "assets/vehicle/nasa_vesta_numisia/preview.png",
+  "turntable_image": "assets/vehicle/nasa_vesta_numisia/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20576,
+      "vertices": 587,
+      "triangles": 2094,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cecd6fae63adde9b893413002bb08b3f3cd1bc80ad64233e48328ec58e5d7931",
+      "repo_file": "assets/vehicle/nasa_vesta_numisia/nasa_vesta_numisia_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vesta_numisia/nasa_vesta_numisia_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7595160,
+      "vertices": 316422,
+      "triangles": 105474,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "320cda31e3bafb6469f57d1318815fb9ac4718ef331c9b896eb4d12b2718aa89"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7595160,
+      "vertices": 316422,
+      "triangles": 105474,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "320cda31e3bafb6469f57d1318815fb9ac4718ef331c9b896eb4d12b2718aa89"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 24514584,
+      "vertices": 51847,
+      "triangles": 105474,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4b57a207562f8931a934cc651c57f5f31b8e927ff0da4bdb5b4ec4e82d3ded9b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 393028,
+      "vertices": 72418,
+      "triangles": 57912,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2c04dc7800d7539743a7c7a8d9b54c33579a5dc64fd90da01c53bb2324d8f32e",
+      "repo_file": "assets/vehicle/nasa_vesta_numisia/nasa_vesta_numisia_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vesta_numisia/nasa_vesta_numisia_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 395248,
+      "vertices": 72434,
+      "triangles": 57922,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a3fda488450f851fa3bcfdc5818c781101b307a1749b10cc18df708512c08cea",
+      "repo_file": "assets/vehicle/nasa_vesta_numisia/nasa_vesta_numisia_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vesta_numisia/nasa_vesta_numisia_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_grs_tank",
+  "name": "NASA GRS tank",
+  "name_ko": "NASA GRS tank 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Laser Interferometer Space Antenna (LISA)/GRS tank.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Laser Interferometer Space Antenna (LISA)/GRS tank.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/GRS%20tank.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/GRS%20tank.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA GRS tank' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/GRS%20tank.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA GRS tank' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/GRS%20tank.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 2809,
+    "triangles": 5614,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6051,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.6051,
+        1.0636,
+        1.1
+      ],
+      "size": [
+        1.2102,
+        1.0636,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 280,784 B (5,614 tris) -> WEB 99,592 B (5,614 tris, meshopt) / VR 105,364 B (5,614 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7abade79026fea774252927d3f8ddc9f3d658c0f82dc6d89314a8f5d14b5c155",
+  "downloaded_at": "2026-12-27T06:21:05Z",
+  "verified_at": "2026-12-27T06:21:05Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "grs_tank"
+  ],
+  "preview_image": "assets/vehicle/nasa_grs_tank/preview.png",
+  "turntable_image": "assets/vehicle/nasa_grs_tank/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10700,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "251bce3509d12380d1c1e8aba65dd43f39d96db4407328e829f4cc0b73f2feaa",
+      "repo_file": "assets/vehicle/nasa_grs_tank/nasa_grs_tank_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_grs_tank/nasa_grs_tank_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 405348,
+      "vertices": 16842,
+      "triangles": 5614,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89eef65529a8514402ea61f7c128224cc244e74f5af4de1af20baae9f0fe811a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 405348,
+      "vertices": 16842,
+      "triangles": 5614,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89eef65529a8514402ea61f7c128224cc244e74f5af4de1af20baae9f0fe811a"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 280784,
+      "vertices": 2809,
+      "triangles": 5614,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7abade79026fea774252927d3f8ddc9f3d658c0f82dc6d89314a8f5d14b5c155"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 105364,
+      "vertices": 16842,
+      "triangles": 5614,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d1083a72139c1d366bd25650f75e40294884c022db33f93a430e9fae64448b29",
+      "repo_file": "assets/vehicle/nasa_grs_tank/nasa_grs_tank_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_grs_tank/nasa_grs_tank_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 99592,
+      "vertices": 16842,
+      "triangles": 5614,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "699fead476e127c8ddc9e255e867cd617c892a8e8462c53e8c6c5ce21a428718",
+      "repo_file": "assets/vehicle/nasa_grs_tank/nasa_grs_tank_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_grs_tank/nasa_grs_tank_web.glb"
+    }
+  }
+}

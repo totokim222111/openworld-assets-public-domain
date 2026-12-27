@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_service_module",
+  "name": "NASA service module",
+  "name_ko": "NASA service module 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Saturn V Rocket/service module.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Saturn V Rocket/service module.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Saturn%20V%20Rocket/service%20module.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Saturn%20V%20Rocket/service%20module.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA service module' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Saturn%20V%20Rocket/service%20module.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA service module' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Saturn%20V%20Rocket/service%20module.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 22484,
+    "triangles": 46582,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5396,
+        0,
+        -0.5717
+      ],
+      "max": [
+        0.5396,
+        2.2,
+        0.5717
+      ],
+      "size": [
+        1.0791,
+        2.2,
+        1.1433
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,329,184 B (46,582 tris) -> WEB 881,624 B (46,126 tris, meshopt) / VR 881,448 B (46,126 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1e7b612d310ba2b8ca6f16321888726afc4f081c8c44991fddd1997184e79fbe",
+  "downloaded_at": "2026-12-27T06:13:06Z",
+  "verified_at": "2026-12-27T06:13:06Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "service_module"
+  ],
+  "preview_image": "assets/vehicle/nasa_service_module/preview.png",
+  "turntable_image": "assets/vehicle/nasa_service_module/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11692,
+      "vertices": 409,
+      "triangles": 920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d73ff7176b4b93f16e57b8a69ca1dbb76ac5e4f492cdb6eb879e4d99f1ac4cfa",
+      "repo_file": "assets/vehicle/nasa_service_module/nasa_service_module_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_service_module/nasa_service_module_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3355216,
+      "vertices": 139746,
+      "triangles": 46582,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e801118a92c8af26762b5cbbe12c4aaff3f4a65fcbf298be74f0299621eacea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3355216,
+      "vertices": 139746,
+      "triangles": 46582,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e801118a92c8af26762b5cbbe12c4aaff3f4a65fcbf298be74f0299621eacea"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2329184,
+      "vertices": 22484,
+      "triangles": 46582,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1e7b612d310ba2b8ca6f16321888726afc4f081c8c44991fddd1997184e79fbe"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 881448,
+      "vertices": 127241,
+      "triangles": 46126,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "eed1dcb907b72a03737c9c360aecc5cde432f5429e925d66f2291a9d548174db",
+      "repo_file": "assets/vehicle/nasa_service_module/nasa_service_module_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_service_module/nasa_service_module_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 881624,
+      "vertices": 127241,
+      "triangles": 46126,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "380f7de90f0ff87637b0d3b7e1eb4a6edb76932d8b64a1b202557b3b8a02562e",
+      "repo_file": "assets/vehicle/nasa_service_module/nasa_service_module_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_service_module/nasa_service_module_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_alphasat_terminal_ka_band_reflector_mount",
+  "name": "NASA Alphasat Terminal   Ka Band Reflector Mount",
+  "name_ko": "NASA Alphasat Terminal   Ka Band Reflector Mount 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Ka-Band Reflector Mount.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Ka-Band Reflector Mount.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Ka-Band%20Satellite%20Beacon%20Receiver/Alphasat%20Terminal%20-%20Ka-Band%20Reflector%20Mount.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Ka-Band%20Satellite%20Beacon%20Receiver/Alphasat%20Terminal%20-%20Ka-Band%20Reflector%20Mount.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Alphasat Terminal   Ka Band Reflector Mount' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Ka-Band%20Satellite%20Beacon%20Receiver/Alphasat%20Terminal%20-%20Ka-Band%20Reflector%20Mount.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Alphasat Terminal   Ka Band Reflector Mount' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Ka-Band%20Satellite%20Beacon%20Receiver/Alphasat%20Terminal%20-%20Ka-Band%20Reflector%20Mount.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 2892,
+    "triangles": 5940,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.8214
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.8214
+      ],
+      "size": [
+        2.2,
+        2.2,
+        1.6429
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 297,084 B (5,940 tris) -> WEB 92,884 B (5,940 tris, meshopt) / VR 99,024 B (5,940 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d748cbb9b2e93fa16e03e2333bd2b81761cc0236d321dadef001fa246f420271",
+  "downloaded_at": "2026-12-27T06:21:01Z",
+  "verified_at": "2026-12-27T06:21:01Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "alphasat_terminal_ka_band_reflector_mount"
+  ],
+  "preview_image": "assets/vehicle/nasa_alphasat_terminal_ka_band_reflector_mount/preview.png",
+  "turntable_image": "assets/vehicle/nasa_alphasat_terminal_ka_band_reflector_mount/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9856,
+      "vertices": 322,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f9a2cb057f191627bae2d14eb17a376d4fb1595032331170ddf55709c5bdffcf",
+      "repo_file": "assets/vehicle/nasa_alphasat_terminal_ka_band_reflector_mount/nasa_alphasat_terminal_ka_band_reflector_mount_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_alphasat_terminal_ka_band_reflector_mount/nasa_alphasat_terminal_ka_band_reflector_mount_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 428936,
+      "vertices": 17820,
+      "triangles": 5940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3b3d388b82b508ff799af04164d740c44ac2aab4be6f61e477bc53825a1c78e2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 428936,
+      "vertices": 17820,
+      "triangles": 5940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3b3d388b82b508ff799af04164d740c44ac2aab4be6f61e477bc53825a1c78e2"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 297084,
+      "vertices": 2892,
+      "triangles": 5940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d748cbb9b2e93fa16e03e2333bd2b81761cc0236d321dadef001fa246f420271"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 99024,
+      "vertices": 17820,
+      "triangles": 5940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "90610eaa2fbcbd03975b9c28eafe090c88fa5d65ffcba2a902f583f3b84563e3",
+      "repo_file": "assets/vehicle/nasa_alphasat_terminal_ka_band_reflector_mount/nasa_alphasat_terminal_ka_band_reflector_mount_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_alphasat_terminal_ka_band_reflector_mount/nasa_alphasat_terminal_ka_band_reflector_mount_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 92884,
+      "vertices": 17820,
+      "triangles": 5940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8217b2a2a3ba95e9bf9d2b12f048516eac42ffafd23c94cebc204f541a686110",
+      "repo_file": "assets/vehicle/nasa_alphasat_terminal_ka_band_reflector_mount/nasa_alphasat_terminal_ka_band_reflector_mount_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_alphasat_terminal_ka_band_reflector_mount/nasa_alphasat_terminal_ka_band_reflector_mount_web.glb"
+    }
+  }
+}

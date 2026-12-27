@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_moon_aristarchus_region",
+  "name": "NASA Moon   Aristarchus Region",
+  "name_ko": "NASA Moon   Aristarchus Region 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Moon - Aristarchus Region/Moon - Aristarchus Region.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Moon - Aristarchus Region/Moon - Aristarchus Region.stl).",
+  "category": "nature",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Moon%20-%20Aristarchus%20Region/Moon%20-%20Aristarchus%20Region.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Moon%20-%20Aristarchus%20Region/Moon%20-%20Aristarchus%20Region.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Moon   Aristarchus Region' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Moon%20-%20Aristarchus%20Region/Moon%20-%20Aristarchus%20Region.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Moon   Aristarchus Region' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Moon%20-%20Aristarchus%20Region/Moon%20-%20Aristarchus%20Region.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 39999,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.1282
+      ],
+      "max": [
+        1.1,
+        1.4613,
+        0.1282
+      ],
+      "size": [
+        2.2,
+        1.4613,
+        0.2564
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,492,084 B (80,000 tris) -> WEB 1,053,272 B (57,652 tris, meshopt) / VR 1,053,088 B (57,648 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2ecf2908c96647baf5a29ec2e0a7fc3e4485c982358fc1e7ca8512a478d6f93f",
+  "downloaded_at": "2026-12-27T05:53:22Z",
+  "verified_at": "2026-12-27T05:53:22Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "moon_aristarchus_region"
+  ],
+  "preview_image": "assets/nature/nasa_moon_aristarchus_region/preview.png",
+  "turntable_image": "assets/nature/nasa_moon_aristarchus_region/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20044,
+      "vertices": 795,
+      "triangles": 1586,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aef00f887190300d928b4b2c8a10c545461bc46911e170dd69d21284e2ee611e",
+      "repo_file": "assets/nature/nasa_moon_aristarchus_region/nasa_moon_aristarchus_region_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_moon_aristarchus_region/nasa_moon_aristarchus_region_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f5a3664846c0dc7ce7584c4fd95d56c6b23a2e51cd64232967a2797a0d003e02"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f5a3664846c0dc7ce7584c4fd95d56c6b23a2e51cd64232967a2797a0d003e02"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 6492084,
+      "vertices": 39999,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2ecf2908c96647baf5a29ec2e0a7fc3e4485c982358fc1e7ca8512a478d6f93f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1053088,
+      "vertices": 148529,
+      "triangles": 57648,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b2a1097c158a5a35b44fe39d5425afae3c99a6b00a3dd260fe81ec079ba4300e",
+      "repo_file": "assets/nature/nasa_moon_aristarchus_region/nasa_moon_aristarchus_region_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_moon_aristarchus_region/nasa_moon_aristarchus_region_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1053272,
+      "vertices": 148532,
+      "triangles": 57652,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f3b4c0e647ea2bcf7066742bc4f7dfc6672d61aa0612937c555def57865ac573",
+      "repo_file": "assets/nature/nasa_moon_aristarchus_region/nasa_moon_aristarchus_region_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_moon_aristarchus_region/nasa_moon_aristarchus_region_web.glb"
+    }
+  }
+}

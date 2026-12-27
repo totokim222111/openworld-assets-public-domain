@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_moon_near_side",
+  "name": "NASA Moon (near side)",
+  "name_ko": "NASA Moon (near side) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Moon/Moon (near side).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Moon/Moon (near side).stl).",
+  "category": "nature",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Moon/Moon%20%28near%20side%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Moon/Moon%20%28near%20side%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Moon (near side)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Moon/Moon%20%28near%20side%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Moon (near side)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Moon/Moon%20%28near%20side%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40002,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0512
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.0512
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.1024
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,362,584 B (80,000 tris) -> WEB 1,737,916 B (80,000 tris, meshopt) / VR 1,737,736 B (80,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b414eb20b7b262404ec8900bcba276502b8f0d7862b99195f906677571ae5763",
+  "downloaded_at": "2026-12-27T05:52:39Z",
+  "verified_at": "2026-12-27T05:52:39Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "moon_near_side"
+  ],
+  "preview_image": "assets/nature/nasa_moon_near_side/preview.png",
+  "turntable_image": "assets/nature/nasa_moon_near_side/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20148,
+      "vertices": 800,
+      "triangles": 1596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f459580574c062fc493ddeec3ba9f74196d7287c528b71627dce48fce099e309",
+      "repo_file": "assets/nature/nasa_moon_near_side/nasa_moon_near_side_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_moon_near_side/nasa_moon_near_side_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eeee44a8b2937cdfc0adead06f7961d78102888453779d5366f3697ffd573989"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eeee44a8b2937cdfc0adead06f7961d78102888453779d5366f3697ffd573989"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 12362584,
+      "vertices": 40002,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b414eb20b7b262404ec8900bcba276502b8f0d7862b99195f906677571ae5763"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1737736,
+      "vertices": 239953,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3614cfb3d0b1b0b53f2ee1e7518edad335f00025fa1692df29b34f2b63461a3b",
+      "repo_file": "assets/nature/nasa_moon_near_side/nasa_moon_near_side_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_moon_near_side/nasa_moon_near_side_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1737916,
+      "vertices": 239953,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ceefcc2bb330ddf0a708d5e3c0f4d3639e9d47b8466f33dfcf9a91aa2fb51cb8",
+      "repo_file": "assets/nature/nasa_moon_near_side/nasa_moon_near_side_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_moon_near_side/nasa_moon_near_side_web.glb"
+    }
+  }
+}

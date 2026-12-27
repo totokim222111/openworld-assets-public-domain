@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_nasa_insignia_back",
+  "name": "NASA NASA Insignia (back)",
+  "name_ko": "NASA NASA Insignia (back) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/NASA Insignia/NASA Insignia (back).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/NASA Insignia/NASA Insignia (back).stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/NASA%20Insignia/NASA%20Insignia%20%28back%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/NASA%20Insignia/NASA%20Insignia%20%28back%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA NASA Insignia (back)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/NASA%20Insignia/NASA%20Insignia%20%28back%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA NASA Insignia (back)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/NASA%20Insignia/NASA%20Insignia%20%28back%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 3804,
+    "triangles": 7608,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0996,
+        0,
+        -0.5498
+      ],
+      "max": [
+        1.0996,
+        2.2,
+        0.5498
+      ],
+      "size": [
+        2.1991,
+        2.2,
+        1.0996
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 380,484 B (7,608 tris) -> WEB 163,096 B (7,608 tris, meshopt) / VR 170,864 B (7,608 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3e684131a541a9aba9913575eca6d5aff573b23e1970ad442ad1fb025f7f06ef",
+  "downloaded_at": "2026-12-27T06:20:44Z",
+  "verified_at": "2026-12-27T06:20:44Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "nasa_insignia_back"
+  ],
+  "preview_image": "assets/vehicle/nasa_nasa_insignia_back/preview.png",
+  "turntable_image": "assets/vehicle/nasa_nasa_insignia_back/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10728,
+      "vertices": 400,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "91e927fddd7c9a585133a4e4a9dbcaf23d1ddf065be5b0e148069c56a0715b5a",
+      "repo_file": "assets/vehicle/nasa_nasa_insignia_back/nasa_nasa_insignia_back_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nasa_insignia_back/nasa_nasa_insignia_back_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 548968,
+      "vertices": 22824,
+      "triangles": 7608,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "167096ffa5711ec9b64e130b8cbfc758040d84c9f35ffb025be5b89831482869"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 548968,
+      "vertices": 22824,
+      "triangles": 7608,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "167096ffa5711ec9b64e130b8cbfc758040d84c9f35ffb025be5b89831482869"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 380484,
+      "vertices": 3804,
+      "triangles": 7608,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3e684131a541a9aba9913575eca6d5aff573b23e1970ad442ad1fb025f7f06ef"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 170864,
+      "vertices": 22824,
+      "triangles": 7608,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f6003cde43ed88ee8648ecbc8de5cdfb2130dea33fce3330a6536663b03acaae",
+      "repo_file": "assets/vehicle/nasa_nasa_insignia_back/nasa_nasa_insignia_back_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nasa_insignia_back/nasa_nasa_insignia_back_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 163096,
+      "vertices": 22824,
+      "triangles": 7608,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7e46f0fcc203ff585f799891750cfb1607c0aace8024407878be7e0e1c87e8f4",
+      "repo_file": "assets/vehicle/nasa_nasa_insignia_back/nasa_nasa_insignia_back_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_nasa_insignia_back/nasa_nasa_insignia_back_web.glb"
+    }
+  }
+}

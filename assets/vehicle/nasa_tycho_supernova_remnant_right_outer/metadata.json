@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_tycho_supernova_remnant_right_outer",
+  "name": "NASA Tycho Supernova Remnant (right outer)",
+  "name_ko": "NASA Tycho Supernova Remnant (right outer) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Tycho Supernova Remnant/Tycho Supernova Remnant (right outer).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Tycho Supernova Remnant/Tycho Supernova Remnant (right outer).stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Tycho%20Supernova%20Remnant/Tycho%20Supernova%20Remnant%20%28right%20outer%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Tycho%20Supernova%20Remnant/Tycho%20Supernova%20Remnant%20%28right%20outer%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Tycho Supernova Remnant (right outer)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Tycho%20Supernova%20Remnant/Tycho%20Supernova%20Remnant%20%28right%20outer%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Tycho Supernova Remnant (right outer)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Tycho%20Supernova%20Remnant/Tycho%20Supernova%20Remnant%20%28right%20outer%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40223,
+    "triangles": 79999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.5225
+      ],
+      "max": [
+        1.1,
+        2.1302,
+        0.5225
+      ],
+      "size": [
+        2.2,
+        2.1302,
+        1.0451
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,341,384 B (79,999 tris) -> WEB 2,043,088 B (79,648 tris, meshopt) / VR 2,042,912 B (79,648 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "740bdbf9ade8dafc23339aafd68184f0826ee0829cf21b3bff9606eb5fd990d7",
+  "downloaded_at": "2026-12-27T05:53:46Z",
+  "verified_at": "2026-12-27T05:53:46Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "tycho_supernova_remnant_right_outer"
+  ],
+  "preview_image": "assets/vehicle/nasa_tycho_supernova_remnant_right_outer/preview.png",
+  "turntable_image": "assets/vehicle/nasa_tycho_supernova_remnant_right_outer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20580,
+      "vertices": 844,
+      "triangles": 1577,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4db6d87af6afe42b5b315258f6037ad674cf1ac4f25e7f8b9e43f8ee2997f984",
+      "repo_file": "assets/vehicle/nasa_tycho_supernova_remnant_right_outer/nasa_tycho_supernova_remnant_right_outer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tycho_supernova_remnant_right_outer/nasa_tycho_supernova_remnant_right_outer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760960,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d54f756f11c639e8276ea028364df00bb17642c6df8eb21962a13464c22c9cca"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760960,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d54f756f11c639e8276ea028364df00bb17642c6df8eb21962a13464c22c9cca"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 20341384,
+      "vertices": 40223,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "740bdbf9ade8dafc23339aafd68184f0826ee0829cf21b3bff9606eb5fd990d7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2042912,
+      "vertices": 238295,
+      "triangles": 79648,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6efea87f5b213ebbad70170c7fcb376dd75fe81e54274ceca7772a8d540ab213",
+      "repo_file": "assets/vehicle/nasa_tycho_supernova_remnant_right_outer/nasa_tycho_supernova_remnant_right_outer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tycho_supernova_remnant_right_outer/nasa_tycho_supernova_remnant_right_outer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2043088,
+      "vertices": 238295,
+      "triangles": 79648,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f27b9903c2e8a5e8b93f1998d41b855465d426afb9039cc656362efeeedcc661",
+      "repo_file": "assets/vehicle/nasa_tycho_supernova_remnant_right_outer/nasa_tycho_supernova_remnant_right_outer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tycho_supernova_remnant_right_outer/nasa_tycho_supernova_remnant_right_outer_web.glb"
+    }
+  }
+}

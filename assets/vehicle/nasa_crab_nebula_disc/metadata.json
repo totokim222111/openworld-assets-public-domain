@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_crab_nebula_disc",
+  "name": "NASA Crab Nebula (disc)",
+  "name_ko": "NASA Crab Nebula (disc) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Crab Nebula/Crab Nebula (disc).stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Crab Nebula/Crab Nebula (disc).stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Crab%20Nebula/Crab%20Nebula%20%28disc%29.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Crab%20Nebula/Crab%20Nebula%20%28disc%29.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Crab Nebula (disc)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Crab%20Nebula/Crab%20Nebula%20%28disc%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Crab Nebula (disc)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Crab%20Nebula/Crab%20Nebula%20%28disc%29.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40012,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.052,
+        0,
+        -1.1
+      ],
+      "max": [
+        1.052,
+        1.9357,
+        1.1
+      ],
+      "size": [
+        2.1039,
+        1.9357,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,673,684 B (80,000 tris) -> WEB 1,984,416 B (80,000 tris, meshopt) / VR 1,984,240 B (80,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "49b01ad2eb2e5a4a664a3c28e9cd859309d84f12ed15f6dbbcef46ccedf4e1e8",
+  "downloaded_at": "2026-12-27T06:11:46Z",
+  "verified_at": "2026-12-27T06:11:46Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "crab_nebula_disc"
+  ],
+  "preview_image": "assets/vehicle/nasa_crab_nebula_disc/preview.png",
+  "turntable_image": "assets/vehicle/nasa_crab_nebula_disc/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20224,
+      "vertices": 803,
+      "triangles": 1600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2b21ec0e252bc11de0375607cd0e246ebf9bee80f59cc336726751e0818d24e3",
+      "repo_file": "assets/vehicle/nasa_crab_nebula_disc/nasa_crab_nebula_disc_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crab_nebula_disc/nasa_crab_nebula_disc_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9445bbbdb37cd523ba5a4c65312582a353f2c1b3b4171c252d1af38aa4b5f1d9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9445bbbdb37cd523ba5a4c65312582a353f2c1b3b4171c252d1af38aa4b5f1d9"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 5673684,
+      "vertices": 40012,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "49b01ad2eb2e5a4a664a3c28e9cd859309d84f12ed15f6dbbcef46ccedf4e1e8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1984240,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "650d1587dacb4f75066a5b512985c778ee5ad8f0a729e3c259cdd9e19a97b136",
+      "repo_file": "assets/vehicle/nasa_crab_nebula_disc/nasa_crab_nebula_disc_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crab_nebula_disc/nasa_crab_nebula_disc_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1984416,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1424d389eb0c28e077e1cd715a6efa136e612a7d7862585e9196286826cabebb",
+      "repo_file": "assets/vehicle/nasa_crab_nebula_disc/nasa_crab_nebula_disc_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_crab_nebula_disc/nasa_crab_nebula_disc_web.glb"
+    }
+  }
+}

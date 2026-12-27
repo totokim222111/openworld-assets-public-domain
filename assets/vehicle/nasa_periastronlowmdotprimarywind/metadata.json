@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_periastronlowmdotprimarywind",
+  "name": "NASA PeriastronLowMdotPrimaryWind",
+  "name_ko": "NASA PeriastronLowMdotPrimaryWind 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/PeriastronLowMdotPrimaryWind.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/PeriastronLowMdotPrimaryWind.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/PeriastronLowMdotPrimaryWind.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/PeriastronLowMdotPrimaryWind.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA PeriastronLowMdotPrimaryWind' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/PeriastronLowMdotPrimaryWind.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA PeriastronLowMdotPrimaryWind' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/PeriastronLowMdotPrimaryWind.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 39552,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0444,
+        0,
+        -1.1
+      ],
+      "max": [
+        1.0444,
+        1.8992,
+        1.1
+      ],
+      "size": [
+        2.0888,
+        1.8992,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,292,284 B (80,000 tris) -> WEB 1,610,408 B (79,999 tris, meshopt) / VR 1,610,232 B (79,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "933018ef60809daeeeec8ce50fe2c425d54824d4868a35cc3c5bfa5ab86e8057",
+  "downloaded_at": "2026-12-27T06:11:54Z",
+  "verified_at": "2026-12-27T06:11:54Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "periastronlowmdotprimarywind"
+  ],
+  "preview_image": "assets/vehicle/nasa_periastronlowmdotprimarywind/preview.png",
+  "turntable_image": "assets/vehicle/nasa_periastronlowmdotprimarywind/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20068,
+      "vertices": 792,
+      "triangles": 1596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2c1fe9559bd7a2fccc3e2263a4db8c2309d6fe0fc20a330e5b6cbf60b46de964",
+      "repo_file": "assets/vehicle/nasa_periastronlowmdotprimarywind/nasa_periastronlowmdotprimarywind_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_periastronlowmdotprimarywind/nasa_periastronlowmdotprimarywind_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "97afadf7d8763b564ffafe1ef4b1d5122a8cccf7088c5be079267e165662ac27"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "97afadf7d8763b564ffafe1ef4b1d5122a8cccf7088c5be079267e165662ac27"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 5292284,
+      "vertices": 39552,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "933018ef60809daeeeec8ce50fe2c425d54824d4868a35cc3c5bfa5ab86e8057"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1610232,
+      "vertices": 239991,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a6b392a4b1e74c6b68349dc27655d1faf1a459fe14e64f6baae2ae4b81f69bc0",
+      "repo_file": "assets/vehicle/nasa_periastronlowmdotprimarywind/nasa_periastronlowmdotprimarywind_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_periastronlowmdotprimarywind/nasa_periastronlowmdotprimarywind_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1610408,
+      "vertices": 239991,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a10d70976bed7b2fab3be834b13c26e5cbae803ec9da4ceb491bb822d1448ef1",
+      "repo_file": "assets/vehicle/nasa_periastronlowmdotprimarywind/nasa_periastronlowmdotprimarywind_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_periastronlowmdotprimarywind/nasa_periastronlowmdotprimarywind_web.glb"
+    }
+  }
+}

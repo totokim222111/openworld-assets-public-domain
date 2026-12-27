@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_princess_mahg_4766_high_poly_001",
+  "name": "Princess-MAHG 4766-High poly-001",
+  "name_ko": "Princess-MAHG 4766-High poly-001 (Wikimedia Public Domain 박물관 문화유산)",
+  "description": "Wikimedia Commons open-license 3D museum scan (Princess-MAHG 4766-High poly-001)",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 박물관 문화유산 3D 스캔 (Princess-MAHG 4766-High poly-001).",
+  "category": "heritage",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Rama",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Princess-MAHG_4766-High_poly-001.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Princess-MAHG_4766-High_poly-001.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Princess-MAHG 4766-High poly-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Princess-MAHG_4766-High_poly-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Princess-MAHG 4766-High poly-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Princess-MAHG_4766-High_poly-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 42659,
+    "triangles": 84998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6748,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.6748,
+        0.7288,
+        0.825
+      ],
+      "size": [
+        1.3495,
+        0.7288,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 14,781,434 B (84,998 tris) -> WEB 1,945,668 B (84,998 tris, meshopt) / VR 2,029,312 B (84,924 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "da6e276b016c4c11d0b0c582cc339b98a45e956dda12a2aa001d29fec1602a6c",
+  "downloaded_at": "2026-12-27T05:46:54Z",
+  "verified_at": "2026-12-27T05:46:54Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "heritage",
+    "박물관 문화유산"
+  ],
+  "preview_image": "assets/heritage/wiki_open_princess_mahg_4766_high_poly_001/preview.png",
+  "turntable_image": "assets/heritage/wiki_open_princess_mahg_4766_high_poly_001/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21984,
+      "vertices": 902,
+      "triangles": 1698,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd1a4069eaab02a79ef686907144be70d62ab4cf2ea16b23704eaf68396e67fa",
+      "repo_file": "assets/heritage/wiki_open_princess_mahg_4766_high_poly_001/wiki_open_princess_mahg_4766_high_poly_001_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_princess_mahg_4766_high_poly_001/wiki_open_princess_mahg_4766_high_poly_001_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6120892,
+      "vertices": 254994,
+      "triangles": 84998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3440c4e5a5f0f9f67d0319cc21b7a840d2b7b7a906fab155db9bc92c0059acb5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6120892,
+      "vertices": 254994,
+      "triangles": 84998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3440c4e5a5f0f9f67d0319cc21b7a840d2b7b7a906fab155db9bc92c0059acb5"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 14781434,
+      "vertices": 42659,
+      "triangles": 84998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "da6e276b016c4c11d0b0c582cc339b98a45e956dda12a2aa001d29fec1602a6c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2029312,
+      "vertices": 254772,
+      "triangles": 84924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8cac1b1fb387bd13e041939426b42edf477f5ba48cba14f12bef7755f41cc7af",
+      "repo_file": "assets/heritage/wiki_open_princess_mahg_4766_high_poly_001/wiki_open_princess_mahg_4766_high_poly_001_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_princess_mahg_4766_high_poly_001/wiki_open_princess_mahg_4766_high_poly_001_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1945668,
+      "vertices": 254994,
+      "triangles": 84998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c80fe14a5e327ed608fb17158c7ea57854ecdf606e14a93f1277c53cd0257fc3",
+      "repo_file": "assets/heritage/wiki_open_princess_mahg_4766_high_poly_001/wiki_open_princess_mahg_4766_high_poly_001_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_princess_mahg_4766_high_poly_001/wiki_open_princess_mahg_4766_high_poly_001_web.glb"
+    }
+  }
+}

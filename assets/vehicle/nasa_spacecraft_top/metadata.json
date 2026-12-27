@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_spacecraft_top",
+  "name": "NASA Spacecraft top",
+  "name_ko": "NASA Spacecraft top 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Laser Interferometer Space Antenna (LISA)/Spacecraft top.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Laser Interferometer Space Antenna (LISA)/Spacecraft top.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/Spacecraft%20top.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/Spacecraft%20top.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Spacecraft top' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/Spacecraft%20top.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Spacecraft top' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20%28LISA%29/Spacecraft%20top.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 10479,
+    "triangles": 20954,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.102
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.102
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.204
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,047,784 B (20,954 tris) -> WEB 313,720 B (20,954 tris, meshopt) / VR 303,568 B (20,714 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a505d031e2ec24aedca6d843f73fcc435bbe56eddf1ca1030cb64c0337b439f4",
+  "downloaded_at": "2026-12-27T06:19:59Z",
+  "verified_at": "2026-12-27T06:19:59Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "spacecraft_top"
+  ],
+  "preview_image": "assets/vehicle/nasa_spacecraft_top/preview.png",
+  "turntable_image": "assets/vehicle/nasa_spacecraft_top/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10752,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "811084495e9e49396913e772c2235848164916c4a65afd4dd1ecb8a205f0d86d",
+      "repo_file": "assets/vehicle/nasa_spacecraft_top/nasa_spacecraft_top_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spacecraft_top/nasa_spacecraft_top_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1509860,
+      "vertices": 62862,
+      "triangles": 20954,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ea542d0af9b1bd4f422b0bb780a539f266d6439435b62ab5b65d59f89ae10796"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1509860,
+      "vertices": 62862,
+      "triangles": 20954,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ea542d0af9b1bd4f422b0bb780a539f266d6439435b62ab5b65d59f89ae10796"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1047784,
+      "vertices": 10479,
+      "triangles": 20954,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a505d031e2ec24aedca6d843f73fcc435bbe56eddf1ca1030cb64c0337b439f4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 303568,
+      "vertices": 55761,
+      "triangles": 20714,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fea913512b9c4bcd50bcc9ade64db3cb699c7f64a4230ff01e0febf026ce716a",
+      "repo_file": "assets/vehicle/nasa_spacecraft_top/nasa_spacecraft_top_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spacecraft_top/nasa_spacecraft_top_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 313720,
+      "vertices": 62862,
+      "triangles": 20954,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "58046e8f09f144787c1199ad39655f94f28bb1a4362032c8ce3f2c699e4e4701",
+      "repo_file": "assets/vehicle/nasa_spacecraft_top/nasa_spacecraft_top_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_spacecraft_top/nasa_spacecraft_top_web.glb"
+    }
+  }
+}

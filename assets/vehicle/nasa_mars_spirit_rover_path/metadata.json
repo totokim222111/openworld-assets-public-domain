@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mars_spirit_rover_path",
+  "name": "NASA Mars   Spirit Rover Path",
+  "name_ko": "NASA Mars   Spirit Rover Path 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Mars - Spirit Rover Path/Mars - Spirit Rover Path.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Mars - Spirit Rover Path/Mars - Spirit Rover Path.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%20-%20Spirit%20Rover%20Path/Mars%20-%20Spirit%20Rover%20Path.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Mars%20-%20Spirit%20Rover%20Path/Mars%20-%20Spirit%20Rover%20Path.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars   Spirit Rover Path' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%20-%20Spirit%20Rover%20Path/Mars%20-%20Spirit%20Rover%20Path.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars   Spirit Rover Path' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Mars%20-%20Spirit%20Rover%20Path/Mars%20-%20Spirit%20Rover%20Path.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40002,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0605
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.0605
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.121
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,025,684 B (80,000 tris) -> WEB 1,478,056 B (77,390 tris, meshopt) / VR 1,477,880 B (77,390 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cf592327fbf78154c5f392bc8a552d877339fa43480ac0bdc98e004728af04ac",
+  "downloaded_at": "2026-12-27T05:50:20Z",
+  "verified_at": "2026-12-27T05:50:20Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_spirit_rover_path"
+  ],
+  "preview_image": "assets/vehicle/nasa_mars_spirit_rover_path/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mars_spirit_rover_path/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20192,
+      "vertices": 802,
+      "triangles": 1600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "62db76c553f5f460a2762140bf41fdf4ad9be1cea2253ba42f11294b92ad6334",
+      "repo_file": "assets/vehicle/nasa_mars_spirit_rover_path/nasa_mars_spirit_rover_path_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_spirit_rover_path/nasa_mars_spirit_rover_path_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3cc95114b2280927fcfc5764ccf30128dbfe5cd1c57be175245bc995dd815cd0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3cc95114b2280927fcfc5764ccf30128dbfe5cd1c57be175245bc995dd815cd0"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 20025684,
+      "vertices": 40002,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cf592327fbf78154c5f392bc8a552d877339fa43480ac0bdc98e004728af04ac"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1477880,
+      "vertices": 222830,
+      "triangles": 77390,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8249a81bf5d7fc0fc4f910789d7e137dcee8c81d2b486bb18796040511443f5f",
+      "repo_file": "assets/vehicle/nasa_mars_spirit_rover_path/nasa_mars_spirit_rover_path_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_spirit_rover_path/nasa_mars_spirit_rover_path_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1478056,
+      "vertices": 222830,
+      "triangles": 77390,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5cff6c6d946cb262fa2e5e6516c7798206e36f4a1bb17f8aa7bc01416daafb6b",
+      "repo_file": "assets/vehicle/nasa_mars_spirit_rover_path/nasa_mars_spirit_rover_path_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_spirit_rover_path/nasa_mars_spirit_rover_path_web.glb"
+    }
+  }
+}

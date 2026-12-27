@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_curiosity_rover_path",
+  "name": "NASA Curiosity Rover Path",
+  "name_ko": "NASA Curiosity Rover Path 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Curiosity Rover Path/Curiosity Rover Path.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Curiosity Rover Path/Curiosity Rover Path.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Curiosity%20Rover%20Path/Curiosity%20Rover%20Path.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Curiosity%20Rover%20Path/Curiosity%20Rover%20Path.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Curiosity Rover Path' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Curiosity%20Rover%20Path/Curiosity%20Rover%20Path.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Curiosity Rover Path' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Curiosity%20Rover%20Path/Curiosity%20Rover%20Path.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40001,
+    "triangles": 79998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.2034
+      ],
+      "max": [
+        1.1,
+        2.2,
+        0.2034
+      ],
+      "size": [
+        2.2,
+        2.2,
+        0.4067
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,000,084 B (79,998 tris) -> WEB 1,647,552 B (75,408 tris, meshopt) / VR 1,647,376 B (75,408 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "66178f8e4eac74ba88d28b8e24823a177d80c396d14f5d16ede04c85054c22b3",
+  "downloaded_at": "2026-12-27T05:50:51Z",
+  "verified_at": "2026-12-27T05:50:51Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "curiosity_rover_path"
+  ],
+  "preview_image": "assets/vehicle/nasa_curiosity_rover_path/preview.png",
+  "turntable_image": "assets/vehicle/nasa_curiosity_rover_path/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20168,
+      "vertices": 801,
+      "triangles": 1598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c8bdb15aeb6082bbc0988ac5ee2adb009e9f2830bf8d3cb9ffe88a81799390b4",
+      "repo_file": "assets/vehicle/nasa_curiosity_rover_path/nasa_curiosity_rover_path_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_curiosity_rover_path/nasa_curiosity_rover_path_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760892,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "336ee22fc73347b7fc30e46be4fd0aa58136da3ec141da70918e9437a1a85693"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760892,
+      "vertices": 239994,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "336ee22fc73347b7fc30e46be4fd0aa58136da3ec141da70918e9437a1a85693"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 20000084,
+      "vertices": 40001,
+      "triangles": 79998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "66178f8e4eac74ba88d28b8e24823a177d80c396d14f5d16ede04c85054c22b3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1647376,
+      "vertices": 216771,
+      "triangles": 75408,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "72a327fae0e4f3ae51f94100a77455864d19086da25a36cb9ad60d105a792535",
+      "repo_file": "assets/vehicle/nasa_curiosity_rover_path/nasa_curiosity_rover_path_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_curiosity_rover_path/nasa_curiosity_rover_path_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1647552,
+      "vertices": 216771,
+      "triangles": 75408,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b9c47ad83f41d1c42ff15bd3b304586e42727d977be621d367e44321e19eb708",
+      "repo_file": "assets/vehicle/nasa_curiosity_rover_path/nasa_curiosity_rover_path_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_curiosity_rover_path/nasa_curiosity_rover_path_web.glb"
+    }
+  }
+}

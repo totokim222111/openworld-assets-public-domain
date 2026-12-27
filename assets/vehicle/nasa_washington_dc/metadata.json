@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_washington_dc",
+  "name": "NASA Washington DC",
+  "name_ko": "NASA Washington DC 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Washington DC.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Washington DC.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Washington%20DC.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Washington%20DC.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Washington DC' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Washington%20DC.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Washington DC' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Washington%20DC.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 103743,
+    "triangles": 207496,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9211,
+        0,
+        -0.0186
+      ],
+      "max": [
+        0.9211,
+        2.2,
+        0.0186
+      ],
+      "size": [
+        1.8422,
+        2.2,
+        0.0371
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,912,184 B (207,496 tris) -> WEB 1,460,852 B (207,436 tris, meshopt) / VR 1,460,668 B (207,436 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e4095fe5a6d2a00ef3271b56d9c25784428c94cb372947888e7bcd5deef136dc",
+  "downloaded_at": "2026-12-27T05:55:30Z",
+  "verified_at": "2026-12-27T05:55:30Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "washington_dc"
+  ],
+  "preview_image": "assets/vehicle/nasa_washington_dc/preview.png",
+  "turntable_image": "assets/vehicle/nasa_washington_dc/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 50692,
+      "vertices": 2069,
+      "triangles": 4148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f0d28e0f32d0169db7dd3e2ba4287b4ac25159aa130861d33d8a0b66653ff906",
+      "repo_file": "assets/vehicle/nasa_washington_dc/nasa_washington_dc_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_washington_dc/nasa_washington_dc_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11640844,
+      "vertices": 381267,
+      "triangles": 207436,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f9aea03e9fb78df3e09dc29832b56c8238cd34e6a23ed2506976d3aa5e5cbd9f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14940752,
+      "vertices": 622488,
+      "triangles": 207496,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d7d24b02d657577c16707fe4ed907323d5d029041793cd0c8d86affe5831790f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 11912184,
+      "vertices": 103743,
+      "triangles": 207496,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e4095fe5a6d2a00ef3271b56d9c25784428c94cb372947888e7bcd5deef136dc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1460668,
+      "vertices": 381267,
+      "triangles": 207436,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b1f3de9ba588d632bbda94edbd45ca0aef44d86e6c68558f84228e59388b7334",
+      "repo_file": "assets/vehicle/nasa_washington_dc/nasa_washington_dc_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_washington_dc/nasa_washington_dc_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1460852,
+      "vertices": 381267,
+      "triangles": 207436,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8956b326a2dff17bfc0b5333432b5ba20c7df0b1dab2a40477676b65c4835cbb",
+      "repo_file": "assets/vehicle/nasa_washington_dc/nasa_washington_dc_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_washington_dc/nasa_washington_dc_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_west_virginia",
+  "name": "NASA West Virginia",
+  "name_ko": "NASA West Virginia 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/West Virginia.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/West Virginia.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/West%20Virginia.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/West%20Virginia.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA West Virginia' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/West%20Virginia.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA West Virginia' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/West%20Virginia.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 93871,
+    "triangles": 187744,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0206
+      ],
+      "max": [
+        1.1,
+        2.1658,
+        0.0206
+      ],
+      "size": [
+        2.2,
+        2.1658,
+        0.0412
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,543,484 B (187,744 tris) -> WEB 1,334,604 B (187,682 tris, meshopt) / VR 1,334,428 B (187,682 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "031f7235dcbdd742601f7dfe8642652028540ccf5b6068e83ab742f842d135df",
+  "downloaded_at": "2026-12-27T06:00:27Z",
+  "verified_at": "2026-12-27T06:00:27Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "west_virginia"
+  ],
+  "preview_image": "assets/vehicle/nasa_west_virginia/preview.png",
+  "turntable_image": "assets/vehicle/nasa_west_virginia/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 46012,
+      "vertices": 1876,
+      "triangles": 3754,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e2e5f4aa8b03c41431cc8cd3993dab4d2975692c93a3902533264b8782a92b07",
+      "repo_file": "assets/vehicle/nasa_west_virginia/nasa_west_virginia_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_west_virginia/nasa_west_virginia_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10507636,
+      "vertices": 343927,
+      "triangles": 187682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bd112cf819d6bdce1ec8567c4a022533490c5ebaf835a915235e3cede5713459"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13518608,
+      "vertices": 563232,
+      "triangles": 187744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a3966206431a3ca4858e6a63d6cce2e12b6560aac5267b2af2edb3d298f6ce69"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10543484,
+      "vertices": 93871,
+      "triangles": 187744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "031f7235dcbdd742601f7dfe8642652028540ccf5b6068e83ab742f842d135df"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1334428,
+      "vertices": 343927,
+      "triangles": 187682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9d666b8af36a99865151ea6034501af38291d76cc1211cdb290d887854152de6",
+      "repo_file": "assets/vehicle/nasa_west_virginia/nasa_west_virginia_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_west_virginia/nasa_west_virginia_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1334604,
+      "vertices": 343927,
+      "triangles": 187682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "83717cc46e8e38d9e7fbf5ddf0512024ba1b98baafffdda1a3ce48740ef966b8",
+      "repo_file": "assets/vehicle/nasa_west_virginia/nasa_west_virginia_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_west_virginia/nasa_west_virginia_web.glb"
+    }
+  }
+}

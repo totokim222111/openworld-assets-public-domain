@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_vermont",
+  "name": "NASA Vermont",
+  "name_ko": "NASA Vermont 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Vermont.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Vermont.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Vermont.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Vermont.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Vermont' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Vermont.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Vermont' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Vermont.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 89372,
+    "triangles": 178746,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.666,
+        0,
+        -0.0184
+      ],
+      "max": [
+        0.666,
+        2.2,
+        0.0184
+      ],
+      "size": [
+        1.332,
+        2.2,
+        0.0367
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,377,584 B (178,746 tris) -> WEB 1,312,880 B (178,586 tris, meshopt) / VR 1,312,700 B (178,586 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "82500d4cc9420b27bcf464735cc0b331c95ec942e23f0f18a369ddc9752280c7",
+  "downloaded_at": "2026-12-27T06:02:06Z",
+  "verified_at": "2026-12-27T06:02:06Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "vermont"
+  ],
+  "preview_image": "assets/vehicle/nasa_vermont/preview.png",
+  "turntable_image": "assets/vehicle/nasa_vermont/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 43852,
+      "vertices": 1786,
+      "triangles": 3574,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9c8a73382071d167b0d2ef833479910e23b5e3ca5a549ec4819330ba69cd7e44",
+      "repo_file": "assets/vehicle/nasa_vermont/nasa_vermont_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vermont/nasa_vermont_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10071340,
+      "vertices": 330296,
+      "triangles": 178586,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2900e034e62227523e0d6388d93131e00516ced58b0d083e27fff2fbcad77bab"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12870752,
+      "vertices": 536238,
+      "triangles": 178746,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0093c37fa520013a3d8818836071bc5af0c2e4fe9165a32650226bfc0a9aa01a"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10377584,
+      "vertices": 89372,
+      "triangles": 178746,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "82500d4cc9420b27bcf464735cc0b331c95ec942e23f0f18a369ddc9752280c7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1312700,
+      "vertices": 330296,
+      "triangles": 178586,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d48575e204cc137f7ae4ca0f67e88304f0ef8a187ade0f34ae08c077ce063c9c",
+      "repo_file": "assets/vehicle/nasa_vermont/nasa_vermont_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vermont/nasa_vermont_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1312880,
+      "vertices": 330296,
+      "triangles": 178586,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2850c1f61f954c1820f3cbf28b2bdbc1ff83a650583d790fd8afe47946e66642",
+      "repo_file": "assets/vehicle/nasa_vermont/nasa_vermont_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_vermont/nasa_vermont_web.glb"
+    }
+  }
+}

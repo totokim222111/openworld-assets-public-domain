@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_virginia",
+  "name": "NASA Virginia",
+  "name_ko": "NASA Virginia 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Virginia.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Virginia.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Virginia.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Virginia.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Virginia' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Virginia.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Virginia' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Virginia.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 96797,
+    "triangles": 193600,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0208
+      ],
+      "max": [
+        1.1,
+        1.0077,
+        0.0208
+      ],
+      "size": [
+        2.2,
+        1.0077,
+        0.0415
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,702,184 B (193,600 tris) -> WEB 1,365,940 B (193,576 tris, meshopt) / VR 1,365,760 B (193,576 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "28b28ee4ad2bce36954c667a21da11ca58b5256262ce07917ef7dcc253107ce8",
+  "downloaded_at": "2026-12-27T05:57:37Z",
+  "verified_at": "2026-12-27T05:57:37Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "virginia"
+  ],
+  "preview_image": "assets/vehicle/nasa_virginia/preview.png",
+  "turntable_image": "assets/vehicle/nasa_virginia/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 47404,
+      "vertices": 1933,
+      "triangles": 3872,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f77659e798f60ecbc0fe0749966e9107d63f4f42947ed2196bddad1d3f3b38db",
+      "repo_file": "assets/vehicle/nasa_virginia/nasa_virginia_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_virginia/nasa_virginia_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10832692,
+      "vertices": 354524,
+      "triangles": 193576,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0ff1d07ac1858057c6a008667cc78ed34dbc33d6670e7e93aedbe3d3225e711b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13940240,
+      "vertices": 580800,
+      "triangles": 193600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fe2d3ced5efbb178a944117f7fafd9abf67254d03c43770b34c66003ae010319"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10702184,
+      "vertices": 96797,
+      "triangles": 193600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "28b28ee4ad2bce36954c667a21da11ca58b5256262ce07917ef7dcc253107ce8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1365760,
+      "vertices": 354524,
+      "triangles": 193576,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "322e729a8837abe13b0878a1dba46dc772eb8d22f166a0d3a450bf90b814be0e",
+      "repo_file": "assets/vehicle/nasa_virginia/nasa_virginia_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_virginia/nasa_virginia_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1365940,
+      "vertices": 354524,
+      "triangles": 193576,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2fbb41c06f4dff64651a0a548c26212f56159c13d88a7f7d9ed85a139b0de2aa",
+      "repo_file": "assets/vehicle/nasa_virginia/nasa_virginia_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_virginia/nasa_virginia_web.glb"
+    }
+  }
+}

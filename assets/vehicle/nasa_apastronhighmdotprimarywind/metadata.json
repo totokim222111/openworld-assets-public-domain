@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_apastronhighmdotprimarywind",
+  "name": "NASA ApastronHighMdotPrimaryWind",
+  "name_ko": "NASA ApastronHighMdotPrimaryWind 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eta Carinae Homunculus Nebula (High Mass-Loss Rate)/ApastronHighMdotPrimaryWind.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eta Carinae Homunculus Nebula (High Mass-Loss Rate)/ApastronHighMdotPrimaryWind.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28High%20Mass-Loss%20Rate%29/ApastronHighMdotPrimaryWind.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28High%20Mass-Loss%20Rate%29/ApastronHighMdotPrimaryWind.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA ApastronHighMdotPrimaryWind' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28High%20Mass-Loss%20Rate%29/ApastronHighMdotPrimaryWind.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA ApastronHighMdotPrimaryWind' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28High%20Mass-Loss%20Rate%29/ApastronHighMdotPrimaryWind.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 39982,
+    "triangles": 79999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.8472
+      ],
+      "max": [
+        1.1,
+        1.5517,
+        0.8472
+      ],
+      "size": [
+        2.2,
+        1.5517,
+        1.6944
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,013,884 B (79,999 tris) -> WEB 1,518,564 B (79,983 tris, meshopt) / VR 1,518,396 B (79,983 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3005c3fccf030ae8f38094c0aa23a08f5d0715f3451d1131a9e8c561f8a5dc58",
+  "downloaded_at": "2026-12-27T06:11:33Z",
+  "verified_at": "2026-12-27T06:11:33Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "apastronhighmdotprimarywind"
+  ],
+  "preview_image": "assets/vehicle/nasa_apastronhighmdotprimarywind/preview.png",
+  "turntable_image": "assets/vehicle/nasa_apastronhighmdotprimarywind/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20168,
+      "vertices": 799,
+      "triangles": 1599,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "43399eed860b63d15aceed4154078505d94234137f12374af11b825113ffebe2",
+      "repo_file": "assets/vehicle/nasa_apastronhighmdotprimarywind/nasa_apastronhighmdotprimarywind_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apastronhighmdotprimarywind/nasa_apastronhighmdotprimarywind_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5760960,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6277dd97ef23a460ae6398fa50c6d373b0a921b2db0a37fb06a7fd622acafbd4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5760960,
+      "vertices": 239997,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6277dd97ef23a460ae6398fa50c6d373b0a921b2db0a37fb06a7fd622acafbd4"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 6013884,
+      "vertices": 39982,
+      "triangles": 79999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3005c3fccf030ae8f38094c0aa23a08f5d0715f3451d1131a9e8c561f8a5dc58"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1518396,
+      "vertices": 239933,
+      "triangles": 79983,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9a7acbe1d47988f65426a882f6d4dc035b3dd1face53d05917cbdbd1124cbcbe",
+      "repo_file": "assets/vehicle/nasa_apastronhighmdotprimarywind/nasa_apastronhighmdotprimarywind_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apastronhighmdotprimarywind/nasa_apastronhighmdotprimarywind_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1518564,
+      "vertices": 239933,
+      "triangles": 79983,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ecf449936ff759fdaa4b7377867b3307757e663c30eb6eb0206fa77c22dfabb0",
+      "repo_file": "assets/vehicle/nasa_apastronhighmdotprimarywind/nasa_apastronhighmdotprimarywind_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_apastronhighmdotprimarywind/nasa_apastronhighmdotprimarywind_web.glb"
+    }
+  }
+}

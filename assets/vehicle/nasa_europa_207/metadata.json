@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_europa_207",
+  "name": "NASA europa 207",
+  "name_ko": "NASA europa 207 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Europa Orbiter/europa-207.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Europa Orbiter/europa-207.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Europa%20Orbiter/europa-207.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Europa%20Orbiter/europa-207.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA europa 207' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Europa%20Orbiter/europa-207.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA europa 207' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Europa%20Orbiter/europa-207.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 3258,
+    "triangles": 6516,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5226,
+        0,
+        -0.2488
+      ],
+      "max": [
+        0.5226,
+        2.2,
+        0.2488
+      ],
+      "size": [
+        1.0453,
+        2.2,
+        0.4976
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 325,884 B (6,516 tris) -> WEB 96,704 B (6,516 tris, meshopt) / VR 103,388 B (6,516 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6e4dd685d2abce21f549cdc423bba6ad30f95dea53a1f5e49191397cd3b19e03",
+  "downloaded_at": "2026-12-27T06:20:53Z",
+  "verified_at": "2026-12-27T06:20:53Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "europa_207"
+  ],
+  "preview_image": "assets/vehicle/nasa_europa_207/preview.png",
+  "turntable_image": "assets/vehicle/nasa_europa_207/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10676,
+      "vertices": 400,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0691731ac75d7a225877e5a7352d60e3cfaa1af5c9774c18a16fa6218af0da68",
+      "repo_file": "assets/vehicle/nasa_europa_207/nasa_europa_207_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_europa_207/nasa_europa_207_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 470292,
+      "vertices": 19548,
+      "triangles": 6516,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "faa1604326f9d7771af0a10ee571977cd768791e483974bd2c19456ea8c86fb4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 470292,
+      "vertices": 19548,
+      "triangles": 6516,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "faa1604326f9d7771af0a10ee571977cd768791e483974bd2c19456ea8c86fb4"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 325884,
+      "vertices": 3258,
+      "triangles": 6516,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6e4dd685d2abce21f549cdc423bba6ad30f95dea53a1f5e49191397cd3b19e03"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 103388,
+      "vertices": 19548,
+      "triangles": 6516,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "45208ffd550381ced7cd3d10a01c95bc47428540e1da706f1e86fdbbfb463a80",
+      "repo_file": "assets/vehicle/nasa_europa_207/nasa_europa_207_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_europa_207/nasa_europa_207_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 96704,
+      "vertices": 19548,
+      "triangles": 6516,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dd946fd768b664e554f7c1c4047e065f2c9cc141a726a8625168498b67e4ec7b",
+      "repo_file": "assets/vehicle/nasa_europa_207/nasa_europa_207_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_europa_207/nasa_europa_207_web.glb"
+    }
+  }
+}

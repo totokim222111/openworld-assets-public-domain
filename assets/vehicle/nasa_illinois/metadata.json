@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_illinois",
+  "name": "NASA Illinois",
+  "name_ko": "NASA Illinois 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Illinois.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Illinois.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Illinois.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Illinois.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Illinois' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Illinois.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Illinois' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Illinois.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 64853,
+    "triangles": 129708,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6355,
+        0,
+        -0.0192
+      ],
+      "max": [
+        0.6355,
+        2.2,
+        0.0192
+      ],
+      "size": [
+        1.271,
+        2.2,
+        0.0384
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,622,184 B (129,708 tris) -> WEB 977,796 B (129,376 tris, meshopt) / VR 977,620 B (129,376 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "48c9a936c10e7eb1f6f2334598e298d4642f00fe238ff9118b5ca05a534a285d",
+  "downloaded_at": "2026-12-27T06:10:37Z",
+  "verified_at": "2026-12-27T06:10:37Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "illinois"
+  ],
+  "preview_image": "assets/vehicle/nasa_illinois/preview.png",
+  "turntable_image": "assets/vehicle/nasa_illinois/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 32088,
+      "vertices": 1296,
+      "triangles": 2594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0303398aa375ce466036d0e62cde58348d430dbe3d6fba9141b45def53b08538",
+      "repo_file": "assets/vehicle/nasa_illinois/nasa_illinois_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_illinois/nasa_illinois_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7286664,
+      "vertices": 238873,
+      "triangles": 129376,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d385782b8cdfcfa4b664f8752a6457ea8f2db7c13e659bb08e1bd2ae7fa7bc70"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9340012,
+      "vertices": 389124,
+      "triangles": 129708,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "856e1d32cb1b2fcc3bd3f6a9181788057c7c35946b94a5c59b55395c69ca38e8"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7622184,
+      "vertices": 64853,
+      "triangles": 129708,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "48c9a936c10e7eb1f6f2334598e298d4642f00fe238ff9118b5ca05a534a285d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 977620,
+      "vertices": 238873,
+      "triangles": 129376,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "818013107eca280d03c0e4fabc04df73a555ec8c5a9e02870a408072ce254d14",
+      "repo_file": "assets/vehicle/nasa_illinois/nasa_illinois_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_illinois/nasa_illinois_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 977796,
+      "vertices": 238873,
+      "triangles": 129376,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dda7efe4f681342d3f14fad7d9185b0db0ff4668d32ef7812084cf728e8ab572",
+      "repo_file": "assets/vehicle/nasa_illinois/nasa_illinois_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_illinois/nasa_illinois_web.glb"
+    }
+  }
+}

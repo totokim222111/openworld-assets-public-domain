@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_kansas",
+  "name": "NASA Kansas",
+  "name_ko": "NASA Kansas 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Kansas.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Kansas.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Kansas.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Kansas.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Kansas' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Kansas.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Kansas' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Kansas.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 64177,
+    "triangles": 128360,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0183
+      ],
+      "max": [
+        1.1,
+        1.1287,
+        0.0183
+      ],
+      "size": [
+        2.2,
+        1.1287,
+        0.0367
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,605,484 B (128,360 tris) -> WEB 971,304 B (128,186 tris, meshopt) / VR 971,124 B (128,186 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f838a0bbfaff4a264c9e4d9b7f9e2b7a7156df34e78a1015536930e97a69a1de",
+  "downloaded_at": "2026-12-27T06:11:05Z",
+  "verified_at": "2026-12-27T06:11:05Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "kansas"
+  ],
+  "preview_image": "assets/vehicle/nasa_kansas/preview.png",
+  "turntable_image": "assets/vehicle/nasa_kansas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31744,
+      "vertices": 1281,
+      "triangles": 2566,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ee437f1d986ac5017ac55d26047ce174a1bcf5340473014672cd835f790af9ab",
+      "repo_file": "assets/vehicle/nasa_kansas/nasa_kansas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kansas/nasa_kansas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7231684,
+      "vertices": 237177,
+      "triangles": 128186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "546f0e17071bd112d02f05a461da1ee8626a8b417155074d3d87c5c6800c6f40"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9242956,
+      "vertices": 385080,
+      "triangles": 128360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88b14ea501e96759f041efba435209d6c614552710fdb6aa318cff7d1282c2e6"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7605484,
+      "vertices": 64177,
+      "triangles": 128360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f838a0bbfaff4a264c9e4d9b7f9e2b7a7156df34e78a1015536930e97a69a1de"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 971124,
+      "vertices": 237177,
+      "triangles": 128186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1c55075c2cffe28df6ec7a73b7bad2c29ad34d031bff92f2ce337e6d0d382ea8",
+      "repo_file": "assets/vehicle/nasa_kansas/nasa_kansas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kansas/nasa_kansas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 971304,
+      "vertices": 237177,
+      "triangles": 128186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f0a2afbef5b82eb4dde2a8326116f1c7015a71dad273eff9401773893b37360e",
+      "repo_file": "assets/vehicle/nasa_kansas/nasa_kansas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kansas/nasa_kansas_web.glb"
+    }
+  }
+}

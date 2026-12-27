@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_asteroid_25143_itokawa",
+  "name": "NASA Asteroid 25143 Itokawa",
+  "name_ko": "NASA Asteroid 25143 Itokawa 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Asteroid 25143 Itokawa/Asteroid 25143 Itokawa.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Asteroid 25143 Itokawa/Asteroid 25143 Itokawa.stl).",
+  "category": "nature",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%2025143%20Itokawa/Asteroid%2025143%20Itokawa.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Asteroid%2025143%20Itokawa/Asteroid%2025143%20Itokawa.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Asteroid 25143 Itokawa' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%2025143%20Itokawa/Asteroid%2025143%20Itokawa.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Asteroid 25143 Itokawa' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%2025143%20Itokawa/Asteroid%2025143%20Itokawa.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 40004,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.3021
+      ],
+      "max": [
+        1.1,
+        2.0371,
+        0.3021
+      ],
+      "size": [
+        2.2,
+        2.0371,
+        0.6042
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,018,284 B (80,000 tris) -> WEB 1,899,224 B (80,000 tris, meshopt) / VR 1,899,052 B (80,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8232546de5a68a08e8a54cbe6382317db1416860c695e0235ceb8726f99263c3",
+  "downloaded_at": "2026-12-27T06:04:04Z",
+  "verified_at": "2026-12-27T06:04:04Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "asteroid_25143_itokawa"
+  ],
+  "preview_image": "assets/nature/nasa_asteroid_25143_itokawa/preview.png",
+  "turntable_image": "assets/nature/nasa_asteroid_25143_itokawa/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20240,
+      "vertices": 804,
+      "triangles": 1600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2967ed685d1cce89ba6c57f2aee02856b4b085fd33335da250dfb23b9c281704",
+      "repo_file": "assets/nature/nasa_asteroid_25143_itokawa/nasa_asteroid_25143_itokawa_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_25143_itokawa/nasa_asteroid_25143_itokawa_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eac5cffc2177fb8cf540c34f304e648ad972d472ab25b595493746e6423a85e3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761036,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eac5cffc2177fb8cf540c34f304e648ad972d472ab25b595493746e6423a85e3"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10018284,
+      "vertices": 40004,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8232546de5a68a08e8a54cbe6382317db1416860c695e0235ceb8726f99263c3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1899052,
+      "vertices": 238886,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "12b91711e655b33896cc693c6cadbc0f09489df2e8380c4b79dc93dabf8e8fa5",
+      "repo_file": "assets/nature/nasa_asteroid_25143_itokawa/nasa_asteroid_25143_itokawa_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_25143_itokawa/nasa_asteroid_25143_itokawa_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1899224,
+      "vertices": 238886,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1d857c9c07e15a2cf928934b41879d29c3722e4230d321712b4f4656e8f6c132",
+      "repo_file": "assets/nature/nasa_asteroid_25143_itokawa/nasa_asteroid_25143_itokawa_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_25143_itokawa/nasa_asteroid_25143_itokawa_web.glb"
+    }
+  }
+}

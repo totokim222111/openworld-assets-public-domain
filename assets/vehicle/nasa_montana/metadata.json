@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_montana",
+  "name": "NASA Montana",
+  "name_ko": "NASA Montana 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Montana.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Montana.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Montana.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Montana.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Montana' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Montana.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Montana' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Montana.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 64644,
+    "triangles": 129296,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0183
+      ],
+      "max": [
+        1.1,
+        1.1993,
+        0.0183
+      ],
+      "size": [
+        2.2,
+        1.1993,
+        0.0367
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,609,684 B (129,296 tris) -> WEB 967,080 B (129,262 tris, meshopt) / VR 966,900 B (129,262 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0bfb200379f90264a9dfc27d626bd2f0ea7b70b422d81cd05c276ac9c8deeb18",
+  "downloaded_at": "2026-12-27T06:10:51Z",
+  "verified_at": "2026-12-27T06:10:51Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "montana"
+  ],
+  "preview_image": "assets/vehicle/nasa_montana/preview.png",
+  "turntable_image": "assets/vehicle/nasa_montana/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31932,
+      "vertices": 1288,
+      "triangles": 2584,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "91b7e1eb351d96d4d56335258d1bb1d0a3b6b162f8e38142621557c92111cca8",
+      "repo_file": "assets/vehicle/nasa_montana/nasa_montana_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_montana/nasa_montana_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7275000,
+      "vertices": 238444,
+      "triangles": 129262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c1c8516b648bb65f41d956cfe4f7b40cbb37fd37f3413e02e92f456d37064d19"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9310348,
+      "vertices": 387888,
+      "triangles": 129296,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6fcce1367519b3801873f1181fb97619e084adad5cc6a4cfbd7b279ca2444289"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7609684,
+      "vertices": 64644,
+      "triangles": 129296,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0bfb200379f90264a9dfc27d626bd2f0ea7b70b422d81cd05c276ac9c8deeb18"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 966900,
+      "vertices": 238444,
+      "triangles": 129262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0f0f18d4467546a1b32894d9c459266fdb89e1e899966a1970bfded79b601e58",
+      "repo_file": "assets/vehicle/nasa_montana/nasa_montana_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_montana/nasa_montana_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 967080,
+      "vertices": 238444,
+      "triangles": 129262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "81294ebe4d73f0525f1db8e3bef44351d3a70fc81a26dcdb6c864d130b02f2b8",
+      "repo_file": "assets/vehicle/nasa_montana/nasa_montana_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_montana/nasa_montana_web.glb"
+    }
+  }
+}

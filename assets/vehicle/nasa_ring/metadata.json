@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_ring",
+  "name": "NASA Ring",
+  "name_ko": "NASA Ring 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/SN 1987A/Ring.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/SN 1987A/Ring.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SN%201987A/Ring.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/SN%201987A/Ring.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Ring' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SN%201987A/Ring.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Ring' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/SN%201987A/Ring.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 21229,
+    "triangles": 42457,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0272
+      ],
+      "max": [
+        1.1,
+        2.1991,
+        0.0272
+      ],
+      "size": [
+        2.2,
+        2.1991,
+        0.0544
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,122,934 B (42,457 tris) -> WEB 839,056 B (42,457 tris, meshopt) / VR 849,308 B (42,115 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d5d649cfbfafceec9e496ec007263c23717b18c3f91ec37cd86b159655b92cbc",
+  "downloaded_at": "2026-12-27T06:13:18Z",
+  "verified_at": "2026-12-27T06:13:18Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "ring"
+  ],
+  "preview_image": "assets/vehicle/nasa_ring/preview.png",
+  "turntable_image": "assets/vehicle/nasa_ring/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11252,
+      "vertices": 424,
+      "triangles": 848,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0564f2a9a287fce67c7b3059baab9514f16c71a05f24de2d617cb5679cd0f404",
+      "repo_file": "assets/vehicle/nasa_ring/nasa_ring_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ring/nasa_ring_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3058044,
+      "vertices": 127371,
+      "triangles": 42457,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ae29b0ffe22c83d6e9881bf543db6608331db9c156ff7aa8ddc6a9f7bb2d853"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3058044,
+      "vertices": 127371,
+      "triangles": 42457,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ae29b0ffe22c83d6e9881bf543db6608331db9c156ff7aa8ddc6a9f7bb2d853"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2122934,
+      "vertices": 21229,
+      "triangles": 42457,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d5d649cfbfafceec9e496ec007263c23717b18c3f91ec37cd86b159655b92cbc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 849308,
+      "vertices": 120559,
+      "triangles": 42115,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1905e43a61bfabca47dbf16145f753d0126e3426a2e6b065aeeb46084338d5e3",
+      "repo_file": "assets/vehicle/nasa_ring/nasa_ring_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ring/nasa_ring_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 839056,
+      "vertices": 127371,
+      "triangles": 42457,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5e0333c0c8ee8cb8e3ebbd3f055e493b447e8f125f4cbb7bf79729f2aaf8b632",
+      "repo_file": "assets/vehicle/nasa_ring/nasa_ring_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_ring/nasa_ring_web.glb"
+    }
+  }
+}

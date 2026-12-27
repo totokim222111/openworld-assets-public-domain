@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_tennessee",
+  "name": "NASA Tennessee",
+  "name_ko": "NASA Tennessee 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Tennessee.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Tennessee.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Tennessee.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Tennessee.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Tennessee' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Tennessee.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Tennessee' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Tennessee.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 70430,
+    "triangles": 140864,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.0222
+      ],
+      "max": [
+        1.1,
+        0.6529,
+        0.0222
+      ],
+      "size": [
+        2.2,
+        0.6529,
+        0.0443
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,743,084 B (140,864 tris) -> WEB 1,034,332 B (140,692 tris, meshopt) / VR 1,034,156 B (140,692 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4a5782fc09af25feac9ff40775704cbb9afcc51a4db34278c0dc4a38539b30ff",
+  "downloaded_at": "2026-12-27T06:08:47Z",
+  "verified_at": "2026-12-27T06:08:47Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "tennessee"
+  ],
+  "preview_image": "assets/vehicle/nasa_tennessee/preview.png",
+  "turntable_image": "assets/vehicle/nasa_tennessee/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 34748,
+      "vertices": 1406,
+      "triangles": 2816,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3278ed2034f1e013519294a01ab7ed50ec0241afa274b92c8437bc8bc775937f",
+      "repo_file": "assets/vehicle/nasa_tennessee/nasa_tennessee_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tennessee/nasa_tennessee_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7854056,
+      "vertices": 256856,
+      "triangles": 140692,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9d9e9351753943215cb08f7f30c9bfd7e30f2e4219fe68551b76771ce1979604"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 10143252,
+      "vertices": 422592,
+      "triangles": 140864,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1db3b0ac6fe735c8d4a47e216a83523655eedeab27940616099e6e6aa895aad3"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7743084,
+      "vertices": 70430,
+      "triangles": 140864,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4a5782fc09af25feac9ff40775704cbb9afcc51a4db34278c0dc4a38539b30ff"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1034156,
+      "vertices": 256856,
+      "triangles": 140692,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "57dacdb4cd497495c661ea95d789a2437297c568be7132b56b8efbd98db6c400",
+      "repo_file": "assets/vehicle/nasa_tennessee/nasa_tennessee_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tennessee/nasa_tennessee_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1034332,
+      "vertices": 256856,
+      "triangles": 140692,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "353abffa97972d3be0794e5ae71d7181a86cbd3dc5b9f0c9cb57e583d36ac3d4",
+      "repo_file": "assets/vehicle/nasa_tennessee/nasa_tennessee_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_tennessee/nasa_tennessee_web.glb"
+    }
+  }
+}

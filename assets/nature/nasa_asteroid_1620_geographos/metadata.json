@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_asteroid_1620_geographos",
+  "name": "NASA Asteroid 1620 Geographos",
+  "name_ko": "NASA Asteroid 1620 Geographos 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Asteroid 1620 Geographos/Asteroid 1620 Geographos.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Asteroid 1620 Geographos/Asteroid 1620 Geographos.stl).",
+  "category": "nature",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%201620%20Geographos/Asteroid%201620%20Geographos.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Asteroid%201620%20Geographos/Asteroid%201620%20Geographos.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Asteroid 1620 Geographos' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%201620%20Geographos/Asteroid%201620%20Geographos.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Asteroid 1620 Geographos' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Asteroid%201620%20Geographos/Asteroid%201620%20Geographos.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 8192,
+    "triangles": 16380,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.4303
+      ],
+      "max": [
+        1.1,
+        1.0373,
+        0.4303
+      ],
+      "size": [
+        2.2,
+        1.0373,
+        0.8606
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 819,084 B (16,380 tris) -> WEB 415,532 B (16,380 tris, meshopt) / VR 432,076 B (16,380 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3c3be9d19acc49eacb6661814864e5a51e7bdb50fac7b5ca18fc349037e938f0",
+  "downloaded_at": "2026-12-27T06:20:15Z",
+  "verified_at": "2026-12-27T06:20:15Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "asteroid_1620_geographos"
+  ],
+  "preview_image": "assets/nature/nasa_asteroid_1620_geographos/preview.png",
+  "turntable_image": "assets/nature/nasa_asteroid_1620_geographos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8664,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d0cbfcd1b52b114decf4c5dd461bafcf9af7142b87f1fdf95ace6ea7df0fcda4",
+      "repo_file": "assets/nature/nasa_asteroid_1620_geographos/nasa_asteroid_1620_geographos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_1620_geographos/nasa_asteroid_1620_geographos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1180844,
+      "vertices": 49140,
+      "triangles": 16380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed4c9690675c40000de97322d37013f005b54a44708ec32ab253be1719cf4222"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1180844,
+      "vertices": 49140,
+      "triangles": 16380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed4c9690675c40000de97322d37013f005b54a44708ec32ab253be1719cf4222"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 819084,
+      "vertices": 8192,
+      "triangles": 16380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3c3be9d19acc49eacb6661814864e5a51e7bdb50fac7b5ca18fc349037e938f0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 432076,
+      "vertices": 49140,
+      "triangles": 16380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "491bc254dba0384ba1c31ec85ca72f97ba03e88c8ce60c553741018091af2118",
+      "repo_file": "assets/nature/nasa_asteroid_1620_geographos/nasa_asteroid_1620_geographos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_1620_geographos/nasa_asteroid_1620_geographos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 415532,
+      "vertices": 49140,
+      "triangles": 16380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8a9fc22185e923f01fec93ceb796eb564437a6bc011e5a8f18a6da5900d75ef8",
+      "repo_file": "assets/nature/nasa_asteroid_1620_geographos/nasa_asteroid_1620_geographos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/nasa_asteroid_1620_geographos/nasa_asteroid_1620_geographos_web.glb"
+    }
+  }
+}

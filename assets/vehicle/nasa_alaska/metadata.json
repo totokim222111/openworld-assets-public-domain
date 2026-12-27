@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_alaska",
+  "name": "NASA Alaska",
+  "name_ko": "NASA Alaska 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/Alaska.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/Alaska.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Alaska.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/Alaska.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Alaska' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Alaska.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Alaska' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/Alaska.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 86570,
+    "triangles": 173144,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9147,
+        0,
+        -0.0213
+      ],
+      "max": [
+        0.9147,
+        2.2,
+        0.0213
+      ],
+      "size": [
+        1.8294,
+        2.2,
+        0.0425
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,866,884 B (173,144 tris) -> WEB 1,266,848 B (172,584 tris, meshopt) / VR 1,266,668 B (172,584 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cd46ee0b26bfe5f0f70308398417251fdbd34b579748802b704748973521fac0",
+  "downloaded_at": "2026-12-27T06:06:17Z",
+  "verified_at": "2026-12-27T06:06:17Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "alaska"
+  ],
+  "preview_image": "assets/vehicle/nasa_alaska/preview.png",
+  "turntable_image": "assets/vehicle/nasa_alaska/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 42512,
+      "vertices": 1729,
+      "triangles": 3462,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ee5a3b39a95cc40ee738c3444dd3d56d6eaac7fd9d75df5b6106970aaefadd9b",
+      "repo_file": "assets/vehicle/nasa_alaska/nasa_alaska_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_alaska/nasa_alaska_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9709012,
+      "vertices": 318200,
+      "triangles": 172584,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "958f4130778c1a109cda39a412bccc7de5e1af2d68c65eff6b42d65a70a18241"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 12467408,
+      "vertices": 519432,
+      "triangles": 173144,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "14cb6bd54c8c38f2eb6e11d6cde790f8f2647935ce83a8dc7df6cd982cfce333"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 9866884,
+      "vertices": 86570,
+      "triangles": 173144,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cd46ee0b26bfe5f0f70308398417251fdbd34b579748802b704748973521fac0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1266668,
+      "vertices": 318200,
+      "triangles": 172584,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "25675db6bae78379fab9cd140c3b6e30e7db9b7bda742c2d4f77ba0fa7063e1d",
+      "repo_file": "assets/vehicle/nasa_alaska/nasa_alaska_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_alaska/nasa_alaska_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1266848,
+      "vertices": 318200,
+      "triangles": 172584,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4f285fa85a7a59b5f63cec4a351f931151085c73281b99751ad9446f31246789",
+      "repo_file": "assets/vehicle/nasa_alaska/nasa_alaska_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_alaska/nasa_alaska_web.glb"
+    }
+  }
+}

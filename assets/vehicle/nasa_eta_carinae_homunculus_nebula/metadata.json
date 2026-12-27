@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_eta_carinae_homunculus_nebula",
+  "name": "NASA Eta Carinae Homunculus Nebula",
+  "name_ko": "NASA Eta Carinae Homunculus Nebula 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eta Carinae Homunculus Nebula/Eta Carinae Homunculus Nebula.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eta Carinae Homunculus Nebula/Eta Carinae Homunculus Nebula.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula/Eta%20Carinae%20Homunculus%20Nebula.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula/Eta%20Carinae%20Homunculus%20Nebula.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Eta Carinae Homunculus Nebula' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula/Eta%20Carinae%20Homunculus%20Nebula.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Eta Carinae Homunculus Nebula' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula/Eta%20Carinae%20Homunculus%20Nebula.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 8552,
+    "triangles": 17101,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5816,
+        0,
+        -1.1
+      ],
+      "max": [
+        0.5816,
+        1.0519,
+        1.1
+      ],
+      "size": [
+        1.1632,
+        1.0519,
+        2.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 855,134 B (17,101 tris) -> WEB 397,860 B (17,101 tris, meshopt) / VR 415,124 B (17,101 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ea491b9aea3e4d60abd0ee5a3dd8d08daf094f074f0a13acaf0c9d3a0b3e1d5f",
+  "downloaded_at": "2026-12-27T06:20:07Z",
+  "verified_at": "2026-12-27T06:20:07Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "eta_carinae_homunculus_nebula"
+  ],
+  "preview_image": "assets/vehicle/nasa_eta_carinae_homunculus_nebula/preview.png",
+  "turntable_image": "assets/vehicle/nasa_eta_carinae_homunculus_nebula/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10804,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ab8b45e5ab9ba251dc9a991e7d2634cf06c3e8756aefa895418d9feedc1cb9e2",
+      "repo_file": "assets/vehicle/nasa_eta_carinae_homunculus_nebula/nasa_eta_carinae_homunculus_nebula_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_eta_carinae_homunculus_nebula/nasa_eta_carinae_homunculus_nebula_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1232500,
+      "vertices": 51303,
+      "triangles": 17101,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "18c275610873c2d441cb981fbd54f94001a16ff33fbc4ac9b1eda4a8ca7ac5b5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1232500,
+      "vertices": 51303,
+      "triangles": 17101,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "18c275610873c2d441cb981fbd54f94001a16ff33fbc4ac9b1eda4a8ca7ac5b5"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 855134,
+      "vertices": 8552,
+      "triangles": 17101,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ea491b9aea3e4d60abd0ee5a3dd8d08daf094f074f0a13acaf0c9d3a0b3e1d5f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 415124,
+      "vertices": 51303,
+      "triangles": 17101,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "249c75f46ed8dbc3dba5f386f66e012c9eb853d9155eaebc3707400e1a72895a",
+      "repo_file": "assets/vehicle/nasa_eta_carinae_homunculus_nebula/nasa_eta_carinae_homunculus_nebula_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_eta_carinae_homunculus_nebula/nasa_eta_carinae_homunculus_nebula_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 397860,
+      "vertices": 51303,
+      "triangles": 17101,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "057fee7e7281a32fb5e78536d7b341f610790704ba5aaf2e08c861f77b7f605e",
+      "repo_file": "assets/vehicle/nasa_eta_carinae_homunculus_nebula/nasa_eta_carinae_homunculus_nebula_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_eta_carinae_homunculus_nebula/nasa_eta_carinae_homunculus_nebula_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_ibis_coffin_mahg_20148_low_poly_00",
+  "name": "Ibis coffin-MAHG 20148-Low poly-001",
+  "name_ko": "Ibis coffin-MAHG 20148-Low poly-001 (Wikimedia Public Domain 조각·공예 유물)",
+  "description": "Wikimedia Commons open-license 3D museum scan (Ibis coffin-MAHG 20148-Low poly-001)",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 조각·공예 유물 3D 스캔 (Ibis coffin-MAHG 20148-Low poly-001).",
+  "category": "heritage",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Rama",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ibis_coffin-MAHG_20148-Low_poly-001.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ibis_coffin-MAHG_20148-Low_poly-001.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Ibis coffin-MAHG 20148-Low poly-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Ibis_coffin-MAHG_20148-Low_poly-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Ibis coffin-MAHG 20148-Low poly-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Ibis_coffin-MAHG_20148-Low_poly-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 9300,
+    "triangles": 17439,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.7143
+      ],
+      "max": [
+        0.825,
+        0.6839,
+        0.7143
+      ],
+      "size": [
+        1.65,
+        0.6839,
+        1.4286
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 872,034 B (17,439 tris) -> WEB 417,464 B (17,439 tris, meshopt) / VR 435,068 B (17,439 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "38f03ca11685f6d95f88dcf330a1c1846fa6ecb4f57ce6b32a7062f155a13b9a",
+  "downloaded_at": "2026-12-27T05:48:10Z",
+  "verified_at": "2026-12-27T05:48:10Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "heritage",
+    "조각·공예 유물"
+  ],
+  "preview_image": "assets/heritage/wiki_open_ibis_coffin_mahg_20148_low_poly_00/preview.png",
+  "turntable_image": "assets/heritage/wiki_open_ibis_coffin_mahg_20148_low_poly_00/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22676,
+      "vertices": 1013,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7db9639b0154a44eaae8ea7f78b9f852b4a8ac7131a623d56ddc6eb3019cd45c",
+      "repo_file": "assets/heritage/wiki_open_ibis_coffin_mahg_20148_low_poly_00/wiki_open_ibis_coffin_mahg_20148_low_poly_00_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_ibis_coffin_mahg_20148_low_poly_00/wiki_open_ibis_coffin_mahg_20148_low_poly_00_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1257188,
+      "vertices": 52317,
+      "triangles": 17439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cd7a9c0273f10e7ba61beb791b06c3b75937a323c5176d7da419e73d48e66ab1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1257188,
+      "vertices": 52317,
+      "triangles": 17439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cd7a9c0273f10e7ba61beb791b06c3b75937a323c5176d7da419e73d48e66ab1"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 872034,
+      "vertices": 9300,
+      "triangles": 17439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "38f03ca11685f6d95f88dcf330a1c1846fa6ecb4f57ce6b32a7062f155a13b9a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 435068,
+      "vertices": 52317,
+      "triangles": 17439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b373388848ab2c254f6c0c8c109962d21be0f870d6f1864c8a89b3f7fe4b40b5",
+      "repo_file": "assets/heritage/wiki_open_ibis_coffin_mahg_20148_low_poly_00/wiki_open_ibis_coffin_mahg_20148_low_poly_00_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_ibis_coffin_mahg_20148_low_poly_00/wiki_open_ibis_coffin_mahg_20148_low_poly_00_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 417464,
+      "vertices": 52317,
+      "triangles": 17439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cd312466aa1e53b7c8233a3708f97848f34a499454e3849048f42dc56bdc517a",
+      "repo_file": "assets/heritage/wiki_open_ibis_coffin_mahg_20148_low_poly_00/wiki_open_ibis_coffin_mahg_20148_low_poly_00_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_ibis_coffin_mahg_20148_low_poly_00/wiki_open_ibis_coffin_mahg_20148_low_poly_00_web.glb"
+    }
+  }
+}

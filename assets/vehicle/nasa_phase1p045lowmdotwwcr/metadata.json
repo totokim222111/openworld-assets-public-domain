@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_phase1p045lowmdotwwcr",
+  "name": "NASA Phase1p045LowMdotWWCR",
+  "name_ko": "NASA Phase1p045LowMdotWWCR 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/Phase1p045LowMdotWWCR.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/Phase1p045LowMdotWWCR.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/Phase1p045LowMdotWWCR.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/Phase1p045LowMdotWWCR.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Phase1p045LowMdotWWCR' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/Phase1p045LowMdotWWCR.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Phase1p045LowMdotWWCR' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20%28Low%20Mass-Loss%20Rate%29/Phase1p045LowMdotWWCR.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 37636,
+    "triangles": 80000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1,
+        0,
+        -0.5509
+      ],
+      "max": [
+        1.1,
+        1.078,
+        0.5509
+      ],
+      "size": [
+        2.2,
+        1.078,
+        1.1018
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,661,934 B (80,000 tris) -> WEB 1,939,584 B (79,693 tris, meshopt) / VR 1,939,412 B (79,693 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "22b8ce6a224a2eb3cb37dc67a0758f4298c8d10c138c56da6fa66bc2a577e2a1",
+  "downloaded_at": "2026-12-27T06:09:33Z",
+  "verified_at": "2026-12-27T06:09:33Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "phase1p045lowmdotwwcr"
+  ],
+  "preview_image": "assets/vehicle/nasa_phase1p045lowmdotwwcr/preview.png",
+  "turntable_image": "assets/vehicle/nasa_phase1p045lowmdotwwcr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17268,
+      "vertices": 567,
+      "triangles": 1580,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "82d0bc3951619888034da5f7161f2514cee27095598fb4e64b4a90cac0f6a32f",
+      "repo_file": "assets/vehicle/nasa_phase1p045lowmdotwwcr/nasa_phase1p045lowmdotwwcr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_phase1p045lowmdotwwcr/nasa_phase1p045lowmdotwwcr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5761032,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5c0232f48f5803dec76643cd3b410d1c1ac4472ea1a5f40055cd62bae8964317"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5761032,
+      "vertices": 240000,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5c0232f48f5803dec76643cd3b410d1c1ac4472ea1a5f40055cd62bae8964317"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7661934,
+      "vertices": 37636,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "22b8ce6a224a2eb3cb37dc67a0758f4298c8d10c138c56da6fa66bc2a577e2a1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1939412,
+      "vertices": 236865,
+      "triangles": 79693,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "55bec5e589f356cfcf222e6f1495234b841358df1e88d8fcf0d90a275478b304",
+      "repo_file": "assets/vehicle/nasa_phase1p045lowmdotwwcr/nasa_phase1p045lowmdotwwcr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_phase1p045lowmdotwwcr/nasa_phase1p045lowmdotwwcr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1939584,
+      "vertices": 236865,
+      "triangles": 79693,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ee72af4f6cd5980db8d667444f51db003f189ab8f5c9a81cabb81f2b912db19b",
+      "repo_file": "assets/vehicle/nasa_phase1p045lowmdotwwcr/nasa_phase1p045lowmdotwwcr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_phase1p045lowmdotwwcr/nasa_phase1p045lowmdotwwcr_web.glb"
+    }
+  }
+}

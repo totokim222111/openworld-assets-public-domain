@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_new_hampshire",
+  "name": "NASA New Hampshire",
+  "name_ko": "NASA New Hampshire 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Printing/Eclipse 2017/New Hampshire.stl). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Printing/Eclipse 2017/New Hampshire.stl).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "B",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/New%20Hampshire.stl",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Printing/Eclipse%202017/New%20Hampshire.stl",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA New Hampshire' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/New%20Hampshire.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA New Hampshire' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Printing/Eclipse%202017/New%20Hampshire.stl) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL",
+    "vertices": 90656,
+    "triangles": 181318,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5242,
+        0,
+        -0.0185
+      ],
+      "max": [
+        0.5242,
+        2.2,
+        0.0185
+      ],
+      "size": [
+        1.0485,
+        2.2,
+        0.037
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,181,784 B (181,318 tris) -> WEB 1,296,084 B (181,212 tris, meshopt) / VR 1,295,904 B (181,212 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fb1fc07de5eda8833aa3a2763cf65c5a78fccbe39a141a1fc38a000cdc2a794a",
+  "downloaded_at": "2026-12-27T06:03:21Z",
+  "verified_at": "2026-12-27T06:03:21Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "new_hampshire"
+  ],
+  "preview_image": "assets/vehicle/nasa_new_hampshire/preview.png",
+  "turntable_image": "assets/vehicle/nasa_new_hampshire/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44464,
+      "vertices": 1811,
+      "triangles": 3626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1548e230bc2c412e9ed84827a145a3b4d98158f7f0edd4c965ee53d06b58296d",
+      "repo_file": "assets/vehicle/nasa_new_hampshire/nasa_new_hampshire_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_new_hampshire/nasa_new_hampshire_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10157356,
+      "vertices": 332567,
+      "triangles": 181212,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aa556c8bf9fcb4d8e6e4351215b06e531c9088adb8bacb7f850d518a7a6674d0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13055936,
+      "vertices": 543954,
+      "triangles": 181318,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "11126c42aa7f3bc8411a5585f63ca12521e8721dcccab4c8b20efaad86460327"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 10181784,
+      "vertices": 90656,
+      "triangles": 181318,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fb1fc07de5eda8833aa3a2763cf65c5a78fccbe39a141a1fc38a000cdc2a794a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1295904,
+      "vertices": 332567,
+      "triangles": 181212,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dc538a6f50ace7cfec143348c139e56264f19fe3a7260a939c350f1ad19aa301",
+      "repo_file": "assets/vehicle/nasa_new_hampshire/nasa_new_hampshire_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_new_hampshire/nasa_new_hampshire_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1296084,
+      "vertices": 332567,
+      "triangles": 181212,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1ebdffa514d279f5317a6baf8747b135f8665898c60b42a03872554055fbb1a6",
+      "repo_file": "assets/vehicle/nasa_new_hampshire/nasa_new_hampshire_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_new_hampshire/nasa_new_hampshire_web.glb"
+    }
+  }
+}
