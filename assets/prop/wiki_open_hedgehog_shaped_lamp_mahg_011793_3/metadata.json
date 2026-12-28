@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_hedgehog_shaped_lamp_mahg_011793_3",
+  "name": "Hedgehog-shaped lamp-MAHG 011793-3D model-001",
+  "name_ko": "Hedgehog-shaped lamp-MAHG 011793-3D model-001 (Wikimedia Public Domain 역사 기기·소품)",
+  "description": "Partial model of the hedgehog: the actual piece is whole, but as it lies in a display case behind a glass, the other side it not accessible.",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 역사 기기·소품 3D 스캔 (Hedgehog-shaped lamp-MAHG 011793-3D model-001).",
+  "category": "prop",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Rama",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Hedgehog-shaped lamp-MAHG 011793-3D model-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Hedgehog-shaped lamp-MAHG 011793-3D model-001' courtesy of Rama / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 43063,
+    "triangles": 84999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4206,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.4206,
+        0.8985,
+        0.825
+      ],
+      "size": [
+        0.8412,
+        0.8985,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,508,084 B (84,999 tris) -> WEB 1,997,448 B (84,964 tris, meshopt) / VR 1,997,272 B (84,964 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dad4ca02d4bb0c4d2a35be004ec9c2bc5b185fba9be9aef3c10766f6aecc04a2",
+  "downloaded_at": "2026-12-28T04:14:02Z",
+  "verified_at": "2026-12-28T04:14:02Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "prop",
+    "역사 기기·소품"
+  ],
+  "preview_image": "assets/prop/wiki_open_hedgehog_shaped_lamp_mahg_011793_3/preview.png",
+  "turntable_image": "assets/prop/wiki_open_hedgehog_shaped_lamp_mahg_011793_3/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23396,
+      "vertices": 1019,
+      "triangles": 1699,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bcb25c29228d823d1b3118711f17eb4cf7f1b25c78c99ce4180532a35125e639",
+      "repo_file": "assets/prop/wiki_open_hedgehog_shaped_lamp_mahg_011793_3/wiki_open_hedgehog_shaped_lamp_mahg_011793_3_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/prop/wiki_open_hedgehog_shaped_lamp_mahg_011793_3/wiki_open_hedgehog_shaped_lamp_mahg_011793_3_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7138176,
+      "vertices": 254892,
+      "triangles": 84964,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d801f2737e2dbe46127e876aca491728e7bbd5796f8af589f7f8209d459b0240"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6120960,
+      "vertices": 254997,
+      "triangles": 84999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "46e1e0beadd95b631503735b198510fc702e99bce234a0748515a90e60a95cf2"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 6508084,
+      "vertices": 43063,
+      "triangles": 84999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "dad4ca02d4bb0c4d2a35be004ec9c2bc5b185fba9be9aef3c10766f6aecc04a2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1997272,
+      "vertices": 254892,
+      "triangles": 84964,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0bb36936521f1e64f049fbff3ffb9950d94cd210f96d32bc439bbadafce37270",
+      "repo_file": "assets/prop/wiki_open_hedgehog_shaped_lamp_mahg_011793_3/wiki_open_hedgehog_shaped_lamp_mahg_011793_3_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/prop/wiki_open_hedgehog_shaped_lamp_mahg_011793_3/wiki_open_hedgehog_shaped_lamp_mahg_011793_3_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1997448,
+      "vertices": 254892,
+      "triangles": 84964,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d937904b095eeac6672b328a54241a5f47d925544185f31debfe8dfe69202ea5",
+      "repo_file": "assets/prop/wiki_open_hedgehog_shaped_lamp_mahg_011793_3/wiki_open_hedgehog_shaped_lamp_mahg_011793_3_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/prop/wiki_open_hedgehog_shaped_lamp_mahg_011793_3/wiki_open_hedgehog_shaped_lamp_mahg_011793_3_web.glb"
+    }
+  }
+}

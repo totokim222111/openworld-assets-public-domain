@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_fontainebleau_monument_aux_morts",
+  "name": "Fontainebleau - Monument aux morts",
+  "name_ko": "Fontainebleau - Monument aux morts (Wikimedia Public Domain 실측 지형 모델)",
+  "description": "Monument aux morts, à Fontainebleau. Obtenu par photogrammétrie. Étant placé devant un petit terrain boisé, des feuilles et branches apparaissent dans la représentation.",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 실측 지형 모델 3D 스캔 (Fontainebleau - Monument aux morts).",
+  "category": "nature",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "KIRI Engine",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fontainebleau_-_Monument_aux_morts.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Fontainebleau_-_Monument_aux_morts.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Fontainebleau - Monument aux morts' courtesy of KIRI Engine / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Fontainebleau_-_Monument_aux_morts.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Fontainebleau - Monument aux morts' courtesy of KIRI Engine / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Fontainebleau_-_Monument_aux_morts.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 43171,
+    "triangles": 84999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.3738
+      ],
+      "max": [
+        0.825,
+        0.825,
+        0.3738
+      ],
+      "size": [
+        1.65,
+        0.825,
+        0.7477
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,299,734 B (84,999 tris) -> WEB 2,146,868 B (84,908 tris, meshopt) / VR 2,146,692 B (84,908 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f8b4dfc8cc4cca6bd38f4e9bae58525f494f8f4b9fa373207e0ff862f6ea1f8d",
+  "downloaded_at": "2026-12-28T04:13:22Z",
+  "verified_at": "2026-12-28T04:13:22Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "nature",
+    "실측 지형 모델"
+  ],
+  "preview_image": "assets/nature/wiki_open_fontainebleau_monument_aux_morts/preview.png",
+  "turntable_image": "assets/nature/wiki_open_fontainebleau_monument_aux_morts/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22160,
+      "vertices": 917,
+      "triangles": 1694,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad0cc9b010cc614676f9929071ca879ac8dfb17a89fc02bc2eb3b938107fb8df",
+      "repo_file": "assets/nature/wiki_open_fontainebleau_monument_aux_morts/wiki_open_fontainebleau_monument_aux_morts_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_fontainebleau_monument_aux_morts/wiki_open_fontainebleau_monument_aux_morts_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6120964,
+      "vertices": 254997,
+      "triangles": 84999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e6c0f3267c325db21c35f948dee6264ee47d9934ef718cd27857bdce50cb6c7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6120964,
+      "vertices": 254997,
+      "triangles": 84999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e6c0f3267c325db21c35f948dee6264ee47d9934ef718cd27857bdce50cb6c7"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 8299734,
+      "vertices": 43171,
+      "triangles": 84999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f8b4dfc8cc4cca6bd38f4e9bae58525f494f8f4b9fa373207e0ff862f6ea1f8d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2146692,
+      "vertices": 254724,
+      "triangles": 84908,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "319afc483cceb62b505fa9c8b7006724bb3052ce4567a0efecf497087f862982",
+      "repo_file": "assets/nature/wiki_open_fontainebleau_monument_aux_morts/wiki_open_fontainebleau_monument_aux_morts_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_fontainebleau_monument_aux_morts/wiki_open_fontainebleau_monument_aux_morts_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2146868,
+      "vertices": 254724,
+      "triangles": 84908,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dc8a6528ee7022754b099cecb4588ca804d6cd3234e267a3603abf37d57d58a3",
+      "repo_file": "assets/nature/wiki_open_fontainebleau_monument_aux_morts/wiki_open_fontainebleau_monument_aux_morts_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_fontainebleau_monument_aux_morts/wiki_open_fontainebleau_monument_aux_morts_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_satellite_kit_wings_1",
+  "name": "NASA Satellite Kit wings 1",
+  "name_ko": "NASA Satellite Kit wings 1 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Satellite Kit/Satellite Kit wings 1.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Satellite Kit/Satellite Kit wings 1.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20wings%201.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20wings%201.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Satellite Kit wings 1' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20wings%201.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Satellite Kit wings 1' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20wings%201.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 192,
+    "triangles": 216,
+    "materials": 2,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.045,
+        0,
+        -0.0495
+      ],
+      "max": [
+        0.045,
+        0.002,
+        0.0495
+      ],
+      "size": [
+        0.09,
+        0.002,
+        0.099
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,860 B (216 tris) -> WEB 5,700 B (108 tris, meshopt) / VR 5,984 B (216 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eb105bab6e299e05435e1227f2e54238bfd74d00b1dec1b57e3ce3be8527e994",
+  "downloaded_at": "2026-12-28T04:15:42Z",
+  "verified_at": "2026-12-28T04:15:42Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "satellite_kit_wings_1"
+  ],
+  "preview_image": "assets/vehicle/nasa_satellite_kit_wings_1/preview.png",
+  "turntable_image": "assets/vehicle/nasa_satellite_kit_wings_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1520,
+      "vertices": 192,
+      "triangles": 216,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a6fb0c189df7ff0c9ee3bc17418cc18f0259b24333817c519ea5140d41b08f58",
+      "repo_file": "assets/vehicle/nasa_satellite_kit_wings_1/nasa_satellite_kit_wings_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_kit_wings_1/nasa_satellite_kit_wings_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2872,
+      "vertices": 96,
+      "triangles": 108,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c23f9241cd3f2dc0a0af8ef130092f19c6a2de29105694f968a7d4b5add181a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2872,
+      "vertices": 96,
+      "triangles": 108,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c23f9241cd3f2dc0a0af8ef130092f19c6a2de29105694f968a7d4b5add181a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4860,
+      "vertices": 192,
+      "triangles": 216,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "eb105bab6e299e05435e1227f2e54238bfd74d00b1dec1b57e3ce3be8527e994"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5984,
+      "vertices": 192,
+      "triangles": 216,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ef81afec801f2287dd6a10011d2c6bba5cf5177b804cc24d20348d7cda0a0484",
+      "repo_file": "assets/vehicle/nasa_satellite_kit_wings_1/nasa_satellite_kit_wings_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_kit_wings_1/nasa_satellite_kit_wings_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5700,
+      "vertices": 96,
+      "triangles": 108,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b424f9b2091af9d5711fcf5cd71f1e46bb6c775b0f3d94a6c6ff16e47cdd2094",
+      "repo_file": "assets/vehicle/nasa_satellite_kit_wings_1/nasa_satellite_kit_wings_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_kit_wings_1/nasa_satellite_kit_wings_1_web.glb"
+    }
+  }
+}

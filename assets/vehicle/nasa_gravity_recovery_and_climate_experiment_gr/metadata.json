@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_gravity_recovery_and_climate_experiment_gr",
+  "name": "NASA Gravity Recovery and Climate Experiment (GRACE) (A)",
+  "name_ko": "NASA Gravity Recovery and Climate Experiment (GRACE) (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Gravity Recovery and Climate Experiment (GRACE) (A)/Gravity Recovery and Climate Experiment (GRACE) (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Gravity Recovery and Climate Experiment (GRACE) (A)/Gravity Recovery and Climate Experiment (GRACE) (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gravity%20Recovery%20and%20Climate%20Experiment%20%28GRACE%29%20%28A%29/Gravity%20Recovery%20and%20Climate%20Experiment%20%28GRACE%29%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Gravity%20Recovery%20and%20Climate%20Experiment%20%28GRACE%29%20%28A%29/Gravity%20Recovery%20and%20Climate%20Experiment%20%28GRACE%29%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Gravity Recovery and Climate Experiment (GRACE) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gravity%20Recovery%20and%20Climate%20Experiment%20%28GRACE%29%20%28A%29/Gravity%20Recovery%20and%20Climate%20Experiment%20%28GRACE%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Gravity Recovery and Climate Experiment (GRACE) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Gravity%20Recovery%20and%20Climate%20Experiment%20%28GRACE%29%20%28A%29/Gravity%20Recovery%20and%20Climate%20Experiment%20%28GRACE%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 2712,
+    "triangles": 3459,
+    "materials": 3,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9471,
+        0,
+        -0.6476
+      ],
+      "max": [
+        0.9471,
+        3.2888,
+        0.6476
+      ],
+      "size": [
+        1.8942,
+        3.2888,
+        1.2952
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 22,620 B (3,459 tris) -> WEB 50,228 B (3,439 tris, meshopt) / VR 48,608 B (3,439 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b376141db89a708acac65484b69ffafe36bbed00709f73c1c9d48cc3d5e3e499",
+  "downloaded_at": "2026-12-28T04:15:29Z",
+  "verified_at": "2026-12-28T04:15:29Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "gravity_recovery_and_climate_experiment_gr"
+  ],
+  "preview_image": "assets/vehicle/nasa_gravity_recovery_and_climate_experiment_gr/preview.png",
+  "turntable_image": "assets/vehicle/nasa_gravity_recovery_and_climate_experiment_gr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5084,
+      "vertices": 1001,
+      "triangles": 811,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c3031360f5abbb612307fad7b2ac01db3213779d3d8fe1d4b143493a07f09b7e",
+      "repo_file": "assets/vehicle/nasa_gravity_recovery_and_climate_experiment_gr/nasa_gravity_recovery_and_climate_experiment_gr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gravity_recovery_and_climate_experiment_gr/nasa_gravity_recovery_and_climate_experiment_gr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 15580,
+      "vertices": 2692,
+      "triangles": 3439,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8eafd8d91daa0cd51cee8680dc3a05bb7544cc05b499cfa53d38a9414f486769"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 15580,
+      "vertices": 2692,
+      "triangles": 3439,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8eafd8d91daa0cd51cee8680dc3a05bb7544cc05b499cfa53d38a9414f486769"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 22620,
+      "vertices": 2712,
+      "triangles": 3459,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b376141db89a708acac65484b69ffafe36bbed00709f73c1c9d48cc3d5e3e499"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 48608,
+      "vertices": 2692,
+      "triangles": 3439,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c75a8527c7ef8468cc54af8607e3f69071bc4987cc39342cf4d7f871ecb1f2cb",
+      "repo_file": "assets/vehicle/nasa_gravity_recovery_and_climate_experiment_gr/nasa_gravity_recovery_and_climate_experiment_gr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gravity_recovery_and_climate_experiment_gr/nasa_gravity_recovery_and_climate_experiment_gr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 50228,
+      "vertices": 2692,
+      "triangles": 3439,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6c382495e29eb9e6cb6ee7c0553cda6a2135f832d0617423ddb0f81de8c15487",
+      "repo_file": "assets/vehicle/nasa_gravity_recovery_and_climate_experiment_gr/nasa_gravity_recovery_and_climate_experiment_gr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_gravity_recovery_and_climate_experiment_gr/nasa_gravity_recovery_and_climate_experiment_gr_web.glb"
+    }
+  }
+}

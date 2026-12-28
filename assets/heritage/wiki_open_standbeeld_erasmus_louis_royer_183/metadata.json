@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_standbeeld_erasmus_louis_royer_183",
+  "name": "Standbeeld Erasmus (Louis Royer, 1837), Koninklijke Bibliotheek, Den Haag - 3D-model",
+  "name_ko": "Standbeeld Erasmus (Louis Royer, 1837), Koninklijke Bibliotheek, Den Haag - 3D-model (Wikimedia Public Domain 박물관 조각상)",
+  "description": "3D model (STL) of the whole statue of Desiderius Erasmus by Louis Royer (1837) at the KB, National Library of the Netherlands, The Hague, ready for 3D printing (12.2 cm tall at 100% scale). Computed from own photos and video (photogrammetry) and refined with Claude 3D Builds. A good approximation, not a scientific scan",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 박물관 조각상 3D 스캔 (Standbeeld Erasmus (Louis Royer, 1837), Koninklijke Bibliotheek, Den Haag - 3D-model).",
+  "category": "heritage",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Olaf Janssen, modelled with Claude 3D Builds (AI)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Standbeeld_Erasmus_(Louis_Royer,_1837),_Koninklijke_Bibliotheek,_Den_Haag_-_3D-model.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Standbeeld_Erasmus_%28Louis_Royer%2C_1837%29%2C_Koninklijke_Bibliotheek%2C_Den_Haag_-_3D-model.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Standbeeld Erasmus (Louis Royer, 1837), Koninklijke Bibliotheek, Den Haag - 3D-model' courtesy of Olaf Janssen, modelled with Claude 3D Builds (AI) / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Standbeeld_Erasmus_(Louis_Royer,_1837),_Koninklijke_Bibliotheek,_Den_Haag_-_3D-model.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Standbeeld Erasmus (Louis Royer, 1837), Koninklijke Bibliotheek, Den Haag - 3D-model' courtesy of Olaf Janssen, modelled with Claude 3D Builds (AI) / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Standbeeld_Erasmus_(Louis_Royer,_1837),_Koninklijke_Bibliotheek,_Den_Haag_-_3D-model.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 42503,
+    "triangles": 85000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2976,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.2976,
+        0.5468,
+        0.825
+      ],
+      "size": [
+        0.5953,
+        0.5468,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 25,658,484 B (85,000 tris) -> WEB 1,931,764 B (85,000 tris, meshopt) / VR 2,000,580 B (84,994 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "49dfcf9c1d0bf82d371c6e6acb30c4c3c218228b66f4996968971f975adff266",
+  "downloaded_at": "2026-12-28T04:11:30Z",
+  "verified_at": "2026-12-28T04:11:30Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "heritage",
+    "박물관 조각상"
+  ],
+  "preview_image": "assets/heritage/wiki_open_standbeeld_erasmus_louis_royer_183/preview.png",
+  "turntable_image": "assets/heritage/wiki_open_standbeeld_erasmus_louis_royer_183/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21372,
+      "vertices": 851,
+      "triangles": 1698,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bdabb98ce9a8a1ed1fd60aa351a760f465843e378fbab1e0c10b8f4fdb62c36c",
+      "repo_file": "assets/heritage/wiki_open_standbeeld_erasmus_louis_royer_183/wiki_open_standbeeld_erasmus_louis_royer_183_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_standbeeld_erasmus_louis_royer_183/wiki_open_standbeeld_erasmus_louis_royer_183_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6121036,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "24e07dc196eafe78064df608d7304ee9ba451ae0df905ab72e4b41a4e28256ee"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6121036,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "24e07dc196eafe78064df608d7304ee9ba451ae0df905ab72e4b41a4e28256ee"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 25658484,
+      "vertices": 42503,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "49dfcf9c1d0bf82d371c6e6acb30c4c3c218228b66f4996968971f975adff266"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2000580,
+      "vertices": 252005,
+      "triangles": 84994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "127153e55270ff77a266aca68329c70715fdc1e01e66435127d18dce3dbbf080",
+      "repo_file": "assets/heritage/wiki_open_standbeeld_erasmus_louis_royer_183/wiki_open_standbeeld_erasmus_louis_royer_183_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_standbeeld_erasmus_louis_royer_183/wiki_open_standbeeld_erasmus_louis_royer_183_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1931764,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "385a4e1f3949dad30283f4195b29aea506c489580be57bb555aa2d9733716eba",
+      "repo_file": "assets/heritage/wiki_open_standbeeld_erasmus_louis_royer_183/wiki_open_standbeeld_erasmus_louis_royer_183_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/heritage/wiki_open_standbeeld_erasmus_louis_royer_183/wiki_open_standbeeld_erasmus_louis_royer_183_web.glb"
+    }
+  }
+}

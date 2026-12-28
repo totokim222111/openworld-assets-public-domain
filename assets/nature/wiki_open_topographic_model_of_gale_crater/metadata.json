@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_topographic_model_of_gale_crater",
+  "name": "Topographic model of Gale crater",
+  "name_ko": "Topographic model of Gale crater (Wikimedia Public Domain 실측 지형 모델)",
+  "description": "Curiosity's Landing Site: Topographic Model of Gale Crater",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 실측 지형 모델 3D 스캔 (Topographic model of Gale crater).",
+  "category": "nature",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "NASA/JPL-Caltech",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Topographic_model_of_Gale_crater.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographic_model_of_Gale_crater.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Topographic model of Gale crater' courtesy of NASA/JPL-Caltech / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Topographic_model_of_Gale_crater.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Topographic model of Gale crater' courtesy of NASA/JPL-Caltech / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Topographic_model_of_Gale_crater.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 42502,
+    "triangles": 85000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.621,
+        0,
+        -0.0613
+      ],
+      "max": [
+        0.621,
+        1.65,
+        0.0613
+      ],
+      "size": [
+        1.242,
+        1.65,
+        0.1226
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 26,317,184 B (85,000 tris) -> WEB 2,057,188 B (84,996 tris, meshopt) / VR 2,057,012 B (84,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "35acd7fa8365746c781166d15e1d0d51becb4a1af815ec470971a63f52a01ba6",
+  "downloaded_at": "2026-12-28T04:12:54Z",
+  "verified_at": "2026-12-28T04:12:54Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "nature",
+    "실측 지형 모델"
+  ],
+  "preview_image": "assets/nature/wiki_open_topographic_model_of_gale_crater/preview.png",
+  "turntable_image": "assets/nature/wiki_open_topographic_model_of_gale_crater/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21420,
+      "vertices": 852,
+      "triangles": 1700,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b19085dfcaee2b2d01a59143f84651ce0bb2057ccf96ba1910d6509f7f04c147",
+      "repo_file": "assets/nature/wiki_open_topographic_model_of_gale_crater/wiki_open_topographic_model_of_gale_crater_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_topographic_model_of_gale_crater/wiki_open_topographic_model_of_gale_crater_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6121036,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d45049af63fb30eb59b706111f62accb69952213bcc3a8dfc92761d239eb7572"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6121036,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d45049af63fb30eb59b706111f62accb69952213bcc3a8dfc92761d239eb7572"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 26317184,
+      "vertices": 42502,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "35acd7fa8365746c781166d15e1d0d51becb4a1af815ec470971a63f52a01ba6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2057012,
+      "vertices": 254900,
+      "triangles": 84996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "64103029eb1c2635ee6eb738b6b6bcaeac0f4b49230f6830fd462f675080d103",
+      "repo_file": "assets/nature/wiki_open_topographic_model_of_gale_crater/wiki_open_topographic_model_of_gale_crater_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_topographic_model_of_gale_crater/wiki_open_topographic_model_of_gale_crater_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2057188,
+      "vertices": 254900,
+      "triangles": 84996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "18a11a23f75db19110e29bae95aad2c9c6a5f77cb1092898ce6a1c001848e5df",
+      "repo_file": "assets/nature/wiki_open_topographic_model_of_gale_crater/wiki_open_topographic_model_of_gale_crater_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_topographic_model_of_gale_crater/wiki_open_topographic_model_of_gale_crater_web.glb"
+    }
+  }
+}

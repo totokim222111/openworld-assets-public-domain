@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_mars_exploration_rover_opportunity_mer_b",
+  "name": "NASA Mars Exploration Rover   Opportunity (MER B)",
+  "name_ko": "NASA Mars Exploration Rover   Opportunity (MER B) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Mars Exploration Rover - Opportunity (MER-B)/Mars Exploration Rover - Opportunity (MER-B).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Mars Exploration Rover - Opportunity (MER-B)/Mars Exploration Rover - Opportunity (MER-B).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Exploration%20Rover%20-%20Opportunity%20%28MER-B%29/Mars%20Exploration%20Rover%20-%20Opportunity%20%28MER-B%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mars%20Exploration%20Rover%20-%20Opportunity%20%28MER-B%29/Mars%20Exploration%20Rover%20-%20Opportunity%20%28MER-B%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Mars Exploration Rover   Opportunity (MER B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Exploration%20Rover%20-%20Opportunity%20%28MER-B%29/Mars%20Exploration%20Rover%20-%20Opportunity%20%28MER-B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Mars Exploration Rover   Opportunity (MER B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%20Exploration%20Rover%20-%20Opportunity%20%28MER-B%29/Mars%20Exploration%20Rover%20-%20Opportunity%20%28MER-B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 4854,
+    "triangles": 3845,
+    "materials": 9,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.3453,
+        0,
+        -6.3541
+      ],
+      "max": [
+        4.3453,
+        7.3053,
+        6.3541
+      ],
+      "size": [
+        8.6907,
+        7.3053,
+        12.7082
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 36,668 B (3,845 tris) -> WEB 73,504 B (3,754 tris, meshopt) / VR 73,372 B (3,754 tris, 9 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "95c852efb385b55bea3104a0fca2730cd2ef25353af4d38273d3f0bda5c68c31",
+  "downloaded_at": "2026-12-28T04:15:34Z",
+  "verified_at": "2026-12-28T04:15:34Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "mars_exploration_rover_opportunity_mer_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_mars_exploration_rover_opportunity_mer_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_mars_exploration_rover_opportunity_mer_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10516,
+      "vertices": 3221,
+      "triangles": 2111,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "59932b25ee5524ce5faf8925716c130ee90657e024d45a701f7024fe80d645d1",
+      "repo_file": "assets/vehicle/nasa_mars_exploration_rover_opportunity_mer_b/nasa_mars_exploration_rover_opportunity_mer_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_exploration_rover_opportunity_mer_b/nasa_mars_exploration_rover_opportunity_mer_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 22240,
+      "vertices": 4699,
+      "triangles": 3754,
+      "draw_calls": 9,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7e7b748da041037bc78f52444131b676619c3a96580b7964a2ff64b247b070f2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 22240,
+      "vertices": 4699,
+      "triangles": 3754,
+      "draw_calls": 9,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7e7b748da041037bc78f52444131b676619c3a96580b7964a2ff64b247b070f2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 36668,
+      "vertices": 4854,
+      "triangles": 3845,
+      "draw_calls": 9,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "95c852efb385b55bea3104a0fca2730cd2ef25353af4d38273d3f0bda5c68c31"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 73372,
+      "vertices": 4699,
+      "triangles": 3754,
+      "draw_calls": 9,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d6564c15857aee044e1b818b8accaff1fb4d383ff9e8c7313f919664a4beaf01",
+      "repo_file": "assets/vehicle/nasa_mars_exploration_rover_opportunity_mer_b/nasa_mars_exploration_rover_opportunity_mer_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_exploration_rover_opportunity_mer_b/nasa_mars_exploration_rover_opportunity_mer_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 73504,
+      "vertices": 4699,
+      "triangles": 3754,
+      "draw_calls": 9,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7ee762e5f08013c5f51d54499df6d773ff51e967bd5e2c6e977da37cffbf5c99",
+      "repo_file": "assets/vehicle/nasa_mars_exploration_rover_opportunity_mer_b/nasa_mars_exploration_rover_opportunity_mer_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_mars_exploration_rover_opportunity_mer_b/nasa_mars_exploration_rover_opportunity_mer_b_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_argo",
+  "name": "NASA Argo",
+  "name_ko": "NASA Argo 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Argo/Argo.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Argo/Argo.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Argo/Argo.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Argo/Argo.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Argo' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Argo/Argo.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Argo' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Argo/Argo.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 6560,
+    "triangles": 9221,
+    "materials": 8,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.15,
+        0,
+        -2.15
+      ],
+      "max": [
+        2.15,
+        26.5565,
+        2.15
+      ],
+      "size": [
+        4.3,
+        26.5565,
+        4.3
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 42,572 B (9,221 tris) -> WEB 118,264 B (9,173 tris, meshopt) / VR 112,536 B (9,173 tris, 5 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a52dfa8c530c86554e779e419584ee0fffa6bca36ff32bf2d17995bd4b21c18a",
+  "downloaded_at": "2026-12-28T04:15:27Z",
+  "verified_at": "2026-12-28T04:15:27Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "argo"
+  ],
+  "preview_image": "assets/vehicle/nasa_argo/preview.png",
+  "turntable_image": "assets/vehicle/nasa_argo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7280,
+      "vertices": 1038,
+      "triangles": 1291,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "68d1847cd044aea578051b352fc9056a8a5bef443c4339048970d79a8829ebb9",
+      "repo_file": "assets/vehicle/nasa_argo/nasa_argo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_argo/nasa_argo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 37456,
+      "vertices": 6559,
+      "triangles": 9173,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "abe3fb56f2f620361ea1a2ca670ab7c916b48a2a8cd7fea434b8da1eb29e0818"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 37456,
+      "vertices": 6559,
+      "triangles": 9173,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "abe3fb56f2f620361ea1a2ca670ab7c916b48a2a8cd7fea434b8da1eb29e0818"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 42572,
+      "vertices": 6560,
+      "triangles": 9221,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a52dfa8c530c86554e779e419584ee0fffa6bca36ff32bf2d17995bd4b21c18a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 112536,
+      "vertices": 6559,
+      "triangles": 9173,
+      "draw_calls": 5,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f5d804f2060178e76fe9cad5ee7dddf357c6de0fb820a08e80df6955a85afa2b",
+      "repo_file": "assets/vehicle/nasa_argo/nasa_argo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_argo/nasa_argo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 118264,
+      "vertices": 6559,
+      "triangles": 9173,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2faec439051e0fc16ff4f69d1feb21cdcfea978a6991fda416546e3b735ffb7b",
+      "repo_file": "assets/vehicle/nasa_argo/nasa_argo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_argo/nasa_argo_web.glb"
+    }
+  }
+}

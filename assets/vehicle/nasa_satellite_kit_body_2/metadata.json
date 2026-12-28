@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_satellite_kit_body_2",
+  "name": "NASA Satellite Kit body 2",
+  "name_ko": "NASA Satellite Kit body 2 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Satellite Kit/Satellite Kit body 2.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Satellite Kit/Satellite Kit body 2.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20body%202.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20body%202.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Satellite Kit body 2' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20body%202.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Satellite Kit body 2' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20body%202.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 949,
+    "triangles": 1032,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0059,
+        0,
+        -0.0295
+      ],
+      "max": [
+        0.0059,
+        0.0265,
+        0.0295
+      ],
+      "size": [
+        0.0119,
+        0.0265,
+        0.059
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,256 B (1,032 tris) -> WEB 11,992 B (1,032 tris, meshopt) / VR 11,844 B (1,032 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "175936434483f7b4d83d47fb36f8a2f900bea68b5ec231aa9ca84967432475b7",
+  "downloaded_at": "2026-12-28T04:15:38Z",
+  "verified_at": "2026-12-28T04:15:38Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "satellite_kit_body_2"
+  ],
+  "preview_image": "assets/vehicle/nasa_satellite_kit_body_2/preview.png",
+  "turntable_image": "assets/vehicle/nasa_satellite_kit_body_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3400,
+      "vertices": 713,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a899f593a2dcbcf5539a1060f6b9a0a2fb4a059ccc53edaa9dcdb36685fb9b01",
+      "repo_file": "assets/vehicle/nasa_satellite_kit_body_2/nasa_satellite_kit_body_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_kit_body_2/nasa_satellite_kit_body_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3512,
+      "vertices": 871,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "80e08b36a1179a25953b08d393c516ffa7ff80e6d601bff609190a743e997aba"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3512,
+      "vertices": 871,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "80e08b36a1179a25953b08d393c516ffa7ff80e6d601bff609190a743e997aba"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5256,
+      "vertices": 949,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "175936434483f7b4d83d47fb36f8a2f900bea68b5ec231aa9ca84967432475b7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 11844,
+      "vertices": 871,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ca0a98772a050f4105415c6b20ee822e0566ffb6fbe57d3810831ccd88a6b8dc",
+      "repo_file": "assets/vehicle/nasa_satellite_kit_body_2/nasa_satellite_kit_body_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_kit_body_2/nasa_satellite_kit_body_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 11992,
+      "vertices": 871,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cd329aa0d69c5f3240d47259e230795d22bae5a9ebf62a9865e6f09b0edba201",
+      "repo_file": "assets/vehicle/nasa_satellite_kit_body_2/nasa_satellite_kit_body_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_kit_body_2/nasa_satellite_kit_body_2_web.glb"
+    }
+  }
+}

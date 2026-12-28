@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_copernicus_crater_3d",
+  "name": "Copernicus Crater 3D",
+  "name_ko": "Copernicus Crater 3D (Wikimedia Public Domain 실측 지형 모델)",
+  "description": "3D model of the Copernicus lunar crater.",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 실측 지형 모델 3D 스캔 (Copernicus Crater 3D).",
+  "category": "nature",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Northeast Planetary Data Center, NASA RPIF System, Seth S Horowitz &amp; Peter H. Schultz",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Copernicus_Crater_3D.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Copernicus_Crater_3D.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Copernicus Crater 3D' courtesy of Northeast Planetary Data Center, NASA RPIF System, Seth S Horowitz &amp; Peter H. Schultz / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Copernicus_Crater_3D.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Copernicus Crater 3D' courtesy of Northeast Planetary Data Center, NASA RPIF System, Seth S Horowitz &amp; Peter H. Schultz / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Copernicus_Crater_3D.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 42502,
+    "triangles": 85000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.0671
+      ],
+      "max": [
+        0.825,
+        1.2155,
+        0.0671
+      ],
+      "size": [
+        1.65,
+        1.2155,
+        0.1342
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 27,775,884 B (85,000 tris) -> WEB 1,895,512 B (83,594 tris, meshopt) / VR 1,895,336 B (83,594 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1b05177e95660d3f4a7f5fcad2451b6d3940ed897bc5b76a13df63ecc16d936b",
+  "downloaded_at": "2026-12-28T04:12:27Z",
+  "verified_at": "2026-12-28T04:12:27Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "nature",
+    "실측 지형 모델"
+  ],
+  "preview_image": "assets/nature/wiki_open_copernicus_crater_3d/preview.png",
+  "turntable_image": "assets/nature/wiki_open_copernicus_crater_3d/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21396,
+      "vertices": 852,
+      "triangles": 1700,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "84b05a8adb3c07f7be0e4be67d25a0c6a684db36900afd15d778a5ea9fe60a57",
+      "repo_file": "assets/nature/wiki_open_copernicus_crater_3d/wiki_open_copernicus_crater_3d_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_copernicus_crater_3d/wiki_open_copernicus_crater_3d_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6121036,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6390ccae7a5aca70b35d6717dc0c98b67f39df9cdf741f5fa14dbe8da8630649"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6121036,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6390ccae7a5aca70b35d6717dc0c98b67f39df9cdf741f5fa14dbe8da8630649"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 27775884,
+      "vertices": 42502,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1b05177e95660d3f4a7f5fcad2451b6d3940ed897bc5b76a13df63ecc16d936b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1895336,
+      "vertices": 246592,
+      "triangles": 83594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d0e99e3293ffa3a01a56fe346be81d8994a1efb2df0d06d44cea1f881849795b",
+      "repo_file": "assets/nature/wiki_open_copernicus_crater_3d/wiki_open_copernicus_crater_3d_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_copernicus_crater_3d/wiki_open_copernicus_crater_3d_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1895512,
+      "vertices": 246592,
+      "triangles": 83594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bd54d44babc31feca930fff003d73ddc69caed4599f0814b95d0717b08fefa03",
+      "repo_file": "assets/nature/wiki_open_copernicus_crater_3d/wiki_open_copernicus_crater_3d_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_copernicus_crater_3d/wiki_open_copernicus_crater_3d_web.glb"
+    }
+  }
+}

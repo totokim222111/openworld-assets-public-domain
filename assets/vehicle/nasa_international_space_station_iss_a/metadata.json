@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_international_space_station_iss_a",
+  "name": "NASA International Space Station (ISS) (A)",
+  "name_ko": "NASA International Space Station (ISS) (A) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/International Space Station (ISS) (A)/International Space Station (ISS) (A).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/International Space Station (ISS) (A)/International Space Station (ISS) (A).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/International%20Space%20Station%20%28ISS%29%20%28A%29/International%20Space%20Station%20%28ISS%29%20%28A%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/International%20Space%20Station%20%28ISS%29%20%28A%29/International%20Space%20Station%20%28ISS%29%20%28A%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA International Space Station (ISS) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/International%20Space%20Station%20%28ISS%29%20%28A%29/International%20Space%20Station%20%28ISS%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA International Space Station (ISS) (A)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/International%20Space%20Station%20%28ISS%29%20%28A%29/International%20Space%20Station%20%28ISS%29%20%28A%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 7565,
+    "triangles": 6642,
+    "materials": 6,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -12.8071,
+        0,
+        -7.6867
+      ],
+      "max": [
+        12.8071,
+        15.963,
+        7.6867
+      ],
+      "size": [
+        25.6142,
+        15.963,
+        15.3734
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 39,708 B (6,642 tris) -> WEB 96,704 B (6,628 tris, meshopt) / VR 96,560 B (6,628 tris, 6 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "70d0619a69312a45cbf740ba9a491fad854e10226dc5936c213fb1f93f063678",
+  "downloaded_at": "2026-12-28T04:15:32Z",
+  "verified_at": "2026-12-28T04:15:32Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "international_space_station_iss_a"
+  ],
+  "preview_image": "assets/vehicle/nasa_international_space_station_iss_a/preview.png",
+  "turntable_image": "assets/vehicle/nasa_international_space_station_iss_a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12044,
+      "vertices": 3624,
+      "triangles": 2255,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3b47065ae9810d2b148ace408562df05c347d8ce632051ae92401de9ab382607",
+      "repo_file": "assets/vehicle/nasa_international_space_station_iss_a/nasa_international_space_station_iss_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_international_space_station_iss_a/nasa_international_space_station_iss_a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 25524,
+      "vertices": 7535,
+      "triangles": 6628,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e9b126d5d5aecd4a0e5d6f9dd47f11b6fac2d9095a750f7f7e52eabf0b80e8f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 25524,
+      "vertices": 7535,
+      "triangles": 6628,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e9b126d5d5aecd4a0e5d6f9dd47f11b6fac2d9095a750f7f7e52eabf0b80e8f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 39708,
+      "vertices": 7565,
+      "triangles": 6642,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "70d0619a69312a45cbf740ba9a491fad854e10226dc5936c213fb1f93f063678"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 96560,
+      "vertices": 7535,
+      "triangles": 6628,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0ebcac118297ec3bc60c8b79e4e0b947232f93130002fb99f4710e56de455c51",
+      "repo_file": "assets/vehicle/nasa_international_space_station_iss_a/nasa_international_space_station_iss_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_international_space_station_iss_a/nasa_international_space_station_iss_a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 96704,
+      "vertices": 7535,
+      "triangles": 6628,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ff7dfaa6e4040ff20a86dfccf57f49464c209c889cca16fdb3fabf265d0e8516",
+      "repo_file": "assets/vehicle/nasa_international_space_station_iss_a/nasa_international_space_station_iss_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_international_space_station_iss_a/nasa_international_space_station_iss_a_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_taramelliceras_sp",
+  "name": "Taramelliceras sp",
+  "name_ko": "Taramelliceras sp (Wikimedia Public Domain 자연사 화석·표본)",
+  "description": "Taramelliceras sp.",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 자연사 화석·표본 3D 스캔 (Taramelliceras sp).",
+  "category": "nature",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Scanné avec MakerWorld-AI Scanner",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Taramelliceras_sp.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Taramelliceras_sp.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Taramelliceras sp' courtesy of Scanné avec MakerWorld-AI Scanner / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Taramelliceras_sp.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Taramelliceras sp' courtesy of Scanné avec MakerWorld-AI Scanner / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Taramelliceras_sp.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 42496,
+    "triangles": 85000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.259
+      ],
+      "max": [
+        0.825,
+        1.4828,
+        0.259
+      ],
+      "size": [
+        1.65,
+        1.4828,
+        0.5179
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,074,984 B (85,000 tris) -> WEB 1,860,280 B (84,978 tris, meshopt) / VR 1,860,108 B (84,978 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cf636923bdbe228eba8e791fc18cbf663f53011baab43e78d243b42e5308d910",
+  "downloaded_at": "2026-12-28T04:12:05Z",
+  "verified_at": "2026-12-28T04:12:05Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "nature",
+    "자연사 화석·표본"
+  ],
+  "preview_image": "assets/nature/wiki_open_taramelliceras_sp/preview.png",
+  "turntable_image": "assets/nature/wiki_open_taramelliceras_sp/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21416,
+      "vertices": 852,
+      "triangles": 1700,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "97b6da303a1af42cce3917a7be32a81c88a9c9d0245cec5b4af57225911e83f6",
+      "repo_file": "assets/nature/wiki_open_taramelliceras_sp/wiki_open_taramelliceras_sp_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_taramelliceras_sp/wiki_open_taramelliceras_sp_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6121032,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "764f4ab89ad287d4beb0892b1debba3de9c420e0e93022fd7b6ae1d8c01d26dd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6121032,
+      "vertices": 255000,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "764f4ab89ad287d4beb0892b1debba3de9c420e0e93022fd7b6ae1d8c01d26dd"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 6074984,
+      "vertices": 42496,
+      "triangles": 85000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cf636923bdbe228eba8e791fc18cbf663f53011baab43e78d243b42e5308d910"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1860108,
+      "vertices": 248097,
+      "triangles": 84978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "955f590070b09bf40cde38b1581b86ba1b6af8ecc46a98c4195f47d970192412",
+      "repo_file": "assets/nature/wiki_open_taramelliceras_sp/wiki_open_taramelliceras_sp_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_taramelliceras_sp/wiki_open_taramelliceras_sp_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1860280,
+      "vertices": 248097,
+      "triangles": 84978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "74bdc84bd490447109f0bd4f43b8d29bf1ac50570e639729952b9b2bbd97229f",
+      "repo_file": "assets/nature/wiki_open_taramelliceras_sp/wiki_open_taramelliceras_sp_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_taramelliceras_sp/wiki_open_taramelliceras_sp_web.glb"
+    }
+  }
+}

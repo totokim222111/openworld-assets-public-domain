@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_satellite_kit_radio_3",
+  "name": "NASA Satellite Kit radio 3",
+  "name_ko": "NASA Satellite Kit radio 3 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Satellite Kit/Satellite Kit radio 3.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Satellite Kit/Satellite Kit radio 3.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20radio%203.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20radio%203.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Satellite Kit radio 3' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20radio%203.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Satellite Kit radio 3' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Satellite%20Kit/Satellite%20Kit%20radio%203.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 660,
+    "triangles": 788,
+    "materials": 3,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0424,
+        0,
+        -0.0227
+      ],
+      "max": [
+        0.0424,
+        0.0581,
+        0.0227
+      ],
+      "size": [
+        0.0847,
+        0.0581,
+        0.0455
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,012 B (788 tris) -> WEB 18,932 B (788 tris, meshopt) / VR 17,196 B (788 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a366c24ceb45909991038ef505a04ce66a1d6968ab4eda351dd719b1b8eab3cd",
+  "downloaded_at": "2026-12-28T04:15:42Z",
+  "verified_at": "2026-12-28T04:15:42Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "satellite_kit_radio_3"
+  ],
+  "preview_image": "assets/vehicle/nasa_satellite_kit_radio_3/preview.png",
+  "turntable_image": "assets/vehicle/nasa_satellite_kit_radio_3/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4260,
+      "vertices": 660,
+      "triangles": 788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69dd65ceb9cb5d5da7daebafd32e2882f0e51100442aa22cc82a44e1da43f6b9",
+      "repo_file": "assets/vehicle/nasa_satellite_kit_radio_3/nasa_satellite_kit_radio_3_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_kit_radio_3/nasa_satellite_kit_radio_3_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7064,
+      "vertices": 660,
+      "triangles": 788,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2dfdb6c5102d0fb153e4152e3a303d3d67b7c6ef819dc971fcfc0f4b64d0228a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7064,
+      "vertices": 660,
+      "triangles": 788,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2dfdb6c5102d0fb153e4152e3a303d3d67b7c6ef819dc971fcfc0f4b64d0228a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 9012,
+      "vertices": 660,
+      "triangles": 788,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a366c24ceb45909991038ef505a04ce66a1d6968ab4eda351dd719b1b8eab3cd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 17196,
+      "vertices": 660,
+      "triangles": 788,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "25daf0349a22e1eef6744bf5cd7632f4ea0f7514f8cb00c291b821ae0d2e90f2",
+      "repo_file": "assets/vehicle/nasa_satellite_kit_radio_3/nasa_satellite_kit_radio_3_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_kit_radio_3/nasa_satellite_kit_radio_3_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 18932,
+      "vertices": 660,
+      "triangles": 788,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c683a530389cf6a8ee7d5862aeb478dffad2e5908cb74ca75e6c3643235b4e34",
+      "repo_file": "assets/vehicle/nasa_satellite_kit_radio_3/nasa_satellite_kit_radio_3_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_satellite_kit_radio_3/nasa_satellite_kit_radio_3_web.glb"
+    }
+  }
+}

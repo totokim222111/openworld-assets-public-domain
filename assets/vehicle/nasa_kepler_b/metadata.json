@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_kepler_b",
+  "name": "NASA Kepler (B)",
+  "name_ko": "NASA Kepler (B) 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Kepler (B)/Kepler (B).glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Kepler (B)/Kepler (B).glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Kepler%20%28B%29/Kepler%20%28B%29.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Kepler%20%28B%29/Kepler%20%28B%29.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Kepler (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Kepler%20%28B%29/Kepler%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Kepler (B)' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Kepler%20%28B%29/Kepler%20%28B%29.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 434,
+    "triangles": 392,
+    "materials": 6,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0139,
+        0,
+        -0.0161
+      ],
+      "max": [
+        0.0139,
+        0.0762,
+        0.0161
+      ],
+      "size": [
+        0.0278,
+        0.0762,
+        0.0321
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,656 B (392 tris) -> WEB 17,108 B (372 tris, meshopt) / VR 16,964 B (372 tris, 6 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d561d795d407f5d9015bec847c70f5bf5e42e7623eb2e3fc6e55bfc67a2bea1c",
+  "downloaded_at": "2026-12-28T04:15:33Z",
+  "verified_at": "2026-12-28T04:15:33Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "kepler_b"
+  ],
+  "preview_image": "assets/vehicle/nasa_kepler_b/preview.png",
+  "turntable_image": "assets/vehicle/nasa_kepler_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3068,
+      "vertices": 409,
+      "triangles": 372,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "68df194abd99a031187484de5975fcdb03ee7b0ad75cd719c3e58bad06bec6b2",
+      "repo_file": "assets/vehicle/nasa_kepler_b/nasa_kepler_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kepler_b/nasa_kepler_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7548,
+      "vertices": 409,
+      "triangles": 372,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c8fa5bbae68dce2e2b5eed83217cbcf155f2cdfe165003356fda4aea2bd2c002"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7548,
+      "vertices": 409,
+      "triangles": 372,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c8fa5bbae68dce2e2b5eed83217cbcf155f2cdfe165003356fda4aea2bd2c002"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 9656,
+      "vertices": 434,
+      "triangles": 392,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d561d795d407f5d9015bec847c70f5bf5e42e7623eb2e3fc6e55bfc67a2bea1c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 16964,
+      "vertices": 409,
+      "triangles": 372,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0b330980509a4b7a1e53a682cb5ff8e66281291df65e2ee50439c40f9f5f69ad",
+      "repo_file": "assets/vehicle/nasa_kepler_b/nasa_kepler_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kepler_b/nasa_kepler_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 17108,
+      "vertices": 409,
+      "triangles": 372,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "12d852af6d6eaff906dc584392bb65a7d24d3fc6392961cc9857bba0a2a661c2",
+      "repo_file": "assets/vehicle/nasa_kepler_b/nasa_kepler_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_kepler_b/nasa_kepler_b_web.glb"
+    }
+  }
+}

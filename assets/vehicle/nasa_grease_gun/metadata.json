@@ -1,0 +1,151 @@
+{
+  "asset_id": "nasa_grease_gun",
+  "name": "NASA Grease gun",
+  "name_ko": "NASA Grease gun 우주선/탐사선",
+  "description": "Official NASA 3D Resource (3D Models/Grease Gun/Grease gun.glb). Public Domain spacecraft, rover, satellite, or planetary terrain model.",
+  "description_ko": "미국 항공우주국(NASA) 공식 공개 퍼블릭 도메인 3D 우주선·탐사선·행성 모델 (3D Models/Grease Gun/Grease gun.glb).",
+  "category": "vehicle",
+  "subcategory": "spacecraft",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "NASA / United States",
+  "provider": "NASA 3D Resources",
+  "author": "NASA / JPL / Goddard Space Flight Center",
+  "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Grease%20Gun/Grease%20gun.glb",
+  "original_download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Grease%20Gun/Grease%20gun.glb",
+  "license": "NASA Public Domain (Media Usage Guidelines)",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "copyright_notice": "'NASA Grease gun' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Grease%20Gun/Grease%20gun.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "attribution": "'NASA Grease gun' courtesy of NASA / JPL / Goddard Space Flight Center / NASA 3D Resources (https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Grease%20Gun/Grease%20gun.glb) — NASA Public Domain (Media Usage Guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 6582,
+    "triangles": 9808,
+    "materials": 6,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.19,
+        0,
+        -0.99
+      ],
+      "max": [
+        0.19,
+        0.9253,
+        0.99
+      ],
+      "size": [
+        0.38,
+        0.9253,
+        1.98
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 48,596 B (9,808 tris) -> WEB 120,764 B (9,808 tris, meshopt) / VR 120,764 B (9,808 tris, 6 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "36d609b88f156f660f57004411ab48c59f15b2293aa940a193df3417e3ff9dc0",
+  "downloaded_at": "2026-12-28T04:15:30Z",
+  "verified_at": "2026-12-28T04:15:30Z",
+  "tags": [
+    "nasa",
+    "spacecraft",
+    "spaceship",
+    "aerospace",
+    "public-domain",
+    "우주선",
+    "기계장치",
+    "grease_gun"
+  ],
+  "preview_image": "assets/vehicle/nasa_grease_gun/preview.png",
+  "turntable_image": "assets/vehicle/nasa_grease_gun/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9232,
+      "vertices": 659,
+      "triangles": 823,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3fc9c5b20ceea65b7df51184c40097a8a40716967b0d216ff291a130cb282656",
+      "repo_file": "assets/vehicle/nasa_grease_gun/nasa_grease_gun_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_grease_gun/nasa_grease_gun_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 31336,
+      "vertices": 6582,
+      "triangles": 9808,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "985176390e23bf92071333ac79ebd6fe31fd847707302fa41bbc3d22de64386b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 31336,
+      "vertices": 6582,
+      "triangles": 9808,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "985176390e23bf92071333ac79ebd6fe31fd847707302fa41bbc3d22de64386b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 48596,
+      "vertices": 6582,
+      "triangles": 9808,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "36d609b88f156f660f57004411ab48c59f15b2293aa940a193df3417e3ff9dc0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 120764,
+      "vertices": 6582,
+      "triangles": 9808,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "89e7b1576bf44e00886cb239c829556d2ca12ac18b4f178d5f01626a0d8f0a52",
+      "repo_file": "assets/vehicle/nasa_grease_gun/nasa_grease_gun_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_grease_gun/nasa_grease_gun_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 120764,
+      "vertices": 6582,
+      "triangles": 9808,
+      "draw_calls": 6,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "89e7b1576bf44e00886cb239c829556d2ca12ac18b4f178d5f01626a0d8f0a52",
+      "repo_file": "assets/vehicle/nasa_grease_gun/nasa_grease_gun_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/vehicle/nasa_grease_gun/nasa_grease_gun_web.glb"
+    }
+  }
+}

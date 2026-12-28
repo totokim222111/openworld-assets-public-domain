@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_open_gassendicrater3xv",
+  "name": "Gassendicrater3Xv",
+  "name_ko": "Gassendicrater3Xv (Wikimedia Public Domain 실측 지형 모델)",
+  "description": "3D model of the Gassendi lunar crater.",
+  "description_ko": "Wikimedia Commons 공개 Public Domain 실측 지형 모델 3D 스캔 (Gassendicrater3Xv).",
+  "category": "nature",
+  "subcategory": "wikimedia_open_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons Open 3D Archive",
+  "author": "Northeast Planetary Data Center, NASA RPIF System, Seth S Horowitz &amp; Peter H. Schultz",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gassendicrater3Xv.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Gassendicrater3Xv.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "Public Domain / PDM 1.0",
+  "license_bucket": "public_domain",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "copyright_notice": "'Gassendicrater3Xv' courtesy of Northeast Planetary Data Center, NASA RPIF System, Seth S Horowitz &amp; Peter H. Schultz / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Gassendicrater3Xv.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "attribution": "'Gassendicrater3Xv' courtesy of Northeast Planetary Data Center, NASA RPIF System, Seth S Horowitz &amp; Peter H. Schultz / Wikimedia Commons Open 3D Archive (https://commons.wikimedia.org/wiki/File:Gassendicrater3Xv.stl) — Public Domain / PDM 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Does not imply endorsement.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 42501,
+    "triangles": 84998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.071
+      ],
+      "max": [
+        0.825,
+        1.4377,
+        0.071
+      ],
+      "size": [
+        1.65,
+        1.4377,
+        0.142
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 29,735,884 B (84,998 tris) -> WEB 1,947,768 B (83,604 tris, meshopt) / VR 1,947,592 B (83,604 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cd33f19797dcca7eeb025c0cdc43664ee62812989c77bd31b3c97f9d5601c5e5",
+  "downloaded_at": "2026-12-28T04:12:40Z",
+  "verified_at": "2026-12-28T04:12:40Z",
+  "tags": [
+    "wikimedia",
+    "museum",
+    "heritage",
+    "sculpture",
+    "public-domain",
+    "nature",
+    "실측 지형 모델"
+  ],
+  "preview_image": "assets/nature/wiki_open_gassendicrater3xv/preview.png",
+  "turntable_image": "assets/nature/wiki_open_gassendicrater3xv/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21396,
+      "vertices": 851,
+      "triangles": 1698,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7d175b31ff23ac5bcab163a5bece97b7a585b420305b94baa2645d698db23332",
+      "repo_file": "assets/nature/wiki_open_gassendicrater3xv/wiki_open_gassendicrater3xv_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_gassendicrater3xv/wiki_open_gassendicrater3xv_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6120896,
+      "vertices": 254994,
+      "triangles": 84998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be5409bfd841c77e79cd44bf321c6846d71ec51d356f5a4897098590c83f3ade"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6120896,
+      "vertices": 254994,
+      "triangles": 84998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be5409bfd841c77e79cd44bf321c6846d71ec51d356f5a4897098590c83f3ade"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 29735884,
+      "vertices": 42501,
+      "triangles": 84998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cd33f19797dcca7eeb025c0cdc43664ee62812989c77bd31b3c97f9d5601c5e5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1947592,
+      "vertices": 249986,
+      "triangles": 83604,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "96a72a37933390dc5b298ae7a3150c65feb891ca4dc41350156617ccdd1345c3",
+      "repo_file": "assets/nature/wiki_open_gassendicrater3xv/wiki_open_gassendicrater3xv_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_gassendicrater3xv/wiki_open_gassendicrater3xv_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1947768,
+      "vertices": 249986,
+      "triangles": 83604,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e57bbbfaced522efcc9fd90388fb0b83951eae268d2cead50c2bb1de3ad42236",
+      "repo_file": "assets/nature/wiki_open_gassendicrater3xv/wiki_open_gassendicrater3xv_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-public-domain/main/assets/nature/wiki_open_gassendicrater3xv/wiki_open_gassendicrater3xv_web.glb"
+    }
+  }
+}
